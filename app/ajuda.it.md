@@ -1,0 +1,201 @@
+# Manuale di Fita
+
+<!-- Traduzione italiana di ajuda.md (l'originale è in catalano). Stesso formato: le chiavi «paraules» e «porta» non si traducono. -->
+
+## Primi passi
+paraules: iniziare, inizio, come funziona, che cos'è, tutorial, aiuto, guida, tour guidato, start, help, empezar
+porta: tour
+Fita serve per preparare percorsi di montagna e seguirli sul terreno. Di solito:
+1. **Crea un percorso** (o caricane uno in GPX).
+2. Controllalo sulla mappa: tempi, dislivello, piani B, meteo, sicurezza.
+3. **Seguilo in navigazione** il giorno dell'uscita: l'app ti dice dove sei e ti avvisa se devii.
+Per fare un giro tra i pulsanti principali, tocca «Portami lì» e partirà il tour guidato.
+
+## Cercare un luogo, una cima o un paese
+paraules: cercare, ricerca, cima, vetta, picco, paese, montagna, luogo, zona, andare a, buscar, cercar, search, place, peak
+porta: cerca
+Sulla mappa principale, scrivi il nome nella casella di ricerca in alto (per esempio «Pedraforca» o «Montserrat»). Escono prima le cime e i massicci, poi i paesi.
+Tocca un risultato e la mappa ci va. Nell'editor dei percorsi c'è anche il pulsante **🔍 Cerca luogo**, nella colonna a destra.
+
+## Creare un nuovo percorso
+paraules: creare, nuovo, nuova, fare un percorso, disegnare, tracciare, pianificare, escursione, crear, nova, new route, draw
+porta: nova
+1. Tocca **+ Crea percorso** (sulla mappa principale o in Altro).
+2. Cerca il luogo con **🔍 Cerca luogo** o sposta la mappa fino alla zona.
+3. Apri **Strumenti** (a sinistra) e scegli **Partenza 🟢** o **Obiettivo 🏁**.
+4. Tocca la mappa per aggiungere punti. Con **Fast-track ⚡** il percorso segue i sentieri da solo; con **A mano ✍️** traccia linee rette tra i punti.
+5. Quando hai finito, tocca **Salva**. L'app calcola tempi, dislivello, punti di passaggio e, se l'hai spuntato, piani B.
+Puoi anche iniziare caricando un GPX con **📂 Carica GPX**.
+
+## Caricare un GPX (per esempio da Wikiloc)
+paraules: gpx, importare, caricare, traccia, file, wikiloc, kml, scaricare percorso, cargar, carregar, load, import
+porta: gpx
+1. Tocca **📂 Carica GPX** sulla mappa principale (o nell'editor).
+2. Scegli il file GPX dal telefono o dal computer.
+3. Un menu ti fa scegliere cosa deve fare l'app: importare i punti del GPX, calcolare punti di passaggio automatici, calcolare piani B e calcolare il dislivello con il modello del terreno.
+4. Tocca **Crea** e il percorso viene salvato in **Percorsi**.
+Nell'editor, **📂 Carica GPX** aggiunge la traccia al percorso che stai modificando (in un giorno vuoto o come nuovo giorno).
+
+## Trovare percorsi fatti da altri (Wikiloc)
+paraules: wikiloc, cercare percorsi, percorsi simili, idee, altri percorsi, buscar rutas, buscar rutes, find routes
+porta: vista:vedit
+Nell'editor, il pulsante **🔎 Cerca percorsi** apre Wikiloc sulla zona che vedi sulla mappa (prima ti conferma quale zona). Anche ogni risultato della ricerca dell'editor ha **🔎 Percorsi qui**.
+Quando trovi un percorso, scarica il GPX e torna su Fita con **📂 Carica GPX**.
+
+## Aprire, cambiare o eliminare i miei percorsi
+paraules: percorsi, i miei percorsi, aprire, cambiare percorso, elenco, lista, eliminare, cancellare, rutas, rutes, delete
+porta: vista:vlib
+In **📚 Percorsi** (in basso) ci sono tutti i tuoi percorsi.
+- Tocca un percorso per aprirlo e renderlo attivo.
+- Per eliminarne uno, tocca il cestino e conferma. Rimani nell'elenco per continuare.
+- La ✕ della mappa principale chiude il percorso attivo e la mappa resta senza nessun percorso caricato.
+
+## Modificare un percorso
+paraules: modificare, cambiare, correggere, sistemare, spostare punti, editar, edit
+porta: vista:vedit
+Tocca **✏️ Modifica percorso** (sulla mappa principale) o **Altro → Modifica**.
+- **Strumenti**: aggiungi tratto, partenza, obiettivo, rifai tratto, punto di passaggio, elimina punto o tratto, dividi in giorni, ricomincia.
+- **Piano A / piani B**: scegli cosa modifichi con il pulsante del piano (a sinistra).
+- **Fast-track ⚡ / A mano ✍️**: seguire i sentieri o tracciare linee rette.
+- **↶** annulla l'ultima modifica; **Annulla modifiche** lascia tutto com'era; **Salva** salva e ricalcola tutto.
+
+## Dividere un percorso in più giorni
+paraules: giorni, dividere, spezzare, tappe, traversata, due giorni, più giorni, dividir, dies, días, split, multi day
+porta: vista:vedit
+1. Nell'editor, apri **Strumenti** e scegli **📆 Dividi in giorni**.
+2. Tocca il punto del percorso in cui finisce il primo giorno.
+3. Salva. Il percorso viene diviso e in alto sulla mappa compaiono le schede dei giorni.
+Per aggiungere giorni a un nuovo percorso, usa **Aggiungi tratto** alla fine e poi dividilo.
+
+## Invertire il senso del percorso
+paraules: invertire, al contrario, senso opposto, girare, invertir, reverse
+porta: vista:vedit
+Nell'editor, con il **Piano A** scelto, apri **Strumenti** e tocca **⇄ Inverti il senso del percorso**. Poi salva perché tempi e dislivelli vengano ricalcolati.
+
+## Punti di passaggio
+paraules: punti di passaggio, waypoint, punti, sorgenti, colli, cime, nomi dei punti, aggiungere punto, punts de pas, puntos de paso
+porta: vista:vedit
+I punti di passaggio (P1, P2…) segnano i luoghi importanti: colli, sorgenti, incroci, rifugi. L'app può calcolarne di automatici quando salvi.
+- Per aggiungerne uno a mano: **Strumenti → 📌 Punto di passaggio** e tocca la mappa.
+- Per cambiarne il nome o le note: pulsante **🚩 Punti di passaggio** dell'editor.
+- In **Altro → Punti e spiegazioni** hai il testo di ogni punto da spiegare al gruppo.
+
+## Piani B e piani A+
+paraules: piano b, piani b, alternativa, scorciatoia, via di fuga, uscita di emergenza, rifugio, piano a+, allungare, pla b, plan b, escape, bailout
+porta: vista:vruta
+I **piani B** sono alternative per accorciare o abbandonare il percorso (scorciatoie, uscite verso una strada sterrata o asfaltata, deviazioni verso un rifugio). I **piani A+** lo allungano.
+- L'app li calcola quando salvi se spunti «Calcola piani B».
+- Li vedi sulla mappa (B1, B2…) e nel pannello della mappa, in **Piani B / A+**.
+- Per farne uno a mano: nell'editor, sul pulsante del piano, scegli **+ Nuovo piano B** (o **+ Nuovo piano A+**).
+
+## Tempi, dislivello e profilo
+paraules: tempo, ore, durata, dislivello, salita, discesa, profilo, chilometri, distanza, orario, tiempo, desnivel, desnivell, elevation
+porta: vista:vruta
+Nel pannello sotto la mappa principale ci sono **Distanza / Tempo / Dislivello**, **Pianificazione** (orari di passaggio e ora limite) e **Profilo**. Trascina il pannello verso l'alto per vederlo tutto.
+Gli orari e il ritmo si regolano in «Nome, data e orari» dell'editor.
+
+## Mappe e livelli
+paraules: mappa, mappe, livelli, topografica, satellite, foto aerea, icgc, ign, opentopomap, cambiare mappa, mappa di base, mapas, capas, mapes, layers
+porta: capes
+Tocca **Mappe** (a destra della mappa). Vedrai:
+- I **livelli** sopra: mappa di calore di Strava, pendenze oltre i 30° e copertura teorica del 112 (in Catalogna).
+- Le **mappe consigliate** per il paese del percorso (per esempio ICGC in Catalogna).
+- **Tutto il mondo** e, ripiegate, le **mappe di altri paesi**.
+Puoi attivarne più di una: si sovrappongono.
+
+## Mostrare i sentieri
+paraules: sentieri, cammini, gr, pr, sl, mulattiere, sterrate, mostra sentieri, segnavia, osm, caminos, camins, senders, trails, paths
+porta: camins
+Il pulsante **Mostra sentieri** (il segnavia bianco e rosso dei GR) mostra o nasconde i sentieri di OpenStreetMap e i percorsi segnati GR, PR e SL.
+- Con il pulsante attivo, quando lasci ferma la mappa su una nuova zona, i sentieri si scaricano da soli.
+- Se la mappa è troppo lontana, ti dirà di avvicinarti.
+- Le zone che guardi vengono salvate per vederle senza copertura.
+
+## Navigare un percorso
+paraules: navigare, navigazione, seguire il percorso, gps, dove sono, guidare, avvisi, deviare, perso, navegar, on sóc, navigate, where am i
+porta: nav
+1. Tocca **➤ Navigare** (in basso).
+2. La mappa va a schermo intero, con il nord in alto, e ti segue.
+3. Se sposti la mappa con il dito, smette di seguirti; tocca **⦿ Seguimi** per tornare.
+4. **🏷️ Nomi** mostra o nasconde il nome dei punti.
+L'app ti avvisa se devii dal percorso o se arrivi a un punto di passaggio. Su Android continua a funzionare a schermo spento.
+
+## Zoom durante la navigazione
+paraules: zoom, avvicinare, allontanare, scala, navigazione, apropar, acercar, zoom level
+porta: conf:control
+In **Impostazioni → Controllo** puoi scegliere lo zoom della mappa durante la navigazione (da 14 a 19; predefinito 18). Se vai veloce (bici, auto), la mappa si allontana da sola. Se zoomi con + e − mentre navighi, viene salvato anche quello.
+
+## GPS e posizione
+paraules: gps, posizione, localizzazione, permesso, non mi trova, ubicación, ubicació, location, permission
+porta: mes
+Il GPS si accende e si spegne in **Altro → GPS**.
+- Se non ti trova, controlla che l'app abbia il permesso di posizione (sul telefono, nelle Impostazioni dell'app; sul computer, nell'icona del lucchetto del browser).
+- Sul computer la posizione è approssimativa (non ha GPS): per navigare sul terreno, usa il telefono.
+- **Altro → Prova gli avvisi** ti permette di controllare che gli avvisi suonino.
+
+## Meteo
+paraules: meteo, tempo, previsioni, pioggia, vento, temperatura, temporale, radar, allerte meteo, tiempo, pluja, weather, forecast
+porta: vista:vmet
+In **⛅ Meteo** (in basso) hai:
+- **Il meteo al vostro passaggio**: la previsione in ogni punto all'ora in cui passerete.
+- **Il meteo della zona**, le **allerte** ufficiali (AEMET) e il radar.
+Il percorso deve avere una data e un'ora di partenza.
+
+## Neve e valanghe
+paraules: neve, valanga, valanghe, inverno, bollettino, pericolo valanghe, avaluator, ciaspole, sci, neu, allaus, nieve, aludes, snow, avalanche
+porta: vista:vruta
+Con un percorso invernale, l'app mostra la sezione **❄️ Neve e valanghe**:
+- Il **bollettino ufficiale** della zona (EAWS) su una mappa interattiva, o una stima a partire dal meteo dove non c'è.
+- La **rosa delle esposizioni e delle quote** del percorso, le zone di distacco e le traiettorie possibili.
+- L'**Avaluator**, con le osservazioni sul campo che spunti.
+È un aiuto: non sostituisce il tuo giudizio né le informazioni ufficiali.
+
+## Sicurezza e passaggi delicati
+paraules: sicurezza, pericolo, passaggi delicati, esposto, arrampicata, catene, via ferrata, difficoltà, seguretat, seguridad, safety, exposed
+porta: vista:vseg
+In **Altro → Sicurezza** vedi i passaggi delicati del percorso: secondo la mappa (passaggi attrezzati, vie ferrate, sentieri mal segnati, guadi…), secondo il rilievo (pendenze molto forti o tratti esposti) e quelli che aggiungi tu. Se non compare nulla, non vuol dire che non ci siano difficoltà.
+
+## Emergenze e 112
+paraules: 112, emergenza, sos, soccorso, incidente, salvataggio, telefono, coordinate, emergencia, emergència, rescate, emergency, rescue
+porta: vista:v112
+Il pulsante rosso **SOS** (in alto a destra) apre **Emergenze 112**: dove sei (coordinate da dettare), copertura del 112 sul percorso, protocollo PAS, telefoni e servizi vicini.
+
+## Schede per i clienti
+paraules: scheda, schede, cliente, clienti, pdf, stampare, scheda tecnica, briefing, condividere con i clienti, ficha, fitxa, sheet, print
+porta: vista:vfit
+In **Altro → Schede** prepari la **scheda del cliente** e la **scheda tecnica della guida** del percorso attivo: materiale, cibo e acqua, meteo, piano alternativo, prezzo e condizioni, telefoni… Si possono stampare, salvare in PDF o pubblicare con un link da inviare ai clienti.
+
+## Condividere un percorso (GPX)
+paraules: condividere, inviare, esportare, gpx, scaricare, passare il percorso, whatsapp, compartir, exportar, share, export
+porta: vista:vruta
+Sulla mappa principale, tocca **📤 Condividi**: viene creato un GPX con tutti i giorni, i punti di passaggio e i piani B, e puoi inviarlo o salvarlo.
+
+## Funzionare senza copertura
+paraules: senza copertura, offline, senza internet, senza connessione, scaricare mappe, salvare mappe, sin cobertura, sense cobertura, offline maps
+porta: conf:mem-sec
+I percorsi restano salvati sul telefono. Anche le mappe e i sentieri che hai guardato vengono conservati, e in **Impostazioni → Memoria del telefono** puoi vedere quanto occupa ogni cosa. Prima di partire, guarda tutto il percorso sulle mappe che userai perché restino salvate.
+
+## Salvare i percorsi nel cloud (GitHub)
+paraules: github, cloud, nuvola, sincronizzare, copia, backup, caricare percorsi, token, condividere con il compagno, repository, nube, núvol, sync
+porta: conf:g-sec
+In **Impostazioni → GitHub** puoi collegare un repository per salvarci i percorsi e vederli da altri telefoni.
+1. Crea un *fine-grained token* su GitHub, con accesso solo ai repository dei percorsi e dei clienti e permesso «Contents: Read and write».
+2. Incollalo in **Impostazioni → GitHub** (solo dentro l'app; non inviarlo via chat né per e-mail).
+
+## Lingua
+paraules: lingua, italiano, spagnolo, inglese, francese, catalano, idioma, llengua, language
+porta: conf:vconf
+In **Impostazioni → Lingua** puoi scegliere catalano, spagnolo, inglese, francese o italiano.
+
+## Installare Fita su iPhone o Android
+paraules: installare, iphone, android, apk, schermata home, app, scaricare app, instalar, instal·lar, install, home screen
+porta:
+- **Android**: installa l'APK di Fita (ti mandano il link). Le nuove versioni si installano sopra senza perdere nulla.
+- **iPhone**: apri il sito di Fita con **Safari**, tocca **Condividi → Aggiungi alla schermata Home** e consenti la posizione. A schermo bloccato, l'iPhone ferma il GPS del sito: per navigare sul terreno, meglio Android.
+
+## Novità
+paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
+porta:
+- **1.2**: tour guidato alla prima apertura dell'app e aiuto in **Impostazioni → Aiuto** («Chiedi a Fita»), in tutte e cinque le lingue.
+- **1.1**: i sentieri si caricano e si disegnano molto più velocemente.
+- **1.0**: prima versione di Fita nel repository del gruppo.

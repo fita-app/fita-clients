@@ -1,0 +1,201 @@
+# Manuel de Fita
+
+<!-- Traduction française de ajuda.md (l'original est en catalan). Même format : les clés « paraules » et « porta » ne se traduisent pas. -->
+
+## Premiers pas
+paraules: commencer, début, comment ça marche, qu'est-ce que c'est, tutoriel, aide, guide, visite guidée, start, help, empezar
+porta: tour
+Fita sert à préparer des itinéraires de montagne et à les suivre sur le terrain. Le plus courant :
+1. **Créer un itinéraire** (ou en charger un en GPX).
+2. Le vérifier sur la carte : temps, dénivelé, plans B, météo, sécurité.
+3. Le **suivre en navigation** le jour de la sortie : l'app te dit où tu es et t'avertit si tu t'écartes.
+Pour faire le tour des boutons principaux, touche « Emmène-moi » et la visite guidée commencera.
+
+## Chercher un lieu, un sommet ou un village
+paraules: chercher, rechercher, recherche, sommet, pic, village, montagne, lieu, zone, aller à, buscar, cercar, search, place, peak
+porta: cerca
+Sur la carte principale, écris le nom dans la barre de recherche en haut (par exemple « Pedraforca » ou « Montserrat »). Les sommets et les massifs apparaissent d'abord, puis les villages.
+Touche un résultat et la carte s'y rend. Dans l'éditeur d'itinéraires, il y a aussi le bouton **🔍 Chercher un lieu**, dans la colonne de droite.
+
+## Créer un nouvel itinéraire
+paraules: créer, nouveau, nouvelle, faire un itinéraire, dessiner, tracer, planifier, randonnée, crear, nova, new route, draw
+porta: nova
+1. Touche **+ Créer un itinéraire** (sur la carte principale ou dans Plus).
+2. Cherche le lieu avec **🔍 Chercher un lieu** ou déplace la carte jusqu'à la zone.
+3. Ouvre **Outils** (à gauche) et choisis **Départ 🟢** ou **Objectif 🏁**.
+4. Touche la carte pour ajouter des points. Avec **Fast-track ⚡**, l'itinéraire suit les sentiers tout seul ; avec **À la main ✍️**, il trace des lignes droites entre les points.
+5. Quand tu as fini, touche **Enregistrer**. L'app calcule les temps, le dénivelé, les points de passage et, si tu l'as coché, les plans B.
+Tu peux aussi commencer en chargeant un GPX avec **📂 Charger un GPX**.
+
+## Charger un GPX (par exemple de Wikiloc)
+paraules: gpx, importer, charger, trace, fichier, wikiloc, kml, télécharger itinéraire, cargar, carregar, load, import, file
+porta: gpx
+1. Touche **📂 Charger un GPX** sur la carte principale (ou dans l'éditeur).
+2. Choisis le fichier GPX du téléphone ou de l'ordinateur.
+3. Un menu te permet de choisir ce que l'app doit faire : importer les points du GPX, calculer des points de passage automatiques, calculer des plans B et calculer le dénivelé avec le modèle de terrain.
+4. Touche **Créer** et l'itinéraire est enregistré dans **Itinéraires**.
+Dans l'éditeur, **📂 Charger un GPX** ajoute la trace à l'itinéraire que tu modifies (dans un jour vide ou comme nouveau jour).
+
+## Trouver des itinéraires faits par d'autres (Wikiloc)
+paraules: wikiloc, chercher des itinéraires, itinéraires semblables, idées, autres itinéraires, buscar rutas, buscar rutes, find routes
+porta: vista:vedit
+Dans l'éditeur, le bouton **🔎 Chercher des itinéraires** ouvre Wikiloc sur la zone visible sur la carte (il te confirme d'abord la zone). Chaque résultat de la recherche de l'éditeur a aussi **🔎 Itinéraires ici**.
+Quand tu trouves un itinéraire, télécharge son GPX et reviens dans Fita avec **📂 Charger un GPX**.
+
+## Ouvrir, changer ou supprimer mes itinéraires
+paraules: itinéraires, mes itinéraires, ouvrir, changer d'itinéraire, liste, supprimer, effacer, rutas, rutes, my routes, delete
+porta: vista:vlib
+Dans **📚 Itinéraires** (en bas), il y a tous tes itinéraires.
+- Touche un itinéraire pour l'ouvrir et le rendre actif.
+- Pour en supprimer un, touche la corbeille et confirme. Tu restes sur la liste pour continuer.
+- La ✕ de la carte principale ferme l'itinéraire actif et la carte reste sans aucun itinéraire chargé.
+
+## Modifier un itinéraire
+paraules: modifier, éditer, changer, corriger, réparer, déplacer des points, editar, edit
+porta: vista:vedit
+Touche **✏️ Modifier l'itinéraire** (sur la carte principale) ou **Plus → Modifier**.
+- **Outils** : ajouter un tronçon, départ, objectif, refaire un tronçon, point de passage, supprimer un point ou un tronçon, diviser en jours, recommencer.
+- **Plan A / plans B** : choisis ce que tu modifies avec le bouton du plan (à gauche).
+- **Fast-track ⚡ / À la main ✍️** : suivre les sentiers ou tracer des lignes droites.
+- **↶** annule la dernière modification ; **Abandonner** laisse tout comme avant ; **Enregistrer** enregistre et recalcule tout.
+
+## Diviser un itinéraire en plusieurs jours
+paraules: jours, diviser, couper, étapes, traversée, deux jours, plusieurs jours, dividir, dies, días, split, multi day
+porta: vista:vedit
+1. Dans l'éditeur, ouvre **Outils** et choisis **📆 Diviser en jours**.
+2. Touche le point de l'itinéraire où se termine le premier jour.
+3. Enregistre. L'itinéraire est divisé et les onglets des jours apparaissent en haut de la carte.
+Pour ajouter des jours à un nouvel itinéraire, utilise **Ajouter un tronçon** à la fin, puis divise-le.
+
+## Inverser le sens de l'itinéraire
+paraules: inverser, à l'envers, sens contraire, retourner, invertir, reverse
+porta: vista:vedit
+Dans l'éditeur, avec le **Plan A** choisi, ouvre **Outils** et touche **⇄ Inverser le sens de l'itinéraire**. Puis enregistre pour que les temps et les dénivelés soient recalculés.
+
+## Points de passage
+paraules: points de passage, waypoints, points, sources, cols, sommets, noms des points, ajouter un point, punts de pas, puntos de paso
+porta: vista:vedit
+Les points de passage (P1, P2…) marquent les lieux importants : cols, sources, croisements, refuges. L'app peut en calculer d'automatiques à l'enregistrement.
+- Pour en ajouter un à la main : **Outils → 📌 Point de passage** et touche la carte.
+- Pour changer son nom ou ses notes : bouton **🚩 Points de passage** de l'éditeur.
+- Dans **Plus → Points et explications**, tu as le texte de chaque point pour l'expliquer au groupe.
+
+## Plans B et plans A+
+paraules: plan b, plans b, alternative, raccourci, échappatoire, sortie de secours, refuge, plan a+, allonger, pla b, escape, bailout
+porta: vista:vruta
+Les **plans B** sont des alternatives pour raccourcir ou abandonner l'itinéraire (raccourcis, sorties vers une piste ou une route, détours vers un refuge). Les **plans A+** l'allongent.
+- L'app les calcule à l'enregistrement si tu coches « Calculer les plans B ».
+- Tu les vois sur la carte (B1, B2…) et dans le panneau de la carte, dans **Plans B / A+**.
+- Pour en faire un à la main : dans l'éditeur, sur le bouton du plan, choisis **+ Nouveau plan B** (ou **+ Nouveau plan A+**).
+
+## Temps, dénivelé et profil
+paraules: temps, heures, durée, dénivelé, montée, descente, profil, kilomètres, distance, horaire, tiempo, desnivel, desnivell, elevation
+porta: vista:vruta
+Dans le panneau sous la carte principale, il y a **Distance / Temps / Dénivelé**, **Planification** (heures de passage et heure limite) et **Profil**. Tire le panneau vers le haut pour tout voir.
+Les heures et le rythme se règlent dans « Nom, date et heures » de l'éditeur.
+
+## Cartes et couches
+paraules: carte, cartes, couches, topographique, satellite, photo aérienne, icgc, ign, opentopomap, changer de carte, fond de carte, mapas, capas, mapes, layers
+porta: capes
+Touche **Cartes** (à droite de la carte). Tu verras :
+- Les **couches** par-dessus : carte de chaleur Strava, pentes de plus de 30° et couverture théorique du 112 (en Catalogne).
+- Les **cartes recommandées** pour le pays de l'itinéraire (par exemple ICGC en Catalogne).
+- **Le monde entier** et, repliées, les **cartes d'autres pays**.
+Tu peux en activer plusieurs : elles s'empilent.
+
+## Afficher les sentiers
+paraules: sentiers, chemins, gr, pr, sl, pistes, afficher les sentiers, balisage, osm, caminos, camins, senders, trails, paths
+porta: camins
+Le bouton **Afficher les sentiers** (le balisage blanc et rouge des GR) affiche ou masque les chemins d'OpenStreetMap et les sentiers balisés GR, PR et SL.
+- Bouton activé, quand tu laisses la carte immobile sur une nouvelle zone, les sentiers se téléchargent tout seuls.
+- Si la carte est trop dézoomée, elle te dira de zoomer.
+- Les zones que tu regardes sont enregistrées pour les voir sans réseau.
+
+## Suivre un itinéraire en navigation
+paraules: naviguer, navigation, suivre l'itinéraire, gps, où suis-je, guider, alertes, s'écarter, perdu, navegar, on sóc, navigate, where am i
+porta: nav
+1. Touche **➤ Naviguer** (en bas).
+2. La carte passe en plein écran, nord en haut, et te suit.
+3. Si tu déplaces la carte avec le doigt, elle arrête de te suivre ; touche **⦿ Me suivre** pour revenir.
+4. **🏷️ Noms** affiche ou masque le nom des points.
+L'app t'avertit si tu t'écartes de l'itinéraire ou si tu arrives à un point de passage. Sur Android, elle continue de fonctionner écran éteint.
+
+## Zoom pendant la navigation
+paraules: zoom, zoomer, dézoomer, échelle, navigation, apropar, acercar, zoom level
+porta: conf:control
+Dans **Réglages → Contrôle**, tu peux choisir le zoom de la carte en navigation (de 14 à 19 ; 18 par défaut). Si tu vas vite (vélo, voiture), la carte dézoome toute seule. Si tu zoomes avec + et − pendant la navigation, c'est aussi enregistré.
+
+## GPS et localisation
+paraules: gps, localisation, position, autorisation, ne me trouve pas, ubicación, ubicació, location, permission
+porta: mes
+Le GPS s'allume et s'éteint dans **Plus → GPS**.
+- S'il ne te trouve pas, vérifie que l'app a l'autorisation de localisation (sur le téléphone, dans les Réglages de l'app ; sur ordinateur, dans l'icône du cadenas du navigateur).
+- Sur ordinateur, la position est approximative (pas de GPS) : pour naviguer sur le terrain, utilise le téléphone.
+- **Plus → Tester les alertes** te permet de vérifier que les alertes sonnent.
+
+## Météo
+paraules: météo, temps, prévision, pluie, vent, température, orage, radar, alertes météo, meteo, tiempo, pluja, weather, forecast
+porta: vista:vmet
+Dans **⛅ Météo** (en bas), tu as :
+- **La météo à votre passage** : la prévision à chaque point à l'heure où vous y passerez.
+- **La météo de la zone**, les **alertes** officielles (AEMET) et le radar.
+L'itinéraire doit avoir une date et une heure de départ.
+
+## Neige et avalanches
+paraules: neige, avalanche, avalanches, hiver, bulletin, risque d'avalanche, avaluator, raquettes, ski, neu, allaus, nieve, aludes, snow
+porta: vista:vruta
+Avec un itinéraire d'hiver, l'app affiche la section **❄️ Neige et avalanches** :
+- Le **bulletin officiel** de la zone (EAWS) sur une carte interactive, ou une estimation à partir de la météo là où il n'y en a pas.
+- La **rose des orientations et des altitudes** de l'itinéraire, les zones de départ et les trajectoires possibles.
+- L'**Avaluator**, avec les observations de terrain que tu coches.
+C'est une aide : elle ne remplace ni ton jugement ni l'information officielle.
+
+## Sécurité et passages délicats
+paraules: sécurité, danger, passages délicats, aérien, escalade, chaînes, via ferrata, difficulté, seguretat, seguridad, safety, exposed
+porta: vista:vseg
+Dans **Plus → Sécurité**, tu vois les passages délicats de l'itinéraire : d'après la carte (passages équipés, via ferratas, chemins mal balisés, gués…), d'après le relief (pentes très raides ou passages aériens) et ceux que tu ajoutes. Si rien n'apparaît, cela ne veut pas dire qu'il n'y a pas de difficultés.
+
+## Urgences et 112
+paraules: 112, urgence, sos, secours, accident, sauvetage, téléphone, coordonnées, emergencia, emergència, rescate, emergency, rescue
+porta: vista:v112
+Le bouton rouge **SOS** (en haut à droite) ouvre **Urgences 112** : où tu es (coordonnées à dicter), couverture du 112 sur l'itinéraire, protocole PAS, téléphones et services à proximité.
+
+## Fiches pour les clients
+paraules: fiche, fiches, client, clients, pdf, imprimer, fiche technique, briefing, partager avec les clients, ficha, fitxa, sheet, print
+porta: vista:vfit
+Dans **Plus → Fiches**, tu prépares la **fiche client** et la **fiche technique du guide** de l'itinéraire actif : matériel, nourriture et eau, météo, plan alternatif, prix et conditions, téléphones… Elles peuvent être imprimées, enregistrées en PDF ou publiées avec un lien à envoyer aux clients.
+
+## Partager un itinéraire (GPX)
+paraules: partager, envoyer, exporter, gpx, télécharger, passer l'itinéraire, whatsapp, compartir, exportar, share, export
+porta: vista:vruta
+Sur la carte principale, touche **📤 Partager** : un GPX est créé avec tous les jours, les points de passage et les plans B, et tu peux l'envoyer ou l'enregistrer.
+
+## Fonctionner sans réseau
+paraules: sans réseau, hors ligne, offline, sans internet, sans connexion, télécharger des cartes, enregistrer les cartes, sin cobertura, sense cobertura
+porta: conf:mem-sec
+Les itinéraires sont enregistrés sur le téléphone. Les cartes et les sentiers que tu as consultés sont aussi gardés, et dans **Réglages → Mémoire du téléphone** tu peux voir ce que chaque chose occupe. Avant de partir, regarde tout l'itinéraire sur les cartes que tu utiliseras pour qu'elles soient enregistrées.
+
+## Enregistrer les itinéraires dans le cloud (GitHub)
+paraules: github, cloud, nuage, synchroniser, copie, sauvegarde, envoyer les itinéraires, token, partager avec le partenaire, dépôt, nube, núvol, sync
+porta: conf:g-sec
+Dans **Réglages → GitHub**, tu peux connecter un dépôt pour y enregistrer les itinéraires et les voir depuis d'autres téléphones.
+1. Crée un *fine-grained token* sur GitHub, avec accès uniquement aux dépôts des itinéraires et des clients et l'autorisation « Contents: Read and write ».
+2. Colle-le dans **Réglages → GitHub** (uniquement dans l'app ; ne l'envoie ni par chat ni par e-mail).
+
+## Langue
+paraules: langue, français, espagnol, anglais, italien, catalan, idioma, llengua, language
+porta: conf:vconf
+Dans **Réglages → Langue**, tu peux choisir le catalan, l'espagnol, l'anglais, le français ou l'italien.
+
+## Installer Fita sur iPhone ou Android
+paraules: installer, iphone, android, apk, écran d'accueil, app, télécharger l'app, instalar, instal·lar, install, home screen
+porta:
+- **Android** : installe l'APK de Fita (on t'envoie le lien). Les nouvelles versions s'installent par-dessus sans rien perdre.
+- **iPhone** : ouvre le site de Fita avec **Safari**, touche **Partager → Sur l'écran d'accueil** et autorise la localisation. Écran verrouillé, l'iPhone arrête le GPS du site : pour naviguer sur le terrain, mieux vaut Android.
+
+## Nouveautés
+paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
+porta:
+- **1.2** : visite guidée à la première ouverture de l'app et aide dans **Réglages → Aide** (« Demande à Fita »), dans les cinq langues.
+- **1.1** : les sentiers se chargent et s'affichent beaucoup plus vite.
+- **1.0** : première version de Fita dans le dépôt de l'équipe.
