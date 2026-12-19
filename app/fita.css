@@ -478,7 +478,7 @@ body.fita #fe-blloc{color:#1f7a4d!important}
 @media (min-width:1000px){body.fita>main#vedit>#ed-mapa,body.fita>main#vedit>#fe-top{max-width:none}}
 #m-cam.carrega,#ed-zcam.carrega{animation:camPols .8s ease-in-out infinite alternate}@keyframes camPols{to{opacity:.5}}
 /* ---------- ajuda: visita guiada, benvinguda i «Pregunta a Fita» ---------- */
-#ft-tour{position:fixed;inset:0;z-index:10000}
+#ft-tour{position:fixed;inset:0;z-index:10000;transition:background .25s}#ft-tour.mig{background:rgba(10,25,18,.62)}
 #ft-tour .tv-fo{position:fixed;border-radius:14px;box-shadow:0 0 0 9999px rgba(10,25,18,.62);outline:3px solid #fff;transition:all .25s ease;pointer-events:none}
 #ft-tour .tv-bb{position:fixed;background:#fff;border-radius:16px;padding:14px 16px 12px;box-shadow:0 8px 30px rgba(0,0,0,.3);transition:top .25s ease,left .25s ease;font-size:15px;color:#1d2a22}
 #ft-tour .tv-n{font-size:12px;color:#6b7a70;margin-bottom:2px}
@@ -502,4 +502,9 @@ body.fita #fe-blloc{color:#1f7a4d!important}
 #ajuda-sec .aj-c p{margin:6px 0}#ajuda-sec .aj-c ol,#ajuda-sec .aj-c ul{margin:6px 0;padding-left:20px}#ajuda-sec .aj-c li{margin:3px 0}
 #ajuda-sec .aj-porta{margin-top:6px}
 #ajuda-sec .aj-tots{margin-top:12px}#ajuda-sec .aj-tots>summary{cursor:pointer}
-#m-cam.ft-marc{outline:3px solid #f5a623;outline-offset:2px}
+button.ft-marc{outline:3px solid #f5a623!important;outline-offset:2px;animation:ftMarc .6s ease-in-out 3 alternate}@keyframes ftMarc{to{outline-color:#ffd27a}}
+#ft-idioma{position:fixed;inset:0;z-index:10001;background:rgba(10,25,18,.55);display:flex;align-items:center;justify-content:center;padding:20px}
+#ft-idioma .bv{background:#fff;border-radius:20px;padding:22px 20px 16px;max-width:360px;width:100%;text-align:center;box-shadow:0 10px 40px rgba(0,0,0,.3)}
+#ft-idioma .bv-i{font-size:40px}#ft-idioma b{display:block;font-size:20px;color:#1f7a4d;margin:6px 0 14px}
+#ft-idioma .li button{display:block;width:100%;border:1.5px solid #d6e2da;background:#fff;color:#1d2a22;border-radius:24px;padding:12px;font:600 16px/1 inherit;font-family:inherit;cursor:pointer;margin-bottom:8px}
+#ft-idioma .li button.on{border-color:#1f7a4d;background:#eef7f1;color:#1f7a4d}

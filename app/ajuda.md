@@ -90,19 +90,20 @@ Els punts de pas (P1, P2…) marquen llocs importants: colls, fonts, cruïlles, 
 - Per canviar-ne el nom o les notes: botó **🚩 Punts de pas** de l'editor.
 - A **Més → Punts i explicacions** tens el guió de cada punt per explicar al grup.
 
-## Plans B i plans A+
-paraules: pla b, plans b, alternativa, drecera, escapatòria, sortida d'emergència, refugi, pla a+, ampliar, plan b, alternativa, escape, bailout, shortcut
-porta: vista:vruta
-Els **plans B** són alternatives per escurçar o abandonar la ruta (dreceres, sortides a pista o carretera, desviaments a un refugi). Els **plans A+** l'allarguen.
-- L'app els calcula en desar si marques «Calcular plans B».
-- Els veus al mapa (B1, B2…) i al panell del mapa, a **Plans B / A+**.
-- Per fer-ne un a mà: a l'editor, al botó del pla, tria **+ Nou pla B** (o **+ Nou pla A+**).
+## Distància, temps i desnivell
+paraules: distància, temps, hores, durada, desnivell, pujada, baixada, quilòmetres, km, quant falta, fet fins ara, perfil, distancia, tiempo, desnivel, time, elevation, distance, profile
+porta: pestanya:final
+Al panell de sota del mapa principal, la pestanya **📏 Distància / Temps / Desnivell** et diu els quilòmetres, les hores i el desnivell de la ruta: el total, el que ja heu fet i el que us falta fins al final (o fins al punt que triïs). Mentre camineu s'actualitza sol amb el GPS.
+A la pestanya **⛰️ Perfil** tens el perfil de la ruta, amb les zones d'obaga i de solell.
+Estira el panell cap amunt per veure-ho sencer.
 
-## Temps, desnivell i perfil
-paraules: temps, hores, durada, desnivell, pujada, baixada, perfil, quilòmetres, distància, horari, tiempo, desnivel, perfil, time, elevation, profile, distance
-porta: vista:vruta
-Al panell de sota del mapa principal hi ha **Distància / Temps / Desnivell**, **Planificació** (hores de pas i hora límit) i **Perfil**. Estira el panell cap amunt per veure'l sencer.
-Les hores i el ritme es poden ajustar a «Nom, data i hores» de l'editor.
+## Planificació: horaris de pas i hora límit
+paraules: planificació, planificar, horari, horaris, hora de pas, hora límit, hora de tornada, girar cua, ritme, trams, a quina hora, arribarem, planificación, horario, hora límite, ritmo, planning, schedule, turn back time, pace
+porta: pestanya:trams
+La pestanya **📋 Planificació**, al panell de sota del mapa principal, és l'horari de la sortida: per a cada tram i punt de pas, a quina hora hi arribareu segons el vostre ritme i l'hora de sortida, i l'**hora límit** de cada punt: l'última hora a què hi podeu passar per arribar al final a l'hora que voleu.
+- El dia de la sortida, compara l'hora real amb la prevista i saps al moment si aneu bé de temps.
+- L'hora de sortida, el ritme i les parades es canvien a l'editor, a **Nom, data i hores**.
+- El resum de dalt del panell et diu a quina hora arribareu i, si aneu tard, quin pla B us convé i fins a quina hora ho podeu decidir. Si la ruta no cap en un dia, també t'ho diu. Toca'l per obrir la planificació.
 
 ## Mapes i capes
 paraules: mapa, mapes, capes, topogràfic, satèl·lit, foto aèria, icgc, ign, opentopomap, canviar mapa, mapas, capas, satélite, layers, satellite, base map
@@ -115,7 +116,7 @@ Pots activar-ne més d'un: s'apilen.
 
 ## Mostrar camins i senders
 paraules: camins, senders, gr, pr, sl, corriols, pistes, mostrar camins, marques, osm, caminos, senderos, trails, paths
-porta: camins
+porta: marca:m-cam
 El botó **Mostrar camins** (la marca blanca i vermella dels GR) mostra o amaga els camins d'OpenStreetMap i els senders homologats GR, PR i SL.
 - Amb el botó encès, quan deixes el mapa quiet en una zona nova, els camins es baixen sols.
 - Si el mapa està massa allunyat, et dirà que t'apropis.
@@ -153,8 +154,8 @@ Cal que la ruta tingui data i hora de sortida.
 
 ## Neu i allaus
 paraules: neu, allaus, allau, hivern, butlletí, perill d'allaus, avaluator, raquetes, esquí, nieve, aludes, avalancha, snow, avalanche
-porta: vista:vruta
-Amb una ruta d'hivern, l'app mostra la secció **❄️ Neu i allaus**:
+porta: sec:vmet:hivern-card
+A **⛅ Meteo** (a baix) hi ha la secció **❄️ Neu i allaus**:
 - El **butlletí oficial** de la zona (EAWS) en un mapa interactiu, o una estimació a partir de la meteo on no n'hi ha.
 - La **rosa d'orientacions i altituds** de la ruta, les zones de sortida i les trajectòries possibles.
 - L'**Avaluator**, amb les observacions de camp que marquis.
@@ -177,7 +178,7 @@ A **Més → Fitxes** prepares la **fitxa del client** i la **fitxa tècnica del
 
 ## Compartir una ruta (GPX)
 paraules: compartir, enviar, exportar, gpx, descarregar, passar la ruta, whatsapp, compartir ruta, exportar, share, export, send
-porta: vista:vruta
+porta: marca:m-comp
 Al mapa principal, toca **📤 Compartir**: es crea un GPX amb tots els dies, els punts de pas i els plans B, i el pots enviar o desar.
 
 ## Funcionar sense cobertura
@@ -192,20 +193,10 @@ A **Configuració → GitHub** pots connectar un repositori per guardar-hi les r
 1. Crea un *fine-grained token* a GitHub, amb accés només als repositoris de rutes i de clients i permís «Contents: Read and write».
 2. Enganxa'l a **Configuració → GitHub** (només dins de l'app; no el passis per xat ni per correu).
 
-## Idioma
-paraules: idioma, llengua, castellà, anglès, francès, italià, català, idioma, language, english, español
-porta: conf:vconf
-A **Configuració → Idioma** pots triar català, castellà, anglès, francès o italià.
-
-## Instal·lar Fita a l'iPhone o a l'Android
-paraules: instal·lar, iphone, android, apk, pantalla d'inici, app, descarregar app, instalar, install, home screen
-porta:
-- **Android**: instal·la l'APK de Fita (et passen l'enllaç). Les versions noves s'instal·len a sobre sense perdre res.
-- **iPhone**: obre la web de Fita amb **Safari**, toca **Compartir → Afegeix a la pantalla d'inici** i accepta el permís d'ubicació. Amb la pantalla bloquejada, l'iPhone para el GPS de la web: per navegar al camp, millor l'Android.
-
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.3**: en obrir l'app per primer cop, es tria l'idioma; la visita guiada explica la distància, el temps, el desnivell i la planificació.
 - **1.2**: visita guiada en obrir l'app per primer cop i ajuda a **Configuració → Ajuda** («Pregunta a Fita»), en els cinc idiomes.
 - **1.1**: els camins es carreguen i es dibuixen molt més de pressa.
 - **1.0**: primera versió de Fita al repositori de l'equip.

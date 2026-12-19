@@ -80,19 +80,20 @@ Waypoints (P1, P2…) mark important places: cols, springs, junctions, huts. The
 - To change its name or notes: the editor's **🚩 Waypoints** button.
 - In **More → Points and explanations** you have the script for each point to explain to the group.
 
-## Plan Bs and plan A+s
-paraules: plan b, plan bs, alternative, shortcut, escape route, bailout, emergency exit, hut, plan a+, extend, pla b, alternativa
-porta: vista:vruta
-**Plan Bs** are alternatives to shorten or abandon the route (shortcuts, exits to a track or road, detours to a hut). **Plan A+s** make it longer.
-- The app works them out when you save if you tick «Calculate plan Bs».
-- You see them on the map (B1, B2…) and in the map panel, under **Plan Bs / A+**.
-- To make one by hand: in the editor, on the plan button, choose **+ New plan B** (or **+ New plan A+**).
+## Distance, time and elevation
+paraules: distance, time, hours, duration, elevation, ascent, descent, climb, kilometres, km, how far, how long left, done so far, profile, distancia, tiempo, desnivel, distància, temps, desnivell
+porta: pestanya:final
+In the panel below the main map, the **📏 Distance / Time / Elevation** tab shows the kilometres, hours and elevation of the route: the total, what you have already done and what is left to the end (or to the point you choose). While you walk it updates by itself with the GPS.
+The **⛰️ Profile** tab shows the route profile, with the shady and sunny slopes.
+Drag the panel up to see it all.
 
-## Times, elevation and profile
-paraules: time, hours, duration, elevation, ascent, descent, climb, profile, kilometres, distance, timetable, tiempo, desnivel, temps, desnivell
-porta: vista:vruta
-In the panel below the main map are **Distance / Time / Elevation**, **Planning** (passing times and turn-back time) and **Profile**. Drag the panel up to see it all.
-Times and pace can be adjusted in «Name, date and times» in the editor.
+## Planning: passing times and turn-back time
+paraules: planning, plan, schedule, timetable, passing time, turn-back time, turnaround, cut-off, pace, sections, what time, arrive, planificación, horario, planificació, horari, hora límit
+porta: pestanya:trams
+The **📋 Planning** tab, in the panel below the main map, is the timetable of the outing: for each section and waypoint, the time you will get there at your pace and start time, and the **cut-off time** at each point: the latest time you can pass it and still reach the end when you want.
+- On the day, compare the real time with the planned one and you know at once whether you are on schedule.
+- Start time, pace and stops are changed in the editor, under **Name, date and times**.
+- The summary at the top of the panel tells you when you will arrive and, if you are running late, which plan B suits you and until what time you can decide. If the route doesn't fit in one day, it tells you that too. Tap it to open the planning.
 
 ## Maps and layers
 paraules: map, maps, layers, topographic, satellite, aerial photo, icgc, ign, opentopomap, change map, base map, mapas, capas, mapes, capes
@@ -105,7 +106,7 @@ You can turn on more than one: they stack.
 
 ## Show paths and trails
 paraules: paths, trails, gr, pr, sl, footpaths, tracks, show paths, waymarks, osm, caminos, senderos, camins, senders
-porta: camins
+porta: marca:m-cam
 The **Show paths** button (the white and red GR waymark) shows or hides OpenStreetMap paths and the official GR, PR and SL trails.
 - With the button on, when you leave the map still on a new area, the paths download by themselves.
 - If the map is zoomed out too far, it will tell you to zoom in.
@@ -143,8 +144,8 @@ The route needs a start date and time.
 
 ## Snow and avalanches
 paraules: snow, avalanche, avalanches, winter, bulletin, avalanche danger, avaluator, snowshoes, ski, neu, allaus, nieve, aludes
-porta: vista:vruta
-With a winter route, the app shows the **❄️ Snow and avalanches** section:
+porta: sec:vmet:hivern-card
+In **⛅ Weather** (at the bottom) there is the **❄️ Snow and avalanches** section:
 - The **official bulletin** for the area (EAWS) on an interactive map, or an estimate from the weather where there is none.
 - The route's **aspect and elevation rose**, release zones and possible runout paths.
 - The **Avaluator**, with the field observations you tick.
@@ -167,7 +168,7 @@ In **More → Sheets** you prepare the **client sheet** and the **guide's techni
 
 ## Share a route (GPX)
 paraules: share, send, export, gpx, download, pass on the route, whatsapp, share route, compartir, exportar
-porta: vista:vruta
+porta: marca:m-comp
 On the main map, tap **📤 Share**: a GPX is created with all the days, waypoints and plan Bs, and you can send or save it.
 
 ## Working without signal
@@ -182,20 +183,10 @@ In **Settings → GitHub** you can connect a repository to save your routes and 
 1. Create a *fine-grained token* on GitHub, with access only to the routes and clients repositories and «Contents: Read and write» permission.
 2. Paste it in **Settings → GitHub** (only inside the app; don't send it by chat or email).
 
-## Language
-paraules: language, english, spanish, french, italian, catalan, idioma, llengua
-porta: conf:vconf
-In **Settings → Language** you can choose Catalan, Spanish, English, French or Italian.
-
-## Install Fita on iPhone or Android
-paraules: install, iphone, android, apk, home screen, app, download app, instalar, instal·lar
-porta:
-- **Android**: install the Fita APK (you'll be sent the link). New versions install on top without losing anything.
-- **iPhone**: open the Fita website in **Safari**, tap **Share → Add to Home Screen** and allow location. With the screen locked, the iPhone stops the website's GPS: for navigating outdoors, Android is better.
-
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.3**: the first time the app opens you choose the language; the guided tour explains distance, time, elevation and planning.
 - **1.2**: guided tour the first time the app opens, and help in **Settings → Help** («Ask Fita»), in all five languages.
 - **1.1**: paths load and draw much faster.
 - **1.0**: first version of Fita in the team repository.

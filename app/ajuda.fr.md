@@ -80,19 +80,20 @@ Les points de passage (P1, P2…) marquent les lieux importants : cols, sources,
 - Pour changer son nom ou ses notes : bouton **🚩 Points de passage** de l'éditeur.
 - Dans **Plus → Points et explications**, tu as le texte de chaque point pour l'expliquer au groupe.
 
-## Plans B et plans A+
-paraules: plan b, plans b, alternative, raccourci, échappatoire, sortie de secours, refuge, plan a+, allonger, pla b, escape, bailout
-porta: vista:vruta
-Les **plans B** sont des alternatives pour raccourcir ou abandonner l'itinéraire (raccourcis, sorties vers une piste ou une route, détours vers un refuge). Les **plans A+** l'allongent.
-- L'app les calcule à l'enregistrement si tu coches « Calculer les plans B ».
-- Tu les vois sur la carte (B1, B2…) et dans le panneau de la carte, dans **Plans B / A+**.
-- Pour en faire un à la main : dans l'éditeur, sur le bouton du plan, choisis **+ Nouveau plan B** (ou **+ Nouveau plan A+**).
+## Distance, temps et dénivelé
+paraules: distance, temps, heures, durée, dénivelé, montée, descente, kilomètres, km, combien il reste, fait jusqu'ici, profil, distancia, tiempo, desnivel, time, elevation
+porta: pestanya:final
+Dans le panneau sous la carte principale, l'onglet **📏 Distance / Temps / Dénivelé** indique les kilomètres, les heures et le dénivelé de l'itinéraire : le total, ce que vous avez déjà fait et ce qu'il reste jusqu'à la fin (ou jusqu'au point que tu choisis). Pendant la marche, il se met à jour tout seul avec le GPS.
+L'onglet **⛰️ Profil** montre le profil de l'itinéraire, avec les versants à l'ombre et au soleil.
+Tire le panneau vers le haut pour tout voir.
 
-## Temps, dénivelé et profil
-paraules: temps, heures, durée, dénivelé, montée, descente, profil, kilomètres, distance, horaire, tiempo, desnivel, desnivell, elevation
-porta: vista:vruta
-Dans le panneau sous la carte principale, il y a **Distance / Temps / Dénivelé**, **Planification** (heures de passage et heure limite) et **Profil**. Tire le panneau vers le haut pour tout voir.
-Les heures et le rythme se règlent dans « Nom, date et heures » de l'éditeur.
+## Planification : horaires de passage et heure limite
+paraules: planification, planifier, horaire, horaires, heure de passage, heure limite, heure de retour, faire demi-tour, rythme, tronçons, à quelle heure, arriverons, planificación, horario, planificació, planning, schedule, pace
+porta: pestanya:trams
+L'onglet **📋 Planification**, dans le panneau sous la carte principale, est l'horaire de la sortie : pour chaque tronçon et point de passage, l'heure à laquelle vous y arriverez selon votre rythme et l'heure de départ, et l'**heure limite** de chaque point : la dernière heure à laquelle vous pouvez y passer pour arriver à la fin à l'heure voulue.
+- Le jour de la sortie, compare l'heure réelle avec l'heure prévue et tu sais tout de suite si vous êtes dans les temps.
+- L'heure de départ, le rythme et les pauses se modifient dans l'éditeur, dans **Nom, date et heures**.
+- Le résumé en haut du panneau indique à quelle heure vous arriverez et, si vous êtes en retard, quel plan B vous convient et jusqu'à quelle heure vous pouvez décider. Si l'itinéraire ne tient pas en une journée, il te le dit aussi. Touche-le pour ouvrir la planification.
 
 ## Cartes et couches
 paraules: carte, cartes, couches, topographique, satellite, photo aérienne, icgc, ign, opentopomap, changer de carte, fond de carte, mapas, capas, mapes, layers
@@ -105,7 +106,7 @@ Tu peux en activer plusieurs : elles s'empilent.
 
 ## Afficher les sentiers
 paraules: sentiers, chemins, gr, pr, sl, pistes, afficher les sentiers, balisage, osm, caminos, camins, senders, trails, paths
-porta: camins
+porta: marca:m-cam
 Le bouton **Afficher les sentiers** (le balisage blanc et rouge des GR) affiche ou masque les chemins d'OpenStreetMap et les sentiers balisés GR, PR et SL.
 - Bouton activé, quand tu laisses la carte immobile sur une nouvelle zone, les sentiers se téléchargent tout seuls.
 - Si la carte est trop dézoomée, elle te dira de zoomer.
@@ -143,8 +144,8 @@ L'itinéraire doit avoir une date et une heure de départ.
 
 ## Neige et avalanches
 paraules: neige, avalanche, avalanches, hiver, bulletin, risque d'avalanche, avaluator, raquettes, ski, neu, allaus, nieve, aludes, snow
-porta: vista:vruta
-Avec un itinéraire d'hiver, l'app affiche la section **❄️ Neige et avalanches** :
+porta: sec:vmet:hivern-card
+Dans **⛅ Météo** (en bas), il y a la section **❄️ Neige et avalanches** :
 - Le **bulletin officiel** de la zone (EAWS) sur une carte interactive, ou une estimation à partir de la météo là où il n'y en a pas.
 - La **rose des orientations et des altitudes** de l'itinéraire, les zones de départ et les trajectoires possibles.
 - L'**Avaluator**, avec les observations de terrain que tu coches.
@@ -167,7 +168,7 @@ Dans **Plus → Fiches**, tu prépares la **fiche client** et la **fiche techniq
 
 ## Partager un itinéraire (GPX)
 paraules: partager, envoyer, exporter, gpx, télécharger, passer l'itinéraire, whatsapp, compartir, exportar, share, export
-porta: vista:vruta
+porta: marca:m-comp
 Sur la carte principale, touche **📤 Partager** : un GPX est créé avec tous les jours, les points de passage et les plans B, et tu peux l'envoyer ou l'enregistrer.
 
 ## Fonctionner sans réseau
@@ -182,20 +183,10 @@ Dans **Réglages → GitHub**, tu peux connecter un dépôt pour y enregistrer l
 1. Crée un *fine-grained token* sur GitHub, avec accès uniquement aux dépôts des itinéraires et des clients et l'autorisation « Contents: Read and write ».
 2. Colle-le dans **Réglages → GitHub** (uniquement dans l'app ; ne l'envoie ni par chat ni par e-mail).
 
-## Langue
-paraules: langue, français, espagnol, anglais, italien, catalan, idioma, llengua, language
-porta: conf:vconf
-Dans **Réglages → Langue**, tu peux choisir le catalan, l'espagnol, l'anglais, le français ou l'italien.
-
-## Installer Fita sur iPhone ou Android
-paraules: installer, iphone, android, apk, écran d'accueil, app, télécharger l'app, instalar, instal·lar, install, home screen
-porta:
-- **Android** : installe l'APK de Fita (on t'envoie le lien). Les nouvelles versions s'installent par-dessus sans rien perdre.
-- **iPhone** : ouvre le site de Fita avec **Safari**, touche **Partager → Sur l'écran d'accueil** et autorise la localisation. Écran verrouillé, l'iPhone arrête le GPS du site : pour naviguer sur le terrain, mieux vaut Android.
-
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.3** : à la première ouverture de l'app, on choisit la langue ; la visite guidée explique la distance, le temps, le dénivelé et la planification.
 - **1.2** : visite guidée à la première ouverture de l'app et aide dans **Réglages → Aide** (« Demande à Fita »), dans les cinq langues.
 - **1.1** : les sentiers se chargent et s'affichent beaucoup plus vite.
 - **1.0** : première version de Fita dans le dépôt de l'équipe.

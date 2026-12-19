@@ -80,19 +80,20 @@ I punti di passaggio (P1, P2…) segnano i luoghi importanti: colli, sorgenti, i
 - Per cambiarne il nome o le note: pulsante **🚩 Punti di passaggio** dell'editor.
 - In **Altro → Punti e spiegazioni** hai il testo di ogni punto da spiegare al gruppo.
 
-## Piani B e piani A+
-paraules: piano b, piani b, alternativa, scorciatoia, via di fuga, uscita di emergenza, rifugio, piano a+, allungare, pla b, plan b, escape, bailout
-porta: vista:vruta
-I **piani B** sono alternative per accorciare o abbandonare il percorso (scorciatoie, uscite verso una strada sterrata o asfaltata, deviazioni verso un rifugio). I **piani A+** lo allungano.
-- L'app li calcola quando salvi se spunti «Calcola piani B».
-- Li vedi sulla mappa (B1, B2…) e nel pannello della mappa, in **Piani B / A+**.
-- Per farne uno a mano: nell'editor, sul pulsante del piano, scegli **+ Nuovo piano B** (o **+ Nuovo piano A+**).
+## Distanza, tempo e dislivello
+paraules: distanza, tempo, ore, durata, dislivello, salita, discesa, chilometri, km, quanto manca, fatto finora, profilo, distancia, tiempo, desnivel, time, elevation
+porta: pestanya:final
+Nel pannello sotto la mappa principale, la scheda **📏 Distanza / Tempo / Dislivello** indica i chilometri, le ore e il dislivello del percorso: il totale, quello che avete già fatto e quello che manca fino alla fine (o fino al punto che scegli). Mentre camminate si aggiorna da sola con il GPS.
+La scheda **⛰️ Profilo** mostra il profilo del percorso, con i versanti all'ombra e al sole.
+Trascina il pannello verso l'alto per vederlo tutto.
 
-## Tempi, dislivello e profilo
-paraules: tempo, ore, durata, dislivello, salita, discesa, profilo, chilometri, distanza, orario, tiempo, desnivel, desnivell, elevation
-porta: vista:vruta
-Nel pannello sotto la mappa principale ci sono **Distanza / Tempo / Dislivello**, **Pianificazione** (orari di passaggio e ora limite) e **Profilo**. Trascina il pannello verso l'alto per vederlo tutto.
-Gli orari e il ritmo si regolano in «Nome, data e orari» dell'editor.
+## Pianificazione: orari di passaggio e ora limite
+paraules: pianificazione, pianificare, orario, orari, ora di passaggio, ora limite, ora di rientro, tornare indietro, ritmo, tratti, a che ora, arriveremo, planificación, horario, planificació, planning, schedule, pace
+porta: pestanya:trams
+La scheda **📋 Pianificazione**, nel pannello sotto la mappa principale, è l'orario dell'uscita: per ogni tratto e punto di passaggio, l'ora in cui ci arriverete secondo il vostro ritmo e l'ora di partenza, e l'**ora limite** di ogni punto: l'ultima ora in cui potete passarci per arrivare alla fine all'ora che volete.
+- Il giorno dell'uscita, confronta l'ora reale con quella prevista e sai subito se siete in orario.
+- L'ora di partenza, il ritmo e le soste si cambiano nell'editor, in **Nome, data e orari**.
+- Il riepilogo in alto nel pannello ti dice a che ora arriverete e, se siete in ritardo, quale piano B vi conviene e fino a che ora potete decidere. Se il percorso non sta in un giorno, te lo dice. Toccalo per aprire la pianificazione.
 
 ## Mappe e livelli
 paraules: mappa, mappe, livelli, topografica, satellite, foto aerea, icgc, ign, opentopomap, cambiare mappa, mappa di base, mapas, capas, mapes, layers
@@ -105,7 +106,7 @@ Puoi attivarne più di una: si sovrappongono.
 
 ## Mostrare i sentieri
 paraules: sentieri, cammini, gr, pr, sl, mulattiere, sterrate, mostra sentieri, segnavia, osm, caminos, camins, senders, trails, paths
-porta: camins
+porta: marca:m-cam
 Il pulsante **Mostra sentieri** (il segnavia bianco e rosso dei GR) mostra o nasconde i sentieri di OpenStreetMap e i percorsi segnati GR, PR e SL.
 - Con il pulsante attivo, quando lasci ferma la mappa su una nuova zona, i sentieri si scaricano da soli.
 - Se la mappa è troppo lontana, ti dirà di avvicinarti.
@@ -143,8 +144,8 @@ Il percorso deve avere una data e un'ora di partenza.
 
 ## Neve e valanghe
 paraules: neve, valanga, valanghe, inverno, bollettino, pericolo valanghe, avaluator, ciaspole, sci, neu, allaus, nieve, aludes, snow, avalanche
-porta: vista:vruta
-Con un percorso invernale, l'app mostra la sezione **❄️ Neve e valanghe**:
+porta: sec:vmet:hivern-card
+In **⛅ Meteo** (in basso) c'è la sezione **❄️ Neve e valanghe**:
 - Il **bollettino ufficiale** della zona (EAWS) su una mappa interattiva, o una stima a partire dal meteo dove non c'è.
 - La **rosa delle esposizioni e delle quote** del percorso, le zone di distacco e le traiettorie possibili.
 - L'**Avaluator**, con le osservazioni sul campo che spunti.
@@ -167,7 +168,7 @@ In **Altro → Schede** prepari la **scheda del cliente** e la **scheda tecnica 
 
 ## Condividere un percorso (GPX)
 paraules: condividere, inviare, esportare, gpx, scaricare, passare il percorso, whatsapp, compartir, exportar, share, export
-porta: vista:vruta
+porta: marca:m-comp
 Sulla mappa principale, tocca **📤 Condividi**: viene creato un GPX con tutti i giorni, i punti di passaggio e i piani B, e puoi inviarlo o salvarlo.
 
 ## Funzionare senza copertura
@@ -182,20 +183,10 @@ In **Impostazioni → GitHub** puoi collegare un repository per salvarci i perco
 1. Crea un *fine-grained token* su GitHub, con accesso solo ai repository dei percorsi e dei clienti e permesso «Contents: Read and write».
 2. Incollalo in **Impostazioni → GitHub** (solo dentro l'app; non inviarlo via chat né per e-mail).
 
-## Lingua
-paraules: lingua, italiano, spagnolo, inglese, francese, catalano, idioma, llengua, language
-porta: conf:vconf
-In **Impostazioni → Lingua** puoi scegliere catalano, spagnolo, inglese, francese o italiano.
-
-## Installare Fita su iPhone o Android
-paraules: installare, iphone, android, apk, schermata home, app, scaricare app, instalar, instal·lar, install, home screen
-porta:
-- **Android**: installa l'APK di Fita (ti mandano il link). Le nuove versioni si installano sopra senza perdere nulla.
-- **iPhone**: apri il sito di Fita con **Safari**, tocca **Condividi → Aggiungi alla schermata Home** e consenti la posizione. A schermo bloccato, l'iPhone ferma il GPS del sito: per navigare sul terreno, meglio Android.
-
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.3**: alla prima apertura dell'app si sceglie la lingua; il tour guidato spiega distanza, tempo, dislivello e pianificazione.
 - **1.2**: tour guidato alla prima apertura dell'app e aiuto in **Impostazioni → Aiuto** («Chiedi a Fita»), in tutte e cinque le lingue.
 - **1.1**: i sentieri si caricano e si disegnano molto più velocemente.
 - **1.0**: prima versione di Fita nel repository del gruppo.
