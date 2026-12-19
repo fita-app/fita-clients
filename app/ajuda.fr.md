@@ -186,7 +186,5 @@ Dans **Réglages → GitHub**, tu peux connecter un dépôt pour y enregistrer l
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
-- **1.3** : à la première ouverture de l'app, on choisit la langue ; la visite guidée explique la distance, le temps, le dénivelé et la planification.
-- **1.2** : visite guidée à la première ouverture de l'app et aide dans **Réglages → Aide** (« Demande à Fita »), dans les cinq langues.
-- **1.1** : les sentiers se chargent et s'affichent beaucoup plus vite.
+- **1.1** : les sentiers se chargent et s'affichent beaucoup plus vite ; à la première ouverture, on choisit la langue et un itinéraire d'exemple est chargé ; visite guidée (y compris la distance, le temps, le dénivelé et la planification) et aide dans **Réglages → Aide** (« Demande à Fita »), dans les cinq langues.
 - **1.0** : première version de Fita dans le dépôt de l'équipe.

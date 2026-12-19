@@ -186,7 +186,5 @@ In **Impostazioni → GitHub** puoi collegare un repository per salvarci i perco
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
-- **1.3**: alla prima apertura dell'app si sceglie la lingua; il tour guidato spiega distanza, tempo, dislivello e pianificazione.
-- **1.2**: tour guidato alla prima apertura dell'app e aiuto in **Impostazioni → Aiuto** («Chiedi a Fita»), in tutte e cinque le lingue.
-- **1.1**: i sentieri si caricano e si disegnano molto più velocemente.
+- **1.1**: i sentieri si caricano e si disegnano molto più velocemente; alla prima apertura si sceglie la lingua e si carica un percorso di esempio; tour guidato (anche di distanza, tempo, dislivello e pianificazione) e aiuto in **Impostazioni → Aiuto** («Chiedi a Fita»), in tutte e cinque le lingue.
 - **1.0**: prima versione di Fita nel repository del gruppo.

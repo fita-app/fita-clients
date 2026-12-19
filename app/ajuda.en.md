@@ -186,7 +186,5 @@ In **Settings → GitHub** you can connect a repository to save your routes and 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
-- **1.3**: the first time the app opens you choose the language; the guided tour explains distance, time, elevation and planning.
-- **1.2**: guided tour the first time the app opens, and help in **Settings → Help** («Ask Fita»), in all five languages.
-- **1.1**: paths load and draw much faster.
+- **1.1**: paths load and draw much faster; the first time the app opens you choose the language and a sample route is loaded; guided tour (including distance, time, elevation and planning) and help in **Settings → Help** («Ask Fita»), in all five languages.
 - **1.0**: first version of Fita in the team repository.

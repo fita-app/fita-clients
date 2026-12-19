@@ -186,7 +186,5 @@ En **Configuración → GitHub** puedes conectar un repositorio para guardar las
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
-- **1.3**: al abrir la app por primera vez, se elige el idioma; la visita guiada explica la distancia, el tiempo, el desnivel y la planificación.
-- **1.2**: visita guiada al abrir la app por primera vez y ayuda en **Configuración → Ayuda** («Pregunta a Fita»), en los cinco idiomas.
-- **1.1**: los caminos se cargan y se dibujan mucho más rápido.
+- **1.1**: los caminos se cargan y se dibujan mucho más rápido; al abrir la app por primera vez se elige el idioma y se carga una ruta de muestra; visita guiada (también de la distancia, el tiempo, el desnivel y la planificación) y ayuda en **Configuración → Ayuda** («Pregunta a Fita»), en los cinco idiomas.
 - **1.0**: primera versión de Fita en el repositorio del equipo.
