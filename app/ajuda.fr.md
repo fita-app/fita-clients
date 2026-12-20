@@ -147,6 +147,7 @@ paraules: neige, avalanche, avalanches, hiver, bulletin, risque d'avalanche, ava
 porta: sec:vmet:hivern-card
 Dans **⛅ Météo** (en bas), il y a la section **❄️ Neige et avalanches** :
 - Le **bulletin officiel** de la zone (EAWS) sur une carte interactive, ou une estimation à partir de la météo là où il n'y en a pas.
+- Les **problèmes d'avalanche** du bulletin (principal et secondaire), avec les orientations et l'altitude concernées, la **tendance** et le niveau des 7 derniers jours.
 - La **rose des orientations et des altitudes** de l'itinéraire, les zones de départ et les trajectoires possibles.
 - L'**Avaluator**, avec les observations de terrain que tu coches.
 C'est une aide : elle ne remplace ni ton jugement ni l'information officielle.
@@ -186,5 +187,6 @@ Dans **Réglages → GitHub**, tu peux connecter un dépôt pour y enregistrer l
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.2** : dans Météo → Neige et avalanches, les problèmes d'avalanche du bulletin (principal et secondaire, orientations et altitude), la tendance et les 7 derniers jours ; dans le vent heure par heure, la rafale est séparée par « / » (9/67).
 - **1.1** : les sentiers se chargent et s'affichent beaucoup plus vite ; à la première ouverture, on choisit la langue et un itinéraire d'exemple est chargé ; visite guidée (y compris la distance, le temps, le dénivelé et la planification) et aide dans **Réglages → Aide** (« Demande à Fita »), dans les cinq langues.
 - **1.0** : première version de Fita dans le dépôt de l'équipe.

@@ -157,6 +157,7 @@ paraules: neu, allaus, allau, hivern, butlletí, perill d'allaus, avaluator, raq
 porta: sec:vmet:hivern-card
 A **⛅ Meteo** (a baix) hi ha la secció **❄️ Neu i allaus**:
 - El **butlletí oficial** de la zona (EAWS) en un mapa interactiu, o una estimació a partir de la meteo on no n'hi ha.
+- Els **problemes d'allaus** del butlletí (principal i secundari), amb les orientacions i l'altitud on són, la **tendència** i el grau dels últims 7 dies.
 - La **rosa d'orientacions i altituds** de la ruta, les zones de sortida i les trajectòries possibles.
 - L'**Avaluator**, amb les observacions de camp que marquis.
 És una ajuda: no substitueix el teu criteri ni la informació oficial.
@@ -196,5 +197,6 @@ A **Configuració → GitHub** pots connectar un repositori per guardar-hi les r
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.2**: a Meteo → Neu i allaus, els problemes d'allaus del butlletí (principal i secundari, orientacions i altitud), la tendència i els últims 7 dies; al vent hora per hora, la ratxa es separa amb «/» (9/67).
 - **1.1**: els camins es carreguen i es dibuixen molt més de pressa; en obrir l'app per primer cop es tria l'idioma i es carrega una ruta de mostra; visita guiada (també de la distància, el temps, el desnivell i la planificació) i ajuda a **Configuració → Ajuda** («Pregunta a Fita»), en els cinc idiomes.
 - **1.0**: primera versió de Fita al repositori de l'equip.

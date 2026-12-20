@@ -147,6 +147,7 @@ paraules: snow, avalanche, avalanches, winter, bulletin, avalanche danger, avalu
 porta: sec:vmet:hivern-card
 In **⛅ Weather** (at the bottom) there is the **❄️ Snow and avalanches** section:
 - The **official bulletin** for the area (EAWS) on an interactive map, or an estimate from the weather where there is none.
+- The bulletin's **avalanche problems** (main and secondary), with the aspects and elevations where they are, the **trend** and the danger level of the last 7 days.
 - The route's **aspect and elevation rose**, release zones and possible runout paths.
 - The **Avaluator**, with the field observations you tick.
 It is an aid: it does not replace your judgement or official information.
@@ -186,5 +187,6 @@ In **Settings → GitHub** you can connect a repository to save your routes and 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.2**: in Weather → Snow and avalanches, the bulletin's avalanche problems (main and secondary, aspects and elevation), the trend and the last 7 days; in the hourly wind, the gust is separated with «/» (9/67).
 - **1.1**: paths load and draw much faster; the first time the app opens you choose the language and a sample route is loaded; guided tour (including distance, time, elevation and planning) and help in **Settings → Help** («Ask Fita»), in all five languages.
 - **1.0**: first version of Fita in the team repository.

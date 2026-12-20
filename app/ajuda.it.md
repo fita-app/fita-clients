@@ -147,6 +147,7 @@ paraules: neve, valanga, valanghe, inverno, bollettino, pericolo valanghe, avalu
 porta: sec:vmet:hivern-card
 In **⛅ Meteo** (in basso) c'è la sezione **❄️ Neve e valanghe**:
 - Il **bollettino ufficiale** della zona (EAWS) su una mappa interattiva, o una stima a partire dal meteo dove non c'è.
+- I **problemi valanghivi** del bollettino (principale e secondario), con le esposizioni e la quota in cui si trovano, la **tendenza** e il grado degli ultimi 7 giorni.
 - La **rosa delle esposizioni e delle quote** del percorso, le zone di distacco e le traiettorie possibili.
 - L'**Avaluator**, con le osservazioni sul campo che spunti.
 È un aiuto: non sostituisce il tuo giudizio né le informazioni ufficiali.
@@ -186,5 +187,6 @@ In **Impostazioni → GitHub** puoi collegare un repository per salvarci i perco
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.2**: in Meteo → Neve e valanghe, i problemi valanghivi del bollettino (principale e secondario, esposizioni e quota), la tendenza e gli ultimi 7 giorni; nel vento ora per ora, la raffica è separata da «/» (9/67).
 - **1.1**: i sentieri si caricano e si disegnano molto più velocemente; alla prima apertura si sceglie la lingua e si carica un percorso di esempio; tour guidato (anche di distanza, tempo, dislivello e pianificazione) e aiuto in **Impostazioni → Aiuto** («Chiedi a Fita»), in tutte e cinque le lingue.
 - **1.0**: prima versione di Fita nel repository del gruppo.

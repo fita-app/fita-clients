@@ -508,3 +508,14 @@ button.ft-marc{outline:3px solid #f5a623!important;outline-offset:2px;animation:
 #ft-idioma .bv-i{font-size:40px}#ft-idioma b{display:block;font-size:20px;color:#1f7a4d;margin:6px 0 14px}
 #ft-idioma .li button{display:block;width:100%;border:1.5px solid #d6e2da;background:#fff;color:#1d2a22;border-radius:24px;padding:12px;font:600 16px/1 inherit;font-family:inherit;cursor:pointer;margin-bottom:8px}
 #ft-idioma .li button.on{border-color:#1f7a4d;background:#eef7f1;color:#1f7a4d}
+/* problemes d'allaus del butlletí */
+.hv-prob{margin:12px 0}.hv-probt{margin:0 0 6px}
+.hv-pb{border:1px solid #e3e8e4;border-radius:12px;padding:8px 10px;margin-bottom:8px;background:#fbfcfb}.hv-pb>p{margin:2px 0 6px}
+.hv-pr{display:flex;align-items:center;gap:6px;padding:6px 0 6px 8px;border-left:5px solid #c9d3cc;margin:4px 0}
+.hv-pr.p1{border-left-color:#e02020}.hv-pr.p2{border-left-color:#f39c12}
+.hv-pr .hv-pic{flex:0 0 auto}.hv-prt{display:flex;flex-direction:column;min-width:0;font-size:14px;line-height:1.25}.hv-prt small{color:#5d6b62}
+.hv-tend{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:13px;margin-top:6px;color:#38463d}
+.hv-hist i{display:inline-block;min-width:18px;text-align:center;font-style:normal;font-weight:700;border-radius:4px;margin-right:2px;padding:1px 0;color:#17241e}
+.hv-hist i.hv-h0{background:#eef1ee;color:#8a978e}.hv-td b{font-size:17px}
+.hv-avui i{min-width:24px!important;font-size:15px;padding:2px 0!important}
+.hv-pr svg.hv-pic{width:46px!important;height:46px!important;flex:0 0 46px!important;max-width:none}.hv-pr svg.hv-pic[viewBox="0 0 52 48"]{width:50px!important;flex-basis:50px!important}.hv-niv{display:inline-block;padding:0 6px;border-radius:5px;font-weight:700;color:#17241e}

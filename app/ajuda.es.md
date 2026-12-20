@@ -147,6 +147,7 @@ paraules: nieve, aludes, alud, avalancha, invierno, boletín, peligro de aludes,
 porta: sec:vmet:hivern-card
 En **⛅ Meteo** (abajo) está la sección **❄️ Nieve y aludes**:
 - El **boletín oficial** de la zona (EAWS) en un mapa interactivo, o una estimación a partir de la meteo donde no lo hay.
+- Los **problemas de aludes** del boletín (principal y secundario), con las orientaciones y la altitud donde están, la **tendencia** y el grado de los últimos 7 días.
 - La **rosa de orientaciones y altitudes** de la ruta, las zonas de salida y las trayectorias posibles.
 - El **Avaluator**, con las observaciones de campo que marques.
 Es una ayuda: no sustituye tu criterio ni la información oficial.
@@ -186,5 +187,6 @@ En **Configuración → GitHub** puedes conectar un repositorio para guardar las
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.2**: en Meteo → Nieve y aludes, los problemas de aludes del boletín (principal y secundario, orientaciones y altitud), la tendencia y los últimos 7 días; en el viento hora a hora, la racha se separa con «/» (9/67).
 - **1.1**: los caminos se cargan y se dibujan mucho más rápido; al abrir la app por primera vez se elige el idioma y se carga una ruta de muestra; visita guiada (también de la distancia, el tiempo, el desnivel y la planificación) y ayuda en **Configuración → Ayuda** («Pregunta a Fita»), en los cinco idiomas.
 - **1.0**: primera versión de Fita en el repositorio del equipo.
