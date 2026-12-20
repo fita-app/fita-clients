@@ -1,0 +1,79 @@
+name: Mapes d'avisos per a les fitxes (Meteocat i Windy)
+# Cada 2 hores fa una captura del mapa d'avisos del Meteocat (avui, demà i l'endemà) i del mapa d'avisos de Windy
+# en unes quantes zones de muntanya, i les publica a la branca «captures».
+# La fitxa del guia (PDF) de l'app les llegeix de raw.githubusercontent.com: des del mòbil no es poden capturar
+# pàgines d'altres webs incrustades. Font a la fitxa: Meteocat / Windy (capa d'avisos CAP).
+on:
+  schedule:
+    - cron: '23 */2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: captures
+jobs:
+  captures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Instal·lar el navegador
+        run: |
+          mkdir cap && cd cap && npm init -y >/dev/null && npm i -s playwright@1 && npx playwright install --with-deps chromium >/dev/null
+      - name: Fer les captures
+        working-directory: cap
+        run: |
+          cat > cap.mjs <<'EOF'
+          import { chromium } from 'playwright';
+          import fs from 'fs';
+          const out = '../pub'; fs.mkdirSync(out, { recursive: true });
+          const idx = { ts: Date.now(), meteocat: [], windy: [] };
+          const b = await chromium.launch({ args: ['--use-gl=swiftshader', '--enable-webgl', '--ignore-gpu-blocklist'] });
+          const dia = n => { const d = new Date(Date.now() + n * 864e5); return d.toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' }); };
+          // Meteocat: mapa d'avisos (avui, demà i l'endemà)
+          try {
+            const p = await b.newPage({ viewport: { width: 1040, height: 1000 }, locale: 'ca-ES', timezoneId: 'Europe/Madrid' });
+            await p.goto('https://static-m.meteo.cat/ginys/mapaAvisos?language=ca&color=2c3e50&target=_blank', { waitUntil: 'networkidle', timeout: 60000 });
+            await p.waitForTimeout(4000);
+            const pest = p.locator('li').filter({ hasText: /^(Avui|Demà|Dilluns|Dimarts|Dimecres|Dijous|Divendres|Dissabte|Diumenge)$/ });
+            const n = Math.min(3, await pest.count());
+            for (let i = 0; i < Math.max(1, n); i++) {
+              if (n) { await pest.nth(i).click(); await p.waitForTimeout(2500); }
+              const f = `meteocat-${i}.jpg`;
+              await p.screenshot({ path: `${out}/${f}`, type: 'jpeg', quality: 82, fullPage: true });
+              idx.meteocat.push({ dia: dia(i), f });
+            }
+            await p.close();
+          } catch (e) { console.log('Meteocat:', e.message); }
+          // Windy: capa d'avisos (CAP) a les zones de muntanya habituals
+          const Z = [
+            { id: 'pirineus', n: 'Pirineus', lat: 42.6, lon: 0.9, z: 7, bb: [41.7, -2.2, 43.4, 3.4] },
+            { id: 'peninsula', n: 'Península Ibèrica', lat: 40.2, lon: -3.6, z: 5, bb: [35.5, -10, 44, 4.5] },
+            { id: 'alps', n: 'Alps', lat: 46.3, lon: 10.2, z: 6, bb: [43.5, 5, 48.5, 16.5] }
+          ];
+          for (const r of Z) {
+            try {
+              const p = await b.newPage({ viewport: { width: 1000, height: 700 } });
+              const u = `https://embed.windy.com/embed2.html?lat=${r.lat}&lon=${r.lon}&detailLat=${r.lat}&detailLon=${r.lon}&zoom=${r.z}&level=surface&overlay=capAlerts&product=ecmwf&menu=&message=true&marker=&calendar=now&pressure=&type=map&location=coordinates&detail=&metricWind=km%2Fh&metricTemp=%C2%B0C&radarRange=-1`;
+              await p.goto(u, { waitUntil: 'networkidle', timeout: 60000 });
+              await p.waitForTimeout(12000);
+              const f = `windy-${r.id}.jpg`;
+              await p.screenshot({ path: `${out}/${f}`, type: 'jpeg', quality: 82 });
+              idx.windy.push({ id: r.id, n: r.n, bb: r.bb, f });
+              await p.close();
+            } catch (e) { console.log('Windy', r.id, e.message); }
+          }
+          await b.close();
+          fs.writeFileSync(`${out}/captures.json`, JSON.stringify(idx));
+          console.log(JSON.stringify(idx));
+          EOF
+          node cap.mjs
+      - name: Publicar a la branca captures
+        run: |
+          cd pub
+          git init -q
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -b captures && git add -A && git commit -q -m "Captures $(date -u +%FT%RZ)"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" captures
