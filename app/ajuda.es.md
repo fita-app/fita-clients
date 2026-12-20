@@ -75,7 +75,7 @@ En el editor, con el **Plan A** elegido, abre **Herramientas** y toca **⇄ Inve
 ## Puntos de paso
 paraules: puntos de paso, waypoints, puntos, fuentes, collados, cimas, nombres de los puntos, añadir punto, punts de pas, waypoint
 porta: vista:vedit
-Los puntos de paso (P1, P2…) marcan lugares importantes: collados, fuentes, cruces, refugios. La app puede calcular automáticos al guardar.
+Los puntos de paso (P1, P2…) marcan lugares importantes: collados, fuentes, cruces, refugios. La app puede calcular automáticos al guardar: cimas, collados, fuentes, «Antes de la subida» (para beber, quitarse una capa y agruparse), puntos de descanso y los **cruces complejos**, donde es fácil equivocarse de camino y hay que reagrupar al grupo.
 - Para añadir uno a mano: **Herramientas → 📌 Punto de paso** y toca el mapa.
 - Para cambiar su nombre o las notas: botón **🚩 Puntos de paso** del editor.
 - En **Más → Puntos y explicaciones** tienes el guion de cada punto para explicar al grupo.
@@ -166,11 +166,14 @@ El botón rojo **SOS** (arriba a la derecha) abre **Emergencias 112**: dónde es
 paraules: ficha, fichas, cliente, clientes, pdf, imprimir, ficha técnica, briefing, compartir con clientes, fitxa, client, sheet, print
 porta: vista:vfit
 En **Más → Fichas** preparas la **ficha del cliente** y la **ficha técnica del guía** de la ruta activa: material, comida y agua, meteo, plan alternativo, precio y condiciones, teléfonos… Se pueden imprimir, guardar en PDF o publicar con un enlace para enviar a los clientes.
+La **ficha técnica del guía** sale en PDF A4 de varias páginas, como una ficha hecha a mano: portada con logística, material y seguridad; para cada día, el plan A con horas límite y una columna para la hora real, el perfil, el mapa de los planes B con los puntos clave en UTM y las fichas de cada plan B; los planes A+; el plan C; la meteo por puntos y los umbrales de decisión; la cobertura del 112; el boletín de aludes (siempre que haya en la zona), y los anexos de reconocimiento y pasos delicados. Los tracks GPX van adjuntos dentro del PDF. Al final del formulario hay campos para la pernocta, los vehículos, cuándo se activan los B, los umbrales y el reconocimiento.
 
-## Compartir una ruta (GPX)
+## Compartir una ruta (WhatsApp o GPX)
 paraules: compartir, enviar, exportar, gpx, descargar, pasar la ruta, whatsapp, compartir ruta, share, export, send
 porta: marca:m-comp
-En el mapa principal, toca **📤 Compartir**: se crea un GPX con todos los días, los puntos de paso y los planes B, y lo puedes enviar o guardar.
+En el mapa principal, toca **📤 Compartir** y elige:
+- **💬 Mensaje para los clientes (WhatsApp)**: un mensaje con el día, la hora de encuentro y de empezar a caminar, el punto de encuentro, el aviso de llegar pronto porque el aparcamiento se llena, una meteo sencilla, el calzado y la ropa, el agua, la comida y los enlaces de la ficha y del track (si ya los has subido desde **Fichas**).
+- **🗺️ Track GPX**: un GPX con todos los días, los puntos de paso y los planes B, para enviar o guardar.
 
 ## Funcionar sin cobertura
 paraules: sin cobertura, offline, sin internet, sin conexión, descargar mapas, guardar mapas, sense cobertura, offline maps
@@ -187,6 +190,7 @@ En **Configuración → GitHub** puedes conectar un repositorio para guardar las
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.4**: la ficha técnica del guía sale en PDF de varias páginas (plan A, mapas y fichas de los planes B, A+, plan C, meteo, cobertura, aludes y anexos, con los tracks adjuntos); «Compartir» envía un mensaje por WhatsApp para los clientes (encuentro, meteo, ropa, agua, comida, aparcamiento y enlaces) o el track; los puntos automáticos dicen «Antes de la subida» y se añaden en los cruces complejos.
 - **1.2**: en Meteo → Nieve y aludes, los problemas de aludes del boletín (principal y secundario, orientaciones y altitud), la tendencia y los últimos 7 días; en el viento hora a hora, la racha se separa con «/» (9/67).
 - **1.1**: los caminos se cargan y se dibujan mucho más rápido; al abrir la app por primera vez se elige el idioma y se carga una ruta de muestra; visita guiada (también de la distancia, el tiempo, el desnivel y la planificación) y ayuda en **Configuración → Ayuda** («Pregunta a Fita»), en los cinco idiomas.
 - **1.0**: primera versión de Fita en el repositorio del equipo.

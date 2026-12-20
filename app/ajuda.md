@@ -85,7 +85,7 @@ A l'editor, amb el **Pla A** triat, obre **Eines** i toca **⇄ Invertir el sent
 ## Punts de pas
 paraules: punts de pas, waypoints, punts, fonts, colls, cims, noms dels punts, afegir punt, puntos de paso, waypoint
 porta: vista:vedit
-Els punts de pas (P1, P2…) marquen llocs importants: colls, fonts, cruïlles, refugis. L'app en pot calcular d'automàtics en desar.
+Els punts de pas (P1, P2…) marquen llocs importants: colls, fonts, cruïlles, refugis. L'app en pot calcular d'automàtics en desar: cims, colls, fonts, «Abans de la pujada» (per beure, treure capa i agrupar), punts de descans i les **cruïlles complexes**, on és fàcil equivocar-se de camí i cal reagrupar el grup.
 - Per afegir-ne un a mà: **Eines → 📌 Punt de pas** i toca el mapa.
 - Per canviar-ne el nom o les notes: botó **🚩 Punts de pas** de l'editor.
 - A **Més → Punts i explicacions** tens el guió de cada punt per explicar al grup.
@@ -176,11 +176,14 @@ El botó vermell **SOS** (a dalt a la dreta) obre **Emergències 112**: on ets (
 paraules: fitxa, fitxes, client, clients, pdf, imprimir, fitxa tècnica, briefing, compartir amb clients, ficha, cliente, imprimir, sheet, client, print
 porta: vista:vfit
 A **Més → Fitxes** prepares la **fitxa del client** i la **fitxa tècnica del guia** de la ruta activa: material, menjar i aigua, meteo, pla alternatiu, preu i condicions, telèfons… Es poden imprimir, desar en PDF o publicar amb un enllaç per enviar als clients.
+La **fitxa tècnica del guia** surt en PDF A4 de diverses pàgines, com una fitxa feta a mà: portada amb logística, material i seguretat; per a cada dia, el pla A amb hores límit i una columna per a l'hora real, el perfil, el mapa dels plans B amb els punts clau en UTM i les fitxes de cada pla B; els plans A+; el pla C; la meteo per punts i els llindars de decisió; la cobertura del 112; el butlletí d'allaus (sempre que n'hi hagi a la zona), i els annexos de reconeixement i passos delicats. Els tracks GPX van adjunts dins del PDF. Al final del formulari hi ha camps per a la pernocta, els vehicles, quan s'activen els B, els llindars i el reconeixement.
 
-## Compartir una ruta (GPX)
+## Compartir una ruta (WhatsApp o GPX)
 paraules: compartir, enviar, exportar, gpx, descarregar, passar la ruta, whatsapp, compartir ruta, exportar, share, export, send
 porta: marca:m-comp
-Al mapa principal, toca **📤 Compartir**: es crea un GPX amb tots els dies, els punts de pas i els plans B, i el pots enviar o desar.
+Al mapa principal, toca **📤 Compartir** i tria:
+- **💬 Missatge per als clients (WhatsApp)**: un missatge amb el dia, l'hora de trobada i de començar a caminar, el punt de trobada, l'avís d'arribar d'hora perquè l'aparcament s'omple, una meteo senzilla, el calçat i la roba, l'aigua, el menjar i els enllaços de la fitxa i del track (si ja els has pujat des de **Fitxes**).
+- **🗺️ Track GPX**: un GPX amb tots els dies, els punts de pas i els plans B, per enviar o desar.
 
 ## Funcionar sense cobertura
 paraules: sense cobertura, offline, sense internet, sense connexió, descarregar mapes, desar mapes, sin cobertura, sin conexión, offline maps
@@ -197,6 +200,7 @@ A **Configuració → GitHub** pots connectar un repositori per guardar-hi les r
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.4**: la fitxa tècnica del guia surt en PDF de diverses pàgines (pla A, mapes i fitxes dels plans B, A+, pla C, meteo, cobertura, allaus i annexos, amb els tracks adjunts); «Compartir» envia un missatge per WhatsApp per als clients (trobada, meteo, roba, aigua, menjar, aparcament i enllaços) o el track; els punts automàtics diuen «Abans de la pujada» i se n'afegeixen a les cruïlles complexes.
 - **1.2**: a Meteo → Neu i allaus, els problemes d'allaus del butlletí (principal i secundari, orientacions i altitud), la tendència i els últims 7 dies; al vent hora per hora, la ratxa es separa amb «/» (9/67).
 - **1.1**: els camins es carreguen i es dibuixen molt més de pressa; en obrir l'app per primer cop es tria l'idioma i es carrega una ruta de mostra; visita guiada (també de la distància, el temps, el desnivell i la planificació) i ajuda a **Configuració → Ajuda** («Pregunta a Fita»), en els cinc idiomes.
 - **1.0**: primera versió de Fita al repositori de l'equip.

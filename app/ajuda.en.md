@@ -75,7 +75,7 @@ In the editor, with **Plan A** selected, open **Tools** and tap **⇄ Reverse th
 ## Waypoints
 paraules: waypoints, points, springs, cols, passes, peaks, point names, add point, punts de pas, puntos de paso
 porta: vista:vedit
-Waypoints (P1, P2…) mark important places: cols, springs, junctions, huts. The app can work out automatic ones when you save.
+Waypoints (P1, P2…) mark important places: cols, springs, junctions, huts. The app can work out automatic ones when you save: peaks, cols, springs, «Before the climb» (to drink, take off a layer and regroup), rest stops and **complex junctions**, where it is easy to take the wrong path and the group must be regrouped.
 - To add one by hand: **Tools → 📌 Waypoint** and tap the map.
 - To change its name or notes: the editor's **🚩 Waypoints** button.
 - In **More → Points and explanations** you have the script for each point to explain to the group.
@@ -166,11 +166,14 @@ The red **SOS** button (top right) opens **Emergencies 112**: where you are (coo
 paraules: sheet, sheets, client, clients, customer, pdf, print, technical sheet, briefing, share with clients, ficha, fitxa, cliente
 porta: vista:vfit
 In **More → Sheets** you prepare the **client sheet** and the **guide's technical sheet** for the active route: kit, food and water, weather, alternative plan, price and conditions, phone numbers… They can be printed, saved as PDF or published with a link to send to clients.
+The **guide's technical sheet** comes out as a multi-page A4 PDF, like a hand-made sheet: a cover with logistics, kit and safety; for each day, plan A with cut-off times and a column for the actual time, the profile, the plan B map with key points in UTM and a card for each plan B; the A+ plans; plan C; the weather by point and decision thresholds; 112 coverage; the avalanche bulletin (whenever the area has one), and annexes for reconnaissance and delicate sections. The GPX tracks are attached inside the PDF. At the end of the form there are fields for the overnight stay, vehicles, when the Bs apply, thresholds and reconnaissance.
 
-## Share a route (GPX)
+## Share a route (WhatsApp or GPX)
 paraules: share, send, export, gpx, download, pass on the route, whatsapp, share route, compartir, exportar
 porta: marca:m-comp
-On the main map, tap **📤 Share**: a GPX is created with all the days, waypoints and plan Bs, and you can send or save it.
+On the main map, tap **📤 Share** and choose:
+- **💬 Message for clients (WhatsApp)**: a message with the day, meeting and start time, meeting point, a reminder to arrive early because the car park fills up, a simple forecast, footwear and clothing, water, food and the links to the sheet and the track (if you have already uploaded them from **Sheets**).
+- **🗺️ GPX track**: a GPX with all the days, waypoints and plan Bs, to send or save.
 
 ## Working without signal
 paraules: no signal, offline, no internet, no connection, download maps, save maps, offline maps, sin cobertura, sense cobertura
@@ -187,6 +190,7 @@ In **Settings → GitHub** you can connect a repository to save your routes and 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.4**: the guide's technical sheet comes out as a multi-page PDF (plan A, plan B maps and cards, A+, plan C, weather, coverage, avalanches and annexes, with the tracks attached); «Share» sends a WhatsApp message for clients (meeting, weather, clothing, water, food, parking and links) or the track; automatic points say «Before the climb» and are added at complex junctions.
 - **1.2**: in Weather → Snow and avalanches, the bulletin's avalanche problems (main and secondary, aspects and elevation), the trend and the last 7 days; in the hourly wind, the gust is separated with «/» (9/67).
 - **1.1**: paths load and draw much faster; the first time the app opens you choose the language and a sample route is loaded; guided tour (including distance, time, elevation and planning) and help in **Settings → Help** («Ask Fita»), in all five languages.
 - **1.0**: first version of Fita in the team repository.
