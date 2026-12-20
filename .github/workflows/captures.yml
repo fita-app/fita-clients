@@ -85,7 +85,12 @@ jobs:
           for (let k = 0; k < 3; k++) {
             const d = dia(k);
             try { const r = await fetch('https://bpa.icgc.cat/api/apiext/butlletiglobal?id=512&values=' + d + ';1');
-              if (r.ok) { const j = await r.json(); if (Array.isArray(j) && j.length) { const f = `icgc-${d}.json`; fs.writeFileSync(`${out}/${f}`, JSON.stringify(j)); idx.icgc.push({ dia: d, f }); } } } catch (e) { console.log('ICGC', d, e.message); }
+              if (r.ok) { const j = await r.json(); if (Array.isArray(j) && j.length) { const f = `icgc-${d}.json`; fs.writeFileSync(`${out}/${f}`, JSON.stringify(j)); const e = { dia: d, f };
+                // el butlletí oficial en PDF (pàgina 1: mapa; després una pàgina per sector, en l'ordre dels sectors)
+                const db = (j.find(z => z.databutlleti) || {}).databutlleti;
+                if (db) { const pf = `icgc-bpa-${db}.pdf`; if (!fs.existsSync(`${out}/${pf}`)) { try { const q = await fetch(`https://bpa.icgc.cat/butlletigenerator/bpadoc/bpa_${db}_cat.pdf`); if (q.ok) fs.writeFileSync(`${out}/${pf}`, Buffer.from(await q.arrayBuffer())); } catch (er) {} }
+                  if (fs.existsSync(`${out}/${pf}`)) { e.pdf = pf; e.zones = j.map(z => String(z.id_zona)); } }
+                idx.icgc.push(e); } } } catch (e) { console.log('ICGC', d, e.message); }
           }
           await b.close();
           fs.writeFileSync(`${out}/captures.json`, JSON.stringify(idx));
