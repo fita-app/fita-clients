@@ -190,6 +190,7 @@ In **Settings → GitHub** you can connect a repository to save your routes and 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.5**: the avalanche bulletin looks like the official BPA (level, primary and secondary situation, distribution by aspect and altitude, size, natural or human-triggered origin and tendency), in the app and in the guide's sheet; the sheet adds the Meteocat warnings map (Catalonia) or Windy's (elsewhere).
 - **1.4**: the guide's technical sheet comes out as a multi-page PDF (plan A, plan B maps and cards, A+, plan C, weather, coverage, avalanches and annexes, with the tracks attached; styled like a hand-made sheet, with kit by category); «Share» sends a WhatsApp message for clients (meeting, weather, clothing, water, food, parking and links) or the track; automatic points say «Before the climb» and are added at complex junctions.
 - **1.2**: in Weather → Snow and avalanches, the bulletin's avalanche problems (main and secondary, aspects and elevation), the trend and the last 7 days; in the hourly wind, the gust is separated with «/» (9/67).
 - **1.1**: paths load and draw much faster; the first time the app opens you choose the language and a sample route is loaded; guided tour (including distance, time, elevation and planning) and help in **Settings → Help** («Ask Fita»), in all five languages.

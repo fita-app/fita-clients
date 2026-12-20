@@ -524,3 +524,5 @@ button.ft-marc{outline:3px solid #f5a623!important;outline-offset:2px;animation:
 #hivern-card details.hv-av>summary::after{content:'▾';margin-left:auto;font-size:16px;color:#38463d;transition:transform .2s}
 #hivern-card details.hv-av:not([open])>summary::after{transform:rotate(-90deg)}
 #hivern-card details.hv-av[open]>summary{margin-bottom:6px}
+
+.hv-bwrap{margin:8px 0 12px;border:1px solid #d6dcd7;border-radius:12px;padding:6px;background:#fff}.hv-bwrap svg.hv-bsvg{width:100%!important;height:auto!important;max-width:none;display:block}
