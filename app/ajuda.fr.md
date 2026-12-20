@@ -149,7 +149,7 @@ Dans **⛅ Météo** (en bas), il y a la section **❄️ Neige et avalanches** 
 - Le **bulletin officiel** de la zone (EAWS) sur une carte interactive, ou une estimation à partir de la météo là où il n'y en a pas.
 - Les **problèmes d'avalanche** du bulletin (principal et secondaire), avec les orientations et l'altitude concernées, la **tendance** et le niveau des 7 derniers jours.
 - La **rose des orientations et des altitudes** de l'itinéraire, les zones de départ et les trajectoires possibles.
-- L'**Avaluator**, avec les observations de terrain que tu coches.
+- L'**Avaluator**, avec les observations de terrain que tu coches. Il s'affiche replié avec le résultat ; touche-le pour l'ouvrir ou le fermer.
 C'est une aide : elle ne remplace ni ton jugement ni l'information officielle.
 
 ## Sécurité et passages délicats

@@ -519,3 +519,8 @@ button.ft-marc{outline:3px solid #f5a623!important;outline-offset:2px;animation:
 .hv-hist i.hv-h0{background:#eef1ee;color:#8a978e}.hv-td b{font-size:17px}
 .hv-avui i{min-width:24px!important;font-size:15px;padding:2px 0!important}
 .hv-pr svg.hv-pic{width:46px!important;height:46px!important;flex:0 0 46px!important;max-width:none}.hv-pr svg.hv-pic[viewBox="0 0 52 48"]{width:50px!important;flex-basis:50px!important}.hv-niv{display:inline-block;padding:0 6px;border-radius:5px;font-weight:700;color:#17241e}
+#hivern-card details.hv-av>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:6px;margin:0}
+#hivern-card details.hv-av>summary::-webkit-details-marker{display:none}
+#hivern-card details.hv-av>summary::after{content:'▾';margin-left:auto;font-size:16px;color:#38463d;transition:transform .2s}
+#hivern-card details.hv-av:not([open])>summary::after{transform:rotate(-90deg)}
+#hivern-card details.hv-av[open]>summary{margin-bottom:6px}

@@ -149,7 +149,7 @@ In **⛅ Weather** (at the bottom) there is the **❄️ Snow and avalanches** s
 - The **official bulletin** for the area (EAWS) on an interactive map, or an estimate from the weather where there is none.
 - The bulletin's **avalanche problems** (main and secondary), with the aspects and elevations where they are, the **trend** and the danger level of the last 7 days.
 - The route's **aspect and elevation rose**, release zones and possible runout paths.
-- The **Avaluator**, with the field observations you tick.
+- The **Avaluator**, with the field observations you tick. It shows folded with the result; tap it to open or close it.
 It is an aid: it does not replace your judgement or official information.
 
 ## Safety and tricky sections

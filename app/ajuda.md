@@ -159,7 +159,7 @@ A **⛅ Meteo** (a baix) hi ha la secció **❄️ Neu i allaus**:
 - El **butlletí oficial** de la zona (EAWS) en un mapa interactiu, o una estimació a partir de la meteo on no n'hi ha.
 - Els **problemes d'allaus** del butlletí (principal i secundari), amb les orientacions i l'altitud on són, la **tendència** i el grau dels últims 7 dies.
 - La **rosa d'orientacions i altituds** de la ruta, les zones de sortida i les trajectòries possibles.
-- L'**Avaluator**, amb les observacions de camp que marquis.
+- L'**Avaluator**, amb les observacions de camp que marquis. Surt plegat amb el resultat; toca'l per obrir-lo o tancar-lo.
 És una ajuda: no substitueix el teu criteri ni la informació oficial.
 
 ## Seguretat i passos delicats

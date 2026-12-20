@@ -149,7 +149,7 @@ En **⛅ Meteo** (abajo) está la sección **❄️ Nieve y aludes**:
 - El **boletín oficial** de la zona (EAWS) en un mapa interactivo, o una estimación a partir de la meteo donde no lo hay.
 - Los **problemas de aludes** del boletín (principal y secundario), con las orientaciones y la altitud donde están, la **tendencia** y el grado de los últimos 7 días.
 - La **rosa de orientaciones y altitudes** de la ruta, las zonas de salida y las trayectorias posibles.
-- El **Avaluator**, con las observaciones de campo que marques.
+- El **Avaluator**, con las observaciones de campo que marques. Sale plegado con el resultado; tócalo para abrirlo o cerrarlo.
 Es una ayuda: no sustituye tu criterio ni la información oficial.
 
 ## Seguridad y pasos delicados

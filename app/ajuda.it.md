@@ -149,7 +149,7 @@ In **⛅ Meteo** (in basso) c'è la sezione **❄️ Neve e valanghe**:
 - Il **bollettino ufficiale** della zona (EAWS) su una mappa interattiva, o una stima a partire dal meteo dove non c'è.
 - I **problemi valanghivi** del bollettino (principale e secondario), con le esposizioni e la quota in cui si trovano, la **tendenza** e il grado degli ultimi 7 giorni.
 - La **rosa delle esposizioni e delle quote** del percorso, le zone di distacco e le traiettorie possibili.
-- L'**Avaluator**, con le osservazioni sul campo che spunti.
+- L'**Avaluator**, con le osservazioni sul campo che spunti. Appare chiuso con il risultato; toccalo per aprirlo o chiuderlo.
 È un aiuto: non sostituisce il tuo giudizio né le informazioni ufficiali.
 
 ## Sicurezza e passaggi delicati
