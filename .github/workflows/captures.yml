@@ -64,6 +64,19 @@ jobs:
               await p.close();
             } catch (e) { console.log('Windy', r.id, e.message); }
           }
+          // ICGC (BPA): l'app necessita l'origen i la tendència de cada sector, que el servei europeu no porta.
+          // Es desen les respostes de dades de la pàgina (i el seu HTML) per llegir-les des de l'app.
+          try {
+            const p = await b.newPage({ viewport: { width: 1600, height: 1000 }, locale: 'ca-ES', timezoneId: 'Europe/Madrid' });
+            const R = [];
+            p.on('response', async r => { try { const u = r.url(), ct = r.headers()['content-type'] || ''; if (/json|xml|text\/plain|javascript/.test(ct) && !/google|gtm|analytics/.test(u)) { const t = await r.text(); R.push({ u, ct, t: t.length > 300000 ? t.slice(0, 300000) : t }); } } catch (e) {} });
+            await p.goto('https://bpa.icgc.cat/', { waitUntil: 'networkidle', timeout: 60000 });
+            await p.waitForTimeout(5000);
+            fs.writeFileSync(`${out}/icgc-xarxa.json`, JSON.stringify(R));
+            fs.writeFileSync(`${out}/icgc.html`, await p.content());
+            idx.icgc = { xarxa: 'icgc-xarxa.json', html: 'icgc.html', n: R.length };
+            await p.close();
+          } catch (e) { console.log('ICGC:', e.message); }
           await b.close();
           fs.writeFileSync(`${out}/captures.json`, JSON.stringify(idx));
           console.log(JSON.stringify(idx));
