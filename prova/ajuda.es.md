@@ -107,7 +107,7 @@ Puedes activar más de uno: se apilan.
 ## Mostrar caminos y senderos
 paraules: caminos, senderos, gr, pr, sl, sendas, pistas, mostrar caminos, marcas, osm, camins, senders, trails, paths
 porta: marca:m-cam
-El botón **Mostrar caminos** (la marca blanca y roja de los GR) muestra u oculta los caminos de OpenStreetMap y los senderos homologados GR, PR y SL.
+El botón **Mostrar caminos**, dentro del menú **⋯ Más** del mapa (la marca blanca y roja de los GR) muestra u oculta los caminos de OpenStreetMap y los senderos homologados GR, PR y SL.
 - Con el botón encendido, cuando dejas el mapa quieto en una zona nueva, los caminos se descargan solos.
 - Si el mapa está demasiado alejado, te dirá que te acerques.
 - Las zonas que miras quedan guardadas para verlas sin cobertura.
@@ -171,7 +171,7 @@ La **ficha técnica del guía** sale en PDF A4 de varias páginas, como una fich
 ## Compartir una ruta (WhatsApp o GPX)
 paraules: compartir, enviar, exportar, gpx, descargar, pasar la ruta, whatsapp, compartir ruta, share, export, send
 porta: marca:m-comp
-En el mapa principal, toca **📤 Compartir** y elige:
+En el mapa principal, toca **⋯ Más** → **📤 Compartir** y elige:
 - **💬 Mensaje para los clientes (WhatsApp)**: un mensaje con el día, la hora de encuentro y de empezar a caminar, el punto de encuentro, el aviso de llegar pronto porque el aparcamiento se llena, una meteo sencilla, el calzado y la ropa, el agua, la comida y los enlaces de la ficha y del track (si ya los has subido desde **Fichas**).
 - **🗺️ Track GPX**: un GPX con todos los días, los puntos de paso y los planes B, para enviar o guardar.
 
@@ -190,6 +190,7 @@ En **Configuración → GitHub** puedes conectar un repositorio para guardar las
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.3**: menos botones en el mapa: **⋯ Más** agrupa Mostrar caminos, Meteo (en navegación) y Compartir; **Ruta** y **Dónde estoy** son un solo botón que cambia entre ver toda la ruta e ir a donde estás.
 - **1.7**: en navegación, el botón ⛅ Meteo muestra en el mapa la meteo de los puntos que quedan (icono, temperatura, hora de llegada con el ritmo actual y viento medio/racha; si no hay ninguno a la vista, una franja abajo con los tres próximos); en Meteo sobre la ruta, el punto seleccionado siempre sale marcado.
 - **1.5**: en los sectores de Cataluña, el boletín de aludes del ICGC con sus iconos (en la app) y las páginas oficiales del BPA (en la ficha del guía); mapa de frentes del día de la salida; el boletín de aludes sale como el del BPA (grado, situación primaria y secundaria, distribución por orientaciones y cotas, tamaño, origen natural o accidental y tendencia), en la app y en la ficha del guía; en la ficha, el mapa de avisos del Meteocat (Cataluña) o de Windy (fuera).
 - **1.4**: la ficha técnica del guía sale en PDF de varias páginas (plan A, mapas y fichas de los planes B, A+, plan C, meteo, cobertura, aludes y anexos, con los tracks adjuntos; estilo y material por categorías como una ficha hecha a mano); «Compartir» envía un mensaje por WhatsApp para los clientes (encuentro, meteo, ropa, agua, comida, aparcamiento y enlaces) o el track; los puntos automáticos dicen «Antes de la subida» y se añaden en los cruces complejos.

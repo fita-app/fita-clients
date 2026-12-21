@@ -117,7 +117,7 @@ Pots activar-ne més d'un: s'apilen.
 ## Mostrar camins i senders
 paraules: camins, senders, gr, pr, sl, corriols, pistes, mostrar camins, marques, osm, caminos, senderos, trails, paths
 porta: marca:m-cam
-El botó **Mostrar camins** (la marca blanca i vermella dels GR) mostra o amaga els camins d'OpenStreetMap i els senders homologats GR, PR i SL.
+El botó **Mostrar camins**, dins del menú **⋯ Més** del mapa (la marca blanca i vermella dels GR) mostra o amaga els camins d'OpenStreetMap i els senders homologats GR, PR i SL.
 - Amb el botó encès, quan deixes el mapa quiet en una zona nova, els camins es baixen sols.
 - Si el mapa està massa allunyat, et dirà que t'apropis.
 - Les zones que mires queden desades per veure-les sense cobertura.
@@ -181,7 +181,7 @@ La **fitxa tècnica del guia** surt en PDF A4 de diverses pàgines, com una fitx
 ## Compartir una ruta (WhatsApp o GPX)
 paraules: compartir, enviar, exportar, gpx, descarregar, passar la ruta, whatsapp, compartir ruta, exportar, share, export, send
 porta: marca:m-comp
-Al mapa principal, toca **📤 Compartir** i tria:
+Al mapa principal, toca **⋯ Més** → **📤 Compartir** i tria:
 - **💬 Missatge per als clients (WhatsApp)**: un missatge amb el dia, l'hora de trobada i de començar a caminar, el punt de trobada, l'avís d'arribar d'hora perquè l'aparcament s'omple, una meteo senzilla, el calçat i la roba, l'aigua, el menjar i els enllaços de la fitxa i del track (si ja els has pujat des de **Fitxes**).
 - **🗺️ Track GPX**: un GPX amb tots els dies, els punts de pas i els plans B, per enviar o desar.
 
@@ -200,6 +200,7 @@ A **Configuració → GitHub** pots connectar un repositori per guardar-hi les r
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.3**: menys botons al mapa: **⋯ Més** agrupa Mostrar camins, Meteo (en navegació) i Compartir; **Ruta** i **On sóc** són un sol botó que canvia entre veure tota la ruta i anar on ets.
 - **1.7**: en navegació, el botó ⛅ Meteo mostra al mapa la meteo dels punts que queden (icona, temperatura, hora d'arribada amb el ritme d'ara i vent mitjà/ratxa; si no n'hi ha cap a la vista, una franja a baix amb els tres pròxims); a Meteo sobre la ruta, el punt seleccionat sempre surt marcat.
 - **1.5**: als sectors de Catalunya, el butlletí d'allaus de l'ICGC amb les seves icones (a l'app) i les pàgines oficials del BPA (a la fitxa del guia); mapa de fronts del dia de la sortida; el butlletí d'allaus surt com el del BPA (grau, situació primària i secundària, distribució per orientacions i cotes, mida, origen natural o accidental i tendència), a l'app i a la fitxa del guia; a la fitxa, el mapa d'avisos del Meteocat (Catalunya) o de Windy (fora).
 - **1.4**: la fitxa tècnica del guia surt en PDF de diverses pàgines (pla A, mapes i fitxes dels plans B, A+, pla C, meteo, cobertura, allaus i annexos, amb els tracks adjunts; estil i material per categories com una fitxa feta a mà); «Compartir» envia un missatge per WhatsApp per als clients (trobada, meteo, roba, aigua, menjar, aparcament i enllaços) o el track; els punts automàtics diuen «Abans de la pujada» i se n'afegeixen a les cruïlles complexes.
