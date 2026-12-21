@@ -551,5 +551,5 @@ body.fita:not(.ft-explora) #tmap .mbtn #m-seg{display:none}
 #ft-mbmenu button{display:flex!important;flex-direction:row!important;align-items:center;gap:10px;width:auto!important;height:44px!important;border-radius:10px!important;border:0;background:#f3f5f4;padding:0 12px!important;font-size:18px!important;box-shadow:none!important;text-align:left;cursor:pointer}
 #ft-mbmenu button small{font:700 13px/1.2 Inter,system-ui,sans-serif!important;color:#17241e!important;margin:0!important;white-space:nowrap!important;max-width:none!important}
 #ft-mbmenu button.on{background:#1f7a4d!important}#ft-mbmenu button.on small{color:#fff!important}
-#ft-mbmenu #m-met{display:none!important}body.nav #ft-mbmenu #m-met{display:flex!important}
+#ft-mbmenu #m-met,#ft-mbmenu #m-noms{display:none!important}body.nav #ft-mbmenu #m-met,body.nav #ft-mbmenu #m-noms{display:flex!important}
 #ft-mbmenu .ic-gr{width:24px!important;height:17px!important;flex:none!important;margin:0!important}
