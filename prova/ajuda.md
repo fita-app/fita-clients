@@ -1,0 +1,208 @@
+# Manual de Fita
+
+<!--
+Aquest fitxer és el manual que surt a «Pregunta a Fita» (Configuració → Ajuda).
+Format de cada tema:
+  ## Títol
+  paraules: sinònims i paraules en altres idiomes que l'usuari pot escriure (no es mostren)
+  porta: acció del botó «Porta-m'hi» (opcional): cerca, nova, gpx, obre, capes, camins, nav, mes, tour,
+         vista:vlib|vmet|vconf|vfit|vseg|v112|vguio|vedit, conf:<id de la secció de Configuració>
+  Text en markdown senzill: paràgrafs, llistes «1.» i «-», **negreta**.
+Quan canvieu una eina, actualitzeu-ne el tema i afegiu-la a «Novetats» (a sota de tot),
+i feu el mateix canvi a les traduccions: ajuda.es.md, ajuda.en.md, ajuda.fr.md i ajuda.it.md.
+-->
+
+## Primers passos
+paraules: començar, inici, com funciona, què és, tutorial, ajuda, guia, empezar, start, help, visita guiada
+porta: tour
+Fita serveix per preparar rutes de muntanya i seguir-les sobre el terreny. El més habitual és:
+1. **Crear una ruta** (o carregar-ne una en GPX).
+2. Revisar-la al mapa: temps, desnivell, plans B, meteo, seguretat.
+3. **Navegar**-la el dia de la sortida: l'app et diu on ets i t'avisa si et desvies.
+Per fer un tomb pels botons principals, toca «Porta-m'hi» i començarà la visita guiada.
+
+## Buscar un lloc, un cim o un poble
+paraules: cercar, buscar, cercador, cim, pic, poble, muntanya, lloc, zona, anar a, buscador, lugar, pueblo, cima, search, place, peak
+porta: cerca
+Al mapa principal, escriu el nom al cercador de dalt (per exemple «Pedraforca» o «Montserrat»). Surten primer els cims i els massissos, i després els pobles.
+Toca un resultat i el mapa hi va. A l'editor de rutes també hi ha el botó **🔍 Buscar lloc**, a la columna de la dreta.
+
+## Crear una ruta nova
+paraules: crear, nova, nou, fer una ruta, dibuixar, traçar, planificar, ruta nueva, crear ruta, new route, draw, plan
+porta: nova
+1. Toca **+ Crear ruta** (al mapa principal o a Més).
+2. Busca el lloc amb **🔍 Buscar lloc** o mou el mapa fins a la zona.
+3. Obre **Eines** (a l'esquerra) i tria **Sortida 🟢** o **Objectiu 🏁**.
+4. Toca el mapa per anar afegint punts. Amb **Fast-track ⚡** la ruta segueix els camins sola; amb **A mà ✍️** fa línies rectes entre els punts.
+5. Quan acabis, toca **Desar**. L'app calcula temps, desnivell, punts de pas i, si ho has marcat, plans B.
+També pots començar carregant un GPX amb **📂 Carregar GPX**.
+
+## Carregar un GPX (per exemple de Wikiloc)
+paraules: gpx, importar, carregar, track, fitxer, arxiu, wikiloc, kml, descarregar ruta, cargar, importar gpx, load, import, file
+porta: gpx
+1. Toca **📂 Carregar GPX** al mapa principal (o a l'editor).
+2. Tria el fitxer GPX del mòbil o de l'ordinador.
+3. Surt un menú per triar què vols que faci l'app: importar els punts que porta el GPX, calcular punts de pas automàtics, calcular plans B i calcular el desnivell amb el model del terreny.
+4. Toca **Crear** i la ruta queda desada a **Rutes**.
+A l'editor, **📂 Carregar GPX** afegeix el track a la ruta que estàs editant (en un dia buit o com a dia nou).
+
+## Buscar rutes fetes per altres (Wikiloc)
+paraules: wikiloc, buscar rutes, rutes semblants, idees, altres rutes, trobar rutas, buscar rutas, find routes, other routes
+porta: vista:vedit
+A l'editor, el botó **🔎 Buscar rutes** obre Wikiloc a la zona que veus al mapa (abans et confirma quina zona és). També cada resultat del cercador de l'editor té **🔎 Rutes aquí**.
+Quan trobis una ruta, descarrega'n el GPX i torna a Fita amb **📂 Carregar GPX**.
+
+## Obrir, canviar o esborrar les meves rutes
+paraules: rutes, les meves rutes, obrir, canviar de ruta, llista, esborrar, eliminar, borrar, abrir, mis rutas, my routes, delete, open
+porta: vista:vlib
+A **📚 Rutes** (a baix) hi ha totes les teves rutes.
+- Toca una ruta per obrir-la i fer-la activa.
+- Per esborrar-ne una, toca la paperera i confirma. Et quedes a la llista per continuar.
+- Amb la ✕ del mapa principal tanques la ruta activa i el mapa queda sense cap ruta carregada.
+
+## Editar una ruta
+paraules: editar, modificar, canviar, corregir, arreglar, moure punts, editar ruta, edit, modify
+porta: vista:vedit
+Toca **✏️ Editar ruta** (al mapa principal) o **Més → Editar**.
+- **Eines**: afegir tram, sortida, objectiu, refer tram, punt de pas, esborrar punt o tram, dividir en dies, començar de nou.
+- **Pla A / plans B**: tria què edites amb el botó del pla (a l'esquerra).
+- **Fast-track ⚡ / A mà ✍️**: seguir els camins o fer línies rectes.
+- **↶** desfà l'últim canvi; **Descartar** ho deixa com estava; **Desar** ho guarda i ho torna a calcular tot.
+
+## Dividir una ruta en diversos dies
+paraules: dies, dividir, partir, etapes, travessa, dos dies, varios dias, dividir en días, stages, split, multi day
+porta: vista:vedit
+1. A l'editor, obre **Eines** i tria **📆 Dividir en dies**.
+2. Toca el punt de la ruta on acaba el primer dia.
+3. Desa. La ruta queda partida i a dalt del mapa surten les pestanyes dels dies.
+Per afegir dies a una ruta nova, fes servir **Afegir tram** al final i després divideix-la.
+
+## Invertir el sentit de la ruta
+paraules: invertir, al revés, sentit contrari, girar, del revés, invertir sentido, reverse
+porta: vista:vedit
+A l'editor, amb el **Pla A** triat, obre **Eines** i toca **⇄ Invertir el sentit de la ruta**. Després desa perquè es tornin a calcular els temps i els desnivells.
+
+## Punts de pas
+paraules: punts de pas, waypoints, punts, fonts, colls, cims, noms dels punts, afegir punt, puntos de paso, waypoint
+porta: vista:vedit
+Els punts de pas (P1, P2…) marquen llocs importants: colls, fonts, cruïlles, refugis. L'app en pot calcular d'automàtics en desar: cims, colls, fonts, «Abans de la pujada» (per beure, treure capa i agrupar), punts de descans i les **cruïlles complexes**, on és fàcil equivocar-se de camí i cal reagrupar el grup.
+- Per afegir-ne un a mà: **Eines → 📌 Punt de pas** i toca el mapa.
+- Per canviar-ne el nom o les notes: botó **🚩 Punts de pas** de l'editor.
+- A **Més → Punts i explicacions** tens el guió de cada punt per explicar al grup.
+
+## Distància, temps i desnivell
+paraules: distància, temps, hores, durada, desnivell, pujada, baixada, quilòmetres, km, quant falta, fet fins ara, perfil, distancia, tiempo, desnivel, time, elevation, distance, profile
+porta: pestanya:final
+Al panell de sota del mapa principal, la pestanya **📏 Distància / Temps / Desnivell** et diu els quilòmetres, les hores i el desnivell de la ruta: el total, el que ja heu fet i el que us falta fins al final (o fins al punt que triïs). Mentre camineu s'actualitza sol amb el GPS.
+A la pestanya **⛰️ Perfil** tens el perfil de la ruta, amb les zones d'obaga i de solell.
+Estira el panell cap amunt per veure-ho sencer.
+
+## Planificació: horaris de pas i hora límit
+paraules: planificació, planificar, horari, horaris, hora de pas, hora límit, hora de tornada, girar cua, ritme, trams, a quina hora, arribarem, planificación, horario, hora límite, ritmo, planning, schedule, turn back time, pace
+porta: pestanya:trams
+La pestanya **📋 Planificació**, al panell de sota del mapa principal, és l'horari de la sortida: per a cada tram i punt de pas, a quina hora hi arribareu segons el vostre ritme i l'hora de sortida, i l'**hora límit** de cada punt: l'última hora a què hi podeu passar per arribar al final a l'hora que voleu.
+- El dia de la sortida, compara l'hora real amb la prevista i saps al moment si aneu bé de temps.
+- L'hora de sortida, el ritme i les parades es canvien a l'editor, a **Nom, data i hores**.
+- El resum de dalt del panell et diu a quina hora arribareu i, si aneu tard, quin pla B us convé i fins a quina hora ho podeu decidir. Si la ruta no cap en un dia, també t'ho diu. Toca'l per obrir la planificació.
+
+## Mapes i capes
+paraules: mapa, mapes, capes, topogràfic, satèl·lit, foto aèria, icgc, ign, opentopomap, canviar mapa, mapas, capas, satélite, layers, satellite, base map
+porta: capes
+Toca **Mapes** (a la dreta del mapa). Surten:
+- **Capes** a sobre: mapa de calor de Strava, pendents de més de 30° i cobertura teòrica del 112 (a Catalunya).
+- **Mapes recomanats** per al país de la ruta (per exemple ICGC a Catalunya).
+- **Tot el món** i, plegats, **mapes d'altres països**.
+Pots activar-ne més d'un: s'apilen.
+
+## Mostrar camins i senders
+paraules: camins, senders, gr, pr, sl, corriols, pistes, mostrar camins, marques, osm, caminos, senderos, trails, paths
+porta: marca:m-cam
+El botó **Mostrar camins** (la marca blanca i vermella dels GR) mostra o amaga els camins d'OpenStreetMap i els senders homologats GR, PR i SL.
+- Amb el botó encès, quan deixes el mapa quiet en una zona nova, els camins es baixen sols.
+- Si el mapa està massa allunyat, et dirà que t'apropis.
+- Les zones que mires queden desades per veure-les sense cobertura.
+
+## Navegar una ruta
+paraules: navegar, seguir la ruta, gps, on sóc, guiar, avisos, desviar, perdut, navegación, seguir, navigate, follow, where am i
+porta: nav
+1. Toca **➤ Navegar** (a baix).
+2. El mapa es posa a pantalla completa, amb el nord amunt, i et segueix.
+3. Si mous el mapa amb el dit, deixa de seguir-te; toca **⦿ Seguir-me** per tornar-hi.
+4. Amb **🏷️ Noms** mostres o amagues el nom dels punts.
+L'app t'avisa si et desvies de la ruta o si arribes a un punt de pas. A l'Android segueix funcionant amb la pantalla apagada.
+
+## Zoom durant la navegació
+paraules: zoom, apropar, allunyar, escala, navegació, zoom navegación, zoom level
+porta: conf:control
+A **Configuració → Control** pots triar el zoom del mapa quan navegues (de 14 a 19; per defecte 18). Si vas ràpid (bici, cotxe), el mapa s'allunya sol. Si fas zoom amb + i − mentre navegues, també queda desat.
+
+## GPS i ubicació
+paraules: gps, ubicació, localització, posició, permís, no em troba, ubicación, location, permission
+porta: mes
+El GPS s'encén i s'apaga a **Més → GPS**.
+- Si no et troba, comprova que l'app té permís d'ubicació (al mòbil, a Ajustos de l'app; a l'ordinador, a la icona del cadenat del navegador).
+- A l'ordinador la posició és aproximada (no té GPS): per navegar al camp, fes servir el mòbil.
+- **Més → Provar els avisos** et deixa comprovar que els avisos sonen.
+
+## Meteo
+paraules: meteo, temps, previsió, pluja, vent, temperatura, tempesta, radar, avisos meteorològics, tiempo, lluvia, weather, forecast, rain, wind
+porta: vista:vmet
+A **⛅ Meteo** (a baix) tens:
+- **Meteo al vostre pas**: la previsió a cada punt a l'hora que hi passareu.
+- **Meteo de la zona** i **avisos** oficials (AEMET) i radar.
+Cal que la ruta tingui data i hora de sortida.
+
+## Neu i allaus
+paraules: neu, allaus, allau, hivern, butlletí, perill d'allaus, avaluator, raquetes, esquí, nieve, aludes, avalancha, snow, avalanche
+porta: sec:vmet:hivern-card
+A **⛅ Meteo** (a baix) hi ha la secció **❄️ Neu i allaus**:
+- El **butlletí oficial** de la zona (EAWS) en un mapa interactiu, o una estimació a partir de la meteo on no n'hi ha.
+- Els **problemes d'allaus** del butlletí (principal i secundari), amb les orientacions i l'altitud on són, la **tendència** i el grau dels últims 7 dies.
+- La **rosa d'orientacions i altituds** de la ruta, les zones de sortida i les trajectòries possibles.
+- L'**Avaluator**, amb les observacions de camp que marquis. Surt plegat amb el resultat; toca'l per obrir-lo o tancar-lo.
+És una ajuda: no substitueix el teu criteri ni la informació oficial.
+
+## Seguretat i passos delicats
+paraules: seguretat, perill, passos delicats, aeri, grimpada, cadenes, vies ferrades, dificultat, seguridad, peligro, safety, danger, exposed
+porta: vista:vseg
+A **Més → Seguretat** surten els passos delicats de la ruta: segons el mapa (passos equipats, vies ferrades, camins mal marcats, guals…), segons el relleu (pendents molt forts o trams aeris) i els que hi afegeixis tu. Que no hi surti res no vol dir que no hi hagi dificultats.
+
+## Emergències i 112
+paraules: 112, emergència, sos, socors, accident, rescat, telèfon, coordenades, emergencia, rescate, emergency, rescue
+porta: vista:v112
+El botó vermell **SOS** (a dalt a la dreta) obre **Emergències 112**: on ets (coordenades per dictar), cobertura del 112 a la ruta, protocol PAS, telèfons i serveis a prop.
+
+## Fitxes per als clients
+paraules: fitxa, fitxes, client, clients, pdf, imprimir, fitxa tècnica, briefing, compartir amb clients, ficha, cliente, imprimir, sheet, client, print
+porta: vista:vfit
+A **Més → Fitxes** prepares la **fitxa del client** i la **fitxa tècnica del guia** de la ruta activa: material, menjar i aigua, meteo, pla alternatiu, preu i condicions, telèfons… Es poden imprimir, desar en PDF o publicar amb un enllaç per enviar als clients.
+La **fitxa tècnica del guia** surt en PDF A4 de diverses pàgines, com una fitxa feta a mà: portada amb logística, material i seguretat; per a cada dia, el pla A amb hores límit i una columna per a l'hora real, el perfil, el mapa dels plans B amb els punts clau en UTM i les fitxes de cada pla B; els plans A+; el pla C; la previsió del dia (com a la pestanya Meteo), l'hora a hora, la meteo sobre la ruta, els avisos meteorològics de la zona, el mapa de fronts i els llindars de decisió; la cobertura del 112; el butlletí d'allaus amb el perill principal i el secundari ben destacats (sempre que n'hi hagi a la zona), i els annexos de reconeixement i passos delicats. Els tracks GPX van adjunts dins del PDF. Al final del formulari hi ha camps per a la pernocta, els vehicles, quan s'activen els B, els llindars i el reconeixement.
+
+## Compartir una ruta (WhatsApp o GPX)
+paraules: compartir, enviar, exportar, gpx, descarregar, passar la ruta, whatsapp, compartir ruta, exportar, share, export, send
+porta: marca:m-comp
+Al mapa principal, toca **📤 Compartir** i tria:
+- **💬 Missatge per als clients (WhatsApp)**: un missatge amb el dia, l'hora de trobada i de començar a caminar, el punt de trobada, l'avís d'arribar d'hora perquè l'aparcament s'omple, una meteo senzilla, el calçat i la roba, l'aigua, el menjar i els enllaços de la fitxa i del track (si ja els has pujat des de **Fitxes**).
+- **🗺️ Track GPX**: un GPX amb tots els dies, els punts de pas i els plans B, per enviar o desar.
+
+## Funcionar sense cobertura
+paraules: sense cobertura, offline, sense internet, sense connexió, descarregar mapes, desar mapes, sin cobertura, sin conexión, offline maps
+porta: conf:mem-sec
+Les rutes queden desades al mòbil. Els mapes i camins que has mirat també es guarden, i a **Configuració → Memòria del mòbil** pots veure què ocupa cada cosa. Abans de sortir, mira la ruta sencera als mapes que faràs servir perquè quedin desats.
+
+## Guardar les rutes al núvol (GitHub)
+paraules: github, núvol, sincronitzar, còpia, backup, pujar rutes, token, compartir amb el company, repositori, nube, sincronizar, sync, cloud
+porta: conf:g-sec
+A **Configuració → GitHub** pots connectar un repositori per guardar-hi les rutes i veure-les des d'altres mòbils.
+1. Crea un *fine-grained token* a GitHub, amb accés només als repositoris de rutes i de clients i permís «Contents: Read and write».
+2. Enganxa'l a **Configuració → GitHub** (només dins de l'app; no el passis per xat ni per correu).
+
+## Novetats
+paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
+porta:
+- **1.7**: en navegació, el botó ⛅ Meteo mostra al mapa la meteo dels punts que queden (icona, temperatura, hora d'arribada amb el ritme d'ara i vent mitjà/ratxa); a Meteo sobre la ruta, el punt seleccionat sempre surt marcat.
+- **1.5**: als sectors de Catalunya, el butlletí d'allaus de l'ICGC amb les seves icones (a l'app) i les pàgines oficials del BPA (a la fitxa del guia); mapa de fronts del dia de la sortida; el butlletí d'allaus surt com el del BPA (grau, situació primària i secundària, distribució per orientacions i cotes, mida, origen natural o accidental i tendència), a l'app i a la fitxa del guia; a la fitxa, el mapa d'avisos del Meteocat (Catalunya) o de Windy (fora).
+- **1.4**: la fitxa tècnica del guia surt en PDF de diverses pàgines (pla A, mapes i fitxes dels plans B, A+, pla C, meteo, cobertura, allaus i annexos, amb els tracks adjunts; estil i material per categories com una fitxa feta a mà); «Compartir» envia un missatge per WhatsApp per als clients (trobada, meteo, roba, aigua, menjar, aparcament i enllaços) o el track; els punts automàtics diuen «Abans de la pujada» i se n'afegeixen a les cruïlles complexes.
+- **1.2**: a Meteo → Neu i allaus, els problemes d'allaus del butlletí (principal i secundari, orientacions i altitud), la tendència i els últims 7 dies; al vent hora per hora, la ratxa es separa amb «/» (9/67).
+- **1.1**: els camins es carreguen i es dibuixen molt més de pressa; en obrir l'app per primer cop es tria l'idioma i es carrega una ruta de mostra; visita guiada (també de la distància, el temps, el desnivell i la planificació) i ajuda a **Configuració → Ajuda** («Pregunta a Fita»), en els cinc idiomes.
+- **1.0**: primera versió de Fita al repositori de l'equip.

@@ -1,0 +1,198 @@
+# Fita manual
+
+<!-- English translation of ajuda.md (the original is Catalan). Same format: «paraules» and «porta» keys are not translated. -->
+
+## Getting started
+paraules: start, begin, how it works, what is it, tutorial, help, guide, guided tour, getting started, empezar, començar
+porta: tour
+Fita helps you plan mountain routes and follow them on the ground. The usual steps are:
+1. **Create a route** (or load one as a GPX).
+2. Check it on the map: times, elevation, plan Bs, weather, safety.
+3. **Navigate** it on the day of the outing: the app shows where you are and warns you if you go off route.
+To take a tour of the main buttons, tap «Take me there» and the guided tour will start.
+
+## Find a place, a peak or a village
+paraules: search, find, search box, peak, summit, village, town, mountain, place, area, go to, buscar, cercar, cim, poble
+porta: cerca
+On the main map, type the name in the search box at the top (for example «Pedraforca» or «Montserrat»). Peaks and massifs come first, then villages.
+Tap a result and the map goes there. In the route editor there is also the **🔍 Find place** button, in the right-hand column.
+
+## Create a new route
+paraules: create, new, make a route, draw, plot, plan, new route, crear, nova, dibuixar
+porta: nova
+1. Tap **+ Create route** (on the main map or in More).
+2. Find the place with **🔍 Find place** or move the map to the area.
+3. Open **Tools** (on the left) and choose **Start 🟢** or **Goal 🏁**.
+4. Tap the map to add points. With **Fast-track ⚡** the route follows the paths by itself; with **By hand ✍️** it draws straight lines between points.
+5. When you're done, tap **Save**. The app works out times, elevation, waypoints and, if you ticked it, plan Bs.
+You can also start by loading a GPX with **📂 Load GPX**.
+
+## Load a GPX (for example from Wikiloc)
+paraules: gpx, import, load, track, file, wikiloc, kml, download route, open file, cargar, carregar, importar
+porta: gpx
+1. Tap **📂 Load GPX** on the main map (or in the editor).
+2. Choose the GPX file on your phone or computer.
+3. A menu lets you choose what the app should do: import the GPX's own points, work out automatic waypoints, work out plan Bs and calculate the elevation with the terrain model.
+4. Tap **Create** and the route is saved in **Routes**.
+In the editor, **📂 Load GPX** adds the track to the route you are editing (in an empty day or as a new day).
+
+## Find routes made by others (Wikiloc)
+paraules: wikiloc, find routes, similar routes, ideas, other routes, search routes, buscar rutas, buscar rutes
+porta: vista:vedit
+In the editor, the **🔎 Find routes** button opens Wikiloc on the area you see on the map (it first confirms which area). Each result in the editor's search box also has **🔎 Routes here**.
+When you find a route, download its GPX and come back to Fita with **📂 Load GPX**.
+
+## Open, switch or delete my routes
+paraules: routes, my routes, open, switch route, change route, list, delete, remove, rutas, rutes, esborrar, borrar
+porta: vista:vlib
+In **📚 Routes** (at the bottom) are all your routes.
+- Tap a route to open it and make it active.
+- To delete one, tap the bin and confirm. You stay on the list to carry on.
+- The ✕ on the main map closes the active route and leaves the map with no route loaded.
+
+## Edit a route
+paraules: edit, modify, change, correct, fix, move points, editar, modificar
+porta: vista:vedit
+Tap **✏️ Edit route** (on the main map) or **More → Edit**.
+- **Tools**: add section, start, goal, redo section, waypoint, delete point or section, split into days, start again.
+- **Plan A / plan Bs**: choose what you are editing with the plan button (on the left).
+- **Fast-track ⚡ / By hand ✍️**: follow the paths or draw straight lines.
+- **↶** undoes the last change; **Discard** leaves it as it was; **Save** saves it and recalculates everything.
+
+## Split a route into several days
+paraules: days, split, divide, stages, traverse, two days, several days, multi day, dividir, dies, días
+porta: vista:vedit
+1. In the editor, open **Tools** and choose **📆 Split into days**.
+2. Tap the point on the route where the first day ends.
+3. Save. The route is split and the day tabs appear at the top of the map.
+To add days to a new route, use **Add section** at the end and then split it.
+
+## Reverse the route direction
+paraules: reverse, backwards, opposite direction, turn around, invert, invertir
+porta: vista:vedit
+In the editor, with **Plan A** selected, open **Tools** and tap **⇄ Reverse the route direction**. Then save so that times and elevation are recalculated.
+
+## Waypoints
+paraules: waypoints, points, springs, cols, passes, peaks, point names, add point, punts de pas, puntos de paso
+porta: vista:vedit
+Waypoints (P1, P2…) mark important places: cols, springs, junctions, huts. The app can work out automatic ones when you save: peaks, cols, springs, «Before the climb» (to drink, take off a layer and regroup), rest stops and **complex junctions**, where it is easy to take the wrong path and the group must be regrouped.
+- To add one by hand: **Tools → 📌 Waypoint** and tap the map.
+- To change its name or notes: the editor's **🚩 Waypoints** button.
+- In **More → Points and explanations** you have the script for each point to explain to the group.
+
+## Distance, time and elevation
+paraules: distance, time, hours, duration, elevation, ascent, descent, climb, kilometres, km, how far, how long left, done so far, profile, distancia, tiempo, desnivel, distància, temps, desnivell
+porta: pestanya:final
+In the panel below the main map, the **📏 Distance / Time / Elevation** tab shows the kilometres, hours and elevation of the route: the total, what you have already done and what is left to the end (or to the point you choose). While you walk it updates by itself with the GPS.
+The **⛰️ Profile** tab shows the route profile, with the shady and sunny slopes.
+Drag the panel up to see it all.
+
+## Planning: passing times and turn-back time
+paraules: planning, plan, schedule, timetable, passing time, turn-back time, turnaround, cut-off, pace, sections, what time, arrive, planificación, horario, planificació, horari, hora límit
+porta: pestanya:trams
+The **📋 Planning** tab, in the panel below the main map, is the timetable of the outing: for each section and waypoint, the time you will get there at your pace and start time, and the **cut-off time** at each point: the latest time you can pass it and still reach the end when you want.
+- On the day, compare the real time with the planned one and you know at once whether you are on schedule.
+- Start time, pace and stops are changed in the editor, under **Name, date and times**.
+- The summary at the top of the panel tells you when you will arrive and, if you are running late, which plan B suits you and until what time you can decide. If the route doesn't fit in one day, it tells you that too. Tap it to open the planning.
+
+## Maps and layers
+paraules: map, maps, layers, topographic, satellite, aerial photo, icgc, ign, opentopomap, change map, base map, mapas, capas, mapes, capes
+porta: capes
+Tap **Maps** (on the right of the map). You will see:
+- **Layers** on top: Strava heatmap, slopes over 30° and theoretical 112 coverage (in Catalonia).
+- **Recommended maps** for the route's country (for example ICGC in Catalonia).
+- **Worldwide** and, folded away, **maps of other countries**.
+You can turn on more than one: they stack.
+
+## Show paths and trails
+paraules: paths, trails, gr, pr, sl, footpaths, tracks, show paths, waymarks, osm, caminos, senderos, camins, senders
+porta: marca:m-cam
+The **Show paths** button (the white and red GR waymark) shows or hides OpenStreetMap paths and the official GR, PR and SL trails.
+- With the button on, when you leave the map still on a new area, the paths download by themselves.
+- If the map is zoomed out too far, it will tell you to zoom in.
+- The areas you look at are saved so you can see them without signal.
+
+## Navigate a route
+paraules: navigate, follow the route, gps, where am i, guide, alerts, off route, lost, navigation, navegar, on sóc, dónde estoy
+porta: nav
+1. Tap **➤ Navigate** (at the bottom).
+2. The map goes full screen, north up, and follows you.
+3. If you move the map with your finger, it stops following you; tap **⦿ Follow me** to go back.
+4. **🏷️ Names** shows or hides the point names.
+The app warns you if you go off route or reach a waypoint. On Android it keeps working with the screen off.
+
+## Zoom while navigating
+paraules: zoom, zoom in, zoom out, scale, navigation, zoom level, apropar, acercar
+porta: conf:control
+In **Settings → Control** you can choose the map zoom when navigating (14 to 19; default 18). If you go fast (bike, car), the map zooms out by itself. If you zoom with + and − while navigating, that is saved too.
+
+## GPS and location
+paraules: gps, location, position, permission, can't find me, locate, ubicación, ubicació
+porta: mes
+GPS is switched on and off in **More → GPS**.
+- If it can't find you, check that the app has location permission (on the phone, in the app's Settings; on a computer, in the padlock icon of the browser).
+- On a computer the position is approximate (it has no GPS): to navigate outdoors, use your phone.
+- **More → Test the alerts** lets you check that the alerts sound.
+
+## Weather
+paraules: weather, forecast, rain, wind, temperature, storm, radar, weather warnings, meteo, tiempo, temps, pluja, lluvia
+porta: vista:vmet
+In **⛅ Weather** (at the bottom) you have:
+- **Weather along your way**: the forecast at each point at the time you'll pass.
+- **Area weather**, official **warnings** (AEMET) and radar.
+The route needs a start date and time.
+
+## Snow and avalanches
+paraules: snow, avalanche, avalanches, winter, bulletin, avalanche danger, avaluator, snowshoes, ski, neu, allaus, nieve, aludes
+porta: sec:vmet:hivern-card
+In **⛅ Weather** (at the bottom) there is the **❄️ Snow and avalanches** section:
+- The **official bulletin** for the area (EAWS) on an interactive map, or an estimate from the weather where there is none.
+- The bulletin's **avalanche problems** (main and secondary), with the aspects and elevations where they are, the **trend** and the danger level of the last 7 days.
+- The route's **aspect and elevation rose**, release zones and possible runout paths.
+- The **Avaluator**, with the field observations you tick. It shows folded with the result; tap it to open or close it.
+It is an aid: it does not replace your judgement or official information.
+
+## Safety and tricky sections
+paraules: safety, danger, tricky sections, exposed, scrambling, chains, via ferrata, difficulty, seguretat, seguridad, perill, peligro
+porta: vista:vseg
+In **More → Safety** you see the route's tricky sections: from the map (equipped passages, via ferratas, poorly marked paths, fords…), from the terrain (very steep slopes or exposed sections) and the ones you add. Nothing showing does not mean there are no difficulties.
+
+## Emergencies and 112
+paraules: 112, emergency, sos, help, accident, rescue, phone, coordinates, emergencia, emergència, rescate, rescat
+porta: vista:v112
+The red **SOS** button (top right) opens **Emergencies 112**: where you are (coordinates to read out), 112 coverage along the route, the PAS protocol, phone numbers and nearby services.
+
+## Client sheets
+paraules: sheet, sheets, client, clients, customer, pdf, print, technical sheet, briefing, share with clients, ficha, fitxa, cliente
+porta: vista:vfit
+In **More → Sheets** you prepare the **client sheet** and the **guide's technical sheet** for the active route: kit, food and water, weather, alternative plan, price and conditions, phone numbers… They can be printed, saved as PDF or published with a link to send to clients.
+The **guide's technical sheet** comes out as a multi-page A4 PDF, like a hand-made sheet: a cover with logistics, kit and safety; for each day, plan A with cut-off times and a column for the actual time, the profile, the plan B map with key points in UTM and a card for each plan B; the A+ plans; plan C; the day's forecast (as in the Weather tab), hour by hour, the weather on the route, the area's weather warnings, the fronts map and decision thresholds; 112 coverage; the avalanche bulletin with the main and secondary problems clearly highlighted (whenever the area has one), and annexes for reconnaissance and delicate sections. The GPX tracks are attached inside the PDF. At the end of the form there are fields for the overnight stay, vehicles, when the Bs apply, thresholds and reconnaissance.
+
+## Share a route (WhatsApp or GPX)
+paraules: share, send, export, gpx, download, pass on the route, whatsapp, share route, compartir, exportar
+porta: marca:m-comp
+On the main map, tap **📤 Share** and choose:
+- **💬 Message for clients (WhatsApp)**: a message with the day, meeting and start time, meeting point, a reminder to arrive early because the car park fills up, a simple forecast, footwear and clothing, water, food and the links to the sheet and the track (if you have already uploaded them from **Sheets**).
+- **🗺️ GPX track**: a GPX with all the days, waypoints and plan Bs, to send or save.
+
+## Working without signal
+paraules: no signal, offline, no internet, no connection, download maps, save maps, offline maps, sin cobertura, sense cobertura
+porta: conf:mem-sec
+Routes are saved on the phone. The maps and paths you have looked at are also kept, and in **Settings → Phone storage** you can see how much each thing takes up. Before you go, look at the whole route on the maps you will use so they are saved.
+
+## Save routes to the cloud (GitHub)
+paraules: github, cloud, sync, synchronise, copy, backup, upload routes, token, share with partner, repository, nube, núvol, sincronizar
+porta: conf:g-sec
+In **Settings → GitHub** you can connect a repository to save your routes and see them on other phones.
+1. Create a *fine-grained token* on GitHub, with access only to the routes and clients repositories and «Contents: Read and write» permission.
+2. Paste it in **Settings → GitHub** (only inside the app; don't send it by chat or email).
+
+## What's new
+paraules: what's new, version, changes, update, changelog, news, novedades, novetats
+porta:
+- **1.7**: in navigation, the ⛅ Weather button shows on the map the weather for the points ahead (icon, temperature, arrival time at the current pace and mean/gust wind); in Weather on the route, the selected point is always marked.
+- **1.5**: for Catalan sectors, the ICGC avalanche bulletin with its own icons (in the app) and the official BPA pages (in the guide's sheet); fronts map for the day of the outing; the avalanche bulletin looks like the official BPA (level, primary and secondary situation, distribution by aspect and altitude, size, natural or human-triggered origin and tendency), in the app and in the guide's sheet; the sheet adds the Meteocat warnings map (Catalonia) or Windy's (elsewhere).
+- **1.4**: the guide's technical sheet comes out as a multi-page PDF (plan A, plan B maps and cards, A+, plan C, weather, coverage, avalanches and annexes, with the tracks attached; styled like a hand-made sheet, with kit by category); «Share» sends a WhatsApp message for clients (meeting, weather, clothing, water, food, parking and links) or the track; automatic points say «Before the climb» and are added at complex junctions.
+- **1.2**: in Weather → Snow and avalanches, the bulletin's avalanche problems (main and secondary, aspects and elevation), the trend and the last 7 days; in the hourly wind, the gust is separated with «/» (9/67).
+- **1.1**: paths load and draw much faster; the first time the app opens you choose the language and a sample route is loaded; guided tour (including distance, time, elevation and planning) and help in **Settings → Help** («Ask Fita»), in all five languages.
+- **1.0**: first version of Fita in the team repository.

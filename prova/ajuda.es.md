@@ -1,0 +1,198 @@
+# Manual de Fita
+
+<!-- Traducción al castellano de ajuda.md (el original es el catalán). Mismo formato: «paraules» y «porta» no se traducen como claves. -->
+
+## Primeros pasos
+paraules: empezar, inicio, cómo funciona, qué es, tutorial, ayuda, guía, visita guiada, començar, start, help
+porta: tour
+Fita sirve para preparar rutas de montaña y seguirlas sobre el terreno. Lo más habitual es:
+1. **Crear una ruta** (o cargar una en GPX).
+2. Revisarla en el mapa: tiempos, desnivel, planes B, meteo, seguridad.
+3. **Navegarla** el día de la salida: la app te dice dónde estás y te avisa si te desvías.
+Para dar una vuelta por los botones principales, toca «Llévame» y empezará la visita guiada.
+
+## Buscar un lugar, una cima o un pueblo
+paraules: buscar, buscador, cima, pico, pueblo, montaña, lugar, zona, ir a, cercar, cim, poble, search, place, peak
+porta: cerca
+En el mapa principal, escribe el nombre en el buscador de arriba (por ejemplo «Pedraforca» o «Montserrat»). Salen primero las cimas y los macizos, y después los pueblos.
+Toca un resultado y el mapa va allí. En el editor de rutas también está el botón **🔍 Buscar lugar**, en la columna de la derecha.
+
+## Crear una ruta nueva
+paraules: crear, nueva, nuevo, hacer una ruta, dibujar, trazar, planificar, crear ruta, nova, dibuixar, new route, draw, plan
+porta: nova
+1. Toca **+ Crear ruta** (en el mapa principal o en Más).
+2. Busca el lugar con **🔍 Buscar lugar** o mueve el mapa hasta la zona.
+3. Abre **Herramientas** (a la izquierda) y elige **Salida 🟢** u **Objetivo 🏁**.
+4. Toca el mapa para ir añadiendo puntos. Con **Fast-track ⚡** la ruta sigue los caminos sola; con **A mano ✍️** hace líneas rectas entre los puntos.
+5. Cuando acabes, toca **Guardar**. La app calcula tiempos, desnivel, puntos de paso y, si lo has marcado, planes B.
+También puedes empezar cargando un GPX con **📂 Cargar GPX**.
+
+## Cargar un GPX (por ejemplo de Wikiloc)
+paraules: gpx, importar, cargar, track, archivo, fichero, wikiloc, kml, descargar ruta, carregar, fitxer, load, import, file
+porta: gpx
+1. Toca **📂 Cargar GPX** en el mapa principal (o en el editor).
+2. Elige el archivo GPX del móvil o del ordenador.
+3. Sale un menú para elegir qué quieres que haga la app: importar los puntos que trae el GPX, calcular puntos de paso automáticos, calcular planes B y calcular el desnivel con el modelo del terreno.
+4. Toca **Crear** y la ruta queda guardada en **Rutas**.
+En el editor, **📂 Cargar GPX** añade el track a la ruta que estás editando (en un día vacío o como día nuevo).
+
+## Buscar rutas hechas por otros (Wikiloc)
+paraules: wikiloc, buscar rutas, rutas parecidas, ideas, otras rutas, encontrar rutas, buscar rutes, find routes, other routes
+porta: vista:vedit
+En el editor, el botón **🔎 Buscar rutas** abre Wikiloc en la zona que ves en el mapa (antes te confirma qué zona es). También cada resultado del buscador del editor tiene **🔎 Rutas aquí**.
+Cuando encuentres una ruta, descarga su GPX y vuelve a Fita con **📂 Cargar GPX**.
+
+## Abrir, cambiar o borrar mis rutas
+paraules: rutas, mis rutas, abrir, cambiar de ruta, lista, borrar, eliminar, rutes, esborrar, my routes, delete, open
+porta: vista:vlib
+En **📚 Rutas** (abajo) están todas tus rutas.
+- Toca una ruta para abrirla y hacerla activa.
+- Para borrar una, toca la papelera y confirma. Te quedas en la lista para seguir.
+- Con la ✕ del mapa principal cierras la ruta activa y el mapa queda sin ninguna ruta cargada.
+
+## Editar una ruta
+paraules: editar, modificar, cambiar, corregir, arreglar, mover puntos, canviar, edit, modify
+porta: vista:vedit
+Toca **✏️ Editar ruta** (en el mapa principal) o **Más → Editar**.
+- **Herramientas**: añadir tramo, salida, objetivo, rehacer tramo, punto de paso, borrar punto o tramo, dividir en días, empezar de nuevo.
+- **Plan A / planes B**: elige qué editas con el botón del plan (a la izquierda).
+- **Fast-track ⚡ / A mano ✍️**: seguir los caminos o hacer líneas rectas.
+- **↶** deshace el último cambio; **Descartar** lo deja como estaba; **Guardar** lo guarda y lo vuelve a calcular todo.
+
+## Dividir una ruta en varios días
+paraules: días, dividir, partir, etapas, travesía, dos días, varios días, dies, dividir en dies, stages, split, multi day
+porta: vista:vedit
+1. En el editor, abre **Herramientas** y elige **📆 Dividir en días**.
+2. Toca el punto de la ruta donde acaba el primer día.
+3. Guarda. La ruta queda partida y arriba del mapa salen las pestañas de los días.
+Para añadir días a una ruta nueva, usa **Añadir tramo** al final y después divídela.
+
+## Invertir el sentido de la ruta
+paraules: invertir, al revés, sentido contrario, girar, dar la vuelta, invertir sentit, reverse
+porta: vista:vedit
+En el editor, con el **Plan A** elegido, abre **Herramientas** y toca **⇄ Invertir el sentido de la ruta**. Después guarda para que se vuelvan a calcular los tiempos y los desniveles.
+
+## Puntos de paso
+paraules: puntos de paso, waypoints, puntos, fuentes, collados, cimas, nombres de los puntos, añadir punto, punts de pas, waypoint
+porta: vista:vedit
+Los puntos de paso (P1, P2…) marcan lugares importantes: collados, fuentes, cruces, refugios. La app puede calcular automáticos al guardar: cimas, collados, fuentes, «Antes de la subida» (para beber, quitarse una capa y agruparse), puntos de descanso y los **cruces complejos**, donde es fácil equivocarse de camino y hay que reagrupar al grupo.
+- Para añadir uno a mano: **Herramientas → 📌 Punto de paso** y toca el mapa.
+- Para cambiar su nombre o las notas: botón **🚩 Puntos de paso** del editor.
+- En **Más → Puntos y explicaciones** tienes el guion de cada punto para explicar al grupo.
+
+## Distancia, tiempo y desnivel
+paraules: distancia, tiempo, horas, duración, desnivel, subida, bajada, kilómetros, km, cuánto falta, hecho hasta ahora, perfil, distància, temps, desnivell, time, elevation, distance, profile
+porta: pestanya:final
+En el panel de debajo del mapa principal, la pestaña **📏 Distancia / Tiempo / Desnivel** te dice los kilómetros, las horas y el desnivel de la ruta: el total, lo que ya habéis hecho y lo que os falta hasta el final (o hasta el punto que elijas). Mientras camináis se actualiza solo con el GPS.
+En la pestaña **⛰️ Perfil** tienes el perfil de la ruta, con las zonas de umbría y de solana.
+Estira el panel hacia arriba para verlo entero.
+
+## Planificación: horarios de paso y hora límite
+paraules: planificación, planificar, horario, horarios, hora de paso, hora límite, hora de vuelta, darse la vuelta, ritmo, tramos, a qué hora, llegaremos, planificació, horari, hora límit, planning, schedule, turn back time, pace
+porta: pestanya:trams
+La pestaña **📋 Planificación**, en el panel de debajo del mapa principal, es el horario de la salida: para cada tramo y punto de paso, a qué hora llegaréis según vuestro ritmo y la hora de salida, y la **hora límite** de cada punto: la última hora a la que podéis pasar para llegar al final a la hora que queréis.
+- El día de la salida, compara la hora real con la prevista y sabes al momento si vais bien de tiempo.
+- La hora de salida, el ritmo y las paradas se cambian en el editor, en **Nombre, fecha y horas**.
+- El resumen de arriba del panel te dice a qué hora llegaréis y, si vais tarde, qué plan B os conviene y hasta qué hora lo podéis decidir. Si la ruta no cabe en un día, también te lo dice. Tócalo para abrir la planificación.
+
+## Mapas y capas
+paraules: mapa, mapas, capas, topográfico, satélite, foto aérea, icgc, ign, opentopomap, cambiar mapa, mapes, capes, layers, satellite, base map
+porta: capes
+Toca **Mapas** (a la derecha del mapa). Salen:
+- **Capas** encima: mapa de calor de Strava, pendientes de más de 30° y cobertura teórica del 112 (en Cataluña).
+- **Mapas recomendados** para el país de la ruta (por ejemplo ICGC en Cataluña).
+- **Todo el mundo** y, plegados, **mapas de otros países**.
+Puedes activar más de uno: se apilan.
+
+## Mostrar caminos y senderos
+paraules: caminos, senderos, gr, pr, sl, sendas, pistas, mostrar caminos, marcas, osm, camins, senders, trails, paths
+porta: marca:m-cam
+El botón **Mostrar caminos** (la marca blanca y roja de los GR) muestra u oculta los caminos de OpenStreetMap y los senderos homologados GR, PR y SL.
+- Con el botón encendido, cuando dejas el mapa quieto en una zona nueva, los caminos se descargan solos.
+- Si el mapa está demasiado alejado, te dirá que te acerques.
+- Las zonas que miras quedan guardadas para verlas sin cobertura.
+
+## Navegar una ruta
+paraules: navegar, seguir la ruta, gps, dónde estoy, guiar, avisos, desviarse, perdido, navegación, on sóc, navigate, follow, where am i
+porta: nav
+1. Toca **➤ Navegar** (abajo).
+2. El mapa se pone a pantalla completa, con el norte arriba, y te sigue.
+3. Si mueves el mapa con el dedo, deja de seguirte; toca **⦿ Seguirme** para volver.
+4. Con **🏷️ Nombres** muestras u ocultas el nombre de los puntos.
+La app te avisa si te desvías de la ruta o si llegas a un punto de paso. En Android sigue funcionando con la pantalla apagada.
+
+## Zoom durante la navegación
+paraules: zoom, acercar, alejar, escala, navegación, apropar, allunyar, zoom level
+porta: conf:control
+En **Configuración → Control** puedes elegir el zoom del mapa cuando navegas (de 14 a 19; por defecto 18). Si vas rápido (bici, coche), el mapa se aleja solo. Si haces zoom con + y − mientras navegas, también queda guardado.
+
+## GPS y ubicación
+paraules: gps, ubicación, localización, posición, permiso, no me encuentra, ubicació, location, permission
+porta: mes
+El GPS se enciende y se apaga en **Más → GPS**.
+- Si no te encuentra, comprueba que la app tiene permiso de ubicación (en el móvil, en Ajustes de la app; en el ordenador, en el icono del candado del navegador).
+- En el ordenador la posición es aproximada (no tiene GPS): para navegar en el campo, usa el móvil.
+- **Más → Probar los avisos** te deja comprobar que los avisos suenan.
+
+## Meteo
+paraules: meteo, tiempo, previsión, lluvia, viento, temperatura, tormenta, radar, avisos meteorológicos, pluja, vent, weather, forecast, rain, wind
+porta: vista:vmet
+En **⛅ Meteo** (abajo) tienes:
+- **Meteo a vuestro paso**: la previsión en cada punto a la hora en que pasaréis.
+- **Meteo de la zona** y **avisos** oficiales (AEMET) y radar.
+Hace falta que la ruta tenga fecha y hora de salida.
+
+## Nieve y aludes
+paraules: nieve, aludes, alud, avalancha, invierno, boletín, peligro de aludes, avaluator, raquetas, esquí, neu, allaus, snow, avalanche
+porta: sec:vmet:hivern-card
+En **⛅ Meteo** (abajo) está la sección **❄️ Nieve y aludes**:
+- El **boletín oficial** de la zona (EAWS) en un mapa interactivo, o una estimación a partir de la meteo donde no lo hay.
+- Los **problemas de aludes** del boletín (principal y secundario), con las orientaciones y la altitud donde están, la **tendencia** y el grado de los últimos 7 días.
+- La **rosa de orientaciones y altitudes** de la ruta, las zonas de salida y las trayectorias posibles.
+- El **Avaluator**, con las observaciones de campo que marques. Sale plegado con el resultado; tócalo para abrirlo o cerrarlo.
+Es una ayuda: no sustituye tu criterio ni la información oficial.
+
+## Seguridad y pasos delicados
+paraules: seguridad, peligro, pasos delicados, aéreo, trepada, cadenas, vías ferratas, dificultad, seguretat, perill, safety, danger, exposed
+porta: vista:vseg
+En **Más → Seguridad** salen los pasos delicados de la ruta: según el mapa (pasos equipados, vías ferratas, caminos mal marcados, vados…), según el relieve (pendientes muy fuertes o tramos aéreos) y los que añadas tú. Que no salga nada no quiere decir que no haya dificultades.
+
+## Emergencias y 112
+paraules: 112, emergencia, sos, socorro, accidente, rescate, teléfono, coordenadas, emergència, rescat, emergency, rescue
+porta: vista:v112
+El botón rojo **SOS** (arriba a la derecha) abre **Emergencias 112**: dónde estás (coordenadas para dictar), cobertura del 112 en la ruta, protocolo PAS, teléfonos y servicios cercanos.
+
+## Fichas para los clientes
+paraules: ficha, fichas, cliente, clientes, pdf, imprimir, ficha técnica, briefing, compartir con clientes, fitxa, client, sheet, print
+porta: vista:vfit
+En **Más → Fichas** preparas la **ficha del cliente** y la **ficha técnica del guía** de la ruta activa: material, comida y agua, meteo, plan alternativo, precio y condiciones, teléfonos… Se pueden imprimir, guardar en PDF o publicar con un enlace para enviar a los clientes.
+La **ficha técnica del guía** sale en PDF A4 de varias páginas, como una ficha hecha a mano: portada con logística, material y seguridad; para cada día, el plan A con horas límite y una columna para la hora real, el perfil, el mapa de los planes B con los puntos clave en UTM y las fichas de cada plan B; los planes A+; el plan C; la previsión del día (como en la pestaña Meteo), el hora a hora, la meteo sobre la ruta, los avisos meteorológicos de la zona, el mapa de frentes y los umbrales de decisión; la cobertura del 112; el boletín de aludes con el peligro principal y el secundario bien destacados (siempre que haya en la zona), y los anexos de reconocimiento y pasos delicados. Los tracks GPX van adjuntos dentro del PDF. Al final del formulario hay campos para la pernocta, los vehículos, cuándo se activan los B, los umbrales y el reconocimiento.
+
+## Compartir una ruta (WhatsApp o GPX)
+paraules: compartir, enviar, exportar, gpx, descargar, pasar la ruta, whatsapp, compartir ruta, share, export, send
+porta: marca:m-comp
+En el mapa principal, toca **📤 Compartir** y elige:
+- **💬 Mensaje para los clientes (WhatsApp)**: un mensaje con el día, la hora de encuentro y de empezar a caminar, el punto de encuentro, el aviso de llegar pronto porque el aparcamiento se llena, una meteo sencilla, el calzado y la ropa, el agua, la comida y los enlaces de la ficha y del track (si ya los has subido desde **Fichas**).
+- **🗺️ Track GPX**: un GPX con todos los días, los puntos de paso y los planes B, para enviar o guardar.
+
+## Funcionar sin cobertura
+paraules: sin cobertura, offline, sin internet, sin conexión, descargar mapas, guardar mapas, sense cobertura, offline maps
+porta: conf:mem-sec
+Las rutas quedan guardadas en el móvil. Los mapas y caminos que has mirado también se guardan, y en **Configuración → Memoria del móvil** puedes ver qué ocupa cada cosa. Antes de salir, mira la ruta entera en los mapas que usarás para que queden guardados.
+
+## Guardar las rutas en la nube (GitHub)
+paraules: github, nube, sincronizar, copia, backup, subir rutas, token, compartir con el compañero, repositorio, núvol, sincronitzar, sync, cloud
+porta: conf:g-sec
+En **Configuración → GitHub** puedes conectar un repositorio para guardar las rutas y verlas desde otros móviles.
+1. Crea un *fine-grained token* en GitHub, con acceso solo a los repositorios de rutas y de clientes y permiso «Contents: Read and write».
+2. Pégalo en **Configuración → GitHub** (solo dentro de la app; no lo pases por chat ni por correo).
+
+## Novedades
+paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
+porta:
+- **1.7**: en navegación, el botón ⛅ Meteo muestra en el mapa la meteo de los puntos que quedan (icono, temperatura, hora de llegada con el ritmo actual y viento medio/racha); en Meteo sobre la ruta, el punto seleccionado siempre sale marcado.
+- **1.5**: en los sectores de Cataluña, el boletín de aludes del ICGC con sus iconos (en la app) y las páginas oficiales del BPA (en la ficha del guía); mapa de frentes del día de la salida; el boletín de aludes sale como el del BPA (grado, situación primaria y secundaria, distribución por orientaciones y cotas, tamaño, origen natural o accidental y tendencia), en la app y en la ficha del guía; en la ficha, el mapa de avisos del Meteocat (Cataluña) o de Windy (fuera).
+- **1.4**: la ficha técnica del guía sale en PDF de varias páginas (plan A, mapas y fichas de los planes B, A+, plan C, meteo, cobertura, aludes y anexos, con los tracks adjuntos; estilo y material por categorías como una ficha hecha a mano); «Compartir» envía un mensaje por WhatsApp para los clientes (encuentro, meteo, ropa, agua, comida, aparcamiento y enlaces) o el track; los puntos automáticos dicen «Antes de la subida» y se añaden en los cruces complejos.
+- **1.2**: en Meteo → Nieve y aludes, los problemas de aludes del boletín (principal y secundario, orientaciones y altitud), la tendencia y los últimos 7 días; en el viento hora a hora, la racha se separa con «/» (9/67).
+- **1.1**: los caminos se cargan y se dibujan mucho más rápido; al abrir la app por primera vez se elige el idioma y se carga una ruta de muestra; visita guiada (también de la distancia, el tiempo, el desnivel y la planificación) y ayuda en **Configuración → Ayuda** («Pregunta a Fita»), en los cinco idiomas.
+- **1.0**: primera versión de Fita en el repositorio del equipo.
