@@ -538,3 +538,18 @@ button.ft-marc{outline:3px solid #f5a623!important;outline-offset:2px;animation:
 body.nav #tmap .mbtn #m-met{display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:18px;gap:0;line-height:1;width:52px;height:52px;border-radius:16px}
 body.nav #tmap .mbtn #m-met small{font:700 9.5px/1.1 Inter,system-ui,sans-serif;color:var(--pis);margin-top:1px}
 #tmap .mbtn #m-met.on{background:#1f7a4d!important;color:#fff}#tmap .mbtn #m-met.on small{color:#fff!important}
+
+/* «⋯ Més» del mapa i el seu menú */
+body.fita #tmap .mbtn #ft-mbmes{font-size:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;line-height:1;width:52px;height:52px;border-radius:16px;position:relative}
+body.fita #tmap .mbtn #ft-mbmes b{font-size:22px;line-height:.7}
+body.fita #tmap .mbtn #ft-mbmes small,body.fita #tmap .mbtn #ft-bruta small{font:700 9.5px/1.1 Inter,system-ui,sans-serif;color:var(--pis);margin-top:2px}
+body.fita #tmap .mbtn #ft-mbmes.actiu::after{content:'';position:absolute;top:6px;right:6px;width:8px;height:8px;border-radius:50%;background:#1f7a4d}
+body.fita #tmap .mbtn #ft-bruta .ft-jo{font-size:20px;line-height:1;color:#1f6fb2}
+body.fita:not(.ft-explora) #tmap .mbtn #m-seg{display:none}
+#ft-mbmenu{position:absolute;z-index:40;background:#fff;border-radius:14px;box-shadow:0 4px 18px rgba(0,0,0,.25);padding:6px;display:flex;flex-direction:column;gap:4px;min-width:190px}
+#ft-mbmenu[hidden]{display:none}
+#ft-mbmenu button{display:flex!important;flex-direction:row!important;align-items:center;gap:10px;width:auto!important;height:44px!important;border-radius:10px!important;border:0;background:#f3f5f4;padding:0 12px!important;font-size:18px!important;box-shadow:none!important;text-align:left;cursor:pointer}
+#ft-mbmenu button small{font:700 13px/1.2 Inter,system-ui,sans-serif!important;color:#17241e!important;margin:0!important;white-space:nowrap!important;max-width:none!important}
+#ft-mbmenu button.on{background:#1f7a4d!important}#ft-mbmenu button.on small{color:#fff!important}
+#ft-mbmenu #m-met,#ft-mbmenu #m-noms{display:none!important}body.nav #ft-mbmenu #m-met,body.nav #ft-mbmenu #m-noms{display:flex!important}
+#ft-mbmenu .ic-gr{width:24px!important;height:17px!important;flex:none!important;margin:0!important}

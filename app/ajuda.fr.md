@@ -107,7 +107,7 @@ Tu peux en activer plusieurs : elles s'empilent.
 ## Afficher les sentiers
 paraules: sentiers, chemins, gr, pr, sl, pistes, afficher les sentiers, balisage, osm, caminos, camins, senders, trails, paths
 porta: marca:m-cam
-Le bouton **Afficher les sentiers** (le balisage blanc et rouge des GR) affiche ou masque les chemins d'OpenStreetMap et les sentiers balisés GR, PR et SL.
+Le bouton **Afficher les sentiers**, dans le menu **⋯ Plus** de la carte (le balisage blanc et rouge des GR) affiche ou masque les chemins d'OpenStreetMap et les sentiers balisés GR, PR et SL.
 - Bouton activé, quand tu laisses la carte immobile sur une nouvelle zone, les sentiers se téléchargent tout seuls.
 - Si la carte est trop dézoomée, elle te dira de zoomer.
 - Les zones que tu regardes sont enregistrées pour les voir sans réseau.
@@ -171,7 +171,7 @@ La **fiche technique du guide** sort en PDF A4 de plusieurs pages, comme une fic
 ## Partager un itinéraire (WhatsApp ou GPX)
 paraules: partager, envoyer, exporter, gpx, télécharger, passer l'itinéraire, whatsapp, compartir, exportar, share, export
 porta: marca:m-comp
-Sur la carte principale, touche **📤 Partager** et choisis :
+Sur la carte principale, touche **⋯ Plus** → **📤 Partager** et choisis :
 - **💬 Message pour les clients (WhatsApp)** : un message avec le jour, l'heure du rendez-vous et du départ à pied, le point de rendez-vous, le rappel d'arriver tôt car le parking se remplit, une météo simple, les chaussures et vêtements, l'eau, la nourriture et les liens de la fiche et de la trace (si tu les as déjà mis en ligne depuis **Fiches**).
 - **🗺️ Trace GPX** : un GPX avec tous les jours, les points de passage et les plans B, à envoyer ou enregistrer.
 
@@ -190,6 +190,7 @@ Dans **Réglages → GitHub**, tu peux connecter un dépôt pour y enregistrer l
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.3** : moins de boutons sur la carte : **⋯ Plus** regroupe Afficher les sentiers, Partager et, en navigation, Noms et Météo ; **Itinéraire** et **Où je suis** sont un seul bouton qui passe de tout l'itinéraire à l'endroit où tu es.
 - **1.7** : en navigation, le bouton ⛅ Météo affiche sur la carte la météo des points restants (icône, température, heure d'arrivée au rythme actuel et vent moyen/rafale ; si aucun n'est visible, une bande en bas avec les trois prochains) ; dans Météo sur l'itinéraire, le point sélectionné est toujours marqué.
 - **1.5** : pour les secteurs de Catalogne, le bulletin avalanches de l'ICGC avec ses icônes (dans l'app) et les pages officielles du BPA (dans la fiche du guide) ; carte des fronts du jour de la sortie ; le bulletin avalanches ressemble au BPA officiel (niveau, situation principale et secondaire, distribution par orientation et altitude, taille, origine naturelle ou accidentelle et tendance), dans l'app et dans la fiche du guide ; la fiche ajoute la carte des vigilances du Meteocat (Catalogne) ou de Windy (ailleurs).
 - **1.4** : la fiche technique du guide sort en PDF de plusieurs pages (plan A, cartes et fiches des plans B, A+, plan C, météo, couverture, avalanches et annexes, avec les traces jointes ; style et matériel par catégories comme une fiche faite à la main) ; «Partager» envoie un message WhatsApp pour les clients (rendez-vous, météo, vêtements, eau, nourriture, parking et liens) ou la trace ; les points automatiques disent «Avant la montée» et il y en a aux carrefours complexes.

@@ -107,7 +107,7 @@ You can turn on more than one: they stack.
 ## Show paths and trails
 paraules: paths, trails, gr, pr, sl, footpaths, tracks, show paths, waymarks, osm, caminos, senderos, camins, senders
 porta: marca:m-cam
-The **Show paths** button (the white and red GR waymark) shows or hides OpenStreetMap paths and the official GR, PR and SL trails.
+The **Show paths** button, in the map's **⋯ More** menu (the white and red GR waymark) shows or hides OpenStreetMap paths and the official GR, PR and SL trails.
 - With the button on, when you leave the map still on a new area, the paths download by themselves.
 - If the map is zoomed out too far, it will tell you to zoom in.
 - The areas you look at are saved so you can see them without signal.
@@ -171,7 +171,7 @@ The **guide's technical sheet** comes out as a multi-page A4 PDF, like a hand-ma
 ## Share a route (WhatsApp or GPX)
 paraules: share, send, export, gpx, download, pass on the route, whatsapp, share route, compartir, exportar
 porta: marca:m-comp
-On the main map, tap **📤 Share** and choose:
+On the main map, tap **⋯ More** → **📤 Share** and choose:
 - **💬 Message for clients (WhatsApp)**: a message with the day, meeting and start time, meeting point, a reminder to arrive early because the car park fills up, a simple forecast, footwear and clothing, water, food and the links to the sheet and the track (if you have already uploaded them from **Sheets**).
 - **🗺️ GPX track**: a GPX with all the days, waypoints and plan Bs, to send or save.
 
@@ -190,6 +190,7 @@ In **Settings → GitHub** you can connect a repository to save your routes and 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.3**: fewer map buttons: **⋯ More** groups Show paths, Share and, in navigation, Names and Weather; **Route** and **Where I am** are one button that switches between the whole route and where you are.
 - **1.7**: in navigation, the ⛅ Weather button shows on the map the weather for the points ahead (icon, temperature, arrival time at the current pace and mean/gust wind; if none are in view, a strip at the bottom with the next three); in Weather on the route, the selected point is always marked.
 - **1.5**: for Catalan sectors, the ICGC avalanche bulletin with its own icons (in the app) and the official BPA pages (in the guide's sheet); fronts map for the day of the outing; the avalanche bulletin looks like the official BPA (level, primary and secondary situation, distribution by aspect and altitude, size, natural or human-triggered origin and tendency), in the app and in the guide's sheet; the sheet adds the Meteocat warnings map (Catalonia) or Windy's (elsewhere).
 - **1.4**: the guide's technical sheet comes out as a multi-page PDF (plan A, plan B maps and cards, A+, plan C, weather, coverage, avalanches and annexes, with the tracks attached; styled like a hand-made sheet, with kit by category); «Share» sends a WhatsApp message for clients (meeting, weather, clothing, water, food, parking and links) or the track; automatic points say «Before the climb» and are added at complex junctions.
