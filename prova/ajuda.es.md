@@ -173,7 +173,7 @@ paraules: compartir, enviar, exportar, gpx, descargar, pasar la ruta, whatsapp, 
 porta: marca:m-comp
 En el mapa principal, toca **⋯ Más** → **📤 Compartir** y elige:
 - **💬 Mensaje para los clientes (WhatsApp)**: un mensaje con el día, la hora de encuentro y de empezar a caminar, el punto de encuentro, el aviso de llegar pronto porque el aparcamiento se llena, una meteo sencilla, el calzado y la ropa, el agua, la comida y los enlaces de la ficha y del track (si ya los has subido desde **Fichas**).
-- **🗺️ Track GPX**: un GPX con todos los días, los puntos de paso y los planes B, para enviar o guardar.
+- **🗺️ Track GPX**: elige qué compartes. **Plan A** (para el reloj: COROS, Garmin, Suunto…), con los cruces de los planes B como puntos de paso; **un plan B o A+** solo; o **todos los planes juntos**, un track por plan, para Land, Wikiloc u OsmAnd. Los relojes y COROS juntan todos los tracks de un archivo en uno solo (y dibujan líneas rectas entre ellos): para seguirlo, comparte un solo plan.
 
 ## Funcionar sin cobertura
 paraules: sin cobertura, offline, sin internet, sin conexión, descargar mapas, guardar mapas, sense cobertura, offline maps
@@ -190,6 +190,7 @@ En **Configuración → GitHub** puedes conectar un repositorio para guardar las
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.6**: «Compartir → Track GPX» deja elegir el plan: el plan A para el reloj, cada plan B solo o todos juntos.
 - **1.3**: menos botones en el mapa: **⋯ Más** agrupa Mostrar caminos, Compartir y, en navegación, Nombres y Meteo; **Ruta** y **Dónde estoy** son un solo botón que cambia entre ver toda la ruta e ir a donde estás.
 - **1.7**: en navegación, el botón ⛅ Meteo muestra en el mapa la meteo de los puntos que quedan (icono, temperatura, hora de llegada con el ritmo actual y viento medio/racha; si no hay ninguno a la vista, una franja abajo con los tres próximos); en Meteo sobre la ruta, el punto seleccionado siempre sale marcado.
 - **1.5**: en los sectores de Cataluña, el boletín de aludes del ICGC con sus iconos (en la app) y las páginas oficiales del BPA (en la ficha del guía); mapa de frentes del día de la salida; el boletín de aludes sale como el del BPA (grado, situación primaria y secundaria, distribución por orientaciones y cotas, tamaño, origen natural o accidental y tendencia), en la app y en la ficha del guía; en la ficha, el mapa de avisos del Meteocat (Cataluña) o de Windy (fuera).

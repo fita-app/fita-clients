@@ -183,7 +183,7 @@ paraules: compartir, enviar, exportar, gpx, descarregar, passar la ruta, whatsap
 porta: marca:m-comp
 Al mapa principal, toca **⋯ Més** → **📤 Compartir** i tria:
 - **💬 Missatge per als clients (WhatsApp)**: un missatge amb el dia, l'hora de trobada i de començar a caminar, el punt de trobada, l'avís d'arribar d'hora perquè l'aparcament s'omple, una meteo senzilla, el calçat i la roba, l'aigua, el menjar i els enllaços de la fitxa i del track (si ja els has pujat des de **Fitxes**).
-- **🗺️ Track GPX**: un GPX amb tots els dies, els punts de pas i els plans B, per enviar o desar.
+- **🗺️ Track GPX**: tria què comparteixes. **Pla A** (per al rellotge: COROS, Garmin, Suunto…), amb les cruïlles dels plans B com a punts de pas; **un pla B o A+** sol; o **tots els plans junts**, un track per pla, per a Land, Wikiloc o OsmAnd. Els rellotges i COROS ajunten tots els tracks d'un fitxer en un de sol (i hi dibuixen línies rectes entre l'un i l'altre): per seguir-lo, comparteix un sol pla.
 
 ## Funcionar sense cobertura
 paraules: sense cobertura, offline, sense internet, sense connexió, descarregar mapes, desar mapes, sin cobertura, sin conexión, offline maps
@@ -200,6 +200,7 @@ A **Configuració → GitHub** pots connectar un repositori per guardar-hi les r
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.6**: «Compartir → Track GPX» deixa triar el pla: el pla A per al rellotge, cada pla B sol o tots junts.
 - **1.3**: menys botons al mapa: **⋯ Més** agrupa Mostrar camins, Compartir i, en navegació, Noms i Meteo; **Ruta** i **On sóc** són un sol botó que canvia entre veure tota la ruta i anar on ets.
 - **1.7**: en navegació, el botó ⛅ Meteo mostra al mapa la meteo dels punts que queden (icona, temperatura, hora d'arribada amb el ritme d'ara i vent mitjà/ratxa; si no n'hi ha cap a la vista, una franja a baix amb els tres pròxims); a Meteo sobre la ruta, el punt seleccionat sempre surt marcat.
 - **1.5**: als sectors de Catalunya, el butlletí d'allaus de l'ICGC amb les seves icones (a l'app) i les pàgines oficials del BPA (a la fitxa del guia); mapa de fronts del dia de la sortida; el butlletí d'allaus surt com el del BPA (grau, situació primària i secundària, distribució per orientacions i cotes, mida, origen natural o accidental i tendència), a l'app i a la fitxa del guia; a la fitxa, el mapa d'avisos del Meteocat (Catalunya) o de Windy (fora).
