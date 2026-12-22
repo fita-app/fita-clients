@@ -173,7 +173,7 @@ paraules: condividere, inviare, esportare, gpx, scaricare, passare il percorso, 
 porta: marca:m-comp
 Sulla mappa principale, tocca **⋯ Altro** → **📤 Condividi** e scegli:
 - **💬 Messaggio per i clienti (WhatsApp)**: un messaggio con il giorno, l'ora di ritrovo e di partenza a piedi, il punto di ritrovo, l'avviso di arrivare presto perché il parcheggio si riempie, un meteo semplice, calzature e abbigliamento, acqua, cibo e i link della scheda e della traccia (se li hai già caricati da **Schede**).
-- **🗺️ Traccia GPX**: un GPX con tutti i giorni, i punti di passaggio e i piani B, da inviare o salvare.
+- **🗺️ Traccia GPX**: scegli cosa condividere. **Piano A** (per l'orologio: COROS, Garmin, Suunto…), con i bivi dei piani B come punti di passaggio; **un solo piano B o A+**; oppure **tutti i piani insieme**, una traccia per piano, per Land, Wikiloc o OsmAnd. Gli orologi e COROS uniscono tutte le tracce di un file in una sola (e tracciano linee rette tra loro): per seguirla, condividi un solo piano.
 
 ## Funzionare senza copertura
 paraules: senza copertura, offline, senza internet, senza connessione, scaricare mappe, salvare mappe, sin cobertura, sense cobertura, offline maps
@@ -190,6 +190,7 @@ In **Impostazioni → GitHub** puoi collegare un repository per salvarci i perco
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.6**: «Condividi → Traccia GPX» permette di scegliere il piano: il piano A per l'orologio, ogni piano B da solo o tutti insieme.
 - **1.3**: meno pulsanti sulla mappa: **⋯ Altro** raggruppa Mostra sentieri, Condividi e, in navigazione, Nomi e Meteo; **Percorso** e **Dove sono** sono un solo pulsante che passa da tutto il percorso a dove sei.
 - **1.7**: in navigazione, il pulsante ⛅ Meteo mostra sulla mappa il meteo dei punti rimanenti (icona, temperatura, ora di arrivo al ritmo attuale e vento medio/raffica; se nessuno è in vista, una fascia in basso con i tre prossimi); in Meteo sul percorso, il punto selezionato è sempre evidenziato.
 - **1.5**: per i settori della Catalogna, il bollettino valanghe dell'ICGC con le sue icone (nell'app) e le pagine ufficiali del BPA (nella scheda della guida); mappa dei fronti del giorno dell'uscita; il bollettino valanghe appare come il BPA ufficiale (grado, situazione primaria e secondaria, distribuzione per esposizione e quota, dimensione, origine spontanea o provocata e tendenza), nell'app e nella scheda della guida; la scheda aggiunge la mappa delle allerte del Meteocat (Catalogna) o di Windy (altrove).
