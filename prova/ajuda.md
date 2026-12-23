@@ -201,7 +201,7 @@ A **Configuració → GitHub** pots connectar un repositori per guardar-hi les r
 paraules: ordinador, windows, pc, programa, escriptori, pantalla gran, portàtil, instal·lar al pc, ordenador, computer, desktop
 porta: marca:ft-nav
 A l'ordinador, Fita es veu diferent: una barra de botons a l'esquerra, el panell de la ruta sempre obert al costat i el mapa a la resta de la pantalla. Passa a la web quan la finestra és prou ample i també al programa **Fita per a Windows**, que s'instal·la des de *Releases* de GitHub amb el fitxer `Fita-…-Windows.exe` (Windows avisa el primer cop: «Més informació» → «Executa igualment»).
-Pots arrossegar un GPX a la finestra per obrir-lo. Dreceres: **Ctrl+O** obrir un GPX, **Ctrl+F** cercar un lloc, **Ctrl+1** mapa, **Ctrl+2** rutes, **Ctrl+3** navegar, **Ctrl+4** meteo, **Ctrl+5** fitxes.
+Pots arrossegar un GPX a la finestra per obrir-lo. Dreceres: **Ctrl+O** obrir un GPX, **Ctrl+F** cercar un lloc, **Ctrl+1** mapa, **Ctrl+2** rutes, **Ctrl+3** meteo, **Ctrl+4** fitxes, **Ctrl+5** configuració. A l'ordinador no hi ha el botó Navegar: la navegació és per al mòbil.
 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog

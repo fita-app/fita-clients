@@ -191,7 +191,7 @@ In **Settings → GitHub** you can connect a repository to save your routes and 
 paraules: computer, windows, pc, program, desktop, big screen, laptop, install on pc, ordinador, ordenador
 porta: marca:ft-nav
 On a computer, Fita looks different: a button bar on the left, the route panel always open beside it and the map filling the rest of the screen. This happens on the web when the window is wide enough and also in the **Fita for Windows** program, installed from GitHub *Releases* with the `Fita-…-Windows.exe` file (Windows warns the first time: «More info» → «Run anyway»).
-You can drag a GPX onto the window to open it. Shortcuts: **Ctrl+O** open a GPX, **Ctrl+F** search for a place, **Ctrl+1** map, **Ctrl+2** routes, **Ctrl+3** navigate, **Ctrl+4** weather, **Ctrl+5** sheets.
+You can drag a GPX onto the window to open it. Shortcuts: **Ctrl+O** open a GPX, **Ctrl+F** search for a place, **Ctrl+1** map, **Ctrl+2** routes, **Ctrl+3** weather, **Ctrl+4** sheets, **Ctrl+5** settings. On the computer there is no Navigate button: navigation is for the phone.
 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats

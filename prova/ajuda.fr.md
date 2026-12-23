@@ -191,7 +191,7 @@ Dans **Réglages → GitHub**, tu peux connecter un dépôt pour y enregistrer l
 paraules: ordinateur, windows, pc, programme, bureau, grand écran, portable, installer sur le pc, ordinador, computer, desktop
 porta: marca:ft-nav
 Sur l'ordinateur, Fita s'affiche autrement : une barre de boutons à gauche, le panneau de l'itinéraire toujours ouvert à côté et la carte sur le reste de l'écran. C'est le cas sur le web quand la fenêtre est assez large, et aussi dans le programme **Fita pour Windows**, qui s'installe depuis les *Releases* de GitHub avec le fichier `Fita-…-Windows.exe` (Windows avertit la première fois : « Informations complémentaires » → « Exécuter quand même »).
-Tu peux glisser un GPX sur la fenêtre pour l'ouvrir. Raccourcis : **Ctrl+O** ouvrir un GPX, **Ctrl+F** chercher un lieu, **Ctrl+1** carte, **Ctrl+2** itinéraires, **Ctrl+3** naviguer, **Ctrl+4** météo, **Ctrl+5** fiches.
+Tu peux glisser un GPX sur la fenêtre pour l'ouvrir. Raccourcis : **Ctrl+O** ouvrir un GPX, **Ctrl+F** chercher un lieu, **Ctrl+1** carte, **Ctrl+2** itinéraires, **Ctrl+3** météo, **Ctrl+4** fiches, **Ctrl+5** réglages. Sur l'ordinateur, il n'y a pas de bouton Naviguer : la navigation est pour le mobile.
 
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog

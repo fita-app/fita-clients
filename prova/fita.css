@@ -559,8 +559,6 @@ body.ft-gran{--rail:84px;--pan:420px;--ft-nav:0px;--sb:0px}
 body.ft-gran #ft-nav{top:0;bottom:0;right:auto;width:var(--rail);height:auto;flex-direction:column;justify-content:flex-start;gap:4px;padding:calc(var(--st) + 12px) 0 12px;border-top:0;border-right:1px solid var(--vora)}
 body.ft-gran #ft-nav button{flex:0 0 68px;font-size:12px}
 body.ft-gran #ft-nav button.on::before{top:4px}
-body.ft-gran #ft-nav button.nav{order:-1;flex-basis:78px}
-body.ft-gran #ft-nav button.nav b{margin-top:0}
 body.ft-gran #ft-sh{left:var(--rail);right:auto;width:var(--pan);top:0;bottom:0;height:auto!important;max-height:none;border-radius:0;box-shadow:1px 0 0 var(--vora);transition:none}
 body.ft-gran #ft-h{display:none}
 body.ft-gran #ft-c{padding-top:calc(var(--st) + 14px)}
@@ -575,3 +573,20 @@ body.ft-gran #ft-mes .fs{margin-left:0;max-width:900px;margin:0 auto;border-radi
 body.ft-gran #ft-mes{align-items:center}
 body.ft-drop::after{content:'Deixa anar el GPX per obrir-lo';position:fixed;inset:12px;z-index:9999;border:3px dashed var(--ac);border-radius:20px;background:rgba(231,243,236,.85);display:flex;align-items:center;justify-content:center;font:700 22px Inter,system-ui,sans-serif;color:var(--ac);pointer-events:none}
 body.ft-gran #ft-tabs{flex-wrap:wrap;overflow:visible}
+
+/* ordinador: sense navegació (és per al mòbil) i Configuració a la barra de l'esquerra */
+body.ft-gran #ft-nav button.nav{display:none}
+#ft-nav .ft-railconf{display:none}
+body.ft-gran #ft-nav .ft-railconf{display:flex;margin-top:auto}
+body.ft-gran #ft-conf{display:none!important}
+body.ft-gran #ft-nou{top:calc(var(--st) + var(--ft-top) + 10px)}
+/* ordinador · editor: el panell de l'editor a l'esquerra (com el de la ruta) i el mapa a la resta, sense tapar la barra */
+body.ft-gran #vedit{left:var(--rail)!important}
+body.ft-gran #fe-sh{left:0;right:auto;top:0;bottom:0;width:var(--pan);height:auto!important;border-radius:0;box-shadow:1px 0 0 var(--vora);transition:none}
+body.ft-gran #fe-h{display:none}
+body.ft-gran #fe-c{padding-top:calc(var(--st) + 12px)}
+body.ft-gran #fe-c #ed-eines{flex-wrap:wrap;overflow:visible}
+body.ft-gran #vedit>#ed-mapa{left:var(--pan)!important}
+body.ft-gran #fe-top{left:var(--pan)}
+body.ft-gran #fe-capes{right:70px}
+body.ft-gran #fe-rail{left:calc(var(--pan) + 10px)}
