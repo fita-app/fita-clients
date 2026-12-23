@@ -78,7 +78,7 @@ porta: vista:vedit
 I punti di passaggio (P1, P2…) segnano i luoghi importanti: colli, sorgenti, incroci, rifugi. L'app può calcolarne di automatici quando salvi: cime, colli, sorgenti, «Prima della salita» (per bere, togliersi uno strato e raggrupparsi), punti di sosta e **bivi complessi**, dove è facile sbagliare sentiero e bisogna raggruppare il gruppo.
 - Per aggiungerne uno a mano: **Strumenti → 📌 Punto di passaggio** e tocca la mappa.
 - Per cambiarne il nome o le note: pulsante **🚩 Punti di passaggio** dell'editor.
-- In **Altro → Punti e spiegazioni** hai il testo di ogni punto da spiegare al gruppo.
+- In **Altro → Briefing e punti** hai il testo di ogni punto da spiegare al gruppo.
 
 ## Distanza, tempo e dislivello
 paraules: distanza, tempo, ore, durata, dislivello, salita, discesa, chilometri, km, quanto manca, fatto finora, profilo, distancia, tiempo, desnivel, time, elevation
@@ -166,6 +166,7 @@ Il pulsante rosso **SOS** (in alto a destra) apre **Emergenze 112**: dove sei (c
 paraules: scheda, schede, cliente, clienti, pdf, stampare, scheda tecnica, briefing, condividere con i clienti, ficha, fitxa, sheet, print
 porta: vista:vfit
 In **Altro → Schede** prepari la **scheda del cliente** e la **scheda tecnica della guida** del percorso attivo: materiale, cibo e acqua, meteo, piano alternativo, prezzo e condizioni, telefoni… Si possono stampare, salvare in PDF o pubblicare con un link da inviare ai clienti.
+Il nome, il telefono, l'azienda e la qualifica della guida si inseriscono una sola volta in **Impostazioni → Il mio profilo** e compaiono da soli in tutte le schede. Nella scheda, in «Guida e azienda», cambiali solo se un'uscita è diversa.
 La **scheda tecnica della guida** esce in PDF A4 di più pagine, come una scheda fatta a mano: copertina con logistica, materiale e sicurezza; per ogni giorno, il piano A con ore limite e una colonna per l'ora reale, il profilo, la mappa dei piani B con i punti chiave in UTM e una scheda per ogni piano B; i piani A+; il piano C; la previsione del giorno (come nella scheda Meteo), l'ora per ora, il meteo sul percorso, le allerte meteo della zona, la mappa dei fronti e le soglie di decisione; la copertura del 112; il bollettino valanghe con il problema principale e quello secondario ben evidenziati (quando la zona ne ha uno) e gli allegati di ricognizione e passaggi delicati. Le tracce GPX sono allegate dentro il PDF. In fondo al modulo ci sono campi per il pernottamento, i veicoli, quando si attivano i B, le soglie e la ricognizione.
 
 ## Condividere un percorso (WhatsApp o GPX)
@@ -197,6 +198,7 @@ Puoi trascinare un GPX sulla finestra per aprirlo. Scorciatoie: **Ctrl+O** aprir
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
 - **1.7**: una schermata propria per il computer (barra a sinistra, pannello del percorso fisso e mappa grande), trascinare un GPX per aprirlo, scorciatoie da tastiera e il programma **Fita per Windows**.
+- **1.7**: meno duplicati: il menu **Altro** in tre gruppi (Preparare l'uscita, Durante l'uscita e Impostazioni), il 112 solo sul pulsante **SOS**, un solo **Salva** nell'editor, «cloud» invece di «repository», **Il mio profilo** per le schede, avvisi che non coprono i pulsanti e sentieri molto più veloci sulla mappa.
 - **1.6**: «Condividi → Traccia GPX» permette di scegliere il piano: il piano A per l'orologio, ogni piano B da solo o tutti insieme.
 - **1.3**: meno pulsanti sulla mappa: **⋯ Altro** raggruppa Mostra sentieri, Condividi e, in navigazione, Nomi e Meteo; **Percorso** e **Dove sono** sono un solo pulsante che passa da tutto il percorso a dove sei.
 - **1.2**: in navigazione, il pulsante ⛅ Meteo mostra sulla mappa il meteo dei punti rimanenti (icona, temperatura, ora di arrivo al ritmo attuale e vento medio/raffica; se nessuno è in vista, una fascia in basso con i tre prossimi); in Meteo sul percorso, il punto selezionato è sempre evidenziato.
@@ -204,4 +206,4 @@ porta:
 - **1.4**: la scheda tecnica della guida esce in PDF di più pagine (piano A, mappe e schede dei piani B, A+, piano C, meteo, copertura, valanghe e allegati, con le tracce allegate; stile e materiale per categorie come una scheda fatta a mano); «Condividi» invia un messaggio WhatsApp per i clienti (ritrovo, meteo, abbigliamento, acqua, cibo, parcheggio e link) o la traccia; i punti automatici dicono «Prima della salita» e se ne aggiungono ai bivi complessi.
 - **1.2**: in Meteo → Neve e valanghe, i problemi valanghivi del bollettino (principale e secondario, esposizioni e quota), la tendenza e gli ultimi 7 giorni; nel vento ora per ora, la raffica è separata da «/» (9/67).
 - **1.1**: i sentieri si caricano e si disegnano molto più velocemente; alla prima apertura si sceglie la lingua e si carica un percorso di esempio; tour guidato (anche di distanza, tempo, dislivello e pianificazione) e aiuto in **Impostazioni → Aiuto** («Chiedi a Fita»), in tutte e cinque le lingue.
-- **1.0**: prima versione di Fita nel repository del gruppo.
+- **1.0**: prima versione di Fita nel cloud del gruppo.

@@ -88,7 +88,7 @@ porta: vista:vedit
 Els punts de pas (P1, P2…) marquen llocs importants: colls, fonts, cruïlles, refugis. L'app en pot calcular d'automàtics en desar: cims, colls, fonts, «Abans de la pujada» (per beure, treure capa i agrupar), punts de descans i les **cruïlles complexes**, on és fàcil equivocar-se de camí i cal reagrupar el grup.
 - Per afegir-ne un a mà: **Eines → 📌 Punt de pas** i toca el mapa.
 - Per canviar-ne el nom o les notes: botó **🚩 Punts de pas** de l'editor.
-- A **Més → Punts i explicacions** tens el guió de cada punt per explicar al grup.
+- A **Més → Briefing i punts** tens el guió de cada punt per explicar al grup.
 
 ## Distància, temps i desnivell
 paraules: distància, temps, hores, durada, desnivell, pujada, baixada, quilòmetres, km, quant falta, fet fins ara, perfil, distancia, tiempo, desnivel, time, elevation, distance, profile
@@ -176,6 +176,7 @@ El botó vermell **SOS** (a dalt a la dreta) obre **Emergències 112**: on ets (
 paraules: fitxa, fitxes, client, clients, pdf, imprimir, fitxa tècnica, briefing, compartir amb clients, ficha, cliente, imprimir, sheet, client, print
 porta: vista:vfit
 A **Més → Fitxes** prepares la **fitxa del client** i la **fitxa tècnica del guia** de la ruta activa: material, menjar i aigua, meteo, pla alternatiu, preu i condicions, telèfons… Es poden imprimir, desar en PDF o publicar amb un enllaç per enviar als clients.
+El nom, el telèfon, l'empresa i la titulació del guia es posen un sol cop a **Configuració → El meu perfil** i surten sols a totes les fitxes. A la fitxa, a «Guia i empresa», només cal canviar-ho si una sortida és diferent.
 La **fitxa tècnica del guia** surt en PDF A4 de diverses pàgines, com una fitxa feta a mà: portada amb logística, material i seguretat; per a cada dia, el pla A amb hores límit i una columna per a l'hora real, el perfil, el mapa dels plans B amb els punts clau en UTM i les fitxes de cada pla B; els plans A+; el pla C; la previsió del dia (com a la pestanya Meteo), l'hora a hora, la meteo sobre la ruta, els avisos meteorològics de la zona, el mapa de fronts i els llindars de decisió; la cobertura del 112; el butlletí d'allaus amb el perill principal i el secundari ben destacats (sempre que n'hi hagi a la zona), i els annexos de reconeixement i passos delicats. Els tracks GPX van adjunts dins del PDF. Al final del formulari hi ha camps per a la pernocta, els vehicles, quan s'activen els B, els llindars i el reconeixement.
 
 ## Compartir una ruta (WhatsApp o GPX)
@@ -207,6 +208,7 @@ Pots arrossegar un GPX a la finestra per obrir-lo. Dreceres: **Ctrl+O** obrir un
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
 - **1.7**: pantalla pròpia per a l'ordinador (barra a l'esquerra, panell de la ruta fix i mapa gran), arrossegar un GPX per obrir-lo, dreceres de teclat i el programa **Fita per a Windows**.
+- **1.7**: menys duplicats: el menú **Més** en tres grups (Preparar la sortida, Durant la sortida i Configuració), el 112 només al botó **SOS**, un sol **Desar** a l'editor, «núvol» en lloc de «repositori», **El meu perfil** per a les fitxes, avisos que no tapen els botons i camins molt més ràpids al mapa.
 - **1.6**: «Compartir → Track GPX» deixa triar el pla: el pla A per al rellotge, cada pla B sol o tots junts.
 - **1.3**: menys botons al mapa: **⋯ Més** agrupa Mostrar camins, Compartir i, en navegació, Noms i Meteo; **Ruta** i **On sóc** són un sol botó que canvia entre veure tota la ruta i anar on ets.
 - **1.2**: en navegació, el botó ⛅ Meteo mostra al mapa la meteo dels punts que queden (icona, temperatura, hora d'arribada amb el ritme d'ara i vent mitjà/ratxa; si no n'hi ha cap a la vista, una franja a baix amb els tres pròxims); a Meteo sobre la ruta, el punt seleccionat sempre surt marcat.
@@ -214,4 +216,4 @@ porta:
 - **1.4**: la fitxa tècnica del guia surt en PDF de diverses pàgines (pla A, mapes i fitxes dels plans B, A+, pla C, meteo, cobertura, allaus i annexos, amb els tracks adjunts; estil i material per categories com una fitxa feta a mà); «Compartir» envia un missatge per WhatsApp per als clients (trobada, meteo, roba, aigua, menjar, aparcament i enllaços) o el track; els punts automàtics diuen «Abans de la pujada» i se n'afegeixen a les cruïlles complexes.
 - **1.2**: a Meteo → Neu i allaus, els problemes d'allaus del butlletí (principal i secundari, orientacions i altitud), la tendència i els últims 7 dies; al vent hora per hora, la ratxa es separa amb «/» (9/67).
 - **1.1**: els camins es carreguen i es dibuixen molt més de pressa; en obrir l'app per primer cop es tria l'idioma i es carrega una ruta de mostra; visita guiada (també de la distància, el temps, el desnivell i la planificació) i ajuda a **Configuració → Ajuda** («Pregunta a Fita»), en els cinc idiomes.
-- **1.0**: primera versió de Fita al repositori de l'equip.
+- **1.0**: primera versió de Fita al núvol de l'equip.

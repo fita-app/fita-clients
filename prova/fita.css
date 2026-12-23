@@ -14,7 +14,7 @@ body.fita #tmap .mbtn{top:calc(var(--st) + var(--ft-top) + 10px);right:10px}
 body.fita #tmap .mbtn button{border-radius:50%;width:46px;height:46px;box-shadow:0 2px 8px rgba(0,0,0,.22)}
 body.fita #tmap .mbtn button.on{background:var(--ac)}
 body.fita #tmap .attr{bottom:auto;top:calc(var(--st) + var(--ft-top) + 6px);left:8px;right:auto;opacity:.75}
-body.fita #m-avis{top:calc(var(--st) + var(--ft-top) + 10px)!important}
+body.fita #m-avis{top:auto!important;bottom:calc(var(--ft-nav) + var(--sb) + 112px)!important;left:50%!important;right:auto!important;transform:translateX(-50%);width:max-content;max-width:min(92vw,560px);z-index:25;border-radius:14px!important;box-shadow:0 3px 12px rgba(0,0,0,.22)}
 
 /* ---------- barra de dalt: ruta + dies + 112 ---------- */
 #ft-top{position:fixed;left:0;right:0;top:0;z-index:30;padding:calc(var(--st) + 10px) 10px 6px;display:flex;gap:8px;align-items:center;pointer-events:none}
@@ -590,3 +590,16 @@ body.ft-gran #vedit>#ed-mapa{left:var(--pan)!important}
 body.ft-gran #fe-top{left:var(--pan)}
 body.ft-gran #fe-capes{right:70px}
 body.ft-gran #fe-rail{left:calc(var(--pan) + 10px)}
+#tiles,#tosm,#tover{will-change:transform}
+
+/* rework fase 1: «Més» en grups, sense duplicats */
+#ft-mes h3{font:700 12px/1.2 Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--gris);margin:6px 4px 8px}
+#ft-mes .gr+h3{margin-top:16px}
+body.fita #ft-conf{display:none!important}
+#fe-gen,#fe-c #ed-descarta{display:none!important}
+body.ft-gran #m-avis{bottom:24px!important;left:calc(var(--rail) + var(--pan) + (100vw - var(--rail) - var(--pan))/2)!important}
+/* accions perilloses en vermell */
+body.fita #vlib button[data-esb],body.fita #act-esb{background:#fdecea!important;color:#b3261e!important}
+/* fitxes: dades del perfil plegades */
+.fx-perf{border:1px solid var(--vora);border-radius:12px;padding:8px 10px;margin:6px 0 10px}
+.fx-perf summary{font-weight:700;cursor:pointer}

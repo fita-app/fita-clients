@@ -78,7 +78,7 @@ porta: vista:vedit
 Waypoints (P1, P2…) mark important places: cols, springs, junctions, huts. The app can work out automatic ones when you save: peaks, cols, springs, «Before the climb» (to drink, take off a layer and regroup), rest stops and **complex junctions**, where it is easy to take the wrong path and the group must be regrouped.
 - To add one by hand: **Tools → 📌 Waypoint** and tap the map.
 - To change its name or notes: the editor's **🚩 Waypoints** button.
-- In **More → Points and explanations** you have the script for each point to explain to the group.
+- In **More → Briefing and points** you have the script for each point to explain to the group.
 
 ## Distance, time and elevation
 paraules: distance, time, hours, duration, elevation, ascent, descent, climb, kilometres, km, how far, how long left, done so far, profile, distancia, tiempo, desnivel, distància, temps, desnivell
@@ -166,6 +166,7 @@ The red **SOS** button (top right) opens **Emergencies 112**: where you are (coo
 paraules: sheet, sheets, client, clients, customer, pdf, print, technical sheet, briefing, share with clients, ficha, fitxa, cliente
 porta: vista:vfit
 In **More → Sheets** you prepare the **client sheet** and the **guide's technical sheet** for the active route: kit, food and water, weather, alternative plan, price and conditions, phone numbers… They can be printed, saved as PDF or published with a link to send to clients.
+The guide's name, phone, company and qualification are entered once in **Settings → My profile** and appear on every sheet automatically. On the sheet, under «Guide and company», change them only if an outing is different.
 The **guide's technical sheet** comes out as a multi-page A4 PDF, like a hand-made sheet: a cover with logistics, kit and safety; for each day, plan A with cut-off times and a column for the actual time, the profile, the plan B map with key points in UTM and a card for each plan B; the A+ plans; plan C; the day's forecast (as in the Weather tab), hour by hour, the weather on the route, the area's weather warnings, the fronts map and decision thresholds; 112 coverage; the avalanche bulletin with the main and secondary problems clearly highlighted (whenever the area has one), and annexes for reconnaissance and delicate sections. The GPX tracks are attached inside the PDF. At the end of the form there are fields for the overnight stay, vehicles, when the Bs apply, thresholds and reconnaissance.
 
 ## Share a route (WhatsApp or GPX)
@@ -197,6 +198,7 @@ You can drag a GPX onto the window to open it. Shortcuts: **Ctrl+O** open a GPX,
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
 - **1.7**: a layout of its own for the computer (bar on the left, fixed route panel and big map), drag a GPX to open it, keyboard shortcuts and the **Fita for Windows** program.
+- **1.7**: fewer duplicates: the **More** menu in three groups (Prepare the outing, During the outing and Settings), 112 only on the **SOS** button, a single **Save** in the editor, «cloud» instead of «repository», **My profile** for the sheets, notices that don't cover the buttons and much faster paths on the map.
 - **1.6**: «Share → GPX track» lets you choose the plan: plan A for the watch, each plan B on its own or all together.
 - **1.3**: fewer map buttons: **⋯ More** groups Show paths, Share and, in navigation, Names and Weather; **Route** and **Where I am** are one button that switches between the whole route and where you are.
 - **1.2**: in navigation, the ⛅ Weather button shows on the map the weather for the points ahead (icon, temperature, arrival time at the current pace and mean/gust wind; if none are in view, a strip at the bottom with the next three); in Weather on the route, the selected point is always marked.
@@ -204,4 +206,4 @@ porta:
 - **1.4**: the guide's technical sheet comes out as a multi-page PDF (plan A, plan B maps and cards, A+, plan C, weather, coverage, avalanches and annexes, with the tracks attached; styled like a hand-made sheet, with kit by category); «Share» sends a WhatsApp message for clients (meeting, weather, clothing, water, food, parking and links) or the track; automatic points say «Before the climb» and are added at complex junctions.
 - **1.2**: in Weather → Snow and avalanches, the bulletin's avalanche problems (main and secondary, aspects and elevation), the trend and the last 7 days; in the hourly wind, the gust is separated with «/» (9/67).
 - **1.1**: paths load and draw much faster; the first time the app opens you choose the language and a sample route is loaded; guided tour (including distance, time, elevation and planning) and help in **Settings → Help** («Ask Fita»), in all five languages.
-- **1.0**: first version of Fita in the team repository.
+- **1.0**: first version of Fita in the team cloud.

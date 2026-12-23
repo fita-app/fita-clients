@@ -78,7 +78,7 @@ porta: vista:vedit
 Los puntos de paso (P1, P2…) marcan lugares importantes: collados, fuentes, cruces, refugios. La app puede calcular automáticos al guardar: cimas, collados, fuentes, «Antes de la subida» (para beber, quitarse una capa y agruparse), puntos de descanso y los **cruces complejos**, donde es fácil equivocarse de camino y hay que reagrupar al grupo.
 - Para añadir uno a mano: **Herramientas → 📌 Punto de paso** y toca el mapa.
 - Para cambiar su nombre o las notas: botón **🚩 Puntos de paso** del editor.
-- En **Más → Puntos y explicaciones** tienes el guion de cada punto para explicar al grupo.
+- En **Más → Briefing y puntos** tienes el guion de cada punto para explicar al grupo.
 
 ## Distancia, tiempo y desnivel
 paraules: distancia, tiempo, horas, duración, desnivel, subida, bajada, kilómetros, km, cuánto falta, hecho hasta ahora, perfil, distància, temps, desnivell, time, elevation, distance, profile
@@ -166,6 +166,7 @@ El botón rojo **SOS** (arriba a la derecha) abre **Emergencias 112**: dónde es
 paraules: ficha, fichas, cliente, clientes, pdf, imprimir, ficha técnica, briefing, compartir con clientes, fitxa, client, sheet, print
 porta: vista:vfit
 En **Más → Fichas** preparas la **ficha del cliente** y la **ficha técnica del guía** de la ruta activa: material, comida y agua, meteo, plan alternativo, precio y condiciones, teléfonos… Se pueden imprimir, guardar en PDF o publicar con un enlace para enviar a los clientes.
+El nombre, el teléfono, la empresa y la titulación del guía se ponen una sola vez en **Configuración → Mi perfil** y salen solos en todas las fichas. En la ficha, en «Guía y empresa», solo hay que cambiarlo si una salida es distinta.
 La **ficha técnica del guía** sale en PDF A4 de varias páginas, como una ficha hecha a mano: portada con logística, material y seguridad; para cada día, el plan A con horas límite y una columna para la hora real, el perfil, el mapa de los planes B con los puntos clave en UTM y las fichas de cada plan B; los planes A+; el plan C; la previsión del día (como en la pestaña Meteo), el hora a hora, la meteo sobre la ruta, los avisos meteorológicos de la zona, el mapa de frentes y los umbrales de decisión; la cobertura del 112; el boletín de aludes con el peligro principal y el secundario bien destacados (siempre que haya en la zona), y los anexos de reconocimiento y pasos delicados. Los tracks GPX van adjuntos dentro del PDF. Al final del formulario hay campos para la pernocta, los vehículos, cuándo se activan los B, los umbrales y el reconocimiento.
 
 ## Compartir una ruta (WhatsApp o GPX)
@@ -197,6 +198,7 @@ Puedes arrastrar un GPX a la ventana para abrirlo. Atajos: **Ctrl+O** abrir un G
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
 - **1.7**: pantalla propia para el ordenador (barra a la izquierda, panel de la ruta fijo y mapa grande), arrastrar un GPX para abrirlo, atajos de teclado y el programa **Fita para Windows**.
+- **1.7**: menos duplicados: el menú **Más** en tres grupos (Preparar la salida, Durante la salida y Configuración), el 112 solo en el botón **SOS**, un solo **Guardar** en el editor, «nube» en lugar de «repositorio», **Mi perfil** para las fichas, avisos que no tapan los botones y caminos mucho más rápidos en el mapa.
 - **1.6**: «Compartir → Track GPX» deja elegir el plan: el plan A para el reloj, cada plan B solo o todos juntos.
 - **1.3**: menos botones en el mapa: **⋯ Más** agrupa Mostrar caminos, Compartir y, en navegación, Nombres y Meteo; **Ruta** y **Dónde estoy** son un solo botón que cambia entre ver toda la ruta e ir a donde estás.
 - **1.2**: en navegación, el botón ⛅ Meteo muestra en el mapa la meteo de los puntos que quedan (icono, temperatura, hora de llegada con el ritmo actual y viento medio/racha; si no hay ninguno a la vista, una franja abajo con los tres próximos); en Meteo sobre la ruta, el punto seleccionado siempre sale marcado.
@@ -204,4 +206,4 @@ porta:
 - **1.4**: la ficha técnica del guía sale en PDF de varias páginas (plan A, mapas y fichas de los planes B, A+, plan C, meteo, cobertura, aludes y anexos, con los tracks adjuntos; estilo y material por categorías como una ficha hecha a mano); «Compartir» envía un mensaje por WhatsApp para los clientes (encuentro, meteo, ropa, agua, comida, aparcamiento y enlaces) o el track; los puntos automáticos dicen «Antes de la subida» y se añaden en los cruces complejos.
 - **1.2**: en Meteo → Nieve y aludes, los problemas de aludes del boletín (principal y secundario, orientaciones y altitud), la tendencia y los últimos 7 días; en el viento hora a hora, la racha se separa con «/» (9/67).
 - **1.1**: los caminos se cargan y se dibujan mucho más rápido; al abrir la app por primera vez se elige el idioma y se carga una ruta de muestra; visita guiada (también de la distancia, el tiempo, el desnivel y la planificación) y ayuda en **Configuración → Ayuda** («Pregunta a Fita»), en los cinco idiomas.
-- **1.0**: primera versión de Fita en el repositorio del equipo.
+- **1.0**: primera versión de Fita en la nube del equipo.

@@ -78,7 +78,7 @@ porta: vista:vedit
 Les points de passage (P1, P2…) marquent les lieux importants : cols, sources, croisements, refuges. L'app peut en calculer d'automatiques à l'enregistrement : sommets, cols, sources, «Avant la montée» (pour boire, enlever une couche et regrouper), pauses et **carrefours complexes**, où il est facile de se tromper de chemin et où il faut regrouper le groupe.
 - Pour en ajouter un à la main : **Outils → 📌 Point de passage** et touche la carte.
 - Pour changer son nom ou ses notes : bouton **🚩 Points de passage** de l'éditeur.
-- Dans **Plus → Points et explications**, tu as le texte de chaque point pour l'expliquer au groupe.
+- Dans **Plus → Briefing et points**, tu as le texte de chaque point pour l'expliquer au groupe.
 
 ## Distance, temps et dénivelé
 paraules: distance, temps, heures, durée, dénivelé, montée, descente, kilomètres, km, combien il reste, fait jusqu'ici, profil, distancia, tiempo, desnivel, time, elevation
@@ -166,6 +166,7 @@ Le bouton rouge **SOS** (en haut à droite) ouvre **Urgences 112** : où tu es (
 paraules: fiche, fiches, client, clients, pdf, imprimer, fiche technique, briefing, partager avec les clients, ficha, fitxa, sheet, print
 porta: vista:vfit
 Dans **Plus → Fiches**, tu prépares la **fiche client** et la **fiche technique du guide** de l'itinéraire actif : matériel, nourriture et eau, météo, plan alternatif, prix et conditions, téléphones… Elles peuvent être imprimées, enregistrées en PDF ou publiées avec un lien à envoyer aux clients.
+Le nom, le téléphone, l'entreprise et la qualification du guide se saisissent une seule fois dans **Réglages → Mon profil** et apparaissent sur toutes les fiches. Dans la fiche, sous « Guide et entreprise », ne les change que si une sortie est différente.
 La **fiche technique du guide** sort en PDF A4 de plusieurs pages, comme une fiche faite à la main : couverture avec logistique, matériel et sécurité ; pour chaque jour, le plan A avec heures limites et une colonne pour l'heure réelle, le profil, la carte des plans B avec les points clés en UTM et une fiche par plan B ; les plans A+ ; le plan C ; la prévision du jour (comme dans l'onglet Météo), l'heure par heure, la météo sur l'itinéraire, les vigilances météo de la zone, la carte des fronts et les seuils de décision ; la couverture du 112 ; le bulletin avalanches avec les problèmes principal et secondaire bien mis en avant (quand la zone en a un) et les annexes de reconnaissance et passages délicats. Les traces GPX sont jointes dans le PDF. À la fin du formulaire, il y a des champs pour la nuitée, les véhicules, quand activer les B, les seuils et la reconnaissance.
 
 ## Partager un itinéraire (WhatsApp ou GPX)
@@ -197,6 +198,7 @@ Tu peux glisser un GPX sur la fenêtre pour l'ouvrir. Raccourcis : **Ctrl+O** ou
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
 - **1.7** : un affichage propre à l'ordinateur (barre à gauche, panneau de l'itinéraire fixe et grande carte), glisser un GPX pour l'ouvrir, raccourcis clavier et le programme **Fita pour Windows**.
+- **1.7** : moins de doublons : le menu **Plus** en trois groupes (Préparer la sortie, Pendant la sortie et Réglages), le 112 seulement sur le bouton **SOS**, un seul **Enregistrer** dans l'éditeur, « cloud » au lieu de « dépôt », **Mon profil** pour les fiches, des avis qui ne cachent pas les boutons et des chemins beaucoup plus rapides sur la carte.
 - **1.6** : « Partager → Trace GPX » permet de choisir le plan : le plan A pour la montre, chaque plan B seul ou tous ensemble.
 - **1.3** : moins de boutons sur la carte : **⋯ Plus** regroupe Afficher les sentiers, Partager et, en navigation, Noms et Météo ; **Itinéraire** et **Où je suis** sont un seul bouton qui passe de tout l'itinéraire à l'endroit où tu es.
 - **1.2** : en navigation, le bouton ⛅ Météo affiche sur la carte la météo des points restants (icône, température, heure d'arrivée au rythme actuel et vent moyen/rafale ; si aucun n'est visible, une bande en bas avec les trois prochains) ; dans Météo sur l'itinéraire, le point sélectionné est toujours marqué.
@@ -204,4 +206,4 @@ porta:
 - **1.4** : la fiche technique du guide sort en PDF de plusieurs pages (plan A, cartes et fiches des plans B, A+, plan C, météo, couverture, avalanches et annexes, avec les traces jointes ; style et matériel par catégories comme une fiche faite à la main) ; «Partager» envoie un message WhatsApp pour les clients (rendez-vous, météo, vêtements, eau, nourriture, parking et liens) ou la trace ; les points automatiques disent «Avant la montée» et il y en a aux carrefours complexes.
 - **1.2** : dans Météo → Neige et avalanches, les problèmes d'avalanche du bulletin (principal et secondaire, orientations et altitude), la tendance et les 7 derniers jours ; dans le vent heure par heure, la rafale est séparée par « / » (9/67).
 - **1.1** : les sentiers se chargent et s'affichent beaucoup plus vite ; à la première ouverture, on choisit la langue et un itinéraire d'exemple est chargé ; visite guidée (y compris la distance, le temps, le dénivelé et la planification) et aide dans **Réglages → Aide** (« Demande à Fita »), dans les cinq langues.
-- **1.0** : première version de Fita dans le dépôt de l'équipe.
+- **1.0** : première version de Fita dans le cloud de l'équipe.
