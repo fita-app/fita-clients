@@ -638,3 +638,6 @@ body.fita .lr.ft-lr2 [data-obre]{display:none}
 body.fita:not(.ft-gran):not(.nav) #m-avis{top:calc(var(--st) + var(--ft-top) + 66px)!important;bottom:auto!important;left:10px!important;transform:none;max-width:calc(100vw - 90px)}
 /* mòbil: el zoom es fa amb els dits; + i − només en navegació (amb guants) i a l'ordinador */
 @media (pointer:coarse){ body.fita:not(.nav):not(.ft-gran) #tmap .mbtn #m-in,body.fita:not(.nav):not(.ft-gran) #tmap .mbtn #m-out{display:none!important} }
+
+/* Fita per a Windows: sense l'apartat de memòria del mòbil */
+body.ft-windows #mem-sec{display:none!important}

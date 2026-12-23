@@ -213,7 +213,7 @@ img,svg,iframe,video{max-width:100%}
 <script src="natiu.js"></script>
 <script src="i18n.js"></script>
 <link rel="preconnect" href="https://api.open-meteo.com" crossorigin><link rel="preconnect" href="https://api.rainviewer.com" crossorigin><link rel="preconnect" href="https://tilecache.rainviewer.com" crossorigin><link rel="preconnect" href="https://server.arcgisonline.com" crossorigin><link rel="preconnect" href="https://embed.windy.com" crossorigin><link rel="preconnect" href="https://static-m.meteo.cat" crossorigin>
-<link rel="stylesheet" href="fita.css?v=1798063868640">
+<link rel="stylesheet" href="fita.css?v=1798064277510">
 </head>
 <body>
 <div id="ft-splash" aria-hidden="true"><style>
@@ -488,7 +488,7 @@ img,svg,iframe,video{max-width:100%}
     <p class="nota">Com fer-ho: entra amb el teu compte (o crea'n un) → <b>Create key</b> → posa-li un nom (p. ex. «Fita») → <b>copia la clau sencera</b> (comença per «sk-ant-» i només es veu un cop) → enganxa-la aquí a dalt → «Comprovar la clau». Cal tenir saldo al compte de l'API (apartat Billing): la subscripció de Claude.ai (Pro o Max) no serveix per a l'API, es paga a part.</p>
   </section>
   <section class="card" id="g-sec">
-    <h2>GitHub <b>pujar rutes, activitats i fitxes</b></h2>
+    <h2>☁️ Núvol <b>penjar rutes, activitats i fitxes (ara per ara, a GitHub)</b></h2>
     <p class="nota">Per pujar al repositori des del mòbil cal un token de GitHub. Es crea un sol cop: a github.com, Settings → Developer settings → Personal access tokens → <b>Fine-grained tokens</b> → Generate new token. A «Repository access» tria <b>Only select repositories</b> i el repositori de les rutes (i el dels clients, si en tens); a «Permissions → Repository permissions → Contents» tria <b>Read and write</b>. Copia el token i enganxa'l aquí.</p>
     <p class="nota" style="margin-top:6px">El token es desa només en aquest mòbil i només serveix per a aquest repositori. Si perds el mòbil, esborra'l a GitHub.</p>
     <label class="camp">Token<input id="g-tok" type="password" autocomplete="off" placeholder="github_pat_…"></label>
@@ -596,6 +596,6 @@ img,svg,iframe,video{max-width:100%}
 </main>
 <script src="core.js"></script>
 <script>(()=>{const s=document.getElementById('sel-lang'); if(s&&window.LANGS){ s.innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}"${k===LANG?' selected':''}>${v}</option>`).join(''); s.onchange=()=>setLang(s.value); }})(); arrencaApp();</script>
-<script src="fita.js?v=1798063868640"></script>
+<script src="fita.js?v=1798064277510"></script>
 <div style="position:fixed;left:50%;transform:translateX(-50%);top:0;z-index:99999;background:#c0392b;color:#fff;font:700 11px system-ui;padding:2px 10px;border-radius:0 0 8px 8px;pointer-events:none">PROVA · escriptori</div></body>
 </html>
