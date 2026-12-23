@@ -197,6 +197,7 @@ Puoi trascinare un GPX sulla finestra per aprirlo. Scorciatoie: **Ctrl+O** aprir
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.7**: piani B migliori: scorciatoie che saltano un anello o una cima e tornano al piano A; rifugi e uscite su strada solo se ci si arriva chiaramente prima che alla fine e in discesa; dislivello più realistico correggendo le quote con il modello del terreno.
 - **1.7**: il **Fast-track** cerca per impostazione predefinita il sentiero più corto (il più veloce, preferendo i sentieri segnalati); in «Quale sentiero cerca» si può scegliere il più dolce.
 - **1.7**: un solo pulsante **+ Nuovo percorso** (disegnare, caricare un GPX o aprire un percorso); toccando la scheda del percorso: modificare, condividere, schede, cambiare o chiudere il percorso; il **riepilogo del giorno** (arrivo, ora limite, margine e piani B) sempre in vista; schede corte (Riepilogo, Orario, Profilo, Piani B, Livelli); in **I miei percorsi**, toccare un percorso lo apre e il resto va sotto ⋯.
 - **1.7**: una schermata propria per il computer (barra a sinistra, pannello del percorso fisso e mappa grande), trascinare un GPX per aprirlo, scorciatoie da tastiera e il programma **Fita per Windows**.

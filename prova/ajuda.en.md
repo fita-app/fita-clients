@@ -197,6 +197,7 @@ You can drag a GPX onto the window to open it. Shortcuts: **Ctrl+O** open a GPX,
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.7**: better plan Bs: shortcuts that skip a loop or a summit and rejoin plan A; huts and road exits only if you get there clearly sooner than to the end, and downhill; more realistic elevation gain when correcting heights with the terrain model.
 - **1.7**: **Fast-track** now looks for the shortest path by default (the quickest, preferring waymarked trails); under «Which path it looks for» you can choose the gentlest.
 - **1.7**: a single **+ New route** button (draw, load a GPX or open a route); tapping the route card: edit, share, sheets, change or close the route; the **day's summary** (arrival, time limit, margin and plan Bs) always in view; short tabs (Summary, Schedule, Profile, Plan Bs, Layers); in **My routes**, tapping a route opens it and the rest goes under ⋯.
 - **1.7**: a layout of its own for the computer (bar on the left, fixed route panel and big map), drag a GPX to open it, keyboard shortcuts and the **Fita for Windows** program.

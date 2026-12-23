@@ -197,6 +197,7 @@ Tu peux glisser un GPX sur la fenêtre pour l'ouvrir. Raccourcis : **Ctrl+O** ou
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.7** : de meilleurs plans B : raccourcis qui sautent une boucle ou un sommet et rejoignent le plan A ; refuges et sorties vers une route seulement si on y arrive nettement avant la fin, et en descendant ; dénivelé plus réaliste en corrigeant les altitudes avec le modèle du terrain.
 - **1.7** : le **Fast-track** cherche par défaut le chemin le plus court (le plus rapide, en préférant les sentiers balisés) ; dans « Quel chemin il cherche », on peut choisir le plus doux.
 - **1.7** : un seul bouton **+ Nouvel itinéraire** (dessiner, charger un GPX ou ouvrir un itinéraire) ; en touchant la carte de l'itinéraire : modifier, partager, fiches, changer ou fermer l'itinéraire ; le **résumé du jour** (arrivée, heure limite, marge et plans B) toujours visible ; onglets courts (Résumé, Horaire, Profil, Plans B, Calques) ; dans **Mes itinéraires**, toucher un itinéraire l'ouvre et le reste est sous ⋯.
 - **1.7** : un affichage propre à l'ordinateur (barre à gauche, panneau de l'itinéraire fixe et grande carte), glisser un GPX pour l'ouvrir, raccourcis clavier et le programme **Fita pour Windows**.

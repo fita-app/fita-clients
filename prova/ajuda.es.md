@@ -197,6 +197,7 @@ Puedes arrastrar un GPX a la ventana para abrirlo. Atajos: **Ctrl+O** abrir un G
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.7**: planes B mejores: atajos que se saltan un bucle o una cima y vuelven al plan A; refugios y salidas a carretera solo si se llega claramente antes que al final y bajando; desnivel más realista al corregir las altitudes con el modelo del terreno.
 - **1.7**: el **Fast-track** busca por defecto el camino más corto (el más rápido, prefiriendo los senderos señalizados); en «Qué camino busca» se puede elegir el más suave.
 - **1.7**: un solo botón **+ Nueva ruta** (dibujar, cargar un GPX o abrir una ruta); tocando la tarjeta de la ruta: editar, compartir, fichas, cambiar o cerrar la ruta; el **resumen del día** (llegada, hora límite, margen y planes B) siempre a la vista; pestañas cortas (Resumen, Horario, Perfil, Planes B, Capas); en **Mis rutas**, tocar una ruta la abre y el resto va al ⋯.
 - **1.7**: pantalla propia para el ordenador (barra a la izquierda, panel de la ruta fijo y mapa grande), arrastrar un GPX para abrirlo, atajos de teclado y el programa **Fita para Windows**.
