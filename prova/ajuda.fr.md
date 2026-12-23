@@ -187,12 +187,19 @@ Dans **Réglages → GitHub**, tu peux connecter un dépôt pour y enregistrer l
 1. Crée un *fine-grained token* sur GitHub, avec accès uniquement aux dépôts des itinéraires et des clients et l'autorisation « Contents: Read and write ».
 2. Colle-le dans **Réglages → GitHub** (uniquement dans l'app ; ne l'envoie ni par chat ni par e-mail).
 
+## Fita sur l'ordinateur (Windows)
+paraules: ordinateur, windows, pc, programme, bureau, grand écran, portable, installer sur le pc, ordinador, computer, desktop
+porta: marca:ft-nav
+Sur l'ordinateur, Fita s'affiche autrement : une barre de boutons à gauche, le panneau de l'itinéraire toujours ouvert à côté et la carte sur le reste de l'écran. C'est le cas sur le web quand la fenêtre est assez large, et aussi dans le programme **Fita pour Windows**, qui s'installe depuis les *Releases* de GitHub avec le fichier `Fita-…-Windows.exe` (Windows avertit la première fois : « Informations complémentaires » → « Exécuter quand même »).
+Tu peux glisser un GPX sur la fenêtre pour l'ouvrir. Raccourcis : **Ctrl+O** ouvrir un GPX, **Ctrl+F** chercher un lieu, **Ctrl+1** carte, **Ctrl+2** itinéraires, **Ctrl+3** naviguer, **Ctrl+4** météo, **Ctrl+5** fiches.
+
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.7** : un affichage propre à l'ordinateur (barre à gauche, panneau de l'itinéraire fixe et grande carte), glisser un GPX pour l'ouvrir, raccourcis clavier et le programme **Fita pour Windows**.
 - **1.6** : « Partager → Trace GPX » permet de choisir le plan : le plan A pour la montre, chaque plan B seul ou tous ensemble.
 - **1.3** : moins de boutons sur la carte : **⋯ Plus** regroupe Afficher les sentiers, Partager et, en navigation, Noms et Météo ; **Itinéraire** et **Où je suis** sont un seul bouton qui passe de tout l'itinéraire à l'endroit où tu es.
-- **1.7** : en navigation, le bouton ⛅ Météo affiche sur la carte la météo des points restants (icône, température, heure d'arrivée au rythme actuel et vent moyen/rafale ; si aucun n'est visible, une bande en bas avec les trois prochains) ; dans Météo sur l'itinéraire, le point sélectionné est toujours marqué.
+- **1.2** : en navigation, le bouton ⛅ Météo affiche sur la carte la météo des points restants (icône, température, heure d'arrivée au rythme actuel et vent moyen/rafale ; si aucun n'est visible, une bande en bas avec les trois prochains) ; dans Météo sur l'itinéraire, le point sélectionné est toujours marqué.
 - **1.5** : pour les secteurs de Catalogne, le bulletin avalanches de l'ICGC avec ses icônes (dans l'app) et les pages officielles du BPA (dans la fiche du guide) ; carte des fronts du jour de la sortie ; le bulletin avalanches ressemble au BPA officiel (niveau, situation principale et secondaire, distribution par orientation et altitude, taille, origine naturelle ou accidentelle et tendance), dans l'app et dans la fiche du guide ; la fiche ajoute la carte des vigilances du Meteocat (Catalogne) ou de Windy (ailleurs).
 - **1.4** : la fiche technique du guide sort en PDF de plusieurs pages (plan A, cartes et fiches des plans B, A+, plan C, météo, couverture, avalanches et annexes, avec les traces jointes ; style et matériel par catégories comme une fiche faite à la main) ; «Partager» envoie un message WhatsApp pour les clients (rendez-vous, météo, vêtements, eau, nourriture, parking et liens) ou la trace ; les points automatiques disent «Avant la montée» et il y en a aux carrefours complexes.
 - **1.2** : dans Météo → Neige et avalanches, les problèmes d'avalanche du bulletin (principal et secondaire, orientations et altitude), la tendance et les 7 derniers jours ; dans le vent heure par heure, la rafale est séparée par « / » (9/67).

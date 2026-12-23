@@ -187,12 +187,19 @@ In **Impostazioni → GitHub** puoi collegare un repository per salvarci i perco
 1. Crea un *fine-grained token* su GitHub, con accesso solo ai repository dei percorsi e dei clienti e permesso «Contents: Read and write».
 2. Incollalo in **Impostazioni → GitHub** (solo dentro l'app; non inviarlo via chat né per e-mail).
 
+## Fita sul computer (Windows)
+paraules: computer, windows, pc, programma, desktop, schermo grande, portatile, installare sul pc, ordinador, ordenador
+porta: marca:ft-nav
+Sul computer, Fita si vede diversamente: una barra di pulsanti a sinistra, il pannello del percorso sempre aperto accanto e la mappa nel resto dello schermo. Succede sul web quando la finestra è abbastanza larga e anche nel programma **Fita per Windows**, che si installa dalle *Releases* di GitHub con il file `Fita-…-Windows.exe` (Windows avvisa la prima volta: «Ulteriori informazioni» → «Esegui comunque»).
+Puoi trascinare un GPX sulla finestra per aprirlo. Scorciatoie: **Ctrl+O** aprire un GPX, **Ctrl+F** cercare un luogo, **Ctrl+1** mappa, **Ctrl+2** percorsi, **Ctrl+3** navigare, **Ctrl+4** meteo, **Ctrl+5** schede.
+
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.7**: una schermata propria per il computer (barra a sinistra, pannello del percorso fisso e mappa grande), trascinare un GPX per aprirlo, scorciatoie da tastiera e il programma **Fita per Windows**.
 - **1.6**: «Condividi → Traccia GPX» permette di scegliere il piano: il piano A per l'orologio, ogni piano B da solo o tutti insieme.
 - **1.3**: meno pulsanti sulla mappa: **⋯ Altro** raggruppa Mostra sentieri, Condividi e, in navigazione, Nomi e Meteo; **Percorso** e **Dove sono** sono un solo pulsante che passa da tutto il percorso a dove sei.
-- **1.7**: in navigazione, il pulsante ⛅ Meteo mostra sulla mappa il meteo dei punti rimanenti (icona, temperatura, ora di arrivo al ritmo attuale e vento medio/raffica; se nessuno è in vista, una fascia in basso con i tre prossimi); in Meteo sul percorso, il punto selezionato è sempre evidenziato.
+- **1.2**: in navigazione, il pulsante ⛅ Meteo mostra sulla mappa il meteo dei punti rimanenti (icona, temperatura, ora di arrivo al ritmo attuale e vento medio/raffica; se nessuno è in vista, una fascia in basso con i tre prossimi); in Meteo sul percorso, il punto selezionato è sempre evidenziato.
 - **1.5**: per i settori della Catalogna, il bollettino valanghe dell'ICGC con le sue icone (nell'app) e le pagine ufficiali del BPA (nella scheda della guida); mappa dei fronti del giorno dell'uscita; il bollettino valanghe appare come il BPA ufficiale (grado, situazione primaria e secondaria, distribuzione per esposizione e quota, dimensione, origine spontanea o provocata e tendenza), nell'app e nella scheda della guida; la scheda aggiunge la mappa delle allerte del Meteocat (Catalogna) o di Windy (altrove).
 - **1.4**: la scheda tecnica della guida esce in PDF di più pagine (piano A, mappe e schede dei piani B, A+, piano C, meteo, copertura, valanghe e allegati, con le tracce allegate; stile e materiale per categorie come una scheda fatta a mano); «Condividi» invia un messaggio WhatsApp per i clienti (ritrovo, meteo, abbigliamento, acqua, cibo, parcheggio e link) o la traccia; i punti automatici dicono «Prima della salita» e se ne aggiungono ai bivi complessi.
 - **1.2**: in Meteo → Neve e valanghe, i problemi valanghivi del bollettino (principale e secondario, esposizioni e quota), la tendenza e gli ultimi 7 giorni; nel vento ora per ora, la raffica è separata da «/» (9/67).

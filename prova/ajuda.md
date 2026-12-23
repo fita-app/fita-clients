@@ -197,12 +197,19 @@ A **Configuració → GitHub** pots connectar un repositori per guardar-hi les r
 1. Crea un *fine-grained token* a GitHub, amb accés només als repositoris de rutes i de clients i permís «Contents: Read and write».
 2. Enganxa'l a **Configuració → GitHub** (només dins de l'app; no el passis per xat ni per correu).
 
+## Fita a l'ordinador (Windows)
+paraules: ordinador, windows, pc, programa, escriptori, pantalla gran, portàtil, instal·lar al pc, ordenador, computer, desktop
+porta: marca:ft-nav
+A l'ordinador, Fita es veu diferent: una barra de botons a l'esquerra, el panell de la ruta sempre obert al costat i el mapa a la resta de la pantalla. Passa a la web quan la finestra és prou ample i també al programa **Fita per a Windows**, que s'instal·la des de *Releases* de GitHub amb el fitxer `Fita-…-Windows.exe` (Windows avisa el primer cop: «Més informació» → «Executa igualment»).
+Pots arrossegar un GPX a la finestra per obrir-lo. Dreceres: **Ctrl+O** obrir un GPX, **Ctrl+F** cercar un lloc, **Ctrl+1** mapa, **Ctrl+2** rutes, **Ctrl+3** navegar, **Ctrl+4** meteo, **Ctrl+5** fitxes.
+
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.7**: pantalla pròpia per a l'ordinador (barra a l'esquerra, panell de la ruta fix i mapa gran), arrossegar un GPX per obrir-lo, dreceres de teclat i el programa **Fita per a Windows**.
 - **1.6**: «Compartir → Track GPX» deixa triar el pla: el pla A per al rellotge, cada pla B sol o tots junts.
 - **1.3**: menys botons al mapa: **⋯ Més** agrupa Mostrar camins, Compartir i, en navegació, Noms i Meteo; **Ruta** i **On sóc** són un sol botó que canvia entre veure tota la ruta i anar on ets.
-- **1.7**: en navegació, el botó ⛅ Meteo mostra al mapa la meteo dels punts que queden (icona, temperatura, hora d'arribada amb el ritme d'ara i vent mitjà/ratxa; si no n'hi ha cap a la vista, una franja a baix amb els tres pròxims); a Meteo sobre la ruta, el punt seleccionat sempre surt marcat.
+- **1.2**: en navegació, el botó ⛅ Meteo mostra al mapa la meteo dels punts que queden (icona, temperatura, hora d'arribada amb el ritme d'ara i vent mitjà/ratxa; si no n'hi ha cap a la vista, una franja a baix amb els tres pròxims); a Meteo sobre la ruta, el punt seleccionat sempre surt marcat.
 - **1.5**: als sectors de Catalunya, el butlletí d'allaus de l'ICGC amb les seves icones (a l'app) i les pàgines oficials del BPA (a la fitxa del guia); mapa de fronts del dia de la sortida; el butlletí d'allaus surt com el del BPA (grau, situació primària i secundària, distribució per orientacions i cotes, mida, origen natural o accidental i tendència), a l'app i a la fitxa del guia; a la fitxa, el mapa d'avisos del Meteocat (Catalunya) o de Windy (fora).
 - **1.4**: la fitxa tècnica del guia surt en PDF de diverses pàgines (pla A, mapes i fitxes dels plans B, A+, pla C, meteo, cobertura, allaus i annexos, amb els tracks adjunts; estil i material per categories com una fitxa feta a mà); «Compartir» envia un missatge per WhatsApp per als clients (trobada, meteo, roba, aigua, menjar, aparcament i enllaços) o el track; els punts automàtics diuen «Abans de la pujada» i se n'afegeixen a les cruïlles complexes.
 - **1.2**: a Meteo → Neu i allaus, els problemes d'allaus del butlletí (principal i secundari, orientacions i altitud), la tendència i els últims 7 dies; al vent hora per hora, la ratxa es separa amb «/» (9/67).

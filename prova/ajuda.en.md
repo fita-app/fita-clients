@@ -187,12 +187,19 @@ In **Settings → GitHub** you can connect a repository to save your routes and 
 1. Create a *fine-grained token* on GitHub, with access only to the routes and clients repositories and «Contents: Read and write» permission.
 2. Paste it in **Settings → GitHub** (only inside the app; don't send it by chat or email).
 
+## Fita on the computer (Windows)
+paraules: computer, windows, pc, program, desktop, big screen, laptop, install on pc, ordinador, ordenador
+porta: marca:ft-nav
+On a computer, Fita looks different: a button bar on the left, the route panel always open beside it and the map filling the rest of the screen. This happens on the web when the window is wide enough and also in the **Fita for Windows** program, installed from GitHub *Releases* with the `Fita-…-Windows.exe` file (Windows warns the first time: «More info» → «Run anyway»).
+You can drag a GPX onto the window to open it. Shortcuts: **Ctrl+O** open a GPX, **Ctrl+F** search for a place, **Ctrl+1** map, **Ctrl+2** routes, **Ctrl+3** navigate, **Ctrl+4** weather, **Ctrl+5** sheets.
+
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.7**: a layout of its own for the computer (bar on the left, fixed route panel and big map), drag a GPX to open it, keyboard shortcuts and the **Fita for Windows** program.
 - **1.6**: «Share → GPX track» lets you choose the plan: plan A for the watch, each plan B on its own or all together.
 - **1.3**: fewer map buttons: **⋯ More** groups Show paths, Share and, in navigation, Names and Weather; **Route** and **Where I am** are one button that switches between the whole route and where you are.
-- **1.7**: in navigation, the ⛅ Weather button shows on the map the weather for the points ahead (icon, temperature, arrival time at the current pace and mean/gust wind; if none are in view, a strip at the bottom with the next three); in Weather on the route, the selected point is always marked.
+- **1.2**: in navigation, the ⛅ Weather button shows on the map the weather for the points ahead (icon, temperature, arrival time at the current pace and mean/gust wind; if none are in view, a strip at the bottom with the next three); in Weather on the route, the selected point is always marked.
 - **1.5**: for Catalan sectors, the ICGC avalanche bulletin with its own icons (in the app) and the official BPA pages (in the guide's sheet); fronts map for the day of the outing; the avalanche bulletin looks like the official BPA (level, primary and secondary situation, distribution by aspect and altitude, size, natural or human-triggered origin and tendency), in the app and in the guide's sheet; the sheet adds the Meteocat warnings map (Catalonia) or Windy's (elsewhere).
 - **1.4**: the guide's technical sheet comes out as a multi-page PDF (plan A, plan B maps and cards, A+, plan C, weather, coverage, avalanches and annexes, with the tracks attached; styled like a hand-made sheet, with kit by category); «Share» sends a WhatsApp message for clients (meeting, weather, clothing, water, food, parking and links) or the track; automatic points say «Before the climb» and are added at complex junctions.
 - **1.2**: in Weather → Snow and avalanches, the bulletin's avalanche problems (main and secondary, aspects and elevation), the trend and the last 7 days; in the hourly wind, the gust is separated with «/» (9/67).

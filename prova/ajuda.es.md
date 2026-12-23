@@ -187,12 +187,19 @@ En **Configuración → GitHub** puedes conectar un repositorio para guardar las
 1. Crea un *fine-grained token* en GitHub, con acceso solo a los repositorios de rutas y de clientes y permiso «Contents: Read and write».
 2. Pégalo en **Configuración → GitHub** (solo dentro de la app; no lo pases por chat ni por correo).
 
+## Fita en el ordenador (Windows)
+paraules: ordenador, windows, pc, programa, escritorio, pantalla grande, portátil, instalar en el pc, ordinador, computer, desktop
+porta: marca:ft-nav
+En el ordenador, Fita se ve distinta: una barra de botones a la izquierda, el panel de la ruta siempre abierto al lado y el mapa en el resto de la pantalla. Pasa en la web cuando la ventana es bastante ancha y también en el programa **Fita para Windows**, que se instala desde *Releases* de GitHub con el archivo `Fita-…-Windows.exe` (Windows avisa la primera vez: «Más información» → «Ejecutar de todas formas»).
+Puedes arrastrar un GPX a la ventana para abrirlo. Atajos: **Ctrl+O** abrir un GPX, **Ctrl+F** buscar un lugar, **Ctrl+1** mapa, **Ctrl+2** rutas, **Ctrl+3** navegar, **Ctrl+4** meteo, **Ctrl+5** fichas.
+
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.7**: pantalla propia para el ordenador (barra a la izquierda, panel de la ruta fijo y mapa grande), arrastrar un GPX para abrirlo, atajos de teclado y el programa **Fita para Windows**.
 - **1.6**: «Compartir → Track GPX» deja elegir el plan: el plan A para el reloj, cada plan B solo o todos juntos.
 - **1.3**: menos botones en el mapa: **⋯ Más** agrupa Mostrar caminos, Compartir y, en navegación, Nombres y Meteo; **Ruta** y **Dónde estoy** son un solo botón que cambia entre ver toda la ruta e ir a donde estás.
-- **1.7**: en navegación, el botón ⛅ Meteo muestra en el mapa la meteo de los puntos que quedan (icono, temperatura, hora de llegada con el ritmo actual y viento medio/racha; si no hay ninguno a la vista, una franja abajo con los tres próximos); en Meteo sobre la ruta, el punto seleccionado siempre sale marcado.
+- **1.2**: en navegación, el botón ⛅ Meteo muestra en el mapa la meteo de los puntos que quedan (icono, temperatura, hora de llegada con el ritmo actual y viento medio/racha; si no hay ninguno a la vista, una franja abajo con los tres próximos); en Meteo sobre la ruta, el punto seleccionado siempre sale marcado.
 - **1.5**: en los sectores de Cataluña, el boletín de aludes del ICGC con sus iconos (en la app) y las páginas oficiales del BPA (en la ficha del guía); mapa de frentes del día de la salida; el boletín de aludes sale como el del BPA (grado, situación primaria y secundaria, distribución por orientaciones y cotas, tamaño, origen natural o accidental y tendencia), en la app y en la ficha del guía; en la ficha, el mapa de avisos del Meteocat (Cataluña) o de Windy (fuera).
 - **1.4**: la ficha técnica del guía sale en PDF de varias páginas (plan A, mapas y fichas de los planes B, A+, plan C, meteo, cobertura, aludes y anexos, con los tracks adjuntos; estilo y material por categorías como una ficha hecha a mano); «Compartir» envía un mensaje por WhatsApp para los clientes (encuentro, meteo, ropa, agua, comida, aparcamiento y enlaces) o el track; los puntos automáticos dicen «Antes de la subida» y se añaden en los cruces complejos.
 - **1.2**: en Meteo → Nieve y aludes, los problemas de aludes del boletín (principal y secundario, orientaciones y altitud), la tendencia y los últimos 7 días; en el viento hora a hora, la racha se separa con «/» (9/67).
