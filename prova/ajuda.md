@@ -30,17 +30,17 @@ Toca un resultat i el mapa hi va. A l'editor de rutes també hi ha el botó **�
 ## Crear una ruta nova
 paraules: crear, nova, nou, fer una ruta, dibuixar, traçar, planificar, ruta nueva, crear ruta, new route, draw, plan
 porta: nova
-1. Toca **+ Crear ruta** (al mapa principal o a Més).
+1. Toca el botó **+ Nova ruta** del mapa → **Dibuixar una ruta nova**.
 2. Busca el lloc amb **🔍 Buscar lloc** o mou el mapa fins a la zona.
 3. Obre **Eines** (a l'esquerra) i tria **Sortida 🟢** o **Objectiu 🏁**.
 4. Toca el mapa per anar afegint punts. Amb **Fast-track ⚡** la ruta segueix els camins sola; amb **A mà ✍️** fa línies rectes entre els punts.
 5. Quan acabis, toca **Desar**. L'app calcula temps, desnivell, punts de pas i, si ho has marcat, plans B.
-També pots començar carregant un GPX amb **📂 Carregar GPX**.
+També pots començar carregant un GPX amb **+ Nova ruta → Carregar un GPX**.
 
 ## Carregar un GPX (per exemple de Wikiloc)
 paraules: gpx, importar, carregar, track, fitxer, arxiu, wikiloc, kml, descarregar ruta, cargar, importar gpx, load, import, file
 porta: gpx
-1. Toca **📂 Carregar GPX** al mapa principal (o a l'editor).
+1. Toca **+ Nova ruta** → **Carregar un GPX** al mapa principal (o **📂 Carregar GPX** a l'editor).
 2. Tria el fitxer GPX del mòbil o de l'ordinador.
 3. Surt un menú per triar què vols que faci l'app: importar els punts que porta el GPX, calcular punts de pas automàtics, calcular plans B i calcular el desnivell amb el model del terreny.
 4. Toca **Crear** i la ruta queda desada a **Rutes**.
@@ -50,7 +50,7 @@ A l'editor, **📂 Carregar GPX** afegeix el track a la ruta que estàs editant 
 paraules: wikiloc, buscar rutes, rutes semblants, idees, altres rutes, trobar rutas, buscar rutas, find routes, other routes
 porta: vista:vedit
 A l'editor, el botó **🔎 Buscar rutes** obre Wikiloc a la zona que veus al mapa (abans et confirma quina zona és). També cada resultat del cercador de l'editor té **🔎 Rutes aquí**.
-Quan trobis una ruta, descarrega'n el GPX i torna a Fita amb **📂 Carregar GPX**.
+Quan trobis una ruta, descarrega'n el GPX i torna a Fita amb **+ Nova ruta → Carregar un GPX**.
 
 ## Obrir, canviar o esborrar les meves rutes
 paraules: rutes, les meves rutes, obrir, canviar de ruta, llista, esborrar, eliminar, borrar, abrir, mis rutas, my routes, delete, open
@@ -63,7 +63,7 @@ A **📚 Rutes** (a baix) hi ha totes les teves rutes.
 ## Editar una ruta
 paraules: editar, modificar, canviar, corregir, arreglar, moure punts, editar ruta, edit, modify
 porta: vista:vedit
-Toca **✏️ Editar ruta** (al mapa principal) o **Més → Editar**.
+Toca la targeta de la ruta (a dalt) → **✏️ Editar la ruta**, o **Més → Editar**.
 - **Eines**: afegir tram, sortida, objectiu, refer tram, punt de pas, esborrar punt o tram, dividir en dies, començar de nou.
 - **Pla A / plans B**: tria què edites amb el botó del pla (a l'esquerra).
 - **Fast-track ⚡ / A mà ✍️**: seguir els camins o fer línies rectes.
@@ -93,14 +93,14 @@ Els punts de pas (P1, P2…) marquen llocs importants: colls, fonts, cruïlles, 
 ## Distància, temps i desnivell
 paraules: distància, temps, hores, durada, desnivell, pujada, baixada, quilòmetres, km, quant falta, fet fins ara, perfil, distancia, tiempo, desnivel, time, elevation, distance, profile
 porta: pestanya:final
-Al panell de sota del mapa principal, la pestanya **📏 Distància / Temps / Desnivell** et diu els quilòmetres, les hores i el desnivell de la ruta: el total, el que ja heu fet i el que us falta fins al final (o fins al punt que triïs). Mentre camineu s'actualitza sol amb el GPS.
+Al panell de sota del mapa principal, la pestanya **📏 Resum** et diu els quilòmetres, les hores i el desnivell de la ruta: el total, el que ja heu fet i el que us falta fins al final (o fins al punt que triïs). Mentre camineu s'actualitza sol amb el GPS.
 A la pestanya **⛰️ Perfil** tens el perfil de la ruta, amb les zones d'obaga i de solell.
 Estira el panell cap amunt per veure-ho sencer.
 
 ## Planificació: horaris de pas i hora límit
 paraules: planificació, planificar, horari, horaris, hora de pas, hora límit, hora de tornada, girar cua, ritme, trams, a quina hora, arribarem, planificación, horario, hora límite, ritmo, planning, schedule, turn back time, pace
 porta: pestanya:trams
-La pestanya **📋 Planificació**, al panell de sota del mapa principal, és l'horari de la sortida: per a cada tram i punt de pas, a quina hora hi arribareu segons el vostre ritme i l'hora de sortida, i l'**hora límit** de cada punt: l'última hora a què hi podeu passar per arribar al final a l'hora que voleu.
+La pestanya **🕒 Horari** (també s'obre tocant el resum del dia, a sobre de les pestanyes), al panell de sota del mapa principal, és l'horari de la sortida: per a cada tram i punt de pas, a quina hora hi arribareu segons el vostre ritme i l'hora de sortida, i l'**hora límit** de cada punt: l'última hora a què hi podeu passar per arribar al final a l'hora que voleu.
 - El dia de la sortida, compara l'hora real amb la prevista i saps al moment si aneu bé de temps.
 - L'hora de sortida, el ritme i les parades es canvien a l'editor, a **Nom, data i hores**.
 - El resum de dalt del panell et diu a quina hora arribareu i, si aneu tard, quin pla B us convé i fins a quina hora ho podeu decidir. Si la ruta no cap en un dia, també t'ho diu. Toca'l per obrir la planificació.
@@ -182,7 +182,7 @@ La **fitxa tècnica del guia** surt en PDF A4 de diverses pàgines, com una fitx
 ## Compartir una ruta (WhatsApp o GPX)
 paraules: compartir, enviar, exportar, gpx, descarregar, passar la ruta, whatsapp, compartir ruta, exportar, share, export, send
 porta: marca:m-comp
-Al mapa principal, toca **⋯ Més** → **📤 Compartir** i tria:
+Toca la targeta de la ruta (a dalt) → **📤 Compartir**, o al mapa **⋯ Més** → **📤 Compartir**, i tria:
 - **💬 Missatge per als clients (WhatsApp)**: un missatge amb el dia, l'hora de trobada i de començar a caminar, el punt de trobada, l'avís d'arribar d'hora perquè l'aparcament s'omple, una meteo senzilla, el calçat i la roba, l'aigua, el menjar i els enllaços de la fitxa i del track (si ja els has pujat des de **Fitxes**).
 - **🗺️ Track GPX**: tria què comparteixes. **Pla A** (per al rellotge: COROS, Garmin, Suunto…), amb les cruïlles dels plans B com a punts de pas; **un pla B o A+** sol; o **tots els plans junts**, un track per pla, per a Land, Wikiloc o OsmAnd. Els rellotges i COROS ajunten tots els tracks d'un fitxer en un de sol (i hi dibuixen línies rectes entre l'un i l'altre): per seguir-lo, comparteix un sol pla.
 
@@ -207,6 +207,7 @@ Pots arrossegar un GPX a la finestra per obrir-lo. Dreceres: **Ctrl+O** obrir un
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.7**: un sol botó **+ Nova ruta** (dibuixar, carregar un GPX o obrir una ruta); tocant la targeta de la ruta: editar, compartir, fitxes, canviar o tancar la ruta; el **resum del dia** (arribada, hora límit, marge i plans B) sempre a la vista; pestanyes curtes (Resum, Horari, Perfil, Plans B, Capes); a **Les meves rutes**, tocar una ruta l'obre i la resta va al ⋯.
 - **1.7**: pantalla pròpia per a l'ordinador (barra a l'esquerra, panell de la ruta fix i mapa gran), arrossegar un GPX per obrir-lo, dreceres de teclat i el programa **Fita per a Windows**.
 - **1.7**: menys duplicats: el menú **Més** en tres grups (Preparar la sortida, Durant la sortida i Configuració), el 112 només al botó **SOS**, un sol **Desar** a l'editor, «núvol» en lloc de «repositori», **El meu perfil** per a les fitxes, avisos que no tapen els botons i camins molt més ràpids al mapa.
 - **1.6**: «Compartir → Track GPX» deixa triar el pla: el pla A per al rellotge, cada pla B sol o tots junts.

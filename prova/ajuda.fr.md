@@ -20,7 +20,7 @@ Touche un résultat et la carte s'y rend. Dans l'éditeur d'itinéraires, il y a
 ## Créer un nouvel itinéraire
 paraules: créer, nouveau, nouvelle, faire un itinéraire, dessiner, tracer, planifier, randonnée, crear, nova, new route, draw
 porta: nova
-1. Touche **+ Créer un itinéraire** (sur la carte principale ou dans Plus).
+1. Touche le bouton **+ Nouvel itinéraire** de la carte → **Dessiner un nouvel itinéraire**.
 2. Cherche le lieu avec **🔍 Chercher un lieu** ou déplace la carte jusqu'à la zone.
 3. Ouvre **Outils** (à gauche) et choisis **Départ 🟢** ou **Objectif 🏁**.
 4. Touche la carte pour ajouter des points. Avec **Fast-track ⚡**, l'itinéraire suit les sentiers tout seul ; avec **À la main ✍️**, il trace des lignes droites entre les points.
@@ -30,7 +30,7 @@ Tu peux aussi commencer en chargeant un GPX avec **📂 Charger un GPX**.
 ## Charger un GPX (par exemple de Wikiloc)
 paraules: gpx, importer, charger, trace, fichier, wikiloc, kml, télécharger itinéraire, cargar, carregar, load, import, file
 porta: gpx
-1. Touche **📂 Charger un GPX** sur la carte principale (ou dans l'éditeur).
+1. Touche **+ Nouvel itinéraire** → **Charger un GPX** sur la carte principale (ou **📂 Charger un GPX** dans l'éditeur).
 2. Choisis le fichier GPX du téléphone ou de l'ordinateur.
 3. Un menu te permet de choisir ce que l'app doit faire : importer les points du GPX, calculer des points de passage automatiques, calculer des plans B et calculer le dénivelé avec le modèle de terrain.
 4. Touche **Créer** et l'itinéraire est enregistré dans **Itinéraires**.
@@ -53,7 +53,7 @@ Dans **📚 Itinéraires** (en bas), il y a tous tes itinéraires.
 ## Modifier un itinéraire
 paraules: modifier, éditer, changer, corriger, réparer, déplacer des points, editar, edit
 porta: vista:vedit
-Touche **✏️ Modifier l'itinéraire** (sur la carte principale) ou **Plus → Modifier**.
+Touche la carte de l'itinéraire (en haut) → **✏️ Modifier l'itinéraire**, ou **Plus → Modifier**.
 - **Outils** : ajouter un tronçon, départ, objectif, refaire un tronçon, point de passage, supprimer un point ou un tronçon, diviser en jours, recommencer.
 - **Plan A / plans B** : choisis ce que tu modifies avec le bouton du plan (à gauche).
 - **Fast-track ⚡ / À la main ✍️** : suivre les sentiers ou tracer des lignes droites.
@@ -83,14 +83,14 @@ Les points de passage (P1, P2…) marquent les lieux importants : cols, sources,
 ## Distance, temps et dénivelé
 paraules: distance, temps, heures, durée, dénivelé, montée, descente, kilomètres, km, combien il reste, fait jusqu'ici, profil, distancia, tiempo, desnivel, time, elevation
 porta: pestanya:final
-Dans le panneau sous la carte principale, l'onglet **📏 Distance / Temps / Dénivelé** indique les kilomètres, les heures et le dénivelé de l'itinéraire : le total, ce que vous avez déjà fait et ce qu'il reste jusqu'à la fin (ou jusqu'au point que tu choisis). Pendant la marche, il se met à jour tout seul avec le GPS.
+Dans le panneau sous la carte principale, l'onglet **📏 Résumé** indique les kilomètres, les heures et le dénivelé de l'itinéraire : le total, ce que vous avez déjà fait et ce qu'il reste jusqu'à la fin (ou jusqu'au point que tu choisis). Pendant la marche, il se met à jour tout seul avec le GPS.
 L'onglet **⛰️ Profil** montre le profil de l'itinéraire, avec les versants à l'ombre et au soleil.
 Tire le panneau vers le haut pour tout voir.
 
 ## Planification : horaires de passage et heure limite
 paraules: planification, planifier, horaire, horaires, heure de passage, heure limite, heure de retour, faire demi-tour, rythme, tronçons, à quelle heure, arriverons, planificación, horario, planificació, planning, schedule, pace
 porta: pestanya:trams
-L'onglet **📋 Planification**, dans le panneau sous la carte principale, est l'horaire de la sortie : pour chaque tronçon et point de passage, l'heure à laquelle vous y arriverez selon votre rythme et l'heure de départ, et l'**heure limite** de chaque point : la dernière heure à laquelle vous pouvez y passer pour arriver à la fin à l'heure voulue.
+L'onglet **🕒 Horaire** (il s'ouvre aussi en touchant le résumé du jour, au-dessus des onglets), dans le panneau sous la carte principale, est l'horaire de la sortie : pour chaque tronçon et point de passage, l'heure à laquelle vous y arriverez selon votre rythme et l'heure de départ, et l'**heure limite** de chaque point : la dernière heure à laquelle vous pouvez y passer pour arriver à la fin à l'heure voulue.
 - Le jour de la sortie, compare l'heure réelle avec l'heure prévue et tu sais tout de suite si vous êtes dans les temps.
 - L'heure de départ, le rythme et les pauses se modifient dans l'éditeur, dans **Nom, date et heures**.
 - Le résumé en haut du panneau indique à quelle heure vous arriverez et, si vous êtes en retard, quel plan B vous convient et jusqu'à quelle heure vous pouvez décider. Si l'itinéraire ne tient pas en une journée, il te le dit aussi. Touche-le pour ouvrir la planification.
@@ -172,7 +172,7 @@ La **fiche technique du guide** sort en PDF A4 de plusieurs pages, comme une fic
 ## Partager un itinéraire (WhatsApp ou GPX)
 paraules: partager, envoyer, exporter, gpx, télécharger, passer l'itinéraire, whatsapp, compartir, exportar, share, export
 porta: marca:m-comp
-Sur la carte principale, touche **⋯ Plus** → **📤 Partager** et choisis :
+Touche la carte de l'itinéraire (en haut) → **📤 Partager**, ou sur la carte **⋯ Plus** → **📤 Partager**, et choisis :
 - **💬 Message pour les clients (WhatsApp)** : un message avec le jour, l'heure du rendez-vous et du départ à pied, le point de rendez-vous, le rappel d'arriver tôt car le parking se remplit, une météo simple, les chaussures et vêtements, l'eau, la nourriture et les liens de la fiche et de la trace (si tu les as déjà mis en ligne depuis **Fiches**).
 - **🗺️ Trace GPX** : choisis ce que tu partages. **Plan A** (pour la montre : COROS, Garmin, Suunto…), avec les bifurcations des plans B comme points de passage ; **un plan B ou A+** seul ; ou **tous les plans ensemble**, une trace par plan, pour Land, Wikiloc ou OsmAnd. Les montres et COROS fusionnent toutes les traces d'un fichier en une seule (et tracent des lignes droites entre elles) : pour la suivre, partage un seul plan.
 
@@ -197,6 +197,7 @@ Tu peux glisser un GPX sur la fenêtre pour l'ouvrir. Raccourcis : **Ctrl+O** ou
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.7** : un seul bouton **+ Nouvel itinéraire** (dessiner, charger un GPX ou ouvrir un itinéraire) ; en touchant la carte de l'itinéraire : modifier, partager, fiches, changer ou fermer l'itinéraire ; le **résumé du jour** (arrivée, heure limite, marge et plans B) toujours visible ; onglets courts (Résumé, Horaire, Profil, Plans B, Calques) ; dans **Mes itinéraires**, toucher un itinéraire l'ouvre et le reste est sous ⋯.
 - **1.7** : un affichage propre à l'ordinateur (barre à gauche, panneau de l'itinéraire fixe et grande carte), glisser un GPX pour l'ouvrir, raccourcis clavier et le programme **Fita pour Windows**.
 - **1.7** : moins de doublons : le menu **Plus** en trois groupes (Préparer la sortie, Pendant la sortie et Réglages), le 112 seulement sur le bouton **SOS**, un seul **Enregistrer** dans l'éditeur, « cloud » au lieu de « dépôt », **Mon profil** pour les fiches, des avis qui ne cachent pas les boutons et des chemins beaucoup plus rapides sur la carte.
 - **1.6** : « Partager → Trace GPX » permet de choisir le plan : le plan A pour la montre, chaque plan B seul ou tous ensemble.

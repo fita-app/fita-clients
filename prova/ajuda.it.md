@@ -20,7 +20,7 @@ Tocca un risultato e la mappa ci va. Nell'editor dei percorsi c'è anche il puls
 ## Creare un nuovo percorso
 paraules: creare, nuovo, nuova, fare un percorso, disegnare, tracciare, pianificare, escursione, crear, nova, new route, draw
 porta: nova
-1. Tocca **+ Crea percorso** (sulla mappa principale o in Altro).
+1. Tocca il pulsante **+ Nuovo percorso** della mappa → **Disegnare un nuovo percorso**.
 2. Cerca il luogo con **🔍 Cerca luogo** o sposta la mappa fino alla zona.
 3. Apri **Strumenti** (a sinistra) e scegli **Partenza 🟢** o **Obiettivo 🏁**.
 4. Tocca la mappa per aggiungere punti. Con **Fast-track ⚡** il percorso segue i sentieri da solo; con **A mano ✍️** traccia linee rette tra i punti.
@@ -30,7 +30,7 @@ Puoi anche iniziare caricando un GPX con **📂 Carica GPX**.
 ## Caricare un GPX (per esempio da Wikiloc)
 paraules: gpx, importare, caricare, traccia, file, wikiloc, kml, scaricare percorso, cargar, carregar, load, import
 porta: gpx
-1. Tocca **📂 Carica GPX** sulla mappa principale (o nell'editor).
+1. Tocca **+ Nuovo percorso** → **Caricare un GPX** sulla mappa principale (o **📂 Carica GPX** nell'editor).
 2. Scegli il file GPX dal telefono o dal computer.
 3. Un menu ti fa scegliere cosa deve fare l'app: importare i punti del GPX, calcolare punti di passaggio automatici, calcolare piani B e calcolare il dislivello con il modello del terreno.
 4. Tocca **Crea** e il percorso viene salvato in **Percorsi**.
@@ -53,7 +53,7 @@ In **📚 Percorsi** (in basso) ci sono tutti i tuoi percorsi.
 ## Modificare un percorso
 paraules: modificare, cambiare, correggere, sistemare, spostare punti, editar, edit
 porta: vista:vedit
-Tocca **✏️ Modifica percorso** (sulla mappa principale) o **Altro → Modifica**.
+Tocca la scheda del percorso (in alto) → **✏️ Modificare il percorso**, o **Altro → Modifica**.
 - **Strumenti**: aggiungi tratto, partenza, obiettivo, rifai tratto, punto di passaggio, elimina punto o tratto, dividi in giorni, ricomincia.
 - **Piano A / piani B**: scegli cosa modifichi con il pulsante del piano (a sinistra).
 - **Fast-track ⚡ / A mano ✍️**: seguire i sentieri o tracciare linee rette.
@@ -83,14 +83,14 @@ I punti di passaggio (P1, P2…) segnano i luoghi importanti: colli, sorgenti, i
 ## Distanza, tempo e dislivello
 paraules: distanza, tempo, ore, durata, dislivello, salita, discesa, chilometri, km, quanto manca, fatto finora, profilo, distancia, tiempo, desnivel, time, elevation
 porta: pestanya:final
-Nel pannello sotto la mappa principale, la scheda **📏 Distanza / Tempo / Dislivello** indica i chilometri, le ore e il dislivello del percorso: il totale, quello che avete già fatto e quello che manca fino alla fine (o fino al punto che scegli). Mentre camminate si aggiorna da sola con il GPS.
+Nel pannello sotto la mappa principale, la scheda **📏 Riepilogo** indica i chilometri, le ore e il dislivello del percorso: il totale, quello che avete già fatto e quello che manca fino alla fine (o fino al punto che scegli). Mentre camminate si aggiorna da sola con il GPS.
 La scheda **⛰️ Profilo** mostra il profilo del percorso, con i versanti all'ombra e al sole.
 Trascina il pannello verso l'alto per vederlo tutto.
 
 ## Pianificazione: orari di passaggio e ora limite
 paraules: pianificazione, pianificare, orario, orari, ora di passaggio, ora limite, ora di rientro, tornare indietro, ritmo, tratti, a che ora, arriveremo, planificación, horario, planificació, planning, schedule, pace
 porta: pestanya:trams
-La scheda **📋 Pianificazione**, nel pannello sotto la mappa principale, è l'orario dell'uscita: per ogni tratto e punto di passaggio, l'ora in cui ci arriverete secondo il vostro ritmo e l'ora di partenza, e l'**ora limite** di ogni punto: l'ultima ora in cui potete passarci per arrivare alla fine all'ora che volete.
+La scheda **🕒 Orario** (si apre anche toccando il riepilogo del giorno, sopra le schede), nel pannello sotto la mappa principale, è l'orario dell'uscita: per ogni tratto e punto di passaggio, l'ora in cui ci arriverete secondo il vostro ritmo e l'ora di partenza, e l'**ora limite** di ogni punto: l'ultima ora in cui potete passarci per arrivare alla fine all'ora che volete.
 - Il giorno dell'uscita, confronta l'ora reale con quella prevista e sai subito se siete in orario.
 - L'ora di partenza, il ritmo e le soste si cambiano nell'editor, in **Nome, data e orari**.
 - Il riepilogo in alto nel pannello ti dice a che ora arriverete e, se siete in ritardo, quale piano B vi conviene e fino a che ora potete decidere. Se il percorso non sta in un giorno, te lo dice. Toccalo per aprire la pianificazione.
@@ -172,7 +172,7 @@ La **scheda tecnica della guida** esce in PDF A4 di più pagine, come una scheda
 ## Condividere un percorso (WhatsApp o GPX)
 paraules: condividere, inviare, esportare, gpx, scaricare, passare il percorso, whatsapp, compartir, exportar, share, export
 porta: marca:m-comp
-Sulla mappa principale, tocca **⋯ Altro** → **📤 Condividi** e scegli:
+Tocca la scheda del percorso (in alto) → **📤 Condividi**, oppure sulla mappa **⋯ Altro** → **📤 Condividi**, e scegli:
 - **💬 Messaggio per i clienti (WhatsApp)**: un messaggio con il giorno, l'ora di ritrovo e di partenza a piedi, il punto di ritrovo, l'avviso di arrivare presto perché il parcheggio si riempie, un meteo semplice, calzature e abbigliamento, acqua, cibo e i link della scheda e della traccia (se li hai già caricati da **Schede**).
 - **🗺️ Traccia GPX**: scegli cosa condividere. **Piano A** (per l'orologio: COROS, Garmin, Suunto…), con i bivi dei piani B come punti di passaggio; **un solo piano B o A+**; oppure **tutti i piani insieme**, una traccia per piano, per Land, Wikiloc o OsmAnd. Gli orologi e COROS uniscono tutte le tracce di un file in una sola (e tracciano linee rette tra loro): per seguirla, condividi un solo piano.
 
@@ -197,6 +197,7 @@ Puoi trascinare un GPX sulla finestra per aprirlo. Scorciatoie: **Ctrl+O** aprir
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.7**: un solo pulsante **+ Nuovo percorso** (disegnare, caricare un GPX o aprire un percorso); toccando la scheda del percorso: modificare, condividere, schede, cambiare o chiudere il percorso; il **riepilogo del giorno** (arrivo, ora limite, margine e piani B) sempre in vista; schede corte (Riepilogo, Orario, Profilo, Piani B, Livelli); in **I miei percorsi**, toccare un percorso lo apre e il resto va sotto ⋯.
 - **1.7**: una schermata propria per il computer (barra a sinistra, pannello del percorso fisso e mappa grande), trascinare un GPX per aprirlo, scorciatoie da tastiera e il programma **Fita per Windows**.
 - **1.7**: meno duplicati: il menu **Altro** in tre gruppi (Preparare l'uscita, Durante l'uscita e Impostazioni), il 112 solo sul pulsante **SOS**, un solo **Salva** nell'editor, «cloud» invece di «repository», **Il mio profilo** per le schede, avvisi che non coprono i pulsanti e sentieri molto più veloci sulla mappa.
 - **1.6**: «Condividi → Traccia GPX» permette di scegliere il piano: il piano A per l'orologio, ogni piano B da solo o tutti insieme.

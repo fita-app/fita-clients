@@ -20,7 +20,7 @@ Toca un resultado y el mapa va allí. En el editor de rutas también está el bo
 ## Crear una ruta nueva
 paraules: crear, nueva, nuevo, hacer una ruta, dibujar, trazar, planificar, crear ruta, nova, dibuixar, new route, draw, plan
 porta: nova
-1. Toca **+ Crear ruta** (en el mapa principal o en Más).
+1. Toca el botón **+ Nueva ruta** del mapa → **Dibujar una ruta nueva**.
 2. Busca el lugar con **🔍 Buscar lugar** o mueve el mapa hasta la zona.
 3. Abre **Herramientas** (a la izquierda) y elige **Salida 🟢** u **Objetivo 🏁**.
 4. Toca el mapa para ir añadiendo puntos. Con **Fast-track ⚡** la ruta sigue los caminos sola; con **A mano ✍️** hace líneas rectas entre los puntos.
@@ -30,7 +30,7 @@ También puedes empezar cargando un GPX con **📂 Cargar GPX**.
 ## Cargar un GPX (por ejemplo de Wikiloc)
 paraules: gpx, importar, cargar, track, archivo, fichero, wikiloc, kml, descargar ruta, carregar, fitxer, load, import, file
 porta: gpx
-1. Toca **📂 Cargar GPX** en el mapa principal (o en el editor).
+1. Toca **+ Nueva ruta** → **Cargar un GPX** en el mapa principal (o **📂 Cargar GPX** en el editor).
 2. Elige el archivo GPX del móvil o del ordenador.
 3. Sale un menú para elegir qué quieres que haga la app: importar los puntos que trae el GPX, calcular puntos de paso automáticos, calcular planes B y calcular el desnivel con el modelo del terreno.
 4. Toca **Crear** y la ruta queda guardada en **Rutas**.
@@ -53,7 +53,7 @@ En **📚 Rutas** (abajo) están todas tus rutas.
 ## Editar una ruta
 paraules: editar, modificar, cambiar, corregir, arreglar, mover puntos, canviar, edit, modify
 porta: vista:vedit
-Toca **✏️ Editar ruta** (en el mapa principal) o **Más → Editar**.
+Toca la tarjeta de la ruta (arriba) → **✏️ Editar la ruta**, o **Más → Editar**.
 - **Herramientas**: añadir tramo, salida, objetivo, rehacer tramo, punto de paso, borrar punto o tramo, dividir en días, empezar de nuevo.
 - **Plan A / planes B**: elige qué editas con el botón del plan (a la izquierda).
 - **Fast-track ⚡ / A mano ✍️**: seguir los caminos o hacer líneas rectas.
@@ -83,14 +83,14 @@ Los puntos de paso (P1, P2…) marcan lugares importantes: collados, fuentes, cr
 ## Distancia, tiempo y desnivel
 paraules: distancia, tiempo, horas, duración, desnivel, subida, bajada, kilómetros, km, cuánto falta, hecho hasta ahora, perfil, distància, temps, desnivell, time, elevation, distance, profile
 porta: pestanya:final
-En el panel de debajo del mapa principal, la pestaña **📏 Distancia / Tiempo / Desnivel** te dice los kilómetros, las horas y el desnivel de la ruta: el total, lo que ya habéis hecho y lo que os falta hasta el final (o hasta el punto que elijas). Mientras camináis se actualiza solo con el GPS.
+En el panel de debajo del mapa principal, la pestaña **📏 Resumen** te dice los kilómetros, las horas y el desnivel de la ruta: el total, lo que ya habéis hecho y lo que os falta hasta el final (o hasta el punto que elijas). Mientras camináis se actualiza solo con el GPS.
 En la pestaña **⛰️ Perfil** tienes el perfil de la ruta, con las zonas de umbría y de solana.
 Estira el panel hacia arriba para verlo entero.
 
 ## Planificación: horarios de paso y hora límite
 paraules: planificación, planificar, horario, horarios, hora de paso, hora límite, hora de vuelta, darse la vuelta, ritmo, tramos, a qué hora, llegaremos, planificació, horari, hora límit, planning, schedule, turn back time, pace
 porta: pestanya:trams
-La pestaña **📋 Planificación**, en el panel de debajo del mapa principal, es el horario de la salida: para cada tramo y punto de paso, a qué hora llegaréis según vuestro ritmo y la hora de salida, y la **hora límite** de cada punto: la última hora a la que podéis pasar para llegar al final a la hora que queréis.
+La pestaña **🕒 Horario** (también se abre tocando el resumen del día, encima de las pestañas), en el panel de debajo del mapa principal, es el horario de la salida: para cada tramo y punto de paso, a qué hora llegaréis según vuestro ritmo y la hora de salida, y la **hora límite** de cada punto: la última hora a la que podéis pasar para llegar al final a la hora que queréis.
 - El día de la salida, compara la hora real con la prevista y sabes al momento si vais bien de tiempo.
 - La hora de salida, el ritmo y las paradas se cambian en el editor, en **Nombre, fecha y horas**.
 - El resumen de arriba del panel te dice a qué hora llegaréis y, si vais tarde, qué plan B os conviene y hasta qué hora lo podéis decidir. Si la ruta no cabe en un día, también te lo dice. Tócalo para abrir la planificación.
@@ -172,7 +172,7 @@ La **ficha técnica del guía** sale en PDF A4 de varias páginas, como una fich
 ## Compartir una ruta (WhatsApp o GPX)
 paraules: compartir, enviar, exportar, gpx, descargar, pasar la ruta, whatsapp, compartir ruta, share, export, send
 porta: marca:m-comp
-En el mapa principal, toca **⋯ Más** → **📤 Compartir** y elige:
+Toca la tarjeta de la ruta (arriba) → **📤 Compartir**, o en el mapa **⋯ Más** → **📤 Compartir**, y elige:
 - **💬 Mensaje para los clientes (WhatsApp)**: un mensaje con el día, la hora de encuentro y de empezar a caminar, el punto de encuentro, el aviso de llegar pronto porque el aparcamiento se llena, una meteo sencilla, el calzado y la ropa, el agua, la comida y los enlaces de la ficha y del track (si ya los has subido desde **Fichas**).
 - **🗺️ Track GPX**: elige qué compartes. **Plan A** (para el reloj: COROS, Garmin, Suunto…), con los cruces de los planes B como puntos de paso; **un plan B o A+** solo; o **todos los planes juntos**, un track por plan, para Land, Wikiloc u OsmAnd. Los relojes y COROS juntan todos los tracks de un archivo en uno solo (y dibujan líneas rectas entre ellos): para seguirlo, comparte un solo plan.
 
@@ -197,6 +197,7 @@ Puedes arrastrar un GPX a la ventana para abrirlo. Atajos: **Ctrl+O** abrir un G
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.7**: un solo botón **+ Nueva ruta** (dibujar, cargar un GPX o abrir una ruta); tocando la tarjeta de la ruta: editar, compartir, fichas, cambiar o cerrar la ruta; el **resumen del día** (llegada, hora límite, margen y planes B) siempre a la vista; pestañas cortas (Resumen, Horario, Perfil, Planes B, Capas); en **Mis rutas**, tocar una ruta la abre y el resto va al ⋯.
 - **1.7**: pantalla propia para el ordenador (barra a la izquierda, panel de la ruta fijo y mapa grande), arrastrar un GPX para abrirlo, atajos de teclado y el programa **Fita para Windows**.
 - **1.7**: menos duplicados: el menú **Más** en tres grupos (Preparar la salida, Durante la salida y Configuración), el 112 solo en el botón **SOS**, un solo **Guardar** en el editor, «nube» en lugar de «repositorio», **Mi perfil** para las fichas, avisos que no tapan los botones y caminos mucho más rápidos en el mapa.
 - **1.6**: «Compartir → Track GPX» deja elegir el plan: el plan A para el reloj, cada plan B solo o todos juntos.

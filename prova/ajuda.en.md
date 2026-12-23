@@ -20,7 +20,7 @@ Tap a result and the map goes there. In the route editor there is also the **�
 ## Create a new route
 paraules: create, new, make a route, draw, plot, plan, new route, crear, nova, dibuixar
 porta: nova
-1. Tap **+ Create route** (on the main map or in More).
+1. Tap the map's **+ New route** button → **Draw a new route**.
 2. Find the place with **🔍 Find place** or move the map to the area.
 3. Open **Tools** (on the left) and choose **Start 🟢** or **Goal 🏁**.
 4. Tap the map to add points. With **Fast-track ⚡** the route follows the paths by itself; with **By hand ✍️** it draws straight lines between points.
@@ -30,7 +30,7 @@ You can also start by loading a GPX with **📂 Load GPX**.
 ## Load a GPX (for example from Wikiloc)
 paraules: gpx, import, load, track, file, wikiloc, kml, download route, open file, cargar, carregar, importar
 porta: gpx
-1. Tap **📂 Load GPX** on the main map (or in the editor).
+1. Tap **+ New route** → **Load a GPX** on the main map (or **📂 Load GPX** in the editor).
 2. Choose the GPX file on your phone or computer.
 3. A menu lets you choose what the app should do: import the GPX's own points, work out automatic waypoints, work out plan Bs and calculate the elevation with the terrain model.
 4. Tap **Create** and the route is saved in **Routes**.
@@ -53,7 +53,7 @@ In **📚 Routes** (at the bottom) are all your routes.
 ## Edit a route
 paraules: edit, modify, change, correct, fix, move points, editar, modificar
 porta: vista:vedit
-Tap **✏️ Edit route** (on the main map) or **More → Edit**.
+Tap the route card (at the top) → **✏️ Edit the route**, or **More → Edit**.
 - **Tools**: add section, start, goal, redo section, waypoint, delete point or section, split into days, start again.
 - **Plan A / plan Bs**: choose what you are editing with the plan button (on the left).
 - **Fast-track ⚡ / By hand ✍️**: follow the paths or draw straight lines.
@@ -83,14 +83,14 @@ Waypoints (P1, P2…) mark important places: cols, springs, junctions, huts. The
 ## Distance, time and elevation
 paraules: distance, time, hours, duration, elevation, ascent, descent, climb, kilometres, km, how far, how long left, done so far, profile, distancia, tiempo, desnivel, distància, temps, desnivell
 porta: pestanya:final
-In the panel below the main map, the **📏 Distance / Time / Elevation** tab shows the kilometres, hours and elevation of the route: the total, what you have already done and what is left to the end (or to the point you choose). While you walk it updates by itself with the GPS.
+In the panel below the main map, the **📏 Summary** tab shows the kilometres, hours and elevation of the route: the total, what you have already done and what is left to the end (or to the point you choose). While you walk it updates by itself with the GPS.
 The **⛰️ Profile** tab shows the route profile, with the shady and sunny slopes.
 Drag the panel up to see it all.
 
 ## Planning: passing times and turn-back time
 paraules: planning, plan, schedule, timetable, passing time, turn-back time, turnaround, cut-off, pace, sections, what time, arrive, planificación, horario, planificació, horari, hora límit
 porta: pestanya:trams
-The **📋 Planning** tab, in the panel below the main map, is the timetable of the outing: for each section and waypoint, the time you will get there at your pace and start time, and the **cut-off time** at each point: the latest time you can pass it and still reach the end when you want.
+The **🕒 Schedule** tab (it also opens by tapping the day's summary, above the tabs), in the panel below the main map, is the timetable of the outing: for each section and waypoint, the time you will get there at your pace and start time, and the **cut-off time** at each point: the latest time you can pass it and still reach the end when you want.
 - On the day, compare the real time with the planned one and you know at once whether you are on schedule.
 - Start time, pace and stops are changed in the editor, under **Name, date and times**.
 - The summary at the top of the panel tells you when you will arrive and, if you are running late, which plan B suits you and until what time you can decide. If the route doesn't fit in one day, it tells you that too. Tap it to open the planning.
@@ -172,7 +172,7 @@ The **guide's technical sheet** comes out as a multi-page A4 PDF, like a hand-ma
 ## Share a route (WhatsApp or GPX)
 paraules: share, send, export, gpx, download, pass on the route, whatsapp, share route, compartir, exportar
 porta: marca:m-comp
-On the main map, tap **⋯ More** → **📤 Share** and choose:
+Tap the route card (at the top) → **📤 Share**, or on the map **⋯ More** → **📤 Share**, and choose:
 - **💬 Message for clients (WhatsApp)**: a message with the day, meeting and start time, meeting point, a reminder to arrive early because the car park fills up, a simple forecast, footwear and clothing, water, food and the links to the sheet and the track (if you have already uploaded them from **Sheets**).
 - **🗺️ GPX track**: choose what to share. **Plan A** (for the watch: COROS, Garmin, Suunto…), with the plan B junctions as waypoints; **a single plan B or A+**; or **all plans together**, one track per plan, for Land, Wikiloc or OsmAnd. Watches and COROS merge all the tracks in a file into one (and draw straight lines between them): to follow it, share a single plan.
 
@@ -197,6 +197,7 @@ You can drag a GPX onto the window to open it. Shortcuts: **Ctrl+O** open a GPX,
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.7**: a single **+ New route** button (draw, load a GPX or open a route); tapping the route card: edit, share, sheets, change or close the route; the **day's summary** (arrival, time limit, margin and plan Bs) always in view; short tabs (Summary, Schedule, Profile, Plan Bs, Layers); in **My routes**, tapping a route opens it and the rest goes under ⋯.
 - **1.7**: a layout of its own for the computer (bar on the left, fixed route panel and big map), drag a GPX to open it, keyboard shortcuts and the **Fita for Windows** program.
 - **1.7**: fewer duplicates: the **More** menu in three groups (Prepare the outing, During the outing and Settings), 112 only on the **SOS** button, a single **Save** in the editor, «cloud» instead of «repository», **My profile** for the sheets, notices that don't cover the buttons and much faster paths on the map.
 - **1.6**: «Share → GPX track» lets you choose the plan: plan A for the watch, each plan B on its own or all together.
