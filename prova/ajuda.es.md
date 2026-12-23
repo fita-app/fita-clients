@@ -56,7 +56,7 @@ porta: vista:vedit
 Toca la tarjeta de la ruta (arriba) → **✏️ Editar la ruta**, o **Más → Editar**.
 - **Herramientas**: añadir tramo, salida, objetivo, rehacer tramo, punto de paso, borrar punto o tramo, dividir en días, empezar de nuevo.
 - **Plan A / planes B**: elige qué editas con el botón del plan (a la izquierda).
-- **Fast-track ⚡ / A mano ✍️**: seguir los caminos o hacer líneas rectas.
+- **Fast-track ⚡ / A mano ✍️**: seguir los caminos o hacer líneas rectas. En «Qué camino busca» eliges si el Fast-track va por el camino **más corto** (por defecto: el más rápido, prefiriendo los senderos señalizados GR, PR y SL, que son los que hace todo el mundo) o por el **más suave** (evita las pendientes fuertes aunque sea más largo).
 - **↶** deshace el último cambio; **Descartar** lo deja como estaba; **Guardar** lo guarda y lo vuelve a calcular todo.
 
 ## Dividir una ruta en varios días
@@ -197,6 +197,7 @@ Puedes arrastrar un GPX a la ventana para abrirlo. Atajos: **Ctrl+O** abrir un G
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.7**: el **Fast-track** busca por defecto el camino más corto (el más rápido, prefiriendo los senderos señalizados); en «Qué camino busca» se puede elegir el más suave.
 - **1.7**: un solo botón **+ Nueva ruta** (dibujar, cargar un GPX o abrir una ruta); tocando la tarjeta de la ruta: editar, compartir, fichas, cambiar o cerrar la ruta; el **resumen del día** (llegada, hora límite, margen y planes B) siempre a la vista; pestañas cortas (Resumen, Horario, Perfil, Planes B, Capas); en **Mis rutas**, tocar una ruta la abre y el resto va al ⋯.
 - **1.7**: pantalla propia para el ordenador (barra a la izquierda, panel de la ruta fijo y mapa grande), arrastrar un GPX para abrirlo, atajos de teclado y el programa **Fita para Windows**.
 - **1.7**: menos duplicados: el menú **Más** en tres grupos (Preparar la salida, Durante la salida y Configuración), el 112 solo en el botón **SOS**, un solo **Guardar** en el editor, «nube» en lugar de «repositorio», **Mi perfil** para las fichas, avisos que no tapan los botones y caminos mucho más rápidos en el mapa.

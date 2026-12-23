@@ -56,7 +56,7 @@ porta: vista:vedit
 Tap the route card (at the top) → **✏️ Edit the route**, or **More → Edit**.
 - **Tools**: add section, start, goal, redo section, waypoint, delete point or section, split into days, start again.
 - **Plan A / plan Bs**: choose what you are editing with the plan button (on the left).
-- **Fast-track ⚡ / By hand ✍️**: follow the paths or draw straight lines.
+- **Fast-track ⚡ / By hand ✍️**: follow the paths or draw straight lines. Under «Which path it looks for» you choose whether Fast-track takes the **shortest** path (default: the quickest, preferring waymarked GR, PR and SL trails, the ones everyone uses) or the **gentlest** (avoids steep slopes even if it is longer).
 - **↶** undoes the last change; **Discard** leaves it as it was; **Save** saves it and recalculates everything.
 
 ## Split a route into several days
@@ -197,6 +197,7 @@ You can drag a GPX onto the window to open it. Shortcuts: **Ctrl+O** open a GPX,
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.7**: **Fast-track** now looks for the shortest path by default (the quickest, preferring waymarked trails); under «Which path it looks for» you can choose the gentlest.
 - **1.7**: a single **+ New route** button (draw, load a GPX or open a route); tapping the route card: edit, share, sheets, change or close the route; the **day's summary** (arrival, time limit, margin and plan Bs) always in view; short tabs (Summary, Schedule, Profile, Plan Bs, Layers); in **My routes**, tapping a route opens it and the rest goes under ⋯.
 - **1.7**: a layout of its own for the computer (bar on the left, fixed route panel and big map), drag a GPX to open it, keyboard shortcuts and the **Fita for Windows** program.
 - **1.7**: fewer duplicates: the **More** menu in three groups (Prepare the outing, During the outing and Settings), 112 only on the **SOS** button, a single **Save** in the editor, «cloud» instead of «repository», **My profile** for the sheets, notices that don't cover the buttons and much faster paths on the map.

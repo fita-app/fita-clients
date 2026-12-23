@@ -66,7 +66,7 @@ porta: vista:vedit
 Toca la targeta de la ruta (a dalt) → **✏️ Editar la ruta**, o **Més → Editar**.
 - **Eines**: afegir tram, sortida, objectiu, refer tram, punt de pas, esborrar punt o tram, dividir en dies, començar de nou.
 - **Pla A / plans B**: tria què edites amb el botó del pla (a l'esquerra).
-- **Fast-track ⚡ / A mà ✍️**: seguir els camins o fer línies rectes.
+- **Fast-track ⚡ / A mà ✍️**: seguir els camins o fer línies rectes. A «Quin camí busca» tries si el Fast-track va pel camí **més curt** (per defecte: el més ràpid, preferint els senders senyalitzats GR, PR i SL, que són els que fa tothom) o pel **més suau** (evita els pendents forts encara que sigui més llarg).
 - **↶** desfà l'últim canvi; **Descartar** ho deixa com estava; **Desar** ho guarda i ho torna a calcular tot.
 
 ## Dividir una ruta en diversos dies
@@ -207,6 +207,7 @@ Pots arrossegar un GPX a la finestra per obrir-lo. Dreceres: **Ctrl+O** obrir un
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.7**: el **Fast-track** busca per defecte el camí més curt (el més ràpid, preferint els senders senyalitzats); a «Quin camí busca» es pot triar el més suau.
 - **1.7**: un sol botó **+ Nova ruta** (dibuixar, carregar un GPX o obrir una ruta); tocant la targeta de la ruta: editar, compartir, fitxes, canviar o tancar la ruta; el **resum del dia** (arribada, hora límit, marge i plans B) sempre a la vista; pestanyes curtes (Resum, Horari, Perfil, Plans B, Capes); a **Les meves rutes**, tocar una ruta l'obre i la resta va al ⋯.
 - **1.7**: pantalla pròpia per a l'ordinador (barra a l'esquerra, panell de la ruta fix i mapa gran), arrossegar un GPX per obrir-lo, dreceres de teclat i el programa **Fita per a Windows**.
 - **1.7**: menys duplicats: el menú **Més** en tres grups (Preparar la sortida, Durant la sortida i Configuració), el 112 només al botó **SOS**, un sol **Desar** a l'editor, «núvol» en lloc de «repositori», **El meu perfil** per a les fitxes, avisos que no tapen els botons i camins molt més ràpids al mapa.

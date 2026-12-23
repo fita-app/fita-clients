@@ -56,7 +56,7 @@ porta: vista:vedit
 Tocca la scheda del percorso (in alto) → **✏️ Modificare il percorso**, o **Altro → Modifica**.
 - **Strumenti**: aggiungi tratto, partenza, obiettivo, rifai tratto, punto di passaggio, elimina punto o tratto, dividi in giorni, ricomincia.
 - **Piano A / piani B**: scegli cosa modifichi con il pulsante del piano (a sinistra).
-- **Fast-track ⚡ / A mano ✍️**: seguire i sentieri o tracciare linee rette.
+- **Fast-track ⚡ / A mano ✍️**: seguire i sentieri o tracciare linee rette. In «Quale sentiero cerca» scegli se il Fast-track prende il sentiero **più corto** (predefinito: il più veloce, preferendo i sentieri segnalati GR, PR e SL, quelli che fanno tutti) o il **più dolce** (evita le pendenze forti anche se è più lungo).
 - **↶** annulla l'ultima modifica; **Annulla modifiche** lascia tutto com'era; **Salva** salva e ricalcola tutto.
 
 ## Dividere un percorso in più giorni
@@ -197,6 +197,7 @@ Puoi trascinare un GPX sulla finestra per aprirlo. Scorciatoie: **Ctrl+O** aprir
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.7**: il **Fast-track** cerca per impostazione predefinita il sentiero più corto (il più veloce, preferendo i sentieri segnalati); in «Quale sentiero cerca» si può scegliere il più dolce.
 - **1.7**: un solo pulsante **+ Nuovo percorso** (disegnare, caricare un GPX o aprire un percorso); toccando la scheda del percorso: modificare, condividere, schede, cambiare o chiudere il percorso; il **riepilogo del giorno** (arrivo, ora limite, margine e piani B) sempre in vista; schede corte (Riepilogo, Orario, Profilo, Piani B, Livelli); in **I miei percorsi**, toccare un percorso lo apre e il resto va sotto ⋯.
 - **1.7**: una schermata propria per il computer (barra a sinistra, pannello del percorso fisso e mappa grande), trascinare un GPX per aprirlo, scorciatoie da tastiera e il programma **Fita per Windows**.
 - **1.7**: meno duplicati: il menu **Altro** in tre gruppi (Preparare l'uscita, Durante l'uscita e Impostazioni), il 112 solo sul pulsante **SOS**, un solo **Salva** nell'editor, «cloud» invece di «repository», **Il mio profilo** per le schede, avvisi che non coprono i pulsanti e sentieri molto più veloci sulla mappa.

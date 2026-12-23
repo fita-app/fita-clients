@@ -56,7 +56,7 @@ porta: vista:vedit
 Touche la carte de l'itinéraire (en haut) → **✏️ Modifier l'itinéraire**, ou **Plus → Modifier**.
 - **Outils** : ajouter un tronçon, départ, objectif, refaire un tronçon, point de passage, supprimer un point ou un tronçon, diviser en jours, recommencer.
 - **Plan A / plans B** : choisis ce que tu modifies avec le bouton du plan (à gauche).
-- **Fast-track ⚡ / À la main ✍️** : suivre les sentiers ou tracer des lignes droites.
+- **Fast-track ⚡ / À la main ✍️** : suivre les sentiers ou tracer des lignes droites. Dans « Quel chemin il cherche », tu choisis si le Fast-track prend le chemin **le plus court** (par défaut : le plus rapide, en préférant les sentiers balisés GR, PR et SL, ceux que tout le monde fait) ou **le plus doux** (évite les fortes pentes même s'il est plus long).
 - **↶** annule la dernière modification ; **Abandonner** laisse tout comme avant ; **Enregistrer** enregistre et recalcule tout.
 
 ## Diviser un itinéraire en plusieurs jours
@@ -197,6 +197,7 @@ Tu peux glisser un GPX sur la fenêtre pour l'ouvrir. Raccourcis : **Ctrl+O** ou
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.7** : le **Fast-track** cherche par défaut le chemin le plus court (le plus rapide, en préférant les sentiers balisés) ; dans « Quel chemin il cherche », on peut choisir le plus doux.
 - **1.7** : un seul bouton **+ Nouvel itinéraire** (dessiner, charger un GPX ou ouvrir un itinéraire) ; en touchant la carte de l'itinéraire : modifier, partager, fiches, changer ou fermer l'itinéraire ; le **résumé du jour** (arrivée, heure limite, marge et plans B) toujours visible ; onglets courts (Résumé, Horaire, Profil, Plans B, Calques) ; dans **Mes itinéraires**, toucher un itinéraire l'ouvre et le reste est sous ⋯.
 - **1.7** : un affichage propre à l'ordinateur (barre à gauche, panneau de l'itinéraire fixe et grande carte), glisser un GPX pour l'ouvrir, raccourcis clavier et le programme **Fita pour Windows**.
 - **1.7** : moins de doublons : le menu **Plus** en trois groupes (Préparer la sortie, Pendant la sortie et Réglages), le 112 seulement sur le bouton **SOS**, un seul **Enregistrer** dans l'éditeur, « cloud » au lieu de « dépôt », **Mon profil** pour les fiches, des avis qui ne cachent pas les boutons et des chemins beaucoup plus rapides sur la carte.
