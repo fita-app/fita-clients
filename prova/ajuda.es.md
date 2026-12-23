@@ -181,12 +181,14 @@ paraules: sin cobertura, offline, sin internet, sin conexión, descargar mapas, 
 porta: conf:mem-sec
 Las rutas quedan guardadas en el móvil. Los mapas y caminos que has mirado también se guardan, y en **Configuración → Memoria del móvil** puedes ver qué ocupa cada cosa. Antes de salir, mira la ruta entera en los mapas que usarás para que queden guardados.
 
-## Guardar las rutas en la nube (GitHub)
-paraules: github, nube, sincronizar, copia, backup, subir rutas, token, compartir con el compañero, repositorio, núvol, sincronitzar, sync, cloud
+## Guardar las rutas en la nube
+paraules: github, nube, sincronizar, copia, backup, subir rutas, token, compartir con el compañero, repositorio, núvol, sincronitzar, sync, cloud, correu, codi, pla de pagament, gratuït, email, code, plan
 porta: conf:g-sec
-En **Configuración → GitHub** puedes conectar un repositorio para guardar las rutas y verlas desde otros móviles.
-1. Crea un *fine-grained token* en GitHub, con acceso solo a los repositorios de rutas y de clientes y permiso «Contents: Read and write».
-2. Pégalo en **Configuración → GitHub** (solo dentro de la app; no lo pases por chat ni por correo).
+En **Configuración → ☁️ Nube** entras con tu correo: te llega un código de 6 cifras y ya estás dentro, sin contraseñas. Después, en **Mis rutas**, el botón **☁️ Subir a la nube** guarda la ruta y la tienes en cualquier móvil u ordenador donde entres con el mismo correo.
+- **Plan gratuito**: hasta 2 rutas en la nube.
+- **Plan de pago**: rutas ilimitadas y los tracks (GPX) subidos a la nube, enlazados a las fichas para los clientes. Se activa con un código en **Configuración → ☁️ Nube → Pasar al plan de pago**.
+- **Salir de la nube** cierra la sesión en ese aparato; las rutas se quedan en el móvil y en la nube.
+El equipo de Fita puede usar GitHub en **Avanzado · GitHub** (token solo dentro de la app; no lo pases por chat ni por correo).
 
 ## Fita en el ordenador (Windows)
 paraules: ordenador, windows, pc, programa, escritorio, pantalla grande, portátil, instalar en el pc, ordinador, computer, desktop
@@ -197,6 +199,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.7**: **☁️ Nube** para los clientes: entrar con el correo y un código, 2 rutas en el plan gratuito y rutas ilimitadas y tracks para las fichas en el plan de pago.
 - **1.7**: planes B mejores: atajos que se saltan un bucle o una cima y vuelven al plan A; refugios y salidas a carretera solo si se llega claramente antes que al final y bajando; desnivel más realista al corregir las altitudes con el modelo del terreno.
 - **1.7**: el **Fast-track** busca por defecto el camino más corto (el más rápido, prefiriendo los senderos señalizados); en «Qué camino busca» se puede elegir el más suave.
 - **1.7**: un solo botón **+ Nueva ruta** (dibujar, cargar un GPX o abrir una ruta); tocando la tarjeta de la ruta: editar, compartir, fichas, cambiar o cerrar la ruta; el **resumen del día** (llegada, hora límite, margen y planes B) siempre a la vista; pestañas cortas (Resumen, Horario, Perfil, Planes B, Capas); en **Mis rutas**, tocar una ruta la abre y el resto va al ⋯.

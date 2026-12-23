@@ -181,12 +181,14 @@ paraules: sans réseau, hors ligne, offline, sans internet, sans connexion, tél
 porta: conf:mem-sec
 Les itinéraires sont enregistrés sur le téléphone. Les cartes et les sentiers que tu as consultés sont aussi gardés, et dans **Réglages → Mémoire du téléphone** tu peux voir ce que chaque chose occupe. Avant de partir, regarde tout l'itinéraire sur les cartes que tu utiliseras pour qu'elles soient enregistrées.
 
-## Enregistrer les itinéraires dans le cloud (GitHub)
-paraules: github, cloud, nuage, synchroniser, copie, sauvegarde, envoyer les itinéraires, token, partager avec le partenaire, dépôt, nube, núvol, sync
+## Enregistrer les itinéraires dans le cloud
+paraules: github, cloud, nuage, synchroniser, copie, sauvegarde, envoyer les itinéraires, token, partager avec le partenaire, dépôt, nube, núvol, sync, correu, codi, pla de pagament, gratuït, email, code, plan
 porta: conf:g-sec
-Dans **Réglages → GitHub**, tu peux connecter un dépôt pour y enregistrer les itinéraires et les voir depuis d'autres téléphones.
-1. Crée un *fine-grained token* sur GitHub, avec accès uniquement aux dépôts des itinéraires et des clients et l'autorisation « Contents: Read and write ».
-2. Colle-le dans **Réglages → GitHub** (uniquement dans l'app ; ne l'envoie ni par chat ni par e-mail).
+Dans **Réglages → ☁️ Cloud**, tu entres avec ton e-mail : tu reçois un code à 6 chiffres et c'est fait, sans mot de passe. Ensuite, dans **Mes itinéraires**, le bouton **☁️ Envoyer dans le cloud** enregistre l'itinéraire et tu le retrouves sur tout mobile ou ordinateur où tu entres avec le même e-mail.
+- **Formule gratuite** : jusqu'à 2 itinéraires dans le cloud.
+- **Formule payante** : itinéraires illimités et traces (GPX) envoyées dans le cloud, liées aux fiches pour les clients. Elle s'active avec un code dans **Réglages → ☁️ Cloud → Passer à la formule payante**.
+- **Se déconnecter du cloud** ferme la session sur cet appareil ; les itinéraires restent sur le mobile et dans le cloud.
+L'équipe Fita peut utiliser GitHub dans **Avancé · GitHub** (jeton seulement dans l'app ; ne l'envoie ni par chat ni par e-mail).
 
 ## Fita sur l'ordinateur (Windows)
 paraules: ordinateur, windows, pc, programme, bureau, grand écran, portable, installer sur le pc, ordinador, computer, desktop
@@ -197,6 +199,7 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.7** : **☁️ Cloud** pour les clients : entrer avec l'e-mail et un code, 2 itinéraires avec la formule gratuite, itinéraires illimités et traces pour les fiches avec la formule payante.
 - **1.7** : de meilleurs plans B : raccourcis qui sautent une boucle ou un sommet et rejoignent le plan A ; refuges et sorties vers une route seulement si on y arrive nettement avant la fin, et en descendant ; dénivelé plus réaliste en corrigeant les altitudes avec le modèle du terrain.
 - **1.7** : le **Fast-track** cherche par défaut le chemin le plus court (le plus rapide, en préférant les sentiers balisés) ; dans « Quel chemin il cherche », on peut choisir le plus doux.
 - **1.7** : un seul bouton **+ Nouvel itinéraire** (dessiner, charger un GPX ou ouvrir un itinéraire) ; en touchant la carte de l'itinéraire : modifier, partager, fiches, changer ou fermer l'itinéraire ; le **résumé du jour** (arrivée, heure limite, marge et plans B) toujours visible ; onglets courts (Résumé, Horaire, Profil, Plans B, Calques) ; dans **Mes itinéraires**, toucher un itinéraire l'ouvre et le reste est sous ⋯.

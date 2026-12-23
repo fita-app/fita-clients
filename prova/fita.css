@@ -641,3 +641,9 @@ body.fita:not(.ft-gran):not(.nav) #m-avis{top:calc(var(--st) + var(--ft-top) + 6
 
 /* Fita per a Windows: sense l'apartat de memòria del mòbil */
 body.ft-windows #mem-sec{display:none!important}
+
+/* núvol de Fita (Configuració) */
+.nv-estat{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border-radius:14px;background:#eef6f1;border-left:4px solid #2e8b57;margin:4px 0 10px}
+.nv-estat.pag{background:#fff7e0;border-left-color:#d4a017}
+.nv-estat b{font:700 15px Inter,system-ui,sans-serif;color:var(--pis)}.nv-estat span{font:600 13px Inter,system-ui,sans-serif;color:var(--pis)}.nv-estat small{color:var(--gris);font-size:12.5px}
+.nv-pag{border:1px solid var(--vora);border-radius:12px;padding:8px 10px;margin:8px 0}.nv-pag summary{font-weight:700;cursor:pointer}

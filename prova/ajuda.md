@@ -191,12 +191,14 @@ paraules: sense cobertura, offline, sense internet, sense connexió, descarregar
 porta: conf:mem-sec
 Les rutes queden desades al mòbil. Els mapes i camins que has mirat també es guarden, i a **Configuració → Memòria del mòbil** pots veure què ocupa cada cosa. Abans de sortir, mira la ruta sencera als mapes que faràs servir perquè quedin desats.
 
-## Guardar les rutes al núvol (GitHub)
-paraules: github, núvol, sincronitzar, còpia, backup, pujar rutes, token, compartir amb el company, repositori, nube, sincronizar, sync, cloud
+## Guardar les rutes al núvol
+paraules: github, núvol, sincronitzar, còpia, backup, pujar rutes, token, compartir amb el company, repositori, nube, sincronizar, sync, cloud, correu, codi, pla de pagament, gratuït, email, code, plan
 porta: conf:g-sec
-A **Configuració → GitHub** pots connectar un repositori per guardar-hi les rutes i veure-les des d'altres mòbils.
-1. Crea un *fine-grained token* a GitHub, amb accés només als repositoris de rutes i de clients i permís «Contents: Read and write».
-2. Enganxa'l a **Configuració → GitHub** (només dins de l'app; no el passis per xat ni per correu).
+A **Configuració → ☁️ Núvol** entres amb el teu correu: t'arriba un codi de 6 xifres i ja hi ets, sense contrasenyes. Després, a **Les meves rutes**, el botó **☁️ Penjar al núvol** desa la ruta i la tens a qualsevol mòbil o ordinador on entris amb el mateix correu.
+- **Pla gratuït**: fins a 2 rutes al núvol.
+- **Pla de pagament**: rutes il·limitades i els tracks (GPX) penjats al núvol, enllaçats a les fitxes per als clients. S'activa amb un codi a **Configuració → ☁️ Núvol → Passar al pla de pagament**.
+- **Sortir del núvol** tanca la sessió en aquell aparell; les rutes es queden al mòbil i al núvol.
+L'equip de Fita pot fer servir GitHub a **Avançat · GitHub** (token només dins de l'app; no el passis per xat ni per correu).
 
 ## Fita a l'ordinador (Windows)
 paraules: ordinador, windows, pc, programa, escriptori, pantalla gran, portàtil, instal·lar al pc, ordenador, computer, desktop
@@ -207,6 +209,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.7**: **☁️ Núvol** per als clients: entrar amb el correu i un codi, 2 rutes al pla gratuït i rutes il·limitades i tracks per a les fitxes al pla de pagament.
 - **1.7**: plans B millors: dreceres que se salten un bucle o un cim i tornen al pla A; refugis i sortides a carretera només si s'hi arriba clarament abans que al final i baixant; desnivell més realista en corregir les alçades amb el model del terreny.
 - **1.7**: el **Fast-track** busca per defecte el camí més curt (el més ràpid, preferint els senders senyalitzats); a «Quin camí busca» es pot triar el més suau.
 - **1.7**: un sol botó **+ Nova ruta** (dibuixar, carregar un GPX o obrir una ruta); tocant la targeta de la ruta: editar, compartir, fitxes, canviar o tancar la ruta; el **resum del dia** (arribada, hora límit, marge i plans B) sempre a la vista; pestanyes curtes (Resum, Horari, Perfil, Plans B, Capes); a **Les meves rutes**, tocar una ruta l'obre i la resta va al ⋯.

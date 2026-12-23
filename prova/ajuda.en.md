@@ -181,12 +181,14 @@ paraules: no signal, offline, no internet, no connection, download maps, save ma
 porta: conf:mem-sec
 Routes are saved on the phone. The maps and paths you have looked at are also kept, and in **Settings → Phone storage** you can see how much each thing takes up. Before you go, look at the whole route on the maps you will use so they are saved.
 
-## Save routes to the cloud (GitHub)
-paraules: github, cloud, sync, synchronise, copy, backup, upload routes, token, share with partner, repository, nube, núvol, sincronizar
+## Save routes to the cloud
+paraules: github, cloud, sync, synchronise, copy, backup, upload routes, token, share with partner, repository, nube, núvol, sincronizar, correu, codi, pla de pagament, gratuït, email, code, plan
 porta: conf:g-sec
-In **Settings → GitHub** you can connect a repository to save your routes and see them on other phones.
-1. Create a *fine-grained token* on GitHub, with access only to the routes and clients repositories and «Contents: Read and write» permission.
-2. Paste it in **Settings → GitHub** (only inside the app; don't send it by chat or email).
+In **Settings → ☁️ Cloud** you sign in with your email: you get a 6-digit code and you're in, no passwords. Then, in **My routes**, the **☁️ Upload to the cloud** button saves the route and you have it on any phone or computer where you sign in with the same email.
+- **Free plan**: up to 2 routes in the cloud.
+- **Paid plan**: unlimited routes and the tracks (GPX) uploaded to the cloud, linked to the sheets for clients. It is activated with a code in **Settings → ☁️ Cloud → Switch to the paid plan**.
+- **Sign out of the cloud** ends the session on that device; routes stay on the phone and in the cloud.
+The Fita team can use GitHub under **Advanced · GitHub** (token only inside the app; don't send it by chat or email).
 
 ## Fita on the computer (Windows)
 paraules: computer, windows, pc, program, desktop, big screen, laptop, install on pc, ordinador, ordenador
@@ -197,6 +199,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.7**: **☁️ Cloud** for clients: sign in with email and a code, 2 routes on the free plan and unlimited routes and tracks for the sheets on the paid plan.
 - **1.7**: better plan Bs: shortcuts that skip a loop or a summit and rejoin plan A; huts and road exits only if you get there clearly sooner than to the end, and downhill; more realistic elevation gain when correcting heights with the terrain model.
 - **1.7**: **Fast-track** now looks for the shortest path by default (the quickest, preferring waymarked trails); under «Which path it looks for» you can choose the gentlest.
 - **1.7**: a single **+ New route** button (draw, load a GPX or open a route); tapping the route card: edit, share, sheets, change or close the route; the **day's summary** (arrival, time limit, margin and plan Bs) always in view; short tabs (Summary, Schedule, Profile, Plan Bs, Layers); in **My routes**, tapping a route opens it and the rest goes under ⋯.

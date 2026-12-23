@@ -181,12 +181,14 @@ paraules: senza copertura, offline, senza internet, senza connessione, scaricare
 porta: conf:mem-sec
 I percorsi restano salvati sul telefono. Anche le mappe e i sentieri che hai guardato vengono conservati, e in **Impostazioni → Memoria del telefono** puoi vedere quanto occupa ogni cosa. Prima di partire, guarda tutto il percorso sulle mappe che userai perché restino salvate.
 
-## Salvare i percorsi nel cloud (GitHub)
-paraules: github, cloud, nuvola, sincronizzare, copia, backup, caricare percorsi, token, condividere con il compagno, repository, nube, núvol, sync
+## Salvare i percorsi nel cloud
+paraules: github, cloud, nuvola, sincronizzare, copia, backup, caricare percorsi, token, condividere con il compagno, repository, nube, núvol, sync, correu, codi, pla de pagament, gratuït, email, code, plan
 porta: conf:g-sec
-In **Impostazioni → GitHub** puoi collegare un repository per salvarci i percorsi e vederli da altri telefoni.
-1. Crea un *fine-grained token* su GitHub, con accesso solo ai repository dei percorsi e dei clienti e permesso «Contents: Read and write».
-2. Incollalo in **Impostazioni → GitHub** (solo dentro l'app; non inviarlo via chat né per e-mail).
+In **Impostazioni → ☁️ Cloud** entri con la tua email: ricevi un codice di 6 cifre e sei dentro, senza password. Poi, in **I miei percorsi**, il pulsante **☁️ Carica nel cloud** salva il percorso e lo ritrovi su qualsiasi telefono o computer dove entri con la stessa email.
+- **Piano gratuito**: fino a 2 percorsi nel cloud.
+- **Piano a pagamento**: percorsi illimitati e tracce (GPX) caricate nel cloud, collegate alle schede per i clienti. Si attiva con un codice in **Impostazioni → ☁️ Cloud → Passa al piano a pagamento**.
+- **Esci dal cloud** chiude la sessione su quel dispositivo; i percorsi restano sul telefono e nel cloud.
+Il team di Fita può usare GitHub in **Avanzate · GitHub** (token solo dentro l'app; non inviarlo per chat o email).
 
 ## Fita sul computer (Windows)
 paraules: computer, windows, pc, programma, desktop, schermo grande, portatile, installare sul pc, ordinador, ordenador
@@ -197,6 +199,7 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.7**: **☁️ Cloud** per i clienti: entrare con l'email e un codice, 2 percorsi nel piano gratuito e percorsi illimitati e tracce per le schede nel piano a pagamento.
 - **1.7**: piani B migliori: scorciatoie che saltano un anello o una cima e tornano al piano A; rifugi e uscite su strada solo se ci si arriva chiaramente prima che alla fine e in discesa; dislivello più realistico correggendo le quote con il modello del terreno.
 - **1.7**: il **Fast-track** cerca per impostazione predefinita il sentiero più corto (il più veloce, preferendo i sentieri segnalati); in «Quale sentiero cerca» si può scegliere il più dolce.
 - **1.7**: un solo pulsante **+ Nuovo percorso** (disegnare, caricare un GPX o aprire un percorso); toccando la scheda del percorso: modificare, condividere, schede, cambiare o chiudere il percorso; il **riepilogo del giorno** (arrivo, ora limite, margine e piani B) sempre in vista; schede corte (Riepilogo, Orario, Profilo, Piani B, Livelli); in **I miei percorsi**, toccare un percorso lo apre e il resto va sotto ⋯.
