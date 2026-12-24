@@ -28,7 +28,7 @@ Al mapa principal, escriu el nom al cercador de dalt (per exemple «Pedraforca»
 Toca un resultat i el mapa hi va. A l'editor de rutes també hi ha el botó **🔍 Buscar lloc**, a la columna de la dreta.
 
 ## Crear una ruta nova
-paraules: crear, nova, nou, fer una ruta, dibuixar, traçar, planificar, ruta nueva, crear ruta, new route, draw, plan
+paraules: waypoints, wpt, kml, punts, crear, nova, nou, fer una ruta, dibuixar, traçar, planificar, ruta nueva, crear ruta, new route, draw, plan
 porta: nova
 1. Toca el botó **+ Nova ruta** del mapa → **Dibuixar una ruta nova**.
 2. Busca el lloc amb **🔍 Buscar lloc** o mou el mapa fins a la zona.
@@ -36,6 +36,8 @@ porta: nova
 4. Toca el mapa per anar afegint punts. Amb **Fast-track ⚡** la ruta segueix els camins sola; amb **A mà ✍️** fa línies rectes entre els punts.
 5. Quan acabis, toca **Desar**. L'app calcula temps, desnivell, punts de pas i, si ho has marcat, plans B.
 També pots començar carregant un GPX amb **+ Nova ruta → Carregar un GPX**.
+
+**Carregar waypoints** (GPX o KML, per exemple els punts que et passa un client): **+ Nova ruta → 📍 Carregar waypoints**, o a l'editor **Eines → 📍 Carregar waypoints**. A l'ordinador, també pots arrossegar el fitxer a sobre del mapa (si només té waypoints). Surten com a marques amb el nom: toca **🔗 Connectar-los automàticament** (la ruta hi passa en l'ordre del fitxer, pels camins) o ves-los tocant tu (la ruta hi va exacta). En desar, els waypoints per on passa la ruta són punts de pas amb el seu nom; els altres es queden com a punts d'interès al mapa. Els pots canviar de nom o treure a **Punts de pas → Waypoints carregats**.
 
 ## Carregar un GPX (per exemple de Wikiloc)
 paraules: gpx, importar, carregar, track, fitxer, arxiu, wikiloc, kml, descarregar ruta, cargar, importar gpx, load, import, file
@@ -97,10 +99,14 @@ Al panell de sota del mapa principal, la pestanya **📏 Resum** et diu els quil
 Estira el panell cap amunt per veure-ho sencer.
 **Perfil al mapa** (també en navegació): al menú **⋯** del mapa, **⛰️ Perfil** mostra o amaga el perfil altimètric a sota del mapa, semitransparent. Es pot pintar per **Obaga / solell**, **% de pendent** o **Un sol color**. Passant el ratolí o el dit pel perfil veus al mapa on és aquell punt, amb l'alçada, els km i el pendent; tocant-lo, el mapa s'hi centra.
 
+**Tocar un pla al mapa**: toca la línia del pla A o d'un pla B (o A+) i surt el seu resum: km, desnivell, temps en marxa, d'on surt i on torna, i quant guanyes o perds respecte al pla A. El pla tocat queda ressaltat i la resta, més apagada. Torna-hi a tocar (o ✕) per treure-ho.
+
+**Plans B en navegació (com al TwoNav)**: uns 150 m abans de la cruïlla d'un pla B, Fita et pregunta si vols fer-lo. **Sí** → passa a seguir el pla B (el mapa el ressalta i els km, el temps i l'arribada es compten pel pla B). **No** → el pla B queda descartat per a aquesta sortida. Amb el botó **🔀 Pla A ▾** de la navegació pots canviar de pla quan vulguis. A **Configuració** pots desactivar la pregunta o canviar la distància (100, 150 o 300 m).
+
 ## Planificació: horaris de pas i hora límit
 paraules: planificació, planificar, horari, horaris, hora de pas, hora límit, hora de tornada, girar cua, ritme, trams, a quina hora, arribarem, planificación, horario, hora límite, ritmo, planning, schedule, turn back time, pace
 porta: pestanya:trams
-La pestanya **🕒 Horari** (també s'obre tocant el resum del dia, a sobre de les pestanyes), al panell de sota del mapa principal, és l'horari de la sortida: per a cada tram i punt de pas, a quina hora hi arribareu segons el vostre ritme i l'hora de sortida, i l'**hora límit** de cada punt: l'última hora a què hi podeu passar per arribar al final a l'hora que voleu.
+La pestanya **🕒 Horari**, al panell de sota del mapa principal, és l'horari de la sortida: per a cada tram i punt de pas, a quina hora hi arribareu segons el vostre ritme i l'hora de sortida, i l'**hora límit** de cada punt: l'última hora a què hi podeu passar per arribar al final a l'hora que voleu.
 - El dia de la sortida, compara l'hora real amb la prevista i saps al moment si aneu bé de temps.
 - L'hora de sortida, el ritme i les parades es canvien a l'editor, a **Nom, data i hores**.
 - El resum de dalt del panell et diu a quina hora arribareu i, si aneu tard, quin pla B us convé i fins a quina hora ho podeu decidir. Si la ruta no cap en un dia, també t'ho diu. Toca'l per obrir la planificació.
@@ -209,6 +215,8 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.14**: **carregar waypoints** (GPX o KML) per crear una ruta: connectar-los sols o a mà; a l'ordinador, arrossegant el fitxer al mapa; els que no són a la ruta es queden com a punts d'interès.
+- **1.13**: toca un pla al mapa per veure'n el resum (ressaltat); en navegació, pregunta a la cruïlla de cada pla B i botó **🔀 Pla A ▾** per canviar de pla; fora la franja del límit i els plans B de sobre les pestanyes.
 - **1.12**: el perfil al mapa es queda quiet a sobre del panell; si obres el panell, el tapa.
 - **1.11**: la fitxa del client penja el track al núvol de Fita (pla de pagament) perquè l'enllaç «Descarregar el track» del PDF funcioni, i els avisos ja no parlen del token de GitHub.
 - **1.9**: el perfil altimètric és només a sobre del mapa (també en navegació), amb la llegenda dels colors; ja no hi ha la pestanya Perfil. Al núvol, **☁️ Penjar totes les rutes del mòbil**.

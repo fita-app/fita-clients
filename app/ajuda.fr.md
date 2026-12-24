@@ -27,6 +27,8 @@ porta: nova
 5. Quand tu as fini, touche **Enregistrer**. L'app calcule les temps, le dénivelé, les points de passage et, si tu l'as coché, les plans B.
 Tu peux aussi commencer en chargeant un GPX avec **📂 Charger un GPX**.
 
+**Charger des waypoints** (GPX ou KML, par exemple les points qu'un client t'envoie) : **+ Nouvel itinéraire → 📍 Charger des waypoints**, ou dans l'éditeur **Outils → 📍 Charger des waypoints**. Sur l'ordinateur, tu peux aussi glisser le fichier sur la carte (s'il n'a que des waypoints). Ils apparaissent comme des repères avec leur nom : touche **🔗 Les relier automatiquement** (l'itinéraire y passe dans l'ordre du fichier, par les chemins) ou touche-les un par un (l'itinéraire y va exactement). À l'enregistrement, les waypoints par où passe l'itinéraire deviennent des points de passage avec leur nom ; les autres restent des points d'intérêt sur la carte. Tu peux les renommer ou les enlever dans **Points de passage → Waypoints chargés**.
+
 ## Charger un GPX (par exemple de Wikiloc)
 paraules: gpx, importer, charger, trace, fichier, wikiloc, kml, télécharger itinéraire, cargar, carregar, load, import, file
 porta: gpx
@@ -87,10 +89,14 @@ Dans le panneau sous la carte principale, l'onglet **📏 Résumé** indique les
 Tire le panneau vers le haut pour tout voir.
 **Profil sur la carte** (aussi en navigation) : dans le menu **⋯** de la carte, **⛰️ Profil** affiche ou masque le profil altimétrique sous la carte, semi-transparent. On peut le colorer par **Ubac / adret**, **% de pente** ou **Une seule couleur**. En passant la souris ou le doigt sur le profil, tu vois ce point sur la carte, avec l'altitude, les km et la pente ; en le touchant, la carte s'y centre.
 
+**Toucher un plan sur la carte** : touche la ligne du plan A ou d'un plan B (ou A+) pour voir son résumé : km, dénivelé, temps de marche, d'où il part et où il rejoint, et ce que tu gagnes ou perds par rapport au plan A. Le plan touché est mis en évidence et le reste, atténué. Touche-le encore (ou ✕) pour l'enlever.
+
+**Plans B en navigation (comme sur TwoNav)** : environ 150 m avant le croisement d'un plan B, Fita te demande si tu veux le faire. **Oui** → il suit le plan B (mis en évidence sur la carte, km, temps et arrivée comptés sur le plan B). **Non** → ce plan B est écarté pour cette sortie. Avec le bouton **🔀 Plan A ▾** en navigation, tu peux changer de plan quand tu veux. Dans **Réglages**, tu peux désactiver la question ou changer la distance (100, 150 ou 300 m).
+
 ## Planification : horaires de passage et heure limite
 paraules: planification, planifier, horaire, horaires, heure de passage, heure limite, heure de retour, faire demi-tour, rythme, tronçons, à quelle heure, arriverons, planificación, horario, planificació, planning, schedule, pace
 porta: pestanya:trams
-L'onglet **🕒 Horaire** (il s'ouvre aussi en touchant le résumé du jour, au-dessus des onglets), dans le panneau sous la carte principale, est l'horaire de la sortie : pour chaque tronçon et point de passage, l'heure à laquelle vous y arriverez selon votre rythme et l'heure de départ, et l'**heure limite** de chaque point : la dernière heure à laquelle vous pouvez y passer pour arriver à la fin à l'heure voulue.
+L'onglet **🕒 Horaire**, dans le panneau sous la carte principale, est l'horaire de la sortie : pour chaque tronçon et point de passage, l'heure à laquelle vous y arriverez selon votre rythme et l'heure de départ, et l'**heure limite** de chaque point : la dernière heure à laquelle vous pouvez y passer pour arriver à la fin à l'heure voulue.
 - Le jour de la sortie, compare l'heure réelle avec l'heure prévue et tu sais tout de suite si vous êtes dans les temps.
 - L'heure de départ, le rythme et les pauses se modifient dans l'éditeur, dans **Nom, date et heures**.
 - Le résumé en haut du panneau indique à quelle heure vous arriverez et, si vous êtes en retard, quel plan B vous convient et jusqu'à quelle heure vous pouvez décider. Si l'itinéraire ne tient pas en une journée, il te le dit aussi. Touche-le pour ouvrir la planification.
@@ -199,6 +205,8 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.14** : **charger des waypoints** (GPX ou KML) pour créer un itinéraire : les relier automatiquement ou à la main ; sur l'ordinateur, en glissant le fichier sur la carte ; ceux qui ne sont pas sur l'itinéraire restent des points d'intérêt.
+- **1.13** : touche un plan sur la carte pour voir son résumé (mis en évidence) ; en navigation, question à chaque croisement de plan B et bouton **🔀 Plan A ▾** pour changer de plan ; la bande de la limite et des plans B au-dessus des onglets disparaît.
 - **1.12** : le profil sur la carte reste fixe au-dessus du panneau ; si tu ouvres le panneau, il le couvre.
 - **1.11** : la fiche du client envoie la trace dans le cloud de Fita (formule payante) pour que le lien « Télécharger la trace » du PDF fonctionne, et les avis ne parlent plus du jeton GitHub.
 - **1.9** : le profil altimétrique est maintenant seulement sur la carte (aussi en navigation), avec la légende des couleurs ; il n'y a plus d'onglet Profil. Dans le cloud, **☁️ Envoyer tous les itinéraires de l'appareil**.

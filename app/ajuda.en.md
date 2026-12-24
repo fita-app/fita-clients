@@ -27,6 +27,8 @@ porta: nova
 5. When you're done, tap **Save**. The app works out times, elevation, waypoints and, if you ticked it, plan Bs.
 You can also start by loading a GPX with **📂 Load GPX**.
 
+**Load waypoints** (GPX or KML, for example the points a client sends you): **+ New route → 📍 Load waypoints**, or in the editor **Tools → 📍 Load waypoints**. On the computer you can also drag the file onto the map (if it only has waypoints). They appear as named markers: tap **🔗 Connect them automatically** (the route goes through them in file order, along the paths) or tap them one by one yourself (the route goes exactly there). When saving, the waypoints the route goes through become waypoints of the route with their name; the rest stay as points of interest on the map. You can rename or remove them in **Waypoints → Loaded waypoints**.
+
 ## Load a GPX (for example from Wikiloc)
 paraules: gpx, import, load, track, file, wikiloc, kml, download route, open file, cargar, carregar, importar
 porta: gpx
@@ -87,10 +89,14 @@ In the panel below the main map, the **📏 Summary** tab shows the kilometres, 
 Drag the panel up to see it all.
 **Profile on the map** (also when navigating): in the map's **⋯** menu, **⛰️ Profile** shows or hides the elevation profile under the map, semi-transparent. It can be coloured by **Shady / sunny side**, **% gradient** or **Single colour**. Moving the mouse or your finger along the profile shows that point on the map, with altitude, km and gradient; tapping it centres the map there.
 
+**Tap a plan on the map**: tap the line of plan A or of a plan B (or A+) to see its summary: km, elevation, time on the move, where it leaves and rejoins, and how much you gain or lose compared with plan A. The tapped plan is highlighted and the rest is faded. Tap it again (or ✕) to clear it.
+
+**Plan Bs when navigating (as in TwoNav)**: about 150 m before a plan B junction, Fita asks whether you want to take it. **Yes** → it follows plan B (highlighted on the map, with km, time and arrival counted along plan B). **No** → that plan B is skipped for this outing. With the **🔀 Plan A ▾** button while navigating you can switch plans at any time. In **Settings** you can turn the question off or change the distance (100, 150 or 300 m).
+
 ## Planning: passing times and turn-back time
 paraules: planning, plan, schedule, timetable, passing time, turn-back time, turnaround, cut-off, pace, sections, what time, arrive, planificación, horario, planificació, horari, hora límit
 porta: pestanya:trams
-The **🕒 Schedule** tab (it also opens by tapping the day's summary, above the tabs), in the panel below the main map, is the timetable of the outing: for each section and waypoint, the time you will get there at your pace and start time, and the **cut-off time** at each point: the latest time you can pass it and still reach the end when you want.
+The **🕒 Schedule** tab, in the panel below the main map, is the timetable of the outing: for each section and waypoint, the time you will get there at your pace and start time, and the **cut-off time** at each point: the latest time you can pass it and still reach the end when you want.
 - On the day, compare the real time with the planned one and you know at once whether you are on schedule.
 - Start time, pace and stops are changed in the editor, under **Name, date and times**.
 - The summary at the top of the panel tells you when you will arrive and, if you are running late, which plan B suits you and until what time you can decide. If the route doesn't fit in one day, it tells you that too. Tap it to open the planning.
@@ -199,6 +205,8 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.14**: **load waypoints** (GPX or KML) to create a route: connect them automatically or by hand; on the computer, by dragging the file onto the map; the ones not on the route stay as points of interest.
+- **1.13**: tap a plan on the map to see its summary (highlighted); when navigating, a question at each plan B junction and a **🔀 Plan A ▾** button to switch plans; the limit and plan B strip above the tabs is gone.
 - **1.12**: the profile on the map stays put above the panel; opening the panel covers it.
 - **1.11**: the client sheet uploads the track to the Fita cloud (paid plan) so the PDF's «Download the track» link works, and the notices no longer mention the GitHub token.
 - **1.9**: the elevation profile is now only on the map (also when navigating), with a colour legend; the Profile tab is gone. In the cloud, **☁️ Upload all routes on this device**.

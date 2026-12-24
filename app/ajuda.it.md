@@ -27,6 +27,8 @@ porta: nova
 5. Quando hai finito, tocca **Salva**. L'app calcola tempi, dislivello, punti di passaggio e, se l'hai spuntato, piani B.
 Puoi anche iniziare caricando un GPX con **📂 Carica GPX**.
 
+**Caricare waypoint** (GPX o KML, per esempio i punti che ti manda un cliente): **+ Nuovo percorso → 📍 Carica waypoint**, oppure nell'editor **Strumenti → 📍 Carica waypoint**. Sul computer puoi anche trascinare il file sulla mappa (se ha solo waypoint). Compaiono come segnaposto con il nome: tocca **🔗 Collegali automaticamente** (il percorso ci passa nell'ordine del file, lungo i sentieri) o toccali uno a uno (il percorso ci va esatto). Al salvataggio, i waypoint dove passa il percorso diventano punti di passaggio con il loro nome; gli altri restano punti di interesse sulla mappa. Puoi rinominarli o toglierli in **Punti di passaggio → Waypoint caricati**.
+
 ## Caricare un GPX (per esempio da Wikiloc)
 paraules: gpx, importare, caricare, traccia, file, wikiloc, kml, scaricare percorso, cargar, carregar, load, import
 porta: gpx
@@ -87,10 +89,14 @@ Nel pannello sotto la mappa principale, la scheda **📏 Riepilogo** indica i ch
 Trascina il pannello verso l'alto per vederlo tutto.
 **Profilo sulla mappa** (anche in navigazione): nel menu **⋯** della mappa, **⛰️ Profilo** mostra o nasconde il profilo altimetrico sotto la mappa, semitrasparente. Si può colorare per **Bacìo / solatìo**, **% di pendenza** o **Un solo colore**. Passando il mouse o il dito sul profilo vedi quel punto sulla mappa, con quota, km e pendenza; toccandolo, la mappa si centra lì.
 
+**Toccare un piano sulla mappa**: tocca la linea del piano A o di un piano B (o A+) per vederne il riepilogo: km, dislivello, tempo di cammino, da dove parte e dove si ricongiunge, e quanto guadagni o perdi rispetto al piano A. Il piano toccato viene evidenziato e il resto attenuato. Toccalo di nuovo (o ✕) per toglierlo.
+
+**Piani B in navigazione (come su TwoNav)**: circa 150 m prima dell'incrocio di un piano B, Fita ti chiede se vuoi farlo. **Sì** → segue il piano B (evidenziato sulla mappa, con km, tempo e arrivo calcolati sul piano B). **No** → quel piano B viene scartato per questa uscita. Con il pulsante **🔀 Piano A ▾** in navigazione puoi cambiare piano quando vuoi. In **Impostazioni** puoi disattivare la domanda o cambiare la distanza (100, 150 o 300 m).
+
 ## Pianificazione: orari di passaggio e ora limite
 paraules: pianificazione, pianificare, orario, orari, ora di passaggio, ora limite, ora di rientro, tornare indietro, ritmo, tratti, a che ora, arriveremo, planificación, horario, planificació, planning, schedule, pace
 porta: pestanya:trams
-La scheda **🕒 Orario** (si apre anche toccando il riepilogo del giorno, sopra le schede), nel pannello sotto la mappa principale, è l'orario dell'uscita: per ogni tratto e punto di passaggio, l'ora in cui ci arriverete secondo il vostro ritmo e l'ora di partenza, e l'**ora limite** di ogni punto: l'ultima ora in cui potete passarci per arrivare alla fine all'ora che volete.
+La scheda **🕒 Orario**, nel pannello sotto la mappa principale, è l'orario dell'uscita: per ogni tratto e punto di passaggio, l'ora in cui ci arriverete secondo il vostro ritmo e l'ora di partenza, e l'**ora limite** di ogni punto: l'ultima ora in cui potete passarci per arrivare alla fine all'ora che volete.
 - Il giorno dell'uscita, confronta l'ora reale con quella prevista e sai subito se siete in orario.
 - L'ora di partenza, il ritmo e le soste si cambiano nell'editor, in **Nome, data e orari**.
 - Il riepilogo in alto nel pannello ti dice a che ora arriverete e, se siete in ritardo, quale piano B vi conviene e fino a che ora potete decidere. Se il percorso non sta in un giorno, te lo dice. Toccalo per aprire la pianificazione.
@@ -199,6 +205,8 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.14**: **caricare waypoint** (GPX o KML) per creare un percorso: collegarli da soli o a mano; sul computer, trascinando il file sulla mappa; quelli fuori dal percorso restano punti di interesse.
+- **1.13**: tocca un piano sulla mappa per vederne il riepilogo (evidenziato); in navigazione, domanda a ogni incrocio di piano B e pulsante **🔀 Piano A ▾** per cambiare piano; tolta la fascia del limite e dei piani B sopra le schede.
 - **1.12**: il profilo sulla mappa resta fermo sopra il pannello; se apri il pannello, lo copre.
 - **1.11**: la scheda del cliente carica la traccia nel cloud di Fita (piano a pagamento) perché il link «Scarica la traccia» del PDF funzioni, e gli avvisi non parlano più del token GitHub.
 - **1.9**: il profilo altimetrico ora è solo sulla mappa (anche in navigazione), con la legenda dei colori; non c'è più la scheda Profilo. Nel cloud, **☁️ Carica tutti i percorsi del dispositivo**.
