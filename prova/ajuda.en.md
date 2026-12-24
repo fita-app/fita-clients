@@ -208,7 +208,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
-- **1.19**: **I do the whole route and arrive on time** always works out the pace needed to arrive at the time set (before, if you didn't change the arrival time, it used the hiking pace or yours); it warns if the time isn't possible.
+- **1.19**: **I do the whole route and arrive on time** always works out the pace needed to arrive at the time set (before, if you didn't change the arrival time, it used the hiking pace or yours); it warns if the time isn't possible. The average pace needed is shown in the option itself and on the route card.
 - **1.18**: the editor is much smoother when dragging the map with many paths and trails loaded.
 - **1.17**: when connecting waypoints automatically, the last one is connected too even if it's where the route starts (loop routes); if the route doesn't return to the start, the **↩️ Back to the start** button closes it.
 - **1.15**: Fita appears in the phone's **Open with…** and **Share** for GPX, WPT and KML files; on Android, **📍 Load waypoints** now lets you pick .wpt files.

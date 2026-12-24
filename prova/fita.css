@@ -694,3 +694,5 @@ body.ft-gran.ft-amaga:not(.nav) #ft-sh{display:none!important}
 body.ft-gran.ft-amaga :is(#tmap,#ft-top,#ft-dies,#ft-nou,#ft-edit,#ft-conf,#ft-gpx,#m-avis,#ft-mais){--pan:0px}
 #fe-ppw #ed-pwl input[data-pwk]{flex:0 0 76px!important;width:76px!important;text-align:center;font-weight:700!important}
 body.ft-gran #ft-amaga-b.fora{display:none!important}
+
+.rit-m small .rit-v{font-size:1.25em;color:var(--ok,#1f7a4d);font-weight:800}
