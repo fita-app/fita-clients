@@ -208,6 +208,8 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.20**: le funzioni con Claude usano **Sonnet 5.6** e **Opus 5.6** (chi aveva la versione 5.5 passa da solo), con una ricerca sul web più precisa. Se la risposta è troncata o manca un punto, ora te lo dice. Nel **cloud**, i percorsi e le tracce molto grandi si scaricano interi.
+- **1.20**: la mappa non resta più bianca fuori dalla zona della mappa scelta (p. es. ICGC sull'Aneto): si usa da sola la mappa consigliata di quella zona; Catalogna, Andorra, Aragona e Rossiglione si distinguono meglio ai confini.
 - **1.19**: **Faccio tutto il percorso e arrivo in orario** calcola sempre il ritmo necessario per arrivare all'ora indicata (prima, se non cambiavi l'ora di arrivo, usava il ritmo escursionistico o il tuo); avvisa se l'ora non è possibile. La media da tenere appare nell'opzione stessa e nella scheda del percorso.
 - **1.18**: l'editor è molto più fluido trascinando la mappa con molti sentieri caricati.
 - **1.17**: collegando i waypoint automaticamente, si collega anche l'ultimo anche se è dove inizia il percorso (anelli); se il percorso non torna all'inizio, il pulsante **↩️ Torna all'inizio** lo chiude.

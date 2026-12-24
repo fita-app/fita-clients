@@ -208,6 +208,8 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.20**: the Claude features use **Sonnet 5.6** and **Opus 5.6** (anyone on version 5.5 moves automatically), with more accurate web search. If the reply is cut off or a point is missing, the app now tells you. In the **cloud**, very large routes and tracks now download in full.
+- **1.20**: the map no longer goes blank outside the area of the chosen map (e.g. ICGC at Aneto): the recommended map for that area is used automatically; Catalonia, Andorra, Aragon and Roussillon are told apart better at the borders.
 - **1.19**: **I do the whole route and arrive on time** always works out the pace needed to arrive at the time set (before, if you didn't change the arrival time, it used the hiking pace or yours); it warns if the time isn't possible. The average pace needed is shown in the option itself and on the route card.
 - **1.18**: the editor is much smoother when dragging the map with many paths and trails loaded.
 - **1.17**: when connecting waypoints automatically, the last one is connected too even if it's where the route starts (loop routes); if the route doesn't return to the start, the **↩️ Back to the start** button closes it.

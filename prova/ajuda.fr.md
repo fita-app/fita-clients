@@ -208,6 +208,8 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.20** : les fonctions avec Claude utilisent **Sonnet 5.6** et **Opus 5.6** (le passage depuis la version 5.5 est automatique), avec une recherche web plus précise. Si la réponse est coupée ou s'il manque un point, l'app te le dit maintenant. Dans le **cloud**, les itinéraires et les traces très volumineux se téléchargent désormais en entier.
+- **1.20** : la carte ne reste plus blanche hors de la zone de la carte choisie (p. ex. ICGC à l'Aneto) : la carte recommandée de la zone s'affiche toute seule ; Catalogne, Andorre, Aragon et Roussillon se distinguent mieux aux frontières.
 - **1.19** : **Je fais tout l'itinéraire et j'arrive à l'heure** calcule toujours le rythme nécessaire pour arriver à l'heure indiquée (avant, si tu ne changeais pas l'heure d'arrivée, il utilisait le rythme de randonnée ou le tien) ; il prévient si l'heure n'est pas possible. La moyenne à tenir s'affiche dans l'option et sur la carte de l'itinéraire.
 - **1.18** : l'éditeur est beaucoup plus fluide en faisant glisser la carte avec beaucoup de chemins et de sentiers chargés.
 - **1.17** : en reliant les waypoints automatiquement, le dernier est aussi relié même s'il est au départ (boucles) ; si l'itinéraire ne revient pas au départ, le bouton **↩️ Revenir au départ** le ferme.
