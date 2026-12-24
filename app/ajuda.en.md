@@ -27,7 +27,7 @@ porta: nova
 5. When you're done, tap **Save**. The app works out times, elevation, waypoints and, if you ticked it, plan Bs.
 You can also start by loading a GPX with **📂 Load GPX**.
 
-**Load waypoints** (GPX or KML, for example the points a client sends you): **+ New route → 📍 Load waypoints**, or in the editor **Tools → 📍 Load waypoints**. On the computer you can also drag the file onto the map (if it only has waypoints). They appear as named markers: tap **🔗 Connect them automatically** (the route goes through them in file order, along the paths) or tap them one by one yourself (the route goes exactly there). When saving, the waypoints the route goes through become waypoints of the route with their name; the rest stay as points of interest on the map. You can rename or remove them in **Waypoints → Loaded waypoints**.
+**Load waypoints** (GPX, KML or WPT from TwoNav/CompeGPS and OziExplorer, for example the points a client sends you): **+ New route → 📍 Load waypoints**, or in the editor **Tools → 📍 Load waypoints**. On the computer you can also drag the file onto the map (if it only has waypoints). They appear as named markers: tap **🔗 Connect them automatically** (the route goes through them in file order, along the paths) or tap them one by one yourself (the route goes exactly there). When saving, the waypoints the route goes through become waypoints of the route with their name; the rest stay as points of interest on the map. You can rename or remove them in **Waypoints → Loaded waypoints**.
 
 ## Load a GPX (for example from Wikiloc)
 paraules: gpx, import, load, track, file, wikiloc, kml, download route, open file, cargar, carregar, importar
@@ -82,6 +82,7 @@ Waypoints (P1, P2…) mark important places: cols, springs, junctions, huts. The
 - To change its name or notes: the editor's **🚩 Waypoints** button.
 - In **More → Briefing and points** you have the script for each point to explain to the group.
 
+In the editor, under **Waypoints**, you can also change the point's **code** (P1, P4c…): it's what appears on the map, in the schedule and on the sheets; the point's notes follow it.
 ## Distance, time and elevation
 paraules: distance, time, hours, duration, elevation, ascent, descent, climb, kilometres, km, how far, how long left, done so far, profile, distancia, tiempo, desnivel, distància, temps, desnivell
 porta: pestanya:final
@@ -202,10 +203,13 @@ porta: marca:ft-nav
 On a computer, Fita looks different: a button bar on the left, the route panel always open beside it and the map filling the rest of the screen. This happens on the web when the window is wide enough and also in the **Fita for Windows** program, installed from GitHub *Releases* with the `Fita-…-Windows.exe` file (Windows warns the first time: «More info» → «Run anyway»).
 In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: the route to the routes folder and its GPX files to the tracks folder), **Desar com a…** (Save as, you choose where), **Obre una ruta o un GPX…** (Open, Ctrl+O) and options to choose both folders (by default Documents\Fita\Rutes and Documents\Fita\Tracks). You can drag a GPX onto the window to open it. Shortcuts: **Ctrl+O** open a GPX, **Ctrl+F** search for a place, **Ctrl+1** map, **Ctrl+2** routes, **Ctrl+3** weather, **Ctrl+4** sheets, **Ctrl+5** settings. On the computer there is no Navigate button: navigation is for the phone. You can also change them in **Settings → Folders**. **Esc** exits full screen.
 
+**Hide the panel**: the **◀** tab on the edge of the route panel (or **Ctrl+B**, or View → Hide or show the panel) hides it and the map fills the screen; **▶** brings it back.
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
-- **1.14**: **load waypoints** (GPX or KML) to create a route: connect them automatically or by hand; on the computer, by dragging the file onto the map; the ones not on the route stay as points of interest.
+- **1.14**: in the editor, change the **code** of waypoints (P1, P4c…); on the computer, **hide the route panel** (◀ or Ctrl+B) and the waypoint list is no longer cut off.
+- **1.14**: WPT files from TwoNav/CompeGPS and OziExplorer (UTM too) in **📍 Load waypoints**; on the computer, also with File → Open.
+- **1.13**: **load waypoints** (GPX or KML) to create a route: connect them automatically or by hand; on the computer, by dragging the file onto the map; the ones not on the route stay as points of interest.
 - **1.13**: tap a plan on the map to see its summary (highlighted); when navigating, a question at each plan B junction and a **🔀 Plan A ▾** button to switch plans; the limit and plan B strip above the tabs is gone.
 - **1.12**: the profile on the map stays put above the panel; opening the panel covers it.
 - **1.11**: the client sheet uploads the track to the Fita cloud (paid plan) so the PDF's «Download the track» link works, and the notices no longer mention the GitHub token.

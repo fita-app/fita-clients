@@ -27,7 +27,7 @@ porta: nova
 5. Quand tu as fini, touche **Enregistrer**. L'app calcule les temps, le dénivelé, les points de passage et, si tu l'as coché, les plans B.
 Tu peux aussi commencer en chargeant un GPX avec **📂 Charger un GPX**.
 
-**Charger des waypoints** (GPX ou KML, par exemple les points qu'un client t'envoie) : **+ Nouvel itinéraire → 📍 Charger des waypoints**, ou dans l'éditeur **Outils → 📍 Charger des waypoints**. Sur l'ordinateur, tu peux aussi glisser le fichier sur la carte (s'il n'a que des waypoints). Ils apparaissent comme des repères avec leur nom : touche **🔗 Les relier automatiquement** (l'itinéraire y passe dans l'ordre du fichier, par les chemins) ou touche-les un par un (l'itinéraire y va exactement). À l'enregistrement, les waypoints par où passe l'itinéraire deviennent des points de passage avec leur nom ; les autres restent des points d'intérêt sur la carte. Tu peux les renommer ou les enlever dans **Points de passage → Waypoints chargés**.
+**Charger des waypoints** (GPX, KML ou WPT de TwoNav/CompeGPS et OziExplorer, par exemple les points qu'un client t'envoie) : **+ Nouvel itinéraire → 📍 Charger des waypoints**, ou dans l'éditeur **Outils → 📍 Charger des waypoints**. Sur l'ordinateur, tu peux aussi glisser le fichier sur la carte (s'il n'a que des waypoints). Ils apparaissent comme des repères avec leur nom : touche **🔗 Les relier automatiquement** (l'itinéraire y passe dans l'ordre du fichier, par les chemins) ou touche-les un par un (l'itinéraire y va exactement). À l'enregistrement, les waypoints par où passe l'itinéraire deviennent des points de passage avec leur nom ; les autres restent des points d'intérêt sur la carte. Tu peux les renommer ou les enlever dans **Points de passage → Waypoints chargés**.
 
 ## Charger un GPX (par exemple de Wikiloc)
 paraules: gpx, importer, charger, trace, fichier, wikiloc, kml, télécharger itinéraire, cargar, carregar, load, import, file
@@ -82,6 +82,7 @@ Les points de passage (P1, P2…) marquent les lieux importants : cols, sources,
 - Pour changer son nom ou ses notes : bouton **🚩 Points de passage** de l'éditeur.
 - Dans **Plus → Briefing et points**, tu as le texte de chaque point pour l'expliquer au groupe.
 
+Dans l'éditeur, dans **Points de passage**, tu peux aussi changer le **code** du point (P1, P4c…) : c'est celui de la carte, de l'horaire et des fiches ; les notes du point le suivent.
 ## Distance, temps et dénivelé
 paraules: distance, temps, heures, durée, dénivelé, montée, descente, kilomètres, km, combien il reste, fait jusqu'ici, profil, distancia, tiempo, desnivel, time, elevation
 porta: pestanya:final
@@ -202,10 +203,13 @@ porta: marca:ft-nav
 Sur l'ordinateur, Fita s'affiche autrement : une barre de boutons à gauche, le panneau de l'itinéraire toujours ouvert à côté et la carte sur le reste de l'écran. C'est le cas sur le web quand la fenêtre est assez large, et aussi dans le programme **Fita pour Windows**, qui s'installe depuis les *Releases* de GitHub avec le fichier `Fita-…-Windows.exe` (Windows avertit la première fois : « Informations complémentaires » → « Exécuter quand même »).
 Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enregistrer, Ctrl+S : l'itinéraire dans le dossier des itinéraires et ses GPX dans celui des traces), **Desar com a…** (Enregistrer sous, tu choisis où), **Obre una ruta o un GPX…** (Ouvrir, Ctrl+O) et le choix des deux dossiers (par défaut Documents\Fita\Rutes et Documents\Fita\Tracks). Tu peux glisser un GPX sur la fenêtre pour l'ouvrir. Raccourcis : **Ctrl+O** ouvrir un GPX, **Ctrl+F** chercher un lieu, **Ctrl+1** carte, **Ctrl+2** itinéraires, **Ctrl+3** météo, **Ctrl+4** fiches, **Ctrl+5** réglages. Sur l'ordinateur, il n'y a pas de bouton Naviguer : la navigation est pour le mobile. Tu peux aussi les changer dans **Réglages → Dossiers**. **Échap** quitte le plein écran.
 
+**Masquer le panneau** : l'onglet **◀** au bord du panneau de l'itinéraire (ou **Ctrl+B**, ou Affichage → Masquer ou afficher le panneau) le masque et la carte occupe tout l'écran ; **▶** le fait revenir.
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
-- **1.14** : **charger des waypoints** (GPX ou KML) pour créer un itinéraire : les relier automatiquement ou à la main ; sur l'ordinateur, en glissant le fichier sur la carte ; ceux qui ne sont pas sur l'itinéraire restent des points d'intérêt.
+- **1.14** : dans l'éditeur, changer le **code** des points de passage (P1, P4c…) ; sur l'ordinateur, **masquer le panneau** de l'itinéraire (◀ ou Ctrl+B) et la liste des points de passage n'est plus coupée.
+- **1.14** : WPT de TwoNav/CompeGPS et OziExplorer (aussi en UTM) dans **📍 Charger des waypoints** ; sur l'ordinateur, aussi avec Fichier → Ouvrir.
+- **1.13** : **charger des waypoints** (GPX ou KML) pour créer un itinéraire : les relier automatiquement ou à la main ; sur l'ordinateur, en glissant le fichier sur la carte ; ceux qui ne sont pas sur l'itinéraire restent des points d'intérêt.
 - **1.13** : touche un plan sur la carte pour voir son résumé (mis en évidence) ; en navigation, question à chaque croisement de plan B et bouton **🔀 Plan A ▾** pour changer de plan ; la bande de la limite et des plans B au-dessus des onglets disparaît.
 - **1.12** : le profil sur la carte reste fixe au-dessus du panneau ; si tu ouvres le panneau, il le couvre.
 - **1.11** : la fiche du client envoie la trace dans le cloud de Fita (formule payante) pour que le lien « Télécharger la trace » du PDF fonctionne, et les avis ne parlent plus du jeton GitHub.

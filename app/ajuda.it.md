@@ -27,7 +27,7 @@ porta: nova
 5. Quando hai finito, tocca **Salva**. L'app calcola tempi, dislivello, punti di passaggio e, se l'hai spuntato, piani B.
 Puoi anche iniziare caricando un GPX con **📂 Carica GPX**.
 
-**Caricare waypoint** (GPX o KML, per esempio i punti che ti manda un cliente): **+ Nuovo percorso → 📍 Carica waypoint**, oppure nell'editor **Strumenti → 📍 Carica waypoint**. Sul computer puoi anche trascinare il file sulla mappa (se ha solo waypoint). Compaiono come segnaposto con il nome: tocca **🔗 Collegali automaticamente** (il percorso ci passa nell'ordine del file, lungo i sentieri) o toccali uno a uno (il percorso ci va esatto). Al salvataggio, i waypoint dove passa il percorso diventano punti di passaggio con il loro nome; gli altri restano punti di interesse sulla mappa. Puoi rinominarli o toglierli in **Punti di passaggio → Waypoint caricati**.
+**Caricare waypoint** (GPX, KML o WPT di TwoNav/CompeGPS e OziExplorer, per esempio i punti che ti manda un cliente): **+ Nuovo percorso → 📍 Carica waypoint**, oppure nell'editor **Strumenti → 📍 Carica waypoint**. Sul computer puoi anche trascinare il file sulla mappa (se ha solo waypoint). Compaiono come segnaposto con il nome: tocca **🔗 Collegali automaticamente** (il percorso ci passa nell'ordine del file, lungo i sentieri) o toccali uno a uno (il percorso ci va esatto). Al salvataggio, i waypoint dove passa il percorso diventano punti di passaggio con il loro nome; gli altri restano punti di interesse sulla mappa. Puoi rinominarli o toglierli in **Punti di passaggio → Waypoint caricati**.
 
 ## Caricare un GPX (per esempio da Wikiloc)
 paraules: gpx, importare, caricare, traccia, file, wikiloc, kml, scaricare percorso, cargar, carregar, load, import
@@ -82,6 +82,7 @@ I punti di passaggio (P1, P2…) segnano i luoghi importanti: colli, sorgenti, i
 - Per cambiarne il nome o le note: pulsante **🚩 Punti di passaggio** dell'editor.
 - In **Altro → Briefing e punti** hai il testo di ogni punto da spiegare al gruppo.
 
+Nell'editor, in **Punti di passaggio**, puoi anche cambiare il **codice** del punto (P1, P4c…): è quello che appare sulla mappa, nell'orario e nelle schede; le note del punto lo seguono.
 ## Distanza, tempo e dislivello
 paraules: distanza, tempo, ore, durata, dislivello, salita, discesa, chilometri, km, quanto manca, fatto finora, profilo, distancia, tiempo, desnivel, time, elevation
 porta: pestanya:final
@@ -202,10 +203,13 @@ porta: marca:ft-nav
 Sul computer, Fita si vede diversamente: una barra di pulsanti a sinistra, il pannello del percorso sempre aperto accanto e la mappa nel resto dello schermo. Succede sul web quando la finestra è abbastanza larga e anche nel programma **Fita per Windows**, che si installa dalle *Releases* di GitHub con il file `Fita-…-Windows.exe` (Windows avvisa la prima volta: «Ulteriori informazioni» → «Esegui comunque»).
 Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il percorso nella cartella dei percorsi e i suoi GPX in quella delle tracce), **Desar com a…** (Salva come, scegli dove), **Obre una ruta o un GPX…** (Apri, Ctrl+O) e le opzioni per scegliere le due cartelle (per impostazione predefinita Documenti\Fita\Rutes e Documenti\Fita\Tracks). Puoi trascinare un GPX sulla finestra per aprirlo. Scorciatoie: **Ctrl+O** aprire un GPX, **Ctrl+F** cercare un luogo, **Ctrl+1** mappa, **Ctrl+2** percorsi, **Ctrl+3** meteo, **Ctrl+4** schede, **Ctrl+5** impostazioni. Sul computer non c'è il pulsante Navigare: la navigazione è per il telefono. Puoi cambiarle anche in **Impostazioni → Cartelle**. **Esc** esce dallo schermo intero.
 
+**Nascondere il pannello**: la linguetta **◀** sul bordo del pannello del percorso (o **Ctrl+B**, o Visualizza → Nascondi o mostra il pannello) lo nasconde e la mappa occupa tutto lo schermo; **▶** lo fa ricomparire.
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
-- **1.14**: **caricare waypoint** (GPX o KML) per creare un percorso: collegarli da soli o a mano; sul computer, trascinando il file sulla mappa; quelli fuori dal percorso restano punti di interesse.
+- **1.14**: nell'editor, cambiare il **codice** dei punti di passaggio (P1, P4c…); sul computer, **nascondere il pannello** del percorso (◀ o Ctrl+B) e l'elenco dei punti di passaggio non è più tagliato.
+- **1.14**: WPT di TwoNav/CompeGPS e OziExplorer (anche in UTM) in **📍 Carica waypoint**; sul computer, anche con File → Apri.
+- **1.13**: **caricare waypoint** (GPX o KML) per creare un percorso: collegarli da soli o a mano; sul computer, trascinando il file sulla mappa; quelli fuori dal percorso restano punti di interesse.
 - **1.13**: tocca un piano sulla mappa per vederne il riepilogo (evidenziato); in navigazione, domanda a ogni incrocio di piano B e pulsante **🔀 Piano A ▾** per cambiare piano; tolta la fascia del limite e dei piani B sopra le schede.
 - **1.12**: il profilo sulla mappa resta fermo sopra il pannello; se apri il pannello, lo copre.
 - **1.11**: la scheda del cliente carica la traccia nel cloud di Fita (piano a pagamento) perché il link «Scarica la traccia» del PDF funzioni, e gli avvisi non parlano più del token GitHub.

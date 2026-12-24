@@ -682,3 +682,15 @@ body.nav #ft-perf{z-index:6}
 #pb-preg .pq-t{font-weight:800;font-size:16px}#pb-preg .pq-s{opacity:.8;font-size:12.5px;margin:4px 0 8px}#pb-preg .pq-q{font-weight:700;margin-bottom:10px}
 #pb-preg .pq-b{display:flex;gap:8px}#pb-preg .pq-b button{flex:1;border:0;border-radius:12px;padding:12px 8px;font:700 14px Inter,system-ui,sans-serif;cursor:pointer}
 #pb-preg .pq-si{background:#C55A11;color:#fff}#pb-preg .pq-no{background:#fff;color:#1E2A2E}
+
+/* ordinador: la llista de punts de pas no queda sota la barra de l'esquerra i té una amplada llegible */
+body.ft-gran #fe-ppw.on{left:var(--rail)!important}
+body.ft-gran #fe-ppw #ed-pwl,body.ft-gran #fe-ppw #ed-poil,body.ft-gran #fe-ppw>.nota{max-width:820px;margin-left:auto;margin-right:auto}
+/* ordinador: amagar i tornar a treure el panell de la ruta (pestanya a la vora) */
+#ft-amaga-b{display:none}
+body.ft-gran:not(.nav) #ft-amaga-b{display:flex;position:fixed;top:50%;left:calc(var(--rail) + var(--pan));transform:translateY(-50%);z-index:25;width:22px;height:64px;align-items:center;justify-content:center;border:1px solid var(--vora,#e3ded2);border-left:0;border-radius:0 12px 12px 0;background:#fff;color:#1E2A2E;font-size:13px;cursor:pointer;box-shadow:2px 0 8px rgba(0,0,0,.12);padding:0}
+body.ft-gran.ft-amaga:not(.nav) #ft-amaga-b{left:var(--rail)}
+body.ft-gran.ft-amaga:not(.nav) #ft-sh{display:none!important}
+body.ft-gran.ft-amaga :is(#tmap,#ft-top,#ft-dies,#ft-nou,#ft-edit,#ft-conf,#ft-gpx,#m-avis,#ft-mais){--pan:0px}
+#fe-ppw #ed-pwl input[data-pwk]{flex:0 0 76px!important;width:76px!important;text-align:center;font-weight:700!important}
+body.ft-gran #ft-amaga-b.fora{display:none!important}
