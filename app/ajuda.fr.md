@@ -208,6 +208,7 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.19** : **Je fais tout l'itinéraire et j'arrive à l'heure** calcule toujours le rythme nécessaire pour arriver à l'heure indiquée (avant, si tu ne changeais pas l'heure d'arrivée, il utilisait le rythme de randonnée ou le tien) ; il prévient si l'heure n'est pas possible. La moyenne à tenir s'affiche dans l'option et sur la carte de l'itinéraire.
 - **1.18** : l'éditeur est beaucoup plus fluide en faisant glisser la carte avec beaucoup de chemins et de sentiers chargés.
 - **1.17** : en reliant les waypoints automatiquement, le dernier est aussi relié même s'il est au départ (boucles) ; si l'itinéraire ne revient pas au départ, le bouton **↩️ Revenir au départ** le ferme.
 - **1.15** : Fita apparaît dans **Ouvrir avec…** et **Partager** du mobile pour les fichiers GPX, WPT et KML ; sur Android, **📍 Charger des waypoints** permet de choisir les .wpt.
