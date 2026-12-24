@@ -208,6 +208,8 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.18**: l'editor è molto più fluido trascinando la mappa con molti sentieri caricati.
+- **1.17**: collegando i waypoint automaticamente, si collega anche l'ultimo anche se è dove inizia il percorso (anelli); se il percorso non torna all'inizio, il pulsante **↩️ Torna all'inizio** lo chiude.
 - **1.15**: Fita compare in **Apri con…** e **Condividi** del telefono per i file GPX, WPT e KML; su Android, **📍 Carica waypoint** ora permette di scegliere i .wpt.
 - **1.14**: nell'editor, cambiare il **codice** dei punti di passaggio (P1, P4c…); sul computer, **nascondere il pannello** del percorso (◀ o Ctrl+B) e l'elenco dei punti di passaggio non è più tagliato.
 - **1.14**: WPT di TwoNav/CompeGPS e OziExplorer (anche in UTM) in **📍 Carica waypoint**; sul computer, anche con File → Apri.

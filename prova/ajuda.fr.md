@@ -208,6 +208,8 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.18** : l'éditeur est beaucoup plus fluide en faisant glisser la carte avec beaucoup de chemins et de sentiers chargés.
+- **1.17** : en reliant les waypoints automatiquement, le dernier est aussi relié même s'il est au départ (boucles) ; si l'itinéraire ne revient pas au départ, le bouton **↩️ Revenir au départ** le ferme.
 - **1.15** : Fita apparaît dans **Ouvrir avec…** et **Partager** du mobile pour les fichiers GPX, WPT et KML ; sur Android, **📍 Charger des waypoints** permet de choisir les .wpt.
 - **1.14** : dans l'éditeur, changer le **code** des points de passage (P1, P4c…) ; sur l'ordinateur, **masquer le panneau** de l'itinéraire (◀ ou Ctrl+B) et la liste des points de passage n'est plus coupée.
 - **1.14** : WPT de TwoNav/CompeGPS et OziExplorer (aussi en UTM) dans **📍 Charger des waypoints** ; sur l'ordinateur, aussi avec Fichier → Ouvrir.

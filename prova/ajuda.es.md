@@ -208,6 +208,8 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.18**: el editor va mucho más fluido al arrastrar el mapa con muchos caminos y senderos cargados.
+- **1.17**: al conectar los waypoints automáticamente, también se conecta el último aunque esté donde empieza la ruta (rutas circulares); si la ruta no vuelve al inicio, el botón **↩️ Volver al inicio** la cierra.
 - **1.15**: Fita sale en **Abrir con…** y **Compartir** del móvil para los archivos GPX, WPT y KML; en Android, **📍 Cargar waypoints** ya deja elegir los .wpt.
 - **1.14**: en el editor, cambiar el **código** de los puntos de paso (P1, P4c…); en el ordenador, **ocultar el panel** de la ruta (◀ o Ctrl+B) y la lista de puntos de paso ya no queda cortada.
 - **1.14**: WPT de TwoNav/CompeGPS y OziExplorer (también en UTM) en **📍 Cargar waypoints**; en el ordenador, también con Archivo → Abrir.
