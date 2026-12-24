@@ -67,7 +67,7 @@ A **📚 Rutes** (a baix) hi ha totes les teves rutes.
 paraules: editar, modificar, canviar, corregir, arreglar, moure punts, editar ruta, edit, modify
 porta: vista:vedit
 Toca la targeta de la ruta (a dalt) → **✏️ Editar la ruta**, o **Més → Editar**.
-- **Eines**: afegir tram, sortida, objectiu, refer tram, punt de pas, esborrar punt o tram, dividir en dies, començar de nou.
+- **Eines**: afegir tram, sortida, objectiu, refer tram, punt de pas, esborrar punt o tram, començar de nou.
 - **Pla A / plans B**: tria què edites amb el botó del pla (a l'esquerra).
 - **Fast-track ⚡ / A mà ✍️**: seguir els camins o fer línies rectes. A «Quin camí busca» tries si el Fast-track va pel camí **més curt** (per defecte: el més ràpid, preferint els senders senyalitzats GR, PR i SL, que són els que fa tothom) o pel **més suau** (evita els pendents forts encara que sigui més llarg).
 - **↶** desfà l'últim canvi; **Descartar** ho deixa com estava; **Desar** ho guarda i ho torna a calcular tot.
@@ -75,10 +75,11 @@ Toca la targeta de la ruta (a dalt) → **✏️ Editar la ruta**, o **Més → 
 ## Dividir una ruta en diversos dies
 paraules: dies, dividir, partir, etapes, travessa, dos dies, varios dias, dividir en días, stages, split, multi day
 porta: vista:vedit
-1. A l'editor, obre **Eines** i tria **📆 Dividir en dies**.
-2. Toca el punt de la ruta on acaba el primer dia.
-3. Desa. La ruta queda partida i a dalt del mapa surten les pestanyes dels dies.
-Per afegir dies a una ruta nova, fes servir **Afegir tram** al final i després divideix-la.
+1. A l'editor, sota la data, hi ha el requadre **⛺ Dies** amb una targeta per dia (km, desnivell i hores).
+2. **✨ Proposar**: tria quants dies i Fita reparteix la ruta amb hores semblants; si hi ha un refugi a prop del final d'un dia, hi posa la nit.
+3. O bé **⛺ Afegir una nit** i toca el lloc del recorregut on dormiu: s'hi posa una tenda ⛺.
+4. **Arrossega una tenda** pel recorregut per moure-la (mentre l'arrossegues veus els km i les hores de cada dia). **Toca-la** per posar-hi el nom (refugi, càmping…) o treure-la.
+5. Toca una targeta per editar aquell dia i desa. Funciona igual amb una ruta nova que amb una de feta.
 
 ## Invertir el sentit de la ruta
 paraules: invertir, al revés, sentit contrari, girar, del revés, invertir sentido, reverse
@@ -218,8 +219,8 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
-- **1.20**: les funcions amb Claude fan servir **Sonnet 5.6** i **Opus 5.6** (qui tenia la versió 5.5 hi passa sol), amb una cerca al web més precisa. Si la resposta queda tallada o falta algun punt, ara t'ho diu. Al **núvol**, les rutes i els tracks molt grans ja es baixen sencers. Al cercador, els llocs surten amb el nom oficial i, si en català en tenen un altre, al costat (p. ex. «Aneto / Maleïda»).
-- **1.20**: el mapa ja no queda en blanc fora de la zona del mapa triat (p. ex. ICGC a l'Aneto): s'hi posa sol el mapa recomanat d'aquella zona; Catalunya, Andorra, Aragó i el Rosselló es distingeixen millor a les fronteres.
+- **1.21**: dividir en dies és més fàcil: requadre **⛺ Dies** a l'editor amb una targeta per dia, **✨ Proposar** (reparteix la ruta en els dies que diguis, amb hores semblants i buscant refugis) i **tendes ⛺** al mapa que pots arrossegar, posar-hi nom o treure.
+- **1.20**: les funcions amb Claude fan servir **Sonnet 5.6** i **Opus 5.6** (qui tenia la versió 5.5 hi passa sol), amb una cerca al web més precisa. Si la resposta queda tallada o falta algun punt, ara t'ho diu. Al **núvol**, les rutes i els tracks molt grans ja es baixen sencers.
 - **1.19**: **Faig tota la ruta i arribo a l'hora** calcula sempre el ritme que cal portar per arribar a l'hora posada (abans, si no canviaves l'hora d'arribada, feia servir el ritme de senderisme o el teu); avisa si l'hora no és possible. La mitjana que cal portar surt a la mateixa opció i a la targeta de la ruta.
 - **1.18**: l'editor va molt més fluid en arrossegar el mapa amb molts camins i senders carregats.
 - **1.17**: en connectar els waypoints automàticament, també es connecta l'últim encara que sigui on comença la ruta (rutes circulars); si la ruta no torna a l'inici, el botó **↩️ Tornar a l'inici** la tanca.

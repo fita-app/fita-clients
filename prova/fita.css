@@ -696,3 +696,12 @@ body.ft-gran.ft-amaga :is(#tmap,#ft-top,#ft-dies,#ft-nou,#ft-edit,#ft-conf,#ft-g
 body.ft-gran #ft-amaga-b.fora{display:none!important}
 
 .rit-m small .rit-v{font-size:1.25em;color:var(--ok,#1f7a4d);font-weight:800}
+
+/* editor: franja de dies i tendes */
+.ed-dies{background:#f6f1e7;border-radius:12px;padding:8px 10px;margin:6px 0 8px}
+.ed-dies .ed-dh{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.ed-dies .ed-dh .nota{margin:0;font-size:12px}
+.ed-dcards{display:flex;gap:6px;overflow-x:auto;padding:6px 0;scrollbar-width:thin}
+.ed-dcard{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-start;gap:1px;min-width:120px;border:1.5px solid #e3ded2;background:#fff;border-radius:10px;padding:6px 9px;cursor:pointer;font:inherit;text-align:left;color:#1E2A2E}
+.ed-dcard.on{border-color:#1E2A2E;box-shadow:0 1px 6px rgba(0,0,0,.12)}
+.ed-dcard i{width:22px;height:5px;border-radius:3px;display:block;margin-bottom:2px}.ed-dcard b{font-size:14px}.ed-dcard small{font-size:11.5px;color:#5b6569}.ed-dcard .ed-dnit{color:#15803d;font-weight:600}
+.ed-dies .botons{margin-top:2px;align-items:center}.ed-dprop{display:inline-flex;align-items:center;gap:6px}.ed-dprop input{width:58px;padding:7px 6px;border:1px solid #d9d3c6;border-radius:8px;font:inherit;text-align:center}

@@ -57,7 +57,7 @@ In **📚 Routes** (at the bottom) are all your routes.
 paraules: edit, modify, change, correct, fix, move points, editar, modificar
 porta: vista:vedit
 Tap the route card (at the top) → **✏️ Edit the route**, or **More → Edit**.
-- **Tools**: add section, start, goal, redo section, waypoint, delete point or section, split into days, start again.
+- **Tools**: add section, start, goal, redo section, waypoint, delete point or section, start again.
 - **Plan A / plan Bs**: choose what you are editing with the plan button (on the left).
 - **Fast-track ⚡ / By hand ✍️**: follow the paths or draw straight lines. Under «Which path it looks for» you choose whether Fast-track takes the **shortest** path (default: the quickest, preferring waymarked GR, PR and SL trails, the ones everyone uses) or the **gentlest** (avoids steep slopes even if it is longer).
 - **↶** undoes the last change; **Discard** leaves it as it was; **Save** saves it and recalculates everything.
@@ -65,10 +65,11 @@ Tap the route card (at the top) → **✏️ Edit the route**, or **More → Edi
 ## Split a route into several days
 paraules: days, split, divide, stages, traverse, two days, several days, multi day, dividir, dies, días
 porta: vista:vedit
-1. In the editor, open **Tools** and choose **📆 Split into days**.
-2. Tap the point on the route where the first day ends.
-3. Save. The route is split and the day tabs appear at the top of the map.
-To add days to a new route, use **Add section** at the end and then split it.
+1. In the editor, below the date, there is the **⛺ Days** box with one card per day (km, elevation and hours).
+2. **✨ Suggest**: choose how many days and Fita splits the route into days of similar hours; if there is a hut near the end of a day, the night goes there.
+3. Or **⛺ Add a night** and tap the spot on the route where you sleep: a tent ⛺ is placed there.
+4. **Drag a tent** along the route to move it (while dragging you see each day's km and hours). **Tap it** to name it (hut, campsite…) or remove it.
+5. Tap a card to edit that day and save. It works the same for a new route and an existing one.
 
 ## Reverse the route direction
 paraules: reverse, backwards, opposite direction, turn around, invert, invertir
@@ -208,8 +209,8 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
-- **1.20**: the Claude features use **Sonnet 5.6** and **Opus 5.6** (anyone on version 5.5 moves automatically), with more accurate web search. If the reply is cut off or a point is missing, the app now tells you. In the **cloud**, very large routes and tracks now download in full. In the search, places show their official name and, if they have another one in your language, next to it (e.g. «Aneto / Maleïda»).
-- **1.20**: the map no longer goes blank outside the area of the chosen map (e.g. ICGC at Aneto): the recommended map for that area is used automatically; Catalonia, Andorra, Aragon and Roussillon are told apart better at the borders.
+- **1.21**: splitting into days is easier: **⛺ Days** box in the editor with one card per day, **✨ Suggest** (splits the route into the number of days you choose, with similar hours and looking for huts) and **tents ⛺** on the map that you can drag, name or remove.
+- **1.20**: the Claude features use **Sonnet 5.6** and **Opus 5.6** (anyone on version 5.5 moves automatically), with more accurate web search. If the reply is cut off or a point is missing, the app now tells you. In the **cloud**, very large routes and tracks now download in full.
 - **1.19**: **I do the whole route and arrive on time** always works out the pace needed to arrive at the time set (before, if you didn't change the arrival time, it used the hiking pace or yours); it warns if the time isn't possible. The average pace needed is shown in the option itself and on the route card.
 - **1.18**: the editor is much smoother when dragging the map with many paths and trails loaded.
 - **1.17**: when connecting waypoints automatically, the last one is connected too even if it's where the route starts (loop routes); if the route doesn't return to the start, the **↩️ Back to the start** button closes it.

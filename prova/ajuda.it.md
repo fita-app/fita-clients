@@ -57,7 +57,7 @@ In **📚 Percorsi** (in basso) ci sono tutti i tuoi percorsi.
 paraules: modificare, cambiare, correggere, sistemare, spostare punti, editar, edit
 porta: vista:vedit
 Tocca la scheda del percorso (in alto) → **✏️ Modificare il percorso**, o **Altro → Modifica**.
-- **Strumenti**: aggiungi tratto, partenza, obiettivo, rifai tratto, punto di passaggio, elimina punto o tratto, dividi in giorni, ricomincia.
+- **Strumenti**: aggiungi tratto, partenza, obiettivo, rifai tratto, punto di passaggio, elimina punto o tratto, ricomincia.
 - **Piano A / piani B**: scegli cosa modifichi con il pulsante del piano (a sinistra).
 - **Fast-track ⚡ / A mano ✍️**: seguire i sentieri o tracciare linee rette. In «Quale sentiero cerca» scegli se il Fast-track prende il sentiero **più corto** (predefinito: il più veloce, preferendo i sentieri segnalati GR, PR e SL, quelli che fanno tutti) o il **più dolce** (evita le pendenze forti anche se è più lungo).
 - **↶** annulla l'ultima modifica; **Annulla modifiche** lascia tutto com'era; **Salva** salva e ricalcola tutto.
@@ -65,10 +65,11 @@ Tocca la scheda del percorso (in alto) → **✏️ Modificare il percorso**, o 
 ## Dividere un percorso in più giorni
 paraules: giorni, dividere, spezzare, tappe, traversata, due giorni, più giorni, dividir, dies, días, split, multi day
 porta: vista:vedit
-1. Nell'editor, apri **Strumenti** e scegli **📆 Dividi in giorni**.
-2. Tocca il punto del percorso in cui finisce il primo giorno.
-3. Salva. Il percorso viene diviso e in alto sulla mappa compaiono le schede dei giorni.
-Per aggiungere giorni a un nuovo percorso, usa **Aggiungi tratto** alla fine e poi dividilo.
+1. Nell'editor, sotto la data, c'è il riquadro **⛺ Giorni** con una scheda per giorno (km, dislivello e ore).
+2. **✨ Proporre**: scegli quanti giorni e Fita divide il percorso in giorni di ore simili; se c'è un rifugio vicino alla fine di un giorno, la notte va lì.
+3. Oppure **⛺ Aggiungere una notte** e tocca il punto del percorso dove dormite: vi si mette una tenda ⛺.
+4. **Trascina una tenda** lungo il percorso per spostarla (mentre la trascini vedi i km e le ore di ogni giorno). **Toccala** per darle un nome (rifugio, campeggio…) o toglierla.
+5. Tocca una scheda per modificare quel giorno e salva. Funziona allo stesso modo per un percorso nuovo e per uno già fatto.
 
 ## Invertire il senso del percorso
 paraules: invertire, al contrario, senso opposto, girare, invertir, reverse
@@ -208,8 +209,8 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
-- **1.20**: le funzioni con Claude usano **Sonnet 5.6** e **Opus 5.6** (chi aveva la versione 5.5 passa da solo), con una ricerca sul web più precisa. Se la risposta è troncata o manca un punto, ora te lo dice. Nel **cloud**, i percorsi e le tracce molto grandi si scaricano interi. Nella ricerca, i luoghi compaiono con il nome ufficiale e, se nella tua lingua ne hanno un altro, accanto (p. es. «Aneto / Maleïda»).
-- **1.20**: la mappa non resta più bianca fuori dalla zona della mappa scelta (p. es. ICGC sull'Aneto): si usa da sola la mappa consigliata di quella zona; Catalogna, Andorra, Aragona e Rossiglione si distinguono meglio ai confini.
+- **1.21**: dividere in giorni è più facile: riquadro **⛺ Giorni** nell'editor con una scheda per giorno, **✨ Proporre** (divide il percorso nel numero di giorni che scegli, con ore simili e cercando rifugi) e **tende ⛺** sulla mappa che puoi trascinare, nominare o togliere.
+- **1.20**: le funzioni con Claude usano **Sonnet 5.6** e **Opus 5.6** (chi aveva la versione 5.5 passa da solo), con una ricerca sul web più precisa. Se la risposta è troncata o manca un punto, ora te lo dice. Nel **cloud**, i percorsi e le tracce molto grandi si scaricano interi.
 - **1.19**: **Faccio tutto il percorso e arrivo in orario** calcola sempre il ritmo necessario per arrivare all'ora indicata (prima, se non cambiavi l'ora di arrivo, usava il ritmo escursionistico o il tuo); avvisa se l'ora non è possibile. La media da tenere appare nell'opzione stessa e nella scheda del percorso.
 - **1.18**: l'editor è molto più fluido trascinando la mappa con molti sentieri caricati.
 - **1.17**: collegando i waypoint automaticamente, si collega anche l'ultimo anche se è dove inizia il percorso (anelli); se il percorso non torna all'inizio, il pulsante **↩️ Torna all'inizio** lo chiude.
