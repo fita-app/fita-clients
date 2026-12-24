@@ -65,11 +65,12 @@ Toca la tarjeta de la ruta (arriba) → **✏️ Editar la ruta**, o **Más → 
 ## Dividir una ruta en varios días
 paraules: días, dividir, partir, etapas, travesía, dos días, varios días, dies, dividir en dies, stages, split, multi day
 porta: vista:vedit
-1. En el editor, debajo de la fecha, está el recuadro **⛺ Días** con una tarjeta por día (km, desnivel y horas).
+1. En el editor, debajo de la fecha, está el recuadro **Días** con una tarjeta por día (km, desnivel y horas).
 2. **✨ Proponer**: elige cuántos días y Fita reparte la ruta con horas parecidas; si hay un refugio cerca del final de un día, pone allí la noche.
-3. O bien **⛺ Añadir una noche** y toca el lugar del recorrido donde dormís: se pone una tienda ⛺.
+3. O bien **Añadir una noche** y toca el lugar del recorrido donde dormís: se pone una tienda.
 4. **Arrastra una tienda** por el recorrido para moverla (mientras la arrastras ves los km y las horas de cada día). **Tócala** para ponerle nombre (refugio, camping…) o quitarla.
 5. Toca una tarjeta para editar ese día y guarda. Funciona igual con una ruta nueva que con una ya hecha.
+6. Fuera del editor, debajo de la tarjeta de la ruta salen los botones de los días (Día 1, Día 2…). En el mapa se ven todos los días (los demás, de puntos) y las tiendas. En **Horario**, el **Resumen de la travesía** da para cada día la salida, la llegada prevista, los km y dónde dormís, con un aviso si llegáis tarde o de noche; toca uno para planificar ese día (cada día tiene su salida y hora objetivo). El día que toca según la fecha se elige solo.
 
 ## Invertir el sentido de la ruta
 paraules: invertir, al revés, sentido contrario, girar, dar la vuelta, invertir sentit, reverse
@@ -209,7 +210,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
-- **1.21**: dividir en días es más fácil: recuadro **⛺ Días** en el editor con una tarjeta por día, **✨ Proponer** (reparte la ruta en los días que digas, con horas parecidas y buscando refugios) y **tiendas ⛺** en el mapa que puedes arrastrar, ponerles nombre o quitar.
+- **1.21**: dividir en días es más fácil: recuadro **Días** en el editor con una tarjeta por día, **✨ Proponer** (reparte la ruta en los días que digas, con horas parecidas y buscando refugios) y **tiendas** en el mapa que puedes arrastrar, ponerles nombre o quitar. En **Horario**, **Resumen de la travesía** con el horario de cada día; los días se eligen debajo de la tarjeta de la ruta y el de hoy se elige solo.
 - **1.20**: las funciones con Claude usan **Sonnet 5.6** y **Opus 5.6** (quien tenía la versión 5.5 pasa solo), con una búsqueda en la web más precisa. Si la respuesta queda cortada o falta algún punto, ahora te lo dice. En la **nube**, las rutas y los tracks muy grandes ya se bajan enteros.
 - **1.19**: **Hago toda la ruta y llego a la hora** calcula siempre el ritmo que hay que llevar para llegar a la hora puesta (antes, si no cambiabas la hora de llegada, usaba el ritmo de senderismo o el tuyo); avisa si la hora no es posible. La media que hay que llevar sale en la misma opción y en la tarjeta de la ruta.
 - **1.18**: el editor va mucho más fluido al arrastrar el mapa con muchos caminos y senderos cargados.

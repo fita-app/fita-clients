@@ -75,11 +75,12 @@ Toca la targeta de la ruta (a dalt) → **✏️ Editar la ruta**, o **Més → 
 ## Dividir una ruta en diversos dies
 paraules: dies, dividir, partir, etapes, travessa, dos dies, varios dias, dividir en días, stages, split, multi day
 porta: vista:vedit
-1. A l'editor, sota la data, hi ha el requadre **⛺ Dies** amb una targeta per dia (km, desnivell i hores).
+1. A l'editor, sota la data, hi ha el requadre **Dies** amb una targeta per dia (km, desnivell i hores).
 2. **✨ Proposar**: tria quants dies i Fita reparteix la ruta amb hores semblants; si hi ha un refugi a prop del final d'un dia, hi posa la nit.
-3. O bé **⛺ Afegir una nit** i toca el lloc del recorregut on dormiu: s'hi posa una tenda ⛺.
+3. O bé **Afegir una nit** i toca el lloc del recorregut on dormiu: s'hi posa una tenda.
 4. **Arrossega una tenda** pel recorregut per moure-la (mentre l'arrossegues veus els km i les hores de cada dia). **Toca-la** per posar-hi el nom (refugi, càmping…) o treure-la.
 5. Toca una targeta per editar aquell dia i desa. Funciona igual amb una ruta nova que amb una de feta.
+6. Fora de l'editor, sota la targeta de la ruta surten els botons dels dies (Dia 1, Dia 2…). Al mapa es veuen tots els dies (els altres, de punts) i les tendes. A **Horari**, el **Resum de la travessa** dona per a cada dia la sortida, l'arribada prevista, els km i on dormiu, amb un avís si arribeu tard o de nit; toca'n un per planificar aquell dia (cada dia té la seva sortida i hora objectiu). El dia que toca segons la data es tria sol.
 
 ## Invertir el sentit de la ruta
 paraules: invertir, al revés, sentit contrari, girar, del revés, invertir sentido, reverse
@@ -219,7 +220,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
-- **1.21**: dividir en dies és més fàcil: requadre **⛺ Dies** a l'editor amb una targeta per dia, **✨ Proposar** (reparteix la ruta en els dies que diguis, amb hores semblants i buscant refugis) i **tendes ⛺** al mapa que pots arrossegar, posar-hi nom o treure.
+- **1.21**: dividir en dies és més fàcil: requadre **Dies** a l'editor amb una targeta per dia, **✨ Proposar** (reparteix la ruta en els dies que diguis, amb hores semblants i buscant refugis) i **tendes** al mapa que pots arrossegar, posar-hi nom o treure. A **Horari**, **Resum de la travessa** amb l'horari de cada dia; els dies es trien sota la targeta de la ruta i el del dia es tria sol.
 - **1.20**: les funcions amb Claude fan servir **Sonnet 5.6** i **Opus 5.6** (qui tenia la versió 5.5 hi passa sol), amb una cerca al web més precisa. Si la resposta queda tallada o falta algun punt, ara t'ho diu. Al **núvol**, les rutes i els tracks molt grans ja es baixen sencers.
 - **1.19**: **Faig tota la ruta i arribo a l'hora** calcula sempre el ritme que cal portar per arribar a l'hora posada (abans, si no canviaves l'hora d'arribada, feia servir el ritme de senderisme o el teu); avisa si l'hora no és possible. La mitjana que cal portar surt a la mateixa opció i a la targeta de la ruta.
 - **1.18**: l'editor va molt més fluid en arrossegar el mapa amb molts camins i senders carregats.

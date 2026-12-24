@@ -65,11 +65,12 @@ Tocca la scheda del percorso (in alto) → **✏️ Modificare il percorso**, o 
 ## Dividere un percorso in più giorni
 paraules: giorni, dividere, spezzare, tappe, traversata, due giorni, più giorni, dividir, dies, días, split, multi day
 porta: vista:vedit
-1. Nell'editor, sotto la data, c'è il riquadro **⛺ Giorni** con una scheda per giorno (km, dislivello e ore).
+1. Nell'editor, sotto la data, c'è il riquadro **Giorni** con una scheda per giorno (km, dislivello e ore).
 2. **✨ Proporre**: scegli quanti giorni e Fita divide il percorso in giorni di ore simili; se c'è un rifugio vicino alla fine di un giorno, la notte va lì.
-3. Oppure **⛺ Aggiungere una notte** e tocca il punto del percorso dove dormite: vi si mette una tenda ⛺.
+3. Oppure **Aggiungere una notte** e tocca il punto del percorso dove dormite: vi si mette una tenda.
 4. **Trascina una tenda** lungo il percorso per spostarla (mentre la trascini vedi i km e le ore di ogni giorno). **Toccala** per darle un nome (rifugio, campeggio…) o toglierla.
 5. Tocca una scheda per modificare quel giorno e salva. Funziona allo stesso modo per un percorso nuovo e per uno già fatto.
+6. Fuori dall'editor, sotto la scheda del percorso ci sono i pulsanti dei giorni (Giorno 1, Giorno 2…). La mappa mostra tutti i giorni (gli altri tratteggiati) e le tende. In **Orario**, il **Riepilogo della traversata** dà per ogni giorno la partenza, l'arrivo previsto, i km e dove dormite, con un avviso se arrivate tardi o di notte; toccane uno per pianificare quel giorno (ogni giorno ha la sua partenza e ora obiettivo). Il giorno che corrisponde alla data si sceglie da solo.
 
 ## Invertire il senso del percorso
 paraules: invertire, al contrario, senso opposto, girare, invertir, reverse
@@ -209,7 +210,7 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
-- **1.21**: dividere in giorni è più facile: riquadro **⛺ Giorni** nell'editor con una scheda per giorno, **✨ Proporre** (divide il percorso nel numero di giorni che scegli, con ore simili e cercando rifugi) e **tende ⛺** sulla mappa che puoi trascinare, nominare o togliere.
+- **1.21**: dividere in giorni è più facile: riquadro **Giorni** nell'editor con una scheda per giorno, **✨ Proporre** (divide il percorso nel numero di giorni che scegli, con ore simili e cercando rifugi) e **tende** sulla mappa che puoi trascinare, nominare o togliere. In **Orario**, **Riepilogo della traversata** con l'orario di ogni giorno; i giorni si scelgono sotto la scheda del percorso e quello di oggi si sceglie da solo.
 - **1.20**: le funzioni con Claude usano **Sonnet 5.6** e **Opus 5.6** (chi aveva la versione 5.5 passa da solo), con una ricerca sul web più precisa. Se la risposta è troncata o manca un punto, ora te lo dice. Nel **cloud**, i percorsi e le tracce molto grandi si scaricano interi.
 - **1.19**: **Faccio tutto il percorso e arrivo in orario** calcola sempre il ritmo necessario per arrivare all'ora indicata (prima, se non cambiavi l'ora di arrivo, usava il ritmo escursionistico o il tuo); avvisa se l'ora non è possibile. La media da tenere appare nell'opzione stessa e nella scheda del percorso.
 - **1.18**: l'editor è molto più fluido trascinando la mappa con molti sentieri caricati.

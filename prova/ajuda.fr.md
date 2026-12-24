@@ -65,11 +65,12 @@ Touche la carte de l'itinéraire (en haut) → **✏️ Modifier l'itinéraire**
 ## Diviser un itinéraire en plusieurs jours
 paraules: jours, diviser, couper, étapes, traversée, deux jours, plusieurs jours, dividir, dies, días, split, multi day
 porta: vista:vedit
-1. Dans l'éditeur, sous la date, il y a le cadre **⛺ Jours** avec une carte par jour (km, dénivelé et heures).
+1. Dans l'éditeur, sous la date, il y a le cadre **Jours** avec une carte par jour (km, dénivelé et heures).
 2. **✨ Proposer** : choisis combien de jours et Fita répartit l'itinéraire en jours d'heures semblables ; s'il y a un refuge près de la fin d'un jour, la nuit y est placée.
-3. Ou bien **⛺ Ajouter une nuit** et touche l'endroit du parcours où vous dormez : une tente ⛺ y est placée.
+3. Ou bien **Ajouter une nuit** et touche l'endroit du parcours où vous dormez : une tente y est placée.
 4. **Fais glisser une tente** le long du parcours pour la déplacer (pendant le glissement tu vois les km et les heures de chaque jour). **Touche-la** pour lui donner un nom (refuge, camping…) ou l'enlever.
 5. Touche une carte pour modifier ce jour et enregistre. Cela marche pareil pour un nouvel itinéraire et pour un itinéraire existant.
+6. Hors de l'éditeur, les boutons des jours (Jour 1, Jour 2…) sont sous la carte de l'itinéraire. La carte montre tous les jours (les autres en pointillés) et les tentes. Dans **Horaire**, le **Résumé de la traversée** donne pour chaque jour le départ, l'arrivée prévue, les km et où vous dormez, avec un avertissement si vous arrivez tard ou de nuit ; touches-en un pour planifier ce jour (chaque jour a son départ et son heure objectif). Le jour qui correspond à la date est choisi tout seul.
 
 ## Inverser le sens de l'itinéraire
 paraules: inverser, à l'envers, sens contraire, retourner, invertir, reverse
@@ -209,7 +210,7 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
-- **1.21** : diviser en jours est plus simple : cadre **⛺ Jours** dans l'éditeur avec une carte par jour, **✨ Proposer** (répartit l'itinéraire sur le nombre de jours choisi, avec des heures semblables et en cherchant des refuges) et **tentes ⛺** sur la carte, que tu peux faire glisser, nommer ou enlever.
+- **1.21** : diviser en jours est plus simple : cadre **Jours** dans l'éditeur avec une carte par jour, **✨ Proposer** (répartit l'itinéraire sur le nombre de jours choisi, avec des heures semblables et en cherchant des refuges) et **tentes** sur la carte, que tu peux faire glisser, nommer ou enlever. Dans **Horaire**, **Résumé de la traversée** avec l'horaire de chaque jour ; les jours se choisissent sous la carte de l'itinéraire et celui du jour est choisi tout seul.
 - **1.20** : les fonctions avec Claude utilisent **Sonnet 5.6** et **Opus 5.6** (le passage depuis la version 5.5 est automatique), avec une recherche web plus précise. Si la réponse est coupée ou s'il manque un point, l'app te le dit maintenant. Dans le **cloud**, les itinéraires et les traces très volumineux se téléchargent désormais en entier.
 - **1.19** : **Je fais tout l'itinéraire et j'arrive à l'heure** calcule toujours le rythme nécessaire pour arriver à l'heure indiquée (avant, si tu ne changeais pas l'heure d'arrivée, il utilisait le rythme de randonnée ou le tien) ; il prévient si l'heure n'est pas possible. La moyenne à tenir s'affiche dans l'option et sur la carte de l'itinéraire.
 - **1.18** : l'éditeur est beaucoup plus fluide en faisant glisser la carte avec beaucoup de chemins et de sentiers chargés.

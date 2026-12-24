@@ -65,11 +65,12 @@ Tap the route card (at the top) → **✏️ Edit the route**, or **More → Edi
 ## Split a route into several days
 paraules: days, split, divide, stages, traverse, two days, several days, multi day, dividir, dies, días
 porta: vista:vedit
-1. In the editor, below the date, there is the **⛺ Days** box with one card per day (km, elevation and hours).
+1. In the editor, below the date, there is the **Days** box with one card per day (km, elevation and hours).
 2. **✨ Suggest**: choose how many days and Fita splits the route into days of similar hours; if there is a hut near the end of a day, the night goes there.
-3. Or **⛺ Add a night** and tap the spot on the route where you sleep: a tent ⛺ is placed there.
+3. Or **Add a night** and tap the spot on the route where you sleep: a tent is placed there.
 4. **Drag a tent** along the route to move it (while dragging you see each day's km and hours). **Tap it** to name it (hut, campsite…) or remove it.
 5. Tap a card to edit that day and save. It works the same for a new route and an existing one.
+6. Outside the editor, the day buttons (Day 1, Day 2…) are below the route card. The map shows all days (the others dotted) and the tents. In **Schedule**, the **Trek summary** gives each day's start, expected arrival, km and where you sleep, with a warning if you arrive late or after dark; tap one to plan that day (each day has its own start and target time). Today's day is picked automatically from the date.
 
 ## Reverse the route direction
 paraules: reverse, backwards, opposite direction, turn around, invert, invertir
@@ -209,7 +210,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
-- **1.21**: splitting into days is easier: **⛺ Days** box in the editor with one card per day, **✨ Suggest** (splits the route into the number of days you choose, with similar hours and looking for huts) and **tents ⛺** on the map that you can drag, name or remove.
+- **1.21**: splitting into days is easier: **Days** box in the editor with one card per day, **✨ Suggest** (splits the route into the number of days you choose, with similar hours and looking for huts) and **tents** on the map that you can drag, name or remove. In **Schedule**, a **Trek summary** with each day's times; days are picked below the route card and today's day is picked automatically.
 - **1.20**: the Claude features use **Sonnet 5.6** and **Opus 5.6** (anyone on version 5.5 moves automatically), with more accurate web search. If the reply is cut off or a point is missing, the app now tells you. In the **cloud**, very large routes and tracks now download in full.
 - **1.19**: **I do the whole route and arrive on time** always works out the pace needed to arrive at the time set (before, if you didn't change the arrival time, it used the hiking pace or yours); it warns if the time isn't possible. The average pace needed is shown in the option itself and on the route card.
 - **1.18**: the editor is much smoother when dragging the map with many paths and trails loaded.
