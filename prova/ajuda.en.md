@@ -75,7 +75,7 @@ porta: vista:vedit
 ## Line colours
 paraules: colours, colors, colour, palette, change colour, plan A, plan B, A+, colors, colores, couleur, colore
 porta: vista:vedit
-In the editor, open **🎨 Line colours** and choose the colour of **plan A**, **plan Bs**, **plan A+s**, the **section already walked** and each **day** of a trek. Tap one of the colours or **＋** to pick any other. **↺** goes back to the usual colour.
+In the editor, the **Colour** button on the left bar (the coloured dot) opens a menu with the colour of the plan you are editing: **plan A** (in a trek, that day's), **plan Bs** or **plan A+s**. Tap a colour or **＋** to pick any other; **↺ Usual colour** puts it back.
 The colours apply to all routes: the map, the editor, navigation and the map in the route sheets.
 
 ## Reverse the route direction
@@ -216,7 +216,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
-- **1.21**: splitting into days is easier: **Days** box in the editor with one card per day, **✨ Suggest** (splits the route into the number of days you choose, with similar hours and looking for huts) and **tents** on the map that you can drag, name or remove. In **Schedule**, a **Trek summary** with each day's times; days are picked below the route card and today's day is picked automatically. The editor has a **colour palette** for plan A, plan Bs and A+s, the walked section and the days.
+- **1.21**: splitting into days is easier: **Days** box in the editor with one card per day, **✨ Suggest** (splits the route into the number of days you choose, with similar hours and looking for huts) and **tents** on the map that you can drag, name or remove. In **Schedule**, a **Trek summary** with each day's times; days are picked below the route card and today's day is picked automatically. In the editor, the **Colour** button changes the colour of the plan you are editing (plan A, plan Bs, A+s or the day).
 - **1.20**: the Claude features use **Sonnet 5.6** and **Opus 5.6** (anyone on version 5.5 moves automatically), with more accurate web search. If the reply is cut off or a point is missing, the app now tells you. In the **cloud**, very large routes and tracks now download in full.
 - **1.19**: **I do the whole route and arrive on time** always works out the pace needed to arrive at the time set (before, if you didn't change the arrival time, it used the hiking pace or yours); it warns if the time isn't possible. The average pace needed is shown in the option itself and on the route card.
 - **1.18**: the editor is much smoother when dragging the map with many paths and trails loaded.

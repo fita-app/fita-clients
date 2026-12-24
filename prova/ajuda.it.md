@@ -75,7 +75,7 @@ porta: vista:vedit
 ## Colori delle linee
 paraules: colori, colore, tavolozza, cambiare colore, piano A, piano B, A+, colors, colores, colour, couleur
 porta: vista:vedit
-Nell'editor, apri **🎨 Colori delle linee** e scegli il colore del **piano A**, dei **piani B**, dei **piani A+**, del **tratto già fatto** e di ogni **giorno** di una traversata. Tocca uno dei colori o **＋** per sceglierne un altro. **↺** torna al colore di sempre.
+Nell'editor, il pulsante **Colore** della barra a sinistra (il pallino colorato) apre un menu con il colore del piano che stai modificando: il **piano A** (in una traversata, quello del giorno), i **piani B** o i **piani A+**. Tocca un colore o **＋** per sceglierne un altro; **↺ Colore di sempre** lo rimette com'era.
 I colori valgono per tutti i percorsi: la mappa, l'editor, la navigazione e la mappa delle schede.
 
 ## Invertire il senso del percorso
@@ -216,7 +216,7 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
-- **1.21**: dividere in giorni è più facile: riquadro **Giorni** nell'editor con una scheda per giorno, **✨ Proporre** (divide il percorso nel numero di giorni che scegli, con ore simili e cercando rifugi) e **tende** sulla mappa che puoi trascinare, nominare o togliere. In **Orario**, **Riepilogo della traversata** con l'orario di ogni giorno; i giorni si scelgono sotto la scheda del percorso e quello di oggi si sceglie da solo. L'editor ha una **tavolozza di colori** per il piano A, i piani B e A+, il tratto fatto e i giorni.
+- **1.21**: dividere in giorni è più facile: riquadro **Giorni** nell'editor con una scheda per giorno, **✨ Proporre** (divide il percorso nel numero di giorni che scegli, con ore simili e cercando rifugi) e **tende** sulla mappa che puoi trascinare, nominare o togliere. In **Orario**, **Riepilogo della traversata** con l'orario di ogni giorno; i giorni si scelgono sotto la scheda del percorso e quello di oggi si sceglie da solo. Nell'editor, il pulsante **Colore** cambia il colore del piano che stai modificando (piano A, piani B, A+ o il giorno).
 - **1.20**: le funzioni con Claude usano **Sonnet 5.6** e **Opus 5.6** (chi aveva la versione 5.5 passa da solo), con una ricerca sul web più precisa. Se la risposta è troncata o manca un punto, ora te lo dice. Nel **cloud**, i percorsi e le tracce molto grandi si scaricano interi.
 - **1.19**: **Faccio tutto il percorso e arrivo in orario** calcola sempre il ritmo necessario per arrivare all'ora indicata (prima, se non cambiavi l'ora di arrivo, usava il ritmo escursionistico o il tuo); avvisa se l'ora non è possibile. La media da tenere appare nell'opzione stessa e nella scheda del percorso.
 - **1.18**: l'editor è molto più fluido trascinando la mappa con molti sentieri caricati.
