@@ -84,9 +84,8 @@ Los puntos de paso (P1, P2…) marcan lugares importantes: collados, fuentes, cr
 paraules: distancia, tiempo, horas, duración, desnivel, subida, bajada, kilómetros, km, cuánto falta, hecho hasta ahora, perfil, distància, temps, desnivell, time, elevation, distance, profile
 porta: pestanya:final
 En el panel de debajo del mapa principal, la pestaña **📏 Resumen** te dice los kilómetros, las horas y el desnivel de la ruta: el total, lo que ya habéis hecho y lo que os falta hasta el final (o hasta el punto que elijas). Mientras camináis se actualiza solo con el GPS.
-En la pestaña **⛰️ Perfil** tienes el perfil de la ruta, con las zonas de umbría y de solana.
 Estira el panel hacia arriba para verlo entero.
-**Perfil en el mapa**: en el menú **⋯** del mapa, **⛰️ Perfil** muestra u oculta el perfil altimétrico debajo del mapa, semitransparente. Se puede colorear por **Umbría / solana**, **% de pendiente**, **Plan A y planes B** o **Un solo color**. Pasando el ratón o el dedo por el perfil ves en el mapa dónde está ese punto, con la altitud, los km y la pendiente; tocándolo, el mapa se centra allí.
+**Perfil en el mapa** (también en navegación): en el menú **⋯** del mapa, **⛰️ Perfil** muestra u oculta el perfil altimétrico debajo del mapa, semitransparente. Se puede colorear por **Umbría / solana**, **% de pendiente** o **Un solo color**. Pasando el ratón o el dedo por el perfil ves en el mapa dónde está ese punto, con la altitud, los km y la pendiente; tocándolo, el mapa se centra allí.
 
 ## Planificación: horarios de paso y hora límite
 paraules: planificación, planificar, horario, horarios, hora de paso, hora límite, hora de vuelta, darse la vuelta, ritmo, tramos, a qué hora, llegaremos, planificació, horari, hora límit, planning, schedule, turn back time, pace
@@ -200,11 +199,12 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
-- **1.7**: **perfil altimétrico sobre el mapa** (⋯ → ⛰️ Perfil), semitransparente, con colores por umbría y solana, % de pendiente, plan A y planes B o un solo color; en el ordenador, **Esc** sale de la pantalla completa y **Configuración → Carpetas**.
+- **1.8**: el perfil altimétrico está solo sobre el mapa (también en navegación), con la leyenda de los colores; ya no hay la pestaña Perfil. En la nube, **☁️ Subir todas las rutas del móvil**.
+- **1.7**: **perfil altimétrico sobre el mapa** (⋯ → ⛰️ Perfil), semitransparente, con colores por umbría y solana, % de pendiente o un solo color; en el ordenador, **Esc** sale de la pantalla completa y **Configuración → Carpetas**.
 - **1.7**: **☁️ Nube** para los clientes: entrar con el correo y un código, 2 rutas en el plan gratuito y rutas ilimitadas y tracks para las fichas en el plan de pago.
 - **1.7**: planes B mejores: atajos que se saltan un bucle o una cima y vuelven al plan A; refugios y salidas a carretera solo si se llega claramente antes que al final y bajando; desnivel más realista al corregir las altitudes con el modelo del terreno.
 - **1.7**: el **Fast-track** busca por defecto el camino más corto (el más rápido, prefiriendo los senderos señalizados); en «Qué camino busca» se puede elegir el más suave.
-- **1.7**: un solo botón **+ Nueva ruta** (dibujar, cargar un GPX o abrir una ruta); tocando la tarjeta de la ruta: editar, compartir, fichas, cambiar o cerrar la ruta; el **resumen del día** (llegada, hora límite, margen y planes B) siempre a la vista; pestañas cortas (Resumen, Horario, Perfil, Planes B, Capas); en **Mis rutas**, tocar una ruta la abre y el resto va al ⋯.
+- **1.7**: un solo botón **+ Nueva ruta** (dibujar, cargar un GPX o abrir una ruta); tocando la tarjeta de la ruta: editar, compartir, fichas, cambiar o cerrar la ruta; el **resumen del día** (llegada, hora límite, margen y planes B) siempre a la vista; pestañas cortas (Resumen, Horario, Planes B, Capas); en **Mis rutas**, tocar una ruta la abre y el resto va al ⋯.
 - **1.7**: pantalla propia para el ordenador (barra a la izquierda, panel de la ruta fijo y mapa grande), arrastrar un GPX para abrirlo, atajos de teclado y el programa **Fita para Windows**.
 - **1.7**: menos duplicados: el menú **Más** en tres grupos (Preparar la salida, Durante la salida y Configuración), el 112 solo en el botón **SOS**, un solo **Guardar** en el editor, «nube» en lugar de «repositorio», **Mi perfil** para las fichas, avisos que no tapan los botones y caminos mucho más rápidos en el mapa.
 - **1.6**: «Compartir → Track GPX» deja elegir el plan: el plan A para el reloj, cada plan B solo o todos juntos.

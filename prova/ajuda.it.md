@@ -84,9 +84,8 @@ I punti di passaggio (P1, P2…) segnano i luoghi importanti: colli, sorgenti, i
 paraules: distanza, tempo, ore, durata, dislivello, salita, discesa, chilometri, km, quanto manca, fatto finora, profilo, distancia, tiempo, desnivel, time, elevation
 porta: pestanya:final
 Nel pannello sotto la mappa principale, la scheda **📏 Riepilogo** indica i chilometri, le ore e il dislivello del percorso: il totale, quello che avete già fatto e quello che manca fino alla fine (o fino al punto che scegli). Mentre camminate si aggiorna da sola con il GPS.
-La scheda **⛰️ Profilo** mostra il profilo del percorso, con i versanti all'ombra e al sole.
 Trascina il pannello verso l'alto per vederlo tutto.
-**Profilo sulla mappa**: nel menu **⋯** della mappa, **⛰️ Profilo** mostra o nasconde il profilo altimetrico sotto la mappa, semitrasparente. Si può colorare per **Bacìo / solatìo**, **% di pendenza**, **Piano A e piani B** o **Un solo colore**. Passando il mouse o il dito sul profilo vedi quel punto sulla mappa, con quota, km e pendenza; toccandolo, la mappa si centra lì.
+**Profilo sulla mappa** (anche in navigazione): nel menu **⋯** della mappa, **⛰️ Profilo** mostra o nasconde il profilo altimetrico sotto la mappa, semitrasparente. Si può colorare per **Bacìo / solatìo**, **% di pendenza** o **Un solo colore**. Passando il mouse o il dito sul profilo vedi quel punto sulla mappa, con quota, km e pendenza; toccandolo, la mappa si centra lì.
 
 ## Pianificazione: orari di passaggio e ora limite
 paraules: pianificazione, pianificare, orario, orari, ora di passaggio, ora limite, ora di rientro, tornare indietro, ritmo, tratti, a che ora, arriveremo, planificación, horario, planificació, planning, schedule, pace
@@ -200,11 +199,12 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
-- **1.7**: **profilo altimetrico sulla mappa** (⋯ → ⛰️ Profilo), semitrasparente, colorato per bacìo e solatìo, % di pendenza, piano A e piani B o un solo colore; sul computer, **Esc** esce dallo schermo intero e **Impostazioni → Cartelle**.
+- **1.8**: il profilo altimetrico ora è solo sulla mappa (anche in navigazione), con la legenda dei colori; non c'è più la scheda Profilo. Nel cloud, **☁️ Carica tutti i percorsi del dispositivo**.
+- **1.7**: **profilo altimetrico sulla mappa** (⋯ → ⛰️ Profilo), semitrasparente, colorato per bacìo e solatìo, % di pendenza o un solo colore; sul computer, **Esc** esce dallo schermo intero e **Impostazioni → Cartelle**.
 - **1.7**: **☁️ Cloud** per i clienti: entrare con l'email e un codice, 2 percorsi nel piano gratuito e percorsi illimitati e tracce per le schede nel piano a pagamento.
 - **1.7**: piani B migliori: scorciatoie che saltano un anello o una cima e tornano al piano A; rifugi e uscite su strada solo se ci si arriva chiaramente prima che alla fine e in discesa; dislivello più realistico correggendo le quote con il modello del terreno.
 - **1.7**: il **Fast-track** cerca per impostazione predefinita il sentiero più corto (il più veloce, preferendo i sentieri segnalati); in «Quale sentiero cerca» si può scegliere il più dolce.
-- **1.7**: un solo pulsante **+ Nuovo percorso** (disegnare, caricare un GPX o aprire un percorso); toccando la scheda del percorso: modificare, condividere, schede, cambiare o chiudere il percorso; il **riepilogo del giorno** (arrivo, ora limite, margine e piani B) sempre in vista; schede corte (Riepilogo, Orario, Profilo, Piani B, Livelli); in **I miei percorsi**, toccare un percorso lo apre e il resto va sotto ⋯.
+- **1.7**: un solo pulsante **+ Nuovo percorso** (disegnare, caricare un GPX o aprire un percorso); toccando la scheda del percorso: modificare, condividere, schede, cambiare o chiudere il percorso; il **riepilogo del giorno** (arrivo, ora limite, margine e piani B) sempre in vista; schede corte (Riepilogo, Orario, Piani B, Livelli); in **I miei percorsi**, toccare un percorso lo apre e il resto va sotto ⋯.
 - **1.7**: una schermata propria per il computer (barra a sinistra, pannello del percorso fisso e mappa grande), trascinare un GPX per aprirlo, scorciatoie da tastiera e il programma **Fita per Windows**.
 - **1.7**: meno duplicati: il menu **Altro** in tre gruppi (Preparare l'uscita, Durante l'uscita e Impostazioni), il 112 solo sul pulsante **SOS**, un solo **Salva** nell'editor, «cloud» invece di «repository», **Il mio profilo** per le schede, avvisi che non coprono i pulsanti e sentieri molto più veloci sulla mappa.
 - **1.6**: «Condividi → Traccia GPX» permette di scegliere il piano: il piano A per l'orologio, ogni piano B da solo o tutti insieme.
