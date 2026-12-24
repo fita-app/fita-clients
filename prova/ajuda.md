@@ -209,7 +209,8 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
-- **1.8**: el perfil altimètric és només a sobre del mapa (també en navegació), amb la llegenda dels colors; ja no hi ha la pestanya Perfil. Al núvol, **☁️ Penjar totes les rutes del mòbil**.
+- **1.10**: la fitxa del client penja el track al núvol de Fita (pla de pagament) perquè l'enllaç «Descarregar el track» del PDF funcioni, i els avisos ja no parlen del token de GitHub.
+- **1.9**: el perfil altimètric és només a sobre del mapa (també en navegació), amb la llegenda dels colors; ja no hi ha la pestanya Perfil. Al núvol, **☁️ Penjar totes les rutes del mòbil**.
 - **1.7**: **perfil altimètric a sobre del mapa** (⋯ → ⛰️ Perfil), semitransparent, amb colors per obaga i solell, % de pendent o un sol color; a l'ordinador, **Esc** surt de la pantalla completa i **Configuració → Carpetes**.
 - **1.7**: **☁️ Núvol** per als clients: entrar amb el correu i un codi, 2 rutes al pla gratuït i rutes il·limitades i tracks per a les fitxes al pla de pagament.
 - **1.7**: plans B millors: dreceres que se salten un bucle o un cim i tornen al pla A; refugis i sortides a carretera només si s'hi arriba clarament abans que al final i baixant; desnivell més realista en corregir les alçades amb el model del terreny.

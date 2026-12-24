@@ -199,7 +199,8 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
-- **1.8**: il profilo altimetrico ora è solo sulla mappa (anche in navigazione), con la legenda dei colori; non c'è più la scheda Profilo. Nel cloud, **☁️ Carica tutti i percorsi del dispositivo**.
+- **1.10**: la scheda del cliente carica la traccia nel cloud di Fita (piano a pagamento) perché il link «Scarica la traccia» del PDF funzioni, e gli avvisi non parlano più del token GitHub.
+- **1.9**: il profilo altimetrico ora è solo sulla mappa (anche in navigazione), con la legenda dei colori; non c'è più la scheda Profilo. Nel cloud, **☁️ Carica tutti i percorsi del dispositivo**.
 - **1.7**: **profilo altimetrico sulla mappa** (⋯ → ⛰️ Profilo), semitrasparente, colorato per bacìo e solatìo, % di pendenza o un solo colore; sul computer, **Esc** esce dallo schermo intero e **Impostazioni → Cartelle**.
 - **1.7**: **☁️ Cloud** per i clienti: entrare con l'email e un codice, 2 percorsi nel piano gratuito e percorsi illimitati e tracce per le schede nel piano a pagamento.
 - **1.7**: piani B migliori: scorciatoie che saltano un anello o una cima e tornano al piano A; rifugi e uscite su strada solo se ci si arriva chiaramente prima che alla fine e in discesa; dislivello più realistico correggendo le quote con il modello del terreno.
