@@ -27,6 +27,8 @@ porta: nova
 5. Quando hai finito, tocca **Salva**. L'app calcola tempi, dislivello, punti di passaggio e, se l'hai spuntato, piani B.
 Puoi anche iniziare caricando un GPX con **📂 Carica GPX**.
 
+**Caricare waypoint** (GPX o KML, per esempio i punti che ti manda un cliente): **+ Nuovo percorso → 📍 Carica waypoint**, oppure nell'editor **Strumenti → 📍 Carica waypoint**. Sul computer puoi anche trascinare il file sulla mappa (se ha solo waypoint). Compaiono come segnaposto con il nome: tocca **🔗 Collegali automaticamente** (il percorso ci passa nell'ordine del file, lungo i sentieri) o toccali uno a uno (il percorso ci va esatto). Al salvataggio, i waypoint dove passa il percorso diventano punti di passaggio con il loro nome; gli altri restano punti di interesse sulla mappa. Puoi rinominarli o toglierli in **Punti di passaggio → Waypoint caricati**.
+
 ## Caricare un GPX (per esempio da Wikiloc)
 paraules: gpx, importare, caricare, traccia, file, wikiloc, kml, scaricare percorso, cargar, carregar, load, import
 porta: gpx
@@ -203,6 +205,7 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.14**: **caricare waypoint** (GPX o KML) per creare un percorso: collegarli da soli o a mano; sul computer, trascinando il file sulla mappa; quelli fuori dal percorso restano punti di interesse.
 - **1.13**: tocca un piano sulla mappa per vederne il riepilogo (evidenziato); in navigazione, domanda a ogni incrocio di piano B e pulsante **🔀 Piano A ▾** per cambiare piano; tolta la fascia del limite e dei piani B sopra le schede.
 - **1.12**: il profilo sulla mappa resta fermo sopra il pannello; se apri il pannello, lo copre.
 - **1.11**: la scheda del cliente carica la traccia nel cloud di Fita (piano a pagamento) perché il link «Scarica la traccia» del PDF funzioni, e gli avvisi non parlano più del token GitHub.

@@ -27,6 +27,8 @@ porta: nova
 5. Cuando acabes, toca **Guardar**. La app calcula tiempos, desnivel, puntos de paso y, si lo has marcado, planes B.
 También puedes empezar cargando un GPX con **📂 Cargar GPX**.
 
+**Cargar waypoints** (GPX o KML, por ejemplo los puntos que te pasa un cliente): **+ Nueva ruta → 📍 Cargar waypoints**, o en el editor **Herramientas → 📍 Cargar waypoints**. En el ordenador, también puedes arrastrar el archivo sobre el mapa (si solo tiene waypoints). Salen como marcas con el nombre: toca **🔗 Conectarlos automáticamente** (la ruta pasa por ellos en el orden del archivo, por los caminos) o ve tocándolos tú (la ruta va exacta). Al guardar, los waypoints por donde pasa la ruta son puntos de paso con su nombre; los demás se quedan como puntos de interés en el mapa. Los puedes renombrar o quitar en **Puntos de paso → Waypoints cargados**.
+
 ## Cargar un GPX (por ejemplo de Wikiloc)
 paraules: gpx, importar, cargar, track, archivo, fichero, wikiloc, kml, descargar ruta, carregar, fitxer, load, import, file
 porta: gpx
@@ -203,6 +205,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.14**: **cargar waypoints** (GPX o KML) para crear una ruta: conectarlos solos o a mano; en el ordenador, arrastrando el archivo al mapa; los que no están en la ruta se quedan como puntos de interés.
 - **1.13**: toca un plan en el mapa para ver su resumen (resaltado); en navegación, pregunta en el cruce de cada plan B y botón **🔀 Plan A ▾** para cambiar de plan; se quita la franja del límite y los planes B de encima de las pestañas.
 - **1.12**: el perfil en el mapa se queda quieto encima del panel; si abres el panel, lo tapa.
 - **1.11**: la ficha del cliente sube el track a la nube de Fita (plan de pago) para que el enlace «Descargar el track» del PDF funcione, y los avisos ya no hablan del token de GitHub.

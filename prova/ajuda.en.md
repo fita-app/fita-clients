@@ -27,6 +27,8 @@ porta: nova
 5. When you're done, tap **Save**. The app works out times, elevation, waypoints and, if you ticked it, plan Bs.
 You can also start by loading a GPX with **📂 Load GPX**.
 
+**Load waypoints** (GPX or KML, for example the points a client sends you): **+ New route → 📍 Load waypoints**, or in the editor **Tools → 📍 Load waypoints**. On the computer you can also drag the file onto the map (if it only has waypoints). They appear as named markers: tap **🔗 Connect them automatically** (the route goes through them in file order, along the paths) or tap them one by one yourself (the route goes exactly there). When saving, the waypoints the route goes through become waypoints of the route with their name; the rest stay as points of interest on the map. You can rename or remove them in **Waypoints → Loaded waypoints**.
+
 ## Load a GPX (for example from Wikiloc)
 paraules: gpx, import, load, track, file, wikiloc, kml, download route, open file, cargar, carregar, importar
 porta: gpx
@@ -203,6 +205,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.14**: **load waypoints** (GPX or KML) to create a route: connect them automatically or by hand; on the computer, by dragging the file onto the map; the ones not on the route stay as points of interest.
 - **1.13**: tap a plan on the map to see its summary (highlighted); when navigating, a question at each plan B junction and a **🔀 Plan A ▾** button to switch plans; the limit and plan B strip above the tabs is gone.
 - **1.12**: the profile on the map stays put above the panel; opening the panel covers it.
 - **1.11**: the client sheet uploads the track to the Fita cloud (paid plan) so the PDF's «Download the track» link works, and the notices no longer mention the GitHub token.
