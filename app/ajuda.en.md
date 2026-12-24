@@ -29,6 +29,7 @@ You can also start by loading a GPX with **📂 Load GPX**.
 
 **Load waypoints** (GPX, KML or WPT from TwoNav/CompeGPS and OziExplorer, for example the points a client sends you): **+ New route → 📍 Load waypoints**, or in the editor **Tools → 📍 Load waypoints**. On the computer you can also drag the file onto the map (if it only has waypoints). They appear as named markers: tap **🔗 Connect them automatically** (the route goes through them in file order, along the paths) or tap them one by one yourself (the route goes exactly there). When saving, the waypoints the route goes through become waypoints of the route with their name; the rest stay as points of interest on the map. You can rename or remove them in **Waypoints → Loaded waypoints**.
 
+**From another app on the phone**: on a GPX, WPT or KML file (downloads, WhatsApp, email…), tap **Open with…** or **Share** and choose **Fita**: a track opens as a route; a file with only waypoints loads them in the editor to connect them.
 ## Load a GPX (for example from Wikiloc)
 paraules: gpx, import, load, track, file, wikiloc, kml, download route, open file, cargar, carregar, importar
 porta: gpx
@@ -207,6 +208,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.15**: Fita appears in the phone's **Open with…** and **Share** for GPX, WPT and KML files; on Android, **📍 Load waypoints** now lets you pick .wpt files.
 - **1.14**: in the editor, change the **code** of waypoints (P1, P4c…); on the computer, **hide the route panel** (◀ or Ctrl+B) and the waypoint list is no longer cut off.
 - **1.14**: WPT files from TwoNav/CompeGPS and OziExplorer (UTM too) in **📍 Load waypoints**; on the computer, also with File → Open.
 - **1.13**: **load waypoints** (GPX or KML) to create a route: connect them automatically or by hand; on the computer, by dragging the file onto the map; the ones not on the route stay as points of interest.

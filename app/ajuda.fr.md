@@ -29,6 +29,7 @@ Tu peux aussi commencer en chargeant un GPX avec **📂 Charger un GPX**.
 
 **Charger des waypoints** (GPX, KML ou WPT de TwoNav/CompeGPS et OziExplorer, par exemple les points qu'un client t'envoie) : **+ Nouvel itinéraire → 📍 Charger des waypoints**, ou dans l'éditeur **Outils → 📍 Charger des waypoints**. Sur l'ordinateur, tu peux aussi glisser le fichier sur la carte (s'il n'a que des waypoints). Ils apparaissent comme des repères avec leur nom : touche **🔗 Les relier automatiquement** (l'itinéraire y passe dans l'ordre du fichier, par les chemins) ou touche-les un par un (l'itinéraire y va exactement). À l'enregistrement, les waypoints par où passe l'itinéraire deviennent des points de passage avec leur nom ; les autres restent des points d'intérêt sur la carte. Tu peux les renommer ou les enlever dans **Points de passage → Waypoints chargés**.
 
+**Depuis une autre app du mobile** : sur un fichier GPX, WPT ou KML (téléchargements, WhatsApp, e-mail…), touche **Ouvrir avec…** ou **Partager** et choisis **Fita** : une trace s'ouvre comme itinéraire ; un fichier avec seulement des waypoints les charge dans l'éditeur pour les relier.
 ## Charger un GPX (par exemple de Wikiloc)
 paraules: gpx, importer, charger, trace, fichier, wikiloc, kml, télécharger itinéraire, cargar, carregar, load, import, file
 porta: gpx
@@ -207,6 +208,7 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.15** : Fita apparaît dans **Ouvrir avec…** et **Partager** du mobile pour les fichiers GPX, WPT et KML ; sur Android, **📍 Charger des waypoints** permet de choisir les .wpt.
 - **1.14** : dans l'éditeur, changer le **code** des points de passage (P1, P4c…) ; sur l'ordinateur, **masquer le panneau** de l'itinéraire (◀ ou Ctrl+B) et la liste des points de passage n'est plus coupée.
 - **1.14** : WPT de TwoNav/CompeGPS et OziExplorer (aussi en UTM) dans **📍 Charger des waypoints** ; sur l'ordinateur, aussi avec Fichier → Ouvrir.
 - **1.13** : **charger des waypoints** (GPX ou KML) pour créer un itinéraire : les relier automatiquement ou à la main ; sur l'ordinateur, en glissant le fichier sur la carte ; ceux qui ne sont pas sur l'itinéraire restent des points d'intérêt.
