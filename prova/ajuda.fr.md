@@ -199,7 +199,8 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
-- **1.10** : la fiche du client envoie la trace dans le cloud de Fita (formule payante) pour que le lien « Télécharger la trace » du PDF fonctionne, et les avis ne parlent plus du jeton GitHub.
+- **1.12** : le profil sur la carte reste fixe au-dessus du panneau ; si tu ouvres le panneau, il le couvre.
+- **1.11** : la fiche du client envoie la trace dans le cloud de Fita (formule payante) pour que le lien « Télécharger la trace » du PDF fonctionne, et les avis ne parlent plus du jeton GitHub.
 - **1.9** : le profil altimétrique est maintenant seulement sur la carte (aussi en navigation), avec la légende des couleurs ; il n'y a plus d'onglet Profil. Dans le cloud, **☁️ Envoyer tous les itinéraires de l'appareil**.
 - **1.7** : **profil altimétrique sur la carte** (⋯ → ⛰️ Profil), semi-transparent, coloré par ubac et adret, % de pente ou une seule couleur ; sur l'ordinateur, **Échap** quitte le plein écran et **Réglages → Dossiers**.
 - **1.7** : **☁️ Cloud** pour les clients : entrer avec l'e-mail et un code, 2 itinéraires avec la formule gratuite, itinéraires illimités et traces pour les fiches avec la formule payante.
