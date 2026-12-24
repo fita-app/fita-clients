@@ -70,7 +70,7 @@ porta: vista:vedit
 3. O bien **Añadir una noche** y toca el lugar del recorrido donde dormís: se pone una tienda.
 4. **Arrastra una tienda** por el recorrido para moverla (mientras la arrastras ves los km y las horas de cada día). **Tócala** para ponerle nombre (refugio, camping…) o quitarla.
 5. Toca una tarjeta para editar ese día y guarda. Funciona igual con una ruta nueva que con una ya hecha.
-   Para acortar una travesía, toca el día y **🗑️ Quitar el día**: se borra ese día con su recorrido (quitar una tienda, en cambio, une dos días).
+   Para acortar una travesía, toca el día y **🗑️ Quitar el día**: se borra ese día con su recorrido. Para unir días, **🔗 Unir con el día…** (o **🔗 Todo en un día**); quitar una tienda hace lo mismo.
 6. En el mapa, toca la línea de otro día para elegirlo. Fuera del editor, debajo de la tarjeta de la ruta salen los botones de los días (Día 1, Día 2…). En el mapa se ven todos los días (los demás, de puntos) y las tiendas. En **Horario**, el **Resumen de la travesía** da para cada día la salida, la llegada prevista, los km y dónde dormís, con un aviso si llegáis tarde o de noche; toca uno para planificar ese día (cada día tiene su salida y hora objetivo). El día que toca según la fecha se elige solo.
 
 ## Colores de las líneas
@@ -217,7 +217,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
-- **1.21**: dividir en días es más fácil: recuadro **Días** en el editor con una tarjeta por día, **✨ Proponer** (reparte la ruta en los días que digas, con horas parecidas y buscando refugios) y **tiendas** en el mapa que puedes arrastrar, ponerles nombre o quitar. En **Horario**, **Resumen de la travesía** con el horario de cada día; los días se eligen debajo de la tarjeta de la ruta y el de hoy se elige solo. En el mapa, el tramo ya hecho se vuelve gris; toca la línea de otro día para elegirlo; **🗑️ Quitar el día** acorta una travesía. En el editor, el botón **Color** cambia el color del plan que editas (plan A, planes B, A+ o el día).
+- **1.21**: dividir en días es más fácil: recuadro **Días** en el editor con una tarjeta por día, **✨ Proponer** (reparte la ruta en los días que digas, con horas parecidas y buscando refugios) y **tiendas** en el mapa que puedes arrastrar, ponerles nombre o quitar. En **Horario**, **Resumen de la travesía** con el horario de cada día; los días se eligen debajo de la tarjeta de la ruta y el de hoy se elige solo. En el mapa, el tramo ya hecho se vuelve gris; toca la línea de otro día para elegirlo; **🗑️ Quitar el día** acorta una travesía y **🔗 Unir** junta días. En el editor, el botón **Color** cambia el color del plan que editas (plan A, planes B, A+ o el día).
 - **1.20**: las funciones con Claude usan **Sonnet 5.6** y **Opus 5.6** (quien tenía la versión 5.5 pasa solo), con una búsqueda en la web más precisa. Si la respuesta queda cortada o falta algún punto, ahora te lo dice. En la **nube**, las rutas y los tracks muy grandes ya se bajan enteros.
 - **1.19**: **Hago toda la ruta y llego a la hora** calcula siempre el ritmo que hay que llevar para llegar a la hora puesta (antes, si no cambiabas la hora de llegada, usaba el ritmo de senderismo o el tuyo); avisa si la hora no es posible. La media que hay que llevar sale en la misma opción y en la tarjeta de la ruta.
 - **1.18**: el editor va mucho más fluido al arrastrar el mapa con muchos caminos y senderos cargados.

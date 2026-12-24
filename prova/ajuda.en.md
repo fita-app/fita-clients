@@ -70,7 +70,7 @@ porta: vista:vedit
 3. Or **Add a night** and tap the spot on the route where you sleep: a tent is placed there.
 4. **Drag a tent** along the route to move it (while dragging you see each day's km and hours). **Tap it** to name it (hut, campsite…) or remove it.
 5. Tap a card to edit that day and save. It works the same for a new route and an existing one.
-   To shorten a trek, tap the day and **🗑️ Remove day**: that day and its route are deleted (removing a tent, instead, joins two days).
+   To shorten a trek, tap the day and **🗑️ Remove day**: that day and its route are deleted. To join days, **🔗 Join with day…** (or **🔗 All in one day**); removing a tent does the same.
 6. On the map, tap another day's line to pick it. Outside the editor, the day buttons (Day 1, Day 2…) are below the route card. The map shows all days (the others dotted) and the tents. In **Schedule**, the **Trek summary** gives each day's start, expected arrival, km and where you sleep, with a warning if you arrive late or after dark; tap one to plan that day (each day has its own start and target time). Today's day is picked automatically from the date.
 
 ## Line colours
@@ -217,7 +217,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
-- **1.21**: splitting into days is easier: **Days** box in the editor with one card per day, **✨ Suggest** (splits the route into the number of days you choose, with similar hours and looking for huts) and **tents** on the map that you can drag, name or remove. In **Schedule**, a **Trek summary** with each day's times; days are picked below the route card and today's day is picked automatically. On the map, the walked section turns grey; tap another day's line to pick it; **🗑️ Remove day** shortens a trek. In the editor, the **Colour** button changes the colour of the plan you are editing (plan A, plan Bs, A+s or the day).
+- **1.21**: splitting into days is easier: **Days** box in the editor with one card per day, **✨ Suggest** (splits the route into the number of days you choose, with similar hours and looking for huts) and **tents** on the map that you can drag, name or remove. In **Schedule**, a **Trek summary** with each day's times; days are picked below the route card and today's day is picked automatically. On the map, the walked section turns grey; tap another day's line to pick it; **🗑️ Remove day** shortens a trek and **🔗 Join** merges days. In the editor, the **Colour** button changes the colour of the plan you are editing (plan A, plan Bs, A+s or the day).
 - **1.20**: the Claude features use **Sonnet 5.6** and **Opus 5.6** (anyone on version 5.5 moves automatically), with more accurate web search. If the reply is cut off or a point is missing, the app now tells you. In the **cloud**, very large routes and tracks now download in full.
 - **1.19**: **I do the whole route and arrive on time** always works out the pace needed to arrive at the time set (before, if you didn't change the arrival time, it used the hiking pace or yours); it warns if the time isn't possible. The average pace needed is shown in the option itself and on the route card.
 - **1.18**: the editor is much smoother when dragging the map with many paths and trails loaded.
