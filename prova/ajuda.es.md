@@ -87,10 +87,14 @@ En el panel de debajo del mapa principal, la pestaña **📏 Resumen** te dice l
 Estira el panel hacia arriba para verlo entero.
 **Perfil en el mapa** (también en navegación): en el menú **⋯** del mapa, **⛰️ Perfil** muestra u oculta el perfil altimétrico debajo del mapa, semitransparente. Se puede colorear por **Umbría / solana**, **% de pendiente** o **Un solo color**. Pasando el ratón o el dedo por el perfil ves en el mapa dónde está ese punto, con la altitud, los km y la pendiente; tocándolo, el mapa se centra allí.
 
+**Tocar un plan en el mapa**: toca la línea del plan A o de un plan B (o A+) y sale su resumen: km, desnivel, tiempo en marcha, de dónde sale y dónde vuelve, y cuánto ganas o pierdes respecto al plan A. El plan tocado queda resaltado y el resto, más apagado. Vuelve a tocarlo (o ✕) para quitarlo.
+
+**Planes B en navegación (como en TwoNav)**: unos 150 m antes del cruce de un plan B, Fita te pregunta si quieres hacerlo. **Sí** → pasa a seguir el plan B (el mapa lo resalta y los km, el tiempo y la llegada se cuentan por el plan B). **No** → el plan B queda descartado para esta salida. Con el botón **🔀 Plan A ▾** de la navegación puedes cambiar de plan cuando quieras. En **Configuración** puedes desactivar la pregunta o cambiar la distancia (100, 150 o 300 m).
+
 ## Planificación: horarios de paso y hora límite
 paraules: planificación, planificar, horario, horarios, hora de paso, hora límite, hora de vuelta, darse la vuelta, ritmo, tramos, a qué hora, llegaremos, planificació, horari, hora límit, planning, schedule, turn back time, pace
 porta: pestanya:trams
-La pestaña **🕒 Horario** (también se abre tocando el resumen del día, encima de las pestañas), en el panel de debajo del mapa principal, es el horario de la salida: para cada tramo y punto de paso, a qué hora llegaréis según vuestro ritmo y la hora de salida, y la **hora límite** de cada punto: la última hora a la que podéis pasar para llegar al final a la hora que queréis.
+La pestaña **🕒 Horario**, en el panel de debajo del mapa principal, es el horario de la salida: para cada tramo y punto de paso, a qué hora llegaréis según vuestro ritmo y la hora de salida, y la **hora límite** de cada punto: la última hora a la que podéis pasar para llegar al final a la hora que queréis.
 - El día de la salida, compara la hora real con la prevista y sabes al momento si vais bien de tiempo.
 - La hora de salida, el ritmo y las paradas se cambian en el editor, en **Nombre, fecha y horas**.
 - El resumen de arriba del panel te dice a qué hora llegaréis y, si vais tarde, qué plan B os conviene y hasta qué hora lo podéis decidir. Si la ruta no cabe en un día, también te lo dice. Tócalo para abrir la planificación.
@@ -199,6 +203,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.13**: toca un plan en el mapa para ver su resumen (resaltado); en navegación, pregunta en el cruce de cada plan B y botón **🔀 Plan A ▾** para cambiar de plan; se quita la franja del límite y los planes B de encima de las pestañas.
 - **1.12**: el perfil en el mapa se queda quieto encima del panel; si abres el panel, lo tapa.
 - **1.11**: la ficha del cliente sube el track a la nube de Fita (plan de pago) para que el enlace «Descargar el track» del PDF funcione, y los avisos ya no hablan del token de GitHub.
 - **1.9**: el perfil altimétrico está solo sobre el mapa (también en navegación), con la leyenda de los colores; ya no hay la pestaña Perfil. En la nube, **☁️ Subir todas las rutas del móvil**.

@@ -213,7 +213,7 @@ img,svg,iframe,video{max-width:100%}
 <script src="natiu.js"></script>
 <script src="i18n.js"></script>
 <link rel="preconnect" href="https://api.open-meteo.com" crossorigin><link rel="preconnect" href="https://api.rainviewer.com" crossorigin><link rel="preconnect" href="https://tilecache.rainviewer.com" crossorigin><link rel="preconnect" href="https://server.arcgisonline.com" crossorigin><link rel="preconnect" href="https://embed.windy.com" crossorigin><link rel="preconnect" href="https://static-m.meteo.cat" crossorigin>
-<link rel="stylesheet" href="fita.css?v=1798105309490">
+<link rel="stylesheet" href="fita.css?v=1798108963748">
 </head>
 <body>
 <div id="ft-splash" aria-hidden="true"><style>
@@ -463,6 +463,8 @@ img,svg,iframe,video{max-width:100%}
       <button class="btn s" id="b-reset">Reiniciar aquest dia</button>
     </div>
     <label class="camp" style="margin-top:10px">Zoom del mapa en navegar<select id="c-navz" style="width:100%;padding:8px;border:1px solid #d9d3c6;border-radius:8px;font:inherit"><option value="14">14</option><option value="15">15</option><option value="16">16</option><option value="17">17</option><option value="18">18 (per defecte)</option><option value="19">19</option></select></label>
+    <label class="camp" style="margin-top:10px;display:flex;gap:8px;align-items:center"><input type="checkbox" id="c-pbq" style="width:auto"> <span>Preguntar a les cruïlles dels plans B</span></label>
+    <label class="camp" style="margin-top:6px">Avisar abans de la cruïlla<select id="c-pbd" style="width:100%;padding:8px;border:1px solid #d9d3c6;border-radius:8px;font:inherit"><option value="100">100 m</option><option value="150">150 m</option><option value="300">300 m</option></select></label>
     <p class="nota" style="margin:4px 0 0">Com més alt, més a prop. És el zoom caminant: si aneu més ràpid (bici, cotxe), el mapa s'allunya sol. Si fas zoom amb + i − mentre navegues, també queda desat aquí.</p>
     <p class="nota" style="margin-top:10px">Funciona sense cobertura un cop oberta una vegada amb connexió. Pots dur el mòbil bloquejat: en desbloquejar-lo, l'app et torna a situar sobre el track i els km i desnivells fets inclouen tot el que has caminat mentrestant (el temps compta des de l'inici). El recorregut real es grava a «Activitat real», a sota. Els km i desnivells es calculen sobre el track (filtre de 5 m), no amb l'altímetre del mòbil.</p>
   </section>
@@ -606,6 +608,6 @@ img,svg,iframe,video{max-width:100%}
 </main>
 <script src="core.js"></script>
 <script>(()=>{const s=document.getElementById('sel-lang'); if(s&&window.LANGS){ s.innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}"${k===LANG?' selected':''}>${v}</option>`).join(''); s.onchange=()=>setLang(s.value); }})(); arrencaApp();</script>
-<script src="fita.js?v=1798105309490"></script>
-<div style="position:fixed;left:50%;transform:translateX(-50%);top:0;z-index:99999;background:#c0392b;color:#fff;font:700 11px system-ui;padding:2px 10px;border-radius:0 0 8px 8px;pointer-events:none">PROVA · perfil-fix</div></body>
+<script src="fita.js?v=1798108963748"></script>
+<div style="position:fixed;left:50%;transform:translateX(-50%);top:0;z-index:99999;background:#c0392b;color:#fff;font:700 11px system-ui;padding:2px 10px;border-radius:0 0 8px 8px;pointer-events:none">PROVA · variants-nav</div></body>
 </html>
