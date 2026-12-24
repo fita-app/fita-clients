@@ -218,6 +218,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.19**: **Faig tota la ruta i arribo a l'hora** calcula sempre el ritme que cal portar per arribar a l'hora posada (abans, si no canviaves l'hora d'arribada, feia servir el ritme de senderisme o el teu); avisa si l'hora no és possible.
 - **1.18**: l'editor va molt més fluid en arrossegar el mapa amb molts camins i senders carregats.
 - **1.17**: en connectar els waypoints automàticament, també es connecta l'últim encara que sigui on comença la ruta (rutes circulars); si la ruta no torna a l'inici, el botó **↩️ Tornar a l'inici** la tanca.
 - **1.15**: Fita surt a **Obrir amb…** i **Compartir** del mòbil per als fitxers GPX, WPT i KML; a Android, **📍 Carregar waypoints** ja deixa triar els .wpt.
