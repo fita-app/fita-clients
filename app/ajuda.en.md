@@ -199,7 +199,8 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
-- **1.8**: the elevation profile is now only on the map (also when navigating), with a colour legend; the Profile tab is gone. In the cloud, **☁️ Upload all routes on this device**.
+- **1.10**: the client sheet uploads the track to the Fita cloud (paid plan) so the PDF's «Download the track» link works, and the notices no longer mention the GitHub token.
+- **1.9**: the elevation profile is now only on the map (also when navigating), with a colour legend; the Profile tab is gone. In the cloud, **☁️ Upload all routes on this device**.
 - **1.7**: **elevation profile on the map** (⋯ → ⛰️ Profile), semi-transparent, coloured by shady and sunny side, % gradient or a single colour; on the computer, **Esc** exits full screen and **Settings → Folders**.
 - **1.7**: **☁️ Cloud** for clients: sign in with email and a code, 2 routes on the free plan and unlimited routes and tracks for the sheets on the paid plan.
 - **1.7**: better plan Bs: shortcuts that skip a loop or a summit and rejoin plan A; huts and road exits only if you get there clearly sooner than to the end, and downhill; more realistic elevation gain when correcting heights with the terrain model.
