@@ -662,5 +662,5 @@ body.ft-gran #ft-perf{height:190px}
 #ft-perf .fp-info{position:absolute;top:30px;background:#1E2A2E;color:#fff;font:700 11px/1 Inter,system-ui,sans-serif;padding:4px 7px;border-radius:6px;pointer-events:none;white-space:nowrap}
 #ft-perf-mk{position:absolute;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#fff;border:3px solid #1E2A2E;box-shadow:0 1px 4px rgba(0,0,0,.35);z-index:7;pointer-events:none}
 #ft-perf-mk[hidden]{display:none}
-@media (max-width:999px){ #ft-perf .fp-lleg{display:none} }
-body.nav #ft-perf,body.nav #ft-perf-mk{display:none}
+@media (max-width:999px){ #ft-perf{height:134px} #ft-perf .fp-bar{flex-wrap:wrap;row-gap:3px} #ft-perf .fp-modes{flex:1;min-width:0} #ft-perf .fp-lleg{order:3;flex:0 0 100%;gap:6px;font-size:10px;overflow-x:auto;scrollbar-width:none} #ft-perf .fp-info{top:50px} }
+body.nav #ft-perf{z-index:6}

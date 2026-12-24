@@ -94,9 +94,8 @@ Els punts de pas (P1, P2…) marquen llocs importants: colls, fonts, cruïlles, 
 paraules: distància, temps, hores, durada, desnivell, pujada, baixada, quilòmetres, km, quant falta, fet fins ara, perfil, distancia, tiempo, desnivel, time, elevation, distance, profile
 porta: pestanya:final
 Al panell de sota del mapa principal, la pestanya **📏 Resum** et diu els quilòmetres, les hores i el desnivell de la ruta: el total, el que ja heu fet i el que us falta fins al final (o fins al punt que triïs). Mentre camineu s'actualitza sol amb el GPS.
-A la pestanya **⛰️ Perfil** tens el perfil de la ruta, amb les zones d'obaga i de solell.
 Estira el panell cap amunt per veure-ho sencer.
-**Perfil al mapa**: al menú **⋯** del mapa, **⛰️ Perfil** mostra o amaga el perfil altimètric a sota del mapa, semitransparent. Es pot pintar per **Obaga / solell**, **% de pendent**, **Pla A i plans B** o **Un sol color**. Passant el ratolí o el dit pel perfil veus al mapa on és aquell punt, amb l'alçada, els km i el pendent; tocant-lo, el mapa s'hi centra.
+**Perfil al mapa** (també en navegació): al menú **⋯** del mapa, **⛰️ Perfil** mostra o amaga el perfil altimètric a sota del mapa, semitransparent. Es pot pintar per **Obaga / solell**, **% de pendent** o **Un sol color**. Passant el ratolí o el dit pel perfil veus al mapa on és aquell punt, amb l'alçada, els km i el pendent; tocant-lo, el mapa s'hi centra.
 
 ## Planificació: horaris de pas i hora límit
 paraules: planificació, planificar, horari, horaris, hora de pas, hora límit, hora de tornada, girar cua, ritme, trams, a quina hora, arribarem, planificación, horario, hora límite, ritmo, planning, schedule, turn back time, pace
@@ -210,11 +209,12 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
-- **1.7**: **perfil altimètric a sobre del mapa** (⋯ → ⛰️ Perfil), semitransparent, amb colors per obaga i solell, % de pendent, pla A i plans B o un sol color; a l'ordinador, **Esc** surt de la pantalla completa i **Configuració → Carpetes**.
+- **1.8**: el perfil altimètric és només a sobre del mapa (també en navegació), amb la llegenda dels colors; ja no hi ha la pestanya Perfil. Al núvol, **☁️ Penjar totes les rutes del mòbil**.
+- **1.7**: **perfil altimètric a sobre del mapa** (⋯ → ⛰️ Perfil), semitransparent, amb colors per obaga i solell, % de pendent o un sol color; a l'ordinador, **Esc** surt de la pantalla completa i **Configuració → Carpetes**.
 - **1.7**: **☁️ Núvol** per als clients: entrar amb el correu i un codi, 2 rutes al pla gratuït i rutes il·limitades i tracks per a les fitxes al pla de pagament.
 - **1.7**: plans B millors: dreceres que se salten un bucle o un cim i tornen al pla A; refugis i sortides a carretera només si s'hi arriba clarament abans que al final i baixant; desnivell més realista en corregir les alçades amb el model del terreny.
 - **1.7**: el **Fast-track** busca per defecte el camí més curt (el més ràpid, preferint els senders senyalitzats); a «Quin camí busca» es pot triar el més suau.
-- **1.7**: un sol botó **+ Nova ruta** (dibuixar, carregar un GPX o obrir una ruta); tocant la targeta de la ruta: editar, compartir, fitxes, canviar o tancar la ruta; el **resum del dia** (arribada, hora límit, marge i plans B) sempre a la vista; pestanyes curtes (Resum, Horari, Perfil, Plans B, Capes); a **Les meves rutes**, tocar una ruta l'obre i la resta va al ⋯.
+- **1.7**: un sol botó **+ Nova ruta** (dibuixar, carregar un GPX o obrir una ruta); tocant la targeta de la ruta: editar, compartir, fitxes, canviar o tancar la ruta; el **resum del dia** (arribada, hora límit, marge i plans B) sempre a la vista; pestanyes curtes (Resum, Horari, Plans B, Capes); a **Les meves rutes**, tocar una ruta l'obre i la resta va al ⋯.
 - **1.7**: pantalla pròpia per a l'ordinador (barra a l'esquerra, panell de la ruta fix i mapa gran), arrossegar un GPX per obrir-lo, dreceres de teclat i el programa **Fita per a Windows**.
 - **1.7**: menys duplicats: el menú **Més** en tres grups (Preparar la sortida, Durant la sortida i Configuració), el 112 només al botó **SOS**, un sol **Desar** a l'editor, «núvol» en lloc de «repositori», **El meu perfil** per a les fitxes, avisos que no tapen els botons i camins molt més ràpids al mapa.
 - **1.6**: «Compartir → Track GPX» deixa triar el pla: el pla A per al rellotge, cada pla B sol o tots junts.

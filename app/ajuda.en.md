@@ -84,9 +84,8 @@ Waypoints (P1, P2…) mark important places: cols, springs, junctions, huts. The
 paraules: distance, time, hours, duration, elevation, ascent, descent, climb, kilometres, km, how far, how long left, done so far, profile, distancia, tiempo, desnivel, distància, temps, desnivell
 porta: pestanya:final
 In the panel below the main map, the **📏 Summary** tab shows the kilometres, hours and elevation of the route: the total, what you have already done and what is left to the end (or to the point you choose). While you walk it updates by itself with the GPS.
-The **⛰️ Profile** tab shows the route profile, with the shady and sunny slopes.
 Drag the panel up to see it all.
-**Profile on the map**: in the map's **⋯** menu, **⛰️ Profile** shows or hides the elevation profile under the map, semi-transparent. It can be coloured by **Shady / sunny side**, **% gradient**, **Plan A and plan Bs** or **Single colour**. Moving the mouse or your finger along the profile shows that point on the map, with altitude, km and gradient; tapping it centres the map there.
+**Profile on the map** (also when navigating): in the map's **⋯** menu, **⛰️ Profile** shows or hides the elevation profile under the map, semi-transparent. It can be coloured by **Shady / sunny side**, **% gradient** or **Single colour**. Moving the mouse or your finger along the profile shows that point on the map, with altitude, km and gradient; tapping it centres the map there.
 
 ## Planning: passing times and turn-back time
 paraules: planning, plan, schedule, timetable, passing time, turn-back time, turnaround, cut-off, pace, sections, what time, arrive, planificación, horario, planificació, horari, hora límit
@@ -200,11 +199,12 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
-- **1.7**: **elevation profile on the map** (⋯ → ⛰️ Profile), semi-transparent, coloured by shady and sunny side, % gradient, plan A and plan Bs or a single colour; on the computer, **Esc** exits full screen and **Settings → Folders**.
+- **1.8**: the elevation profile is now only on the map (also when navigating), with a colour legend; the Profile tab is gone. In the cloud, **☁️ Upload all routes on this device**.
+- **1.7**: **elevation profile on the map** (⋯ → ⛰️ Profile), semi-transparent, coloured by shady and sunny side, % gradient or a single colour; on the computer, **Esc** exits full screen and **Settings → Folders**.
 - **1.7**: **☁️ Cloud** for clients: sign in with email and a code, 2 routes on the free plan and unlimited routes and tracks for the sheets on the paid plan.
 - **1.7**: better plan Bs: shortcuts that skip a loop or a summit and rejoin plan A; huts and road exits only if you get there clearly sooner than to the end, and downhill; more realistic elevation gain when correcting heights with the terrain model.
 - **1.7**: **Fast-track** now looks for the shortest path by default (the quickest, preferring waymarked trails); under «Which path it looks for» you can choose the gentlest.
-- **1.7**: a single **+ New route** button (draw, load a GPX or open a route); tapping the route card: edit, share, sheets, change or close the route; the **day's summary** (arrival, time limit, margin and plan Bs) always in view; short tabs (Summary, Schedule, Profile, Plan Bs, Layers); in **My routes**, tapping a route opens it and the rest goes under ⋯.
+- **1.7**: a single **+ New route** button (draw, load a GPX or open a route); tapping the route card: edit, share, sheets, change or close the route; the **day's summary** (arrival, time limit, margin and plan Bs) always in view; short tabs (Summary, Schedule, Plan Bs, Layers); in **My routes**, tapping a route opens it and the rest goes under ⋯.
 - **1.7**: a layout of its own for the computer (bar on the left, fixed route panel and big map), drag a GPX to open it, keyboard shortcuts and the **Fita for Windows** program.
 - **1.7**: fewer duplicates: the **More** menu in three groups (Prepare the outing, During the outing and Settings), 112 only on the **SOS** button, a single **Save** in the editor, «cloud» instead of «repository», **My profile** for the sheets, notices that don't cover the buttons and much faster paths on the map.
 - **1.6**: «Share → GPX track» lets you choose the plan: plan A for the watch, each plan B on its own or all together.
