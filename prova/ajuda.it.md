@@ -29,6 +29,7 @@ Puoi anche iniziare caricando un GPX con **📂 Carica GPX**.
 
 **Caricare waypoint** (GPX, KML o WPT di TwoNav/CompeGPS e OziExplorer, per esempio i punti che ti manda un cliente): **+ Nuovo percorso → 📍 Carica waypoint**, oppure nell'editor **Strumenti → 📍 Carica waypoint**. Sul computer puoi anche trascinare il file sulla mappa (se ha solo waypoint). Compaiono come segnaposto con il nome: tocca **🔗 Collegali automaticamente** (il percorso ci passa nell'ordine del file, lungo i sentieri) o toccali uno a uno (il percorso ci va esatto). Al salvataggio, i waypoint dove passa il percorso diventano punti di passaggio con il loro nome; gli altri restano punti di interesse sulla mappa. Puoi rinominarli o toglierli in **Punti di passaggio → Waypoint caricati**.
 
+**Da un'altra app del telefono**: su un file GPX, WPT o KML (download, WhatsApp, email…), tocca **Apri con…** o **Condividi** e scegli **Fita**: una traccia si apre come percorso; un file con soli waypoint li carica nell'editor per collegarli.
 ## Caricare un GPX (per esempio da Wikiloc)
 paraules: gpx, importare, caricare, traccia, file, wikiloc, kml, scaricare percorso, cargar, carregar, load, import
 porta: gpx
@@ -207,6 +208,7 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.15**: Fita compare in **Apri con…** e **Condividi** del telefono per i file GPX, WPT e KML; su Android, **📍 Carica waypoint** ora permette di scegliere i .wpt.
 - **1.14**: nell'editor, cambiare il **codice** dei punti di passaggio (P1, P4c…); sul computer, **nascondere il pannello** del percorso (◀ o Ctrl+B) e l'elenco dei punti di passaggio non è più tagliato.
 - **1.14**: WPT di TwoNav/CompeGPS e OziExplorer (anche in UTM) in **📍 Carica waypoint**; sul computer, anche con File → Apri.
 - **1.13**: **caricare waypoint** (GPX o KML) per creare un percorso: collegarli da soli o a mano; sul computer, trascinando il file sulla mappa; quelli fuori dal percorso restano punti di interesse.

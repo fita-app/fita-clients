@@ -39,6 +39,7 @@ També pots començar carregant un GPX amb **+ Nova ruta → Carregar un GPX**.
 
 **Carregar waypoints** (GPX, KML o WPT de TwoNav/CompeGPS i OziExplorer, per exemple els punts que et passa un client): **+ Nova ruta → 📍 Carregar waypoints**, o a l'editor **Eines → 📍 Carregar waypoints**. A l'ordinador, també pots arrossegar el fitxer a sobre del mapa (si només té waypoints). Surten com a marques amb el nom: toca **🔗 Connectar-los automàticament** (la ruta hi passa en l'ordre del fitxer, pels camins) o ves-los tocant tu (la ruta hi va exacta). En desar, els waypoints per on passa la ruta són punts de pas amb el seu nom; els altres es queden com a punts d'interès al mapa. Els pots canviar de nom o treure a **Punts de pas → Waypoints carregats**.
 
+**Des d'una altra app del mòbil**: en un fitxer GPX, WPT o KML (descàrregues, WhatsApp, correu…), toca **Obrir amb…** o **Compartir** i tria **Fita**: si és un track, s'obre com a ruta; si només té waypoints, es carreguen a l'editor per connectar-los.
 ## Carregar un GPX (per exemple de Wikiloc)
 paraules: gpx, importar, carregar, track, fitxer, arxiu, wikiloc, kml, descarregar ruta, cargar, importar gpx, load, import, file
 porta: gpx
@@ -217,6 +218,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.15**: Fita surt a **Obrir amb…** i **Compartir** del mòbil per als fitxers GPX, WPT i KML; a Android, **📍 Carregar waypoints** ja deixa triar els .wpt.
 - **1.14**: a l'editor, canviar el **codi** dels punts de pas (P1, P4c…); a l'ordinador, **amagar el panell** de la ruta (◀ o Ctrl+B) i la llista de punts de pas ja no queda tallada.
 - **1.14**: WPT de TwoNav/CompeGPS i OziExplorer (també en UTM) a **📍 Carregar waypoints**; a l'ordinador, també amb Fitxer → Obre.
 - **1.13**: **carregar waypoints** (GPX o KML) per crear una ruta: connectar-los sols o a mà; a l'ordinador, arrossegant el fitxer al mapa; els que no són a la ruta es queden com a punts d'interès.

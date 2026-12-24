@@ -29,6 +29,7 @@ También puedes empezar cargando un GPX con **📂 Cargar GPX**.
 
 **Cargar waypoints** (GPX, KML o WPT de TwoNav/CompeGPS y OziExplorer, por ejemplo los puntos que te pasa un cliente): **+ Nueva ruta → 📍 Cargar waypoints**, o en el editor **Herramientas → 📍 Cargar waypoints**. En el ordenador, también puedes arrastrar el archivo sobre el mapa (si solo tiene waypoints). Salen como marcas con el nombre: toca **🔗 Conectarlos automáticamente** (la ruta pasa por ellos en el orden del archivo, por los caminos) o ve tocándolos tú (la ruta va exacta). Al guardar, los waypoints por donde pasa la ruta son puntos de paso con su nombre; los demás se quedan como puntos de interés en el mapa. Los puedes renombrar o quitar en **Puntos de paso → Waypoints cargados**.
 
+**Desde otra app del móvil**: en un archivo GPX, WPT o KML (descargas, WhatsApp, correo…), toca **Abrir con…** o **Compartir** y elige **Fita**: si es un track, se abre como ruta; si solo tiene waypoints, se cargan en el editor para conectarlos.
 ## Cargar un GPX (por ejemplo de Wikiloc)
 paraules: gpx, importar, cargar, track, archivo, fichero, wikiloc, kml, descargar ruta, carregar, fitxer, load, import, file
 porta: gpx
@@ -207,6 +208,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.15**: Fita sale en **Abrir con…** y **Compartir** del móvil para los archivos GPX, WPT y KML; en Android, **📍 Cargar waypoints** ya deja elegir los .wpt.
 - **1.14**: en el editor, cambiar el **código** de los puntos de paso (P1, P4c…); en el ordenador, **ocultar el panel** de la ruta (◀ o Ctrl+B) y la lista de puntos de paso ya no queda cortada.
 - **1.14**: WPT de TwoNav/CompeGPS y OziExplorer (también en UTM) en **📍 Cargar waypoints**; en el ordenador, también con Archivo → Abrir.
 - **1.13**: **cargar waypoints** (GPX o KML) para crear una ruta: conectarlos solos o a mano; en el ordenador, arrastrando el archivo al mapa; los que no están en la ruta se quedan como puntos de interés.
