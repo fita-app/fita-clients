@@ -208,6 +208,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.18**: the editor is much smoother when dragging the map with many paths and trails loaded.
 - **1.17**: when connecting waypoints automatically, the last one is connected too even if it's where the route starts (loop routes); if the route doesn't return to the start, the **↩️ Back to the start** button closes it.
 - **1.15**: Fita appears in the phone's **Open with…** and **Share** for GPX, WPT and KML files; on Android, **📍 Load waypoints** now lets you pick .wpt files.
 - **1.14**: in the editor, change the **code** of waypoints (P1, P4c…); on the computer, **hide the route panel** (◀ or Ctrl+B) and the waypoint list is no longer cut off.
