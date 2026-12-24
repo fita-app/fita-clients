@@ -67,7 +67,7 @@ A **📚 Rutes** (a baix) hi ha totes les teves rutes.
 paraules: editar, modificar, canviar, corregir, arreglar, moure punts, editar ruta, edit, modify
 porta: vista:vedit
 Toca la targeta de la ruta (a dalt) → **✏️ Editar la ruta**, o **Més → Editar**.
-- **Eines**: afegir tram, sortida, objectiu, refer tram, punt de pas, esborrar punt o tram, dividir en dies, començar de nou.
+- **Eines**: afegir tram, sortida, objectiu, refer tram, punt de pas, esborrar punt o tram, començar de nou.
 - **Pla A / plans B**: tria què edites amb el botó del pla (a l'esquerra).
 - **Fast-track ⚡ / A mà ✍️**: seguir els camins o fer línies rectes. A «Quin camí busca» tries si el Fast-track va pel camí **més curt** (per defecte: el més ràpid, preferint els senders senyalitzats GR, PR i SL, que són els que fa tothom) o pel **més suau** (evita els pendents forts encara que sigui més llarg).
 - **↶** desfà l'últim canvi; **Descartar** ho deixa com estava; **Desar** ho guarda i ho torna a calcular tot.
@@ -75,10 +75,19 @@ Toca la targeta de la ruta (a dalt) → **✏️ Editar la ruta**, o **Més → 
 ## Dividir una ruta en diversos dies
 paraules: dies, dividir, partir, etapes, travessa, dos dies, varios dias, dividir en días, stages, split, multi day
 porta: vista:vedit
-1. A l'editor, obre **Eines** i tria **📆 Dividir en dies**.
-2. Toca el punt de la ruta on acaba el primer dia.
-3. Desa. La ruta queda partida i a dalt del mapa surten les pestanyes dels dies.
-Per afegir dies a una ruta nova, fes servir **Afegir tram** al final i després divideix-la.
+1. A l'editor, sota la data, hi ha el requadre **Dies** amb una targeta per dia (km, desnivell i hores).
+2. **✨ Proposar**: tria quants dies i Fita reparteix la ruta amb hores semblants; si hi ha un refugi a prop del final d'un dia, hi posa la nit.
+3. O bé **Afegir una nit** i toca el lloc del recorregut on dormiu: s'hi posa una tenda.
+4. **Arrossega una tenda** pel recorregut per moure-la (mentre l'arrossegues veus els km i les hores de cada dia). **Toca-la** per posar-hi el nom (refugi, càmping…) o treure-la.
+5. Toca una targeta per editar aquell dia i desa. Funciona igual amb una ruta nova que amb una de feta.
+   Per escurçar una travessa, toca el dia i **🗑️ Treure el dia**: s'esborra aquell dia amb el seu recorregut. Per unir dies, **🔗 Ajuntar amb el dia…** (o **🔗 Tot en un dia**); treure una tenda fa el mateix.
+6. Al mapa, toca la línia d'un altre dia per triar-lo. Fora de l'editor, sota la targeta de la ruta surten els botons dels dies (Dia 1, Dia 2…). Al mapa es veuen tots els dies (els altres, de punts) i les tendes. A **Horari**, el **Resum de la travessa** dona per a cada dia la sortida, l'arribada prevista, els km i on dormiu, amb un avís si arribeu tard o de nit; toca'n un per planificar aquell dia (cada dia té la seva sortida i hora objectiu). El dia que toca segons la data es tria sol.
+
+## Colors de les línies
+paraules: colors, color, paleta, canviar color, pla A, pla B, A+, colores, colour, color palette, couleur, colore
+porta: vista:vedit
+A l'editor, el botó **Color** de la barra de l'esquerra (el rodonet de color) obre un menú amb el color del pla que estàs editant: el **pla A** (en una travessa, el del dia), els **plans B** o els **plans A+**. Toca un color o **＋** per triar-ne qualsevol altre; **↺ Color de sempre** el torna com era.
+Els colors valen per a totes les rutes: el mapa, l'editor, la navegació i el mapa de les fitxes.
 
 ## Invertir el sentit de la ruta
 paraules: invertir, al revés, sentit contrari, girar, del revés, invertir sentido, reverse
@@ -218,6 +227,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.21**: dividir en dies és més fàcil: requadre **Dies** a l'editor amb una targeta per dia, **✨ Proposar** (reparteix la ruta en els dies que diguis, amb hores semblants i buscant refugis) i **tendes** al mapa que pots arrossegar, posar-hi nom o treure. A **Horari**, **Resum de la travessa** amb l'horari de cada dia; els dies es trien sota la targeta de la ruta i el del dia es tria sol. Al mapa, el tram ja fet es torna gris; toca la línia d'un altre dia per triar-lo; **🗑️ Treure el dia** escurça una travessa i **🔗 Ajuntar** uneix dies. A l'editor, el botó **Color** canvia el color del pla que edites (pla A, plans B, A+ o el dia).
 - **1.20**: les funcions amb Claude fan servir **Sonnet 5.6** i **Opus 5.6** (qui tenia la versió 5.5 hi passa sol), amb una cerca al web més precisa. Si la resposta queda tallada o falta algun punt, ara t'ho diu. Al **núvol**, les rutes i els tracks molt grans ja es baixen sencers.
 - **1.19**: **Faig tota la ruta i arribo a l'hora** calcula sempre el ritme que cal portar per arribar a l'hora posada (abans, si no canviaves l'hora d'arribada, feia servir el ritme de senderisme o el teu); avisa si l'hora no és possible. La mitjana que cal portar surt a la mateixa opció i a la targeta de la ruta.
 - **1.18**: l'editor va molt més fluid en arrossegar el mapa amb molts camins i senders carregats.

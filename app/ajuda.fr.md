@@ -57,7 +57,7 @@ Dans **📚 Itinéraires** (en bas), il y a tous tes itinéraires.
 paraules: modifier, éditer, changer, corriger, réparer, déplacer des points, editar, edit
 porta: vista:vedit
 Touche la carte de l'itinéraire (en haut) → **✏️ Modifier l'itinéraire**, ou **Plus → Modifier**.
-- **Outils** : ajouter un tronçon, départ, objectif, refaire un tronçon, point de passage, supprimer un point ou un tronçon, diviser en jours, recommencer.
+- **Outils** : ajouter un tronçon, départ, objectif, refaire un tronçon, point de passage, supprimer un point ou un tronçon, recommencer.
 - **Plan A / plans B** : choisis ce que tu modifies avec le bouton du plan (à gauche).
 - **Fast-track ⚡ / À la main ✍️** : suivre les sentiers ou tracer des lignes droites. Dans « Quel chemin il cherche », tu choisis si le Fast-track prend le chemin **le plus court** (par défaut : le plus rapide, en préférant les sentiers balisés GR, PR et SL, ceux que tout le monde fait) ou **le plus doux** (évite les fortes pentes même s'il est plus long).
 - **↶** annule la dernière modification ; **Abandonner** laisse tout comme avant ; **Enregistrer** enregistre et recalcule tout.
@@ -65,10 +65,19 @@ Touche la carte de l'itinéraire (en haut) → **✏️ Modifier l'itinéraire**
 ## Diviser un itinéraire en plusieurs jours
 paraules: jours, diviser, couper, étapes, traversée, deux jours, plusieurs jours, dividir, dies, días, split, multi day
 porta: vista:vedit
-1. Dans l'éditeur, ouvre **Outils** et choisis **📆 Diviser en jours**.
-2. Touche le point de l'itinéraire où se termine le premier jour.
-3. Enregistre. L'itinéraire est divisé et les onglets des jours apparaissent en haut de la carte.
-Pour ajouter des jours à un nouvel itinéraire, utilise **Ajouter un tronçon** à la fin, puis divise-le.
+1. Dans l'éditeur, sous la date, il y a le cadre **Jours** avec une carte par jour (km, dénivelé et heures).
+2. **✨ Proposer** : choisis combien de jours et Fita répartit l'itinéraire en jours d'heures semblables ; s'il y a un refuge près de la fin d'un jour, la nuit y est placée.
+3. Ou bien **Ajouter une nuit** et touche l'endroit du parcours où vous dormez : une tente y est placée.
+4. **Fais glisser une tente** le long du parcours pour la déplacer (pendant le glissement tu vois les km et les heures de chaque jour). **Touche-la** pour lui donner un nom (refuge, camping…) ou l'enlever.
+5. Touche une carte pour modifier ce jour et enregistre. Cela marche pareil pour un nouvel itinéraire et pour un itinéraire existant.
+   Pour raccourcir une traversée, touche le jour et **🗑️ Enlever le jour** : ce jour et son parcours sont supprimés. Pour réunir des jours, **🔗 Réunir avec le jour…** (ou **🔗 Tout en un jour**) ; enlever une tente fait la même chose.
+6. Sur la carte, touche la ligne d'un autre jour pour le choisir. Hors de l'éditeur, les boutons des jours (Jour 1, Jour 2…) sont sous la carte de l'itinéraire. La carte montre tous les jours (les autres en pointillés) et les tentes. Dans **Horaire**, le **Résumé de la traversée** donne pour chaque jour le départ, l'arrivée prévue, les km et où vous dormez, avec un avertissement si vous arrivez tard ou de nuit ; touches-en un pour planifier ce jour (chaque jour a son départ et son heure objectif). Le jour qui correspond à la date est choisi tout seul.
+
+## Couleurs des lignes
+paraules: couleurs, couleur, palette, changer de couleur, plan A, plan B, A+, colors, colores, colour, colore
+porta: vista:vedit
+Dans l'éditeur, le bouton **Couleur** de la barre de gauche (le petit rond de couleur) ouvre un menu avec la couleur du plan que tu modifies : le **plan A** (dans une traversée, celui du jour), les **plans B** ou les **plans A+**. Touche une couleur ou **＋** pour en choisir une autre ; **↺ Couleur habituelle** la remet comme avant.
+Les couleurs valent pour tous les itinéraires : la carte, l'éditeur, la navigation et la carte des fiches.
 
 ## Inverser le sens de l'itinéraire
 paraules: inverser, à l'envers, sens contraire, retourner, invertir, reverse
@@ -208,6 +217,7 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.21** : diviser en jours est plus simple : cadre **Jours** dans l'éditeur avec une carte par jour, **✨ Proposer** (répartit l'itinéraire sur le nombre de jours choisi, avec des heures semblables et en cherchant des refuges) et **tentes** sur la carte, que tu peux faire glisser, nommer ou enlever. Dans **Horaire**, **Résumé de la traversée** avec l'horaire de chaque jour ; les jours se choisissent sous la carte de l'itinéraire et celui du jour est choisi tout seul. Sur la carte, le tronçon déjà fait devient gris ; touche la ligne d'un autre jour pour le choisir ; **🗑️ Enlever le jour** raccourcit une traversée et **🔗 Réunir** fusionne des jours. Dans l'éditeur, le bouton **Couleur** change la couleur du plan que tu modifies (plan A, plans B, A+ ou le jour).
 - **1.20** : les fonctions avec Claude utilisent **Sonnet 5.6** et **Opus 5.6** (le passage depuis la version 5.5 est automatique), avec une recherche web plus précise. Si la réponse est coupée ou s'il manque un point, l'app te le dit maintenant. Dans le **cloud**, les itinéraires et les traces très volumineux se téléchargent désormais en entier.
 - **1.19** : **Je fais tout l'itinéraire et j'arrive à l'heure** calcule toujours le rythme nécessaire pour arriver à l'heure indiquée (avant, si tu ne changeais pas l'heure d'arrivée, il utilisait le rythme de randonnée ou le tien) ; il prévient si l'heure n'est pas possible. La moyenne à tenir s'affiche dans l'option et sur la carte de l'itinéraire.
 - **1.18** : l'éditeur est beaucoup plus fluide en faisant glisser la carte avec beaucoup de chemins et de sentiers chargés.
