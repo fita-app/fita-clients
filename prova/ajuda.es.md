@@ -82,6 +82,7 @@ Los puntos de paso (P1, P2…) marcan lugares importantes: collados, fuentes, cr
 - Para cambiar su nombre o las notas: botón **🚩 Puntos de paso** del editor.
 - En **Más → Briefing y puntos** tienes el guion de cada punto para explicar al grupo.
 
+En el editor, en **Puntos de paso**, también puedes cambiar el **código** del punto (P1, P4c…): es el que sale en el mapa, en el horario y en las fichas; las notas del punto lo siguen.
 ## Distancia, tiempo y desnivel
 paraules: distancia, tiempo, horas, duración, desnivel, subida, bajada, kilómetros, km, cuánto falta, hecho hasta ahora, perfil, distància, temps, desnivell, time, elevation, distance, profile
 porta: pestanya:final
@@ -202,9 +203,11 @@ porta: marca:ft-nav
 En el ordenador, Fita se ve distinta: una barra de botones a la izquierda, el panel de la ruta siempre abierto al lado y el mapa en el resto de la pantalla. Pasa en la web cuando la ventana es bastante ancha y también en el programa **Fita para Windows**, que se instala desde *Releases* de GitHub con el archivo `Fita-…-Windows.exe` (Windows avisa la primera vez: «Más información» → «Ejecutar de todas formas»).
 En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta en la carpeta de rutas y sus GPX en la de tracks), **Desar com a…** (eliges dónde), **Obre una ruta o un GPX…** (Ctrl+O) y las opciones para elegir las dos carpetas (por defecto, Documentos\Fita\Rutes y Documentos\Fita\Tracks). Puedes arrastrar un GPX a la ventana para abrirlo. Atajos: **Ctrl+O** abrir un GPX, **Ctrl+F** buscar un lugar, **Ctrl+1** mapa, **Ctrl+2** rutas, **Ctrl+3** meteo, **Ctrl+4** fichas, **Ctrl+5** configuración. En el ordenador no está el botón Navegar: la navegación es para el móvil. También las puedes cambiar en **Configuración → Carpetas**. **Esc** sale de la pantalla completa.
 
+**Ocultar el panel**: la pestaña **◀** en el borde del panel de la ruta (o **Ctrl+B**, o Visualizar → Ocultar o mostrar el panel) lo oculta y el mapa ocupa toda la pantalla; **▶** lo vuelve a sacar.
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.14**: en el editor, cambiar el **código** de los puntos de paso (P1, P4c…); en el ordenador, **ocultar el panel** de la ruta (◀ o Ctrl+B) y la lista de puntos de paso ya no queda cortada.
 - **1.14**: WPT de TwoNav/CompeGPS y OziExplorer (también en UTM) en **📍 Cargar waypoints**; en el ordenador, también con Archivo → Abrir.
 - **1.13**: **cargar waypoints** (GPX o KML) para crear una ruta: conectarlos solos o a mano; en el ordenador, arrastrando el archivo al mapa; los que no están en la ruta se quedan como puntos de interés.
 - **1.13**: toca un plan en el mapa para ver su resumen (resaltado); en navegación, pregunta en el cruce de cada plan B y botón **🔀 Plan A ▾** para cambiar de plan; se quita la franja del límite y los planes B de encima de las pestañas.
