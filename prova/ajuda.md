@@ -37,7 +37,7 @@ porta: nova
 5. Quan acabis, toca **Desar**. L'app calcula temps, desnivell, punts de pas i, si ho has marcat, plans B.
 També pots començar carregant un GPX amb **+ Nova ruta → Carregar un GPX**.
 
-**Carregar waypoints** (GPX o KML, per exemple els punts que et passa un client): **+ Nova ruta → 📍 Carregar waypoints**, o a l'editor **Eines → 📍 Carregar waypoints**. A l'ordinador, també pots arrossegar el fitxer a sobre del mapa (si només té waypoints). Surten com a marques amb el nom: toca **🔗 Connectar-los automàticament** (la ruta hi passa en l'ordre del fitxer, pels camins) o ves-los tocant tu (la ruta hi va exacta). En desar, els waypoints per on passa la ruta són punts de pas amb el seu nom; els altres es queden com a punts d'interès al mapa. Els pots canviar de nom o treure a **Punts de pas → Waypoints carregats**.
+**Carregar waypoints** (GPX, KML o WPT de TwoNav/CompeGPS i OziExplorer, per exemple els punts que et passa un client): **+ Nova ruta → 📍 Carregar waypoints**, o a l'editor **Eines → 📍 Carregar waypoints**. A l'ordinador, també pots arrossegar el fitxer a sobre del mapa (si només té waypoints). Surten com a marques amb el nom: toca **🔗 Connectar-los automàticament** (la ruta hi passa en l'ordre del fitxer, pels camins) o ves-los tocant tu (la ruta hi va exacta). En desar, els waypoints per on passa la ruta són punts de pas amb el seu nom; els altres es queden com a punts d'interès al mapa. Els pots canviar de nom o treure a **Punts de pas → Waypoints carregats**.
 
 ## Carregar un GPX (per exemple de Wikiloc)
 paraules: gpx, importar, carregar, track, fitxer, arxiu, wikiloc, kml, descarregar ruta, cargar, importar gpx, load, import, file
@@ -215,7 +215,8 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
-- **1.14**: **carregar waypoints** (GPX o KML) per crear una ruta: connectar-los sols o a mà; a l'ordinador, arrossegant el fitxer al mapa; els que no són a la ruta es queden com a punts d'interès.
+- **1.14**: WPT de TwoNav/CompeGPS i OziExplorer (també en UTM) a **📍 Carregar waypoints**; a l'ordinador, també amb Fitxer → Obre.
+- **1.13**: **carregar waypoints** (GPX o KML) per crear una ruta: connectar-los sols o a mà; a l'ordinador, arrossegant el fitxer al mapa; els que no són a la ruta es queden com a punts d'interès.
 - **1.13**: toca un pla al mapa per veure'n el resum (ressaltat); en navegació, pregunta a la cruïlla de cada pla B i botó **🔀 Pla A ▾** per canviar de pla; fora la franja del límit i els plans B de sobre les pestanyes.
 - **1.12**: el perfil al mapa es queda quiet a sobre del panell; si obres el panell, el tapa.
 - **1.11**: la fitxa del client penja el track al núvol de Fita (pla de pagament) perquè l'enllaç «Descarregar el track» del PDF funcioni, i els avisos ja no parlen del token de GitHub.
