@@ -20,7 +20,7 @@ Touche un résultat et la carte s'y rend. Dans l'éditeur d'itinéraires, il y a
 ## Créer un nouvel itinéraire
 paraules: créer, nouveau, nouvelle, faire un itinéraire, dessiner, tracer, planifier, randonnée, crear, nova, new route, draw
 porta: nova
-1. Touche **+ Créer un itinéraire** (sur la carte principale ou dans Plus).
+1. Touche le bouton **+ Nouvel itinéraire** de la carte → **Dessiner un nouvel itinéraire**.
 2. Cherche le lieu avec **🔍 Chercher un lieu** ou déplace la carte jusqu'à la zone.
 3. Ouvre **Outils** (à gauche) et choisis **Départ 🟢** ou **Objectif 🏁**.
 4. Touche la carte pour ajouter des points. Avec **Fast-track ⚡**, l'itinéraire suit les sentiers tout seul ; avec **À la main ✍️**, il trace des lignes droites entre les points.
@@ -30,7 +30,7 @@ Tu peux aussi commencer en chargeant un GPX avec **📂 Charger un GPX**.
 ## Charger un GPX (par exemple de Wikiloc)
 paraules: gpx, importer, charger, trace, fichier, wikiloc, kml, télécharger itinéraire, cargar, carregar, load, import, file
 porta: gpx
-1. Touche **📂 Charger un GPX** sur la carte principale (ou dans l'éditeur).
+1. Touche **+ Nouvel itinéraire** → **Charger un GPX** sur la carte principale (ou **📂 Charger un GPX** dans l'éditeur).
 2. Choisis le fichier GPX du téléphone ou de l'ordinateur.
 3. Un menu te permet de choisir ce que l'app doit faire : importer les points du GPX, calculer des points de passage automatiques, calculer des plans B et calculer le dénivelé avec le modèle de terrain.
 4. Touche **Créer** et l'itinéraire est enregistré dans **Itinéraires**.
@@ -53,10 +53,10 @@ Dans **📚 Itinéraires** (en bas), il y a tous tes itinéraires.
 ## Modifier un itinéraire
 paraules: modifier, éditer, changer, corriger, réparer, déplacer des points, editar, edit
 porta: vista:vedit
-Touche **✏️ Modifier l'itinéraire** (sur la carte principale) ou **Plus → Modifier**.
+Touche la carte de l'itinéraire (en haut) → **✏️ Modifier l'itinéraire**, ou **Plus → Modifier**.
 - **Outils** : ajouter un tronçon, départ, objectif, refaire un tronçon, point de passage, supprimer un point ou un tronçon, diviser en jours, recommencer.
 - **Plan A / plans B** : choisis ce que tu modifies avec le bouton du plan (à gauche).
-- **Fast-track ⚡ / À la main ✍️** : suivre les sentiers ou tracer des lignes droites.
+- **Fast-track ⚡ / À la main ✍️** : suivre les sentiers ou tracer des lignes droites. Dans « Quel chemin il cherche », tu choisis si le Fast-track prend le chemin **le plus court** (par défaut : le plus rapide, en préférant les sentiers balisés GR, PR et SL, ceux que tout le monde fait) ou **le plus doux** (évite les fortes pentes même s'il est plus long).
 - **↶** annule la dernière modification ; **Abandonner** laisse tout comme avant ; **Enregistrer** enregistre et recalcule tout.
 
 ## Diviser un itinéraire en plusieurs jours
@@ -78,19 +78,20 @@ porta: vista:vedit
 Les points de passage (P1, P2…) marquent les lieux importants : cols, sources, croisements, refuges. L'app peut en calculer d'automatiques à l'enregistrement : sommets, cols, sources, «Avant la montée» (pour boire, enlever une couche et regrouper), pauses et **carrefours complexes**, où il est facile de se tromper de chemin et où il faut regrouper le groupe.
 - Pour en ajouter un à la main : **Outils → 📌 Point de passage** et touche la carte.
 - Pour changer son nom ou ses notes : bouton **🚩 Points de passage** de l'éditeur.
-- Dans **Plus → Points et explications**, tu as le texte de chaque point pour l'expliquer au groupe.
+- Dans **Plus → Briefing et points**, tu as le texte de chaque point pour l'expliquer au groupe.
 
 ## Distance, temps et dénivelé
 paraules: distance, temps, heures, durée, dénivelé, montée, descente, kilomètres, km, combien il reste, fait jusqu'ici, profil, distancia, tiempo, desnivel, time, elevation
 porta: pestanya:final
-Dans le panneau sous la carte principale, l'onglet **📏 Distance / Temps / Dénivelé** indique les kilomètres, les heures et le dénivelé de l'itinéraire : le total, ce que vous avez déjà fait et ce qu'il reste jusqu'à la fin (ou jusqu'au point que tu choisis). Pendant la marche, il se met à jour tout seul avec le GPS.
+Dans le panneau sous la carte principale, l'onglet **📏 Résumé** indique les kilomètres, les heures et le dénivelé de l'itinéraire : le total, ce que vous avez déjà fait et ce qu'il reste jusqu'à la fin (ou jusqu'au point que tu choisis). Pendant la marche, il se met à jour tout seul avec le GPS.
 L'onglet **⛰️ Profil** montre le profil de l'itinéraire, avec les versants à l'ombre et au soleil.
 Tire le panneau vers le haut pour tout voir.
+**Profil sur la carte** : dans le menu **⋯** de la carte, **⛰️ Profil** affiche ou masque le profil altimétrique sous la carte, semi-transparent. On peut le colorer par **Ubac / adret**, **% de pente**, **Plan A et plans B** ou **Une seule couleur**. En passant la souris ou le doigt sur le profil, tu vois ce point sur la carte, avec l'altitude, les km et la pente ; en le touchant, la carte s'y centre.
 
 ## Planification : horaires de passage et heure limite
 paraules: planification, planifier, horaire, horaires, heure de passage, heure limite, heure de retour, faire demi-tour, rythme, tronçons, à quelle heure, arriverons, planificación, horario, planificació, planning, schedule, pace
 porta: pestanya:trams
-L'onglet **📋 Planification**, dans le panneau sous la carte principale, est l'horaire de la sortie : pour chaque tronçon et point de passage, l'heure à laquelle vous y arriverez selon votre rythme et l'heure de départ, et l'**heure limite** de chaque point : la dernière heure à laquelle vous pouvez y passer pour arriver à la fin à l'heure voulue.
+L'onglet **🕒 Horaire** (il s'ouvre aussi en touchant le résumé du jour, au-dessus des onglets), dans le panneau sous la carte principale, est l'horaire de la sortie : pour chaque tronçon et point de passage, l'heure à laquelle vous y arriverez selon votre rythme et l'heure de départ, et l'**heure limite** de chaque point : la dernière heure à laquelle vous pouvez y passer pour arriver à la fin à l'heure voulue.
 - Le jour de la sortie, compare l'heure réelle avec l'heure prévue et tu sais tout de suite si vous êtes dans les temps.
 - L'heure de départ, le rythme et les pauses se modifient dans l'éditeur, dans **Nom, date et heures**.
 - Le résumé en haut du panneau indique à quelle heure vous arriverez et, si vous êtes en retard, quel plan B vous convient et jusqu'à quelle heure vous pouvez décider. Si l'itinéraire ne tient pas en une journée, il te le dit aussi. Touche-le pour ouvrir la planification.
@@ -166,12 +167,13 @@ Le bouton rouge **SOS** (en haut à droite) ouvre **Urgences 112** : où tu es (
 paraules: fiche, fiches, client, clients, pdf, imprimer, fiche technique, briefing, partager avec les clients, ficha, fitxa, sheet, print
 porta: vista:vfit
 Dans **Plus → Fiches**, tu prépares la **fiche client** et la **fiche technique du guide** de l'itinéraire actif : matériel, nourriture et eau, météo, plan alternatif, prix et conditions, téléphones… Elles peuvent être imprimées, enregistrées en PDF ou publiées avec un lien à envoyer aux clients.
+Le nom, le téléphone, l'entreprise et la qualification du guide se saisissent une seule fois dans **Réglages → Mon profil** et apparaissent sur toutes les fiches. Dans la fiche, sous « Guide et entreprise », ne les change que si une sortie est différente.
 La **fiche technique du guide** sort en PDF A4 de plusieurs pages, comme une fiche faite à la main : couverture avec logistique, matériel et sécurité ; pour chaque jour, le plan A avec heures limites et une colonne pour l'heure réelle, le profil, la carte des plans B avec les points clés en UTM et une fiche par plan B ; les plans A+ ; le plan C ; la prévision du jour (comme dans l'onglet Météo), l'heure par heure, la météo sur l'itinéraire, les vigilances météo de la zone, la carte des fronts et les seuils de décision ; la couverture du 112 ; le bulletin avalanches avec les problèmes principal et secondaire bien mis en avant (quand la zone en a un) et les annexes de reconnaissance et passages délicats. Les traces GPX sont jointes dans le PDF. À la fin du formulaire, il y a des champs pour la nuitée, les véhicules, quand activer les B, les seuils et la reconnaissance.
 
 ## Partager un itinéraire (WhatsApp ou GPX)
 paraules: partager, envoyer, exporter, gpx, télécharger, passer l'itinéraire, whatsapp, compartir, exportar, share, export
 porta: marca:m-comp
-Sur la carte principale, touche **⋯ Plus** → **📤 Partager** et choisis :
+Touche la carte de l'itinéraire (en haut) → **📤 Partager**, ou sur la carte **⋯ Plus** → **📤 Partager**, et choisis :
 - **💬 Message pour les clients (WhatsApp)** : un message avec le jour, l'heure du rendez-vous et du départ à pied, le point de rendez-vous, le rappel d'arriver tôt car le parking se remplit, une météo simple, les chaussures et vêtements, l'eau, la nourriture et les liens de la fiche et de la trace (si tu les as déjà mis en ligne depuis **Fiches**).
 - **🗺️ Trace GPX** : choisis ce que tu partages. **Plan A** (pour la montre : COROS, Garmin, Suunto…), avec les bifurcations des plans B comme points de passage ; **un plan B ou A+** seul ; ou **tous les plans ensemble**, une trace par plan, pour Land, Wikiloc ou OsmAnd. Les montres et COROS fusionnent toutes les traces d'un fichier en une seule (et tracent des lignes droites entre elles) : pour la suivre, partage un seul plan.
 
@@ -180,21 +182,36 @@ paraules: sans réseau, hors ligne, offline, sans internet, sans connexion, tél
 porta: conf:mem-sec
 Les itinéraires sont enregistrés sur le téléphone. Les cartes et les sentiers que tu as consultés sont aussi gardés, et dans **Réglages → Mémoire du téléphone** tu peux voir ce que chaque chose occupe. Avant de partir, regarde tout l'itinéraire sur les cartes que tu utiliseras pour qu'elles soient enregistrées.
 
-## Enregistrer les itinéraires dans le cloud (GitHub)
-paraules: github, cloud, nuage, synchroniser, copie, sauvegarde, envoyer les itinéraires, token, partager avec le partenaire, dépôt, nube, núvol, sync
+## Enregistrer les itinéraires dans le cloud
+paraules: github, cloud, nuage, synchroniser, copie, sauvegarde, envoyer les itinéraires, token, partager avec le partenaire, dépôt, nube, núvol, sync, correu, codi, pla de pagament, gratuït, email, code, plan
 porta: conf:g-sec
-Dans **Réglages → GitHub**, tu peux connecter un dépôt pour y enregistrer les itinéraires et les voir depuis d'autres téléphones.
-1. Crée un *fine-grained token* sur GitHub, avec accès uniquement aux dépôts des itinéraires et des clients et l'autorisation « Contents: Read and write ».
-2. Colle-le dans **Réglages → GitHub** (uniquement dans l'app ; ne l'envoie ni par chat ni par e-mail).
+Dans **Réglages → ☁️ Cloud**, tu entres avec ton e-mail : tu reçois un code à 6 chiffres et c'est fait, sans mot de passe. Ensuite, dans **Mes itinéraires**, le bouton **☁️ Envoyer dans le cloud** enregistre l'itinéraire et tu le retrouves sur tout mobile ou ordinateur où tu entres avec le même e-mail.
+- **Formule gratuite** : jusqu'à 2 itinéraires dans le cloud.
+- **Formule payante** : itinéraires illimités et traces (GPX) envoyées dans le cloud, liées aux fiches pour les clients. Elle s'active avec un code dans **Réglages → ☁️ Cloud → Passer à la formule payante**.
+- **Se déconnecter du cloud** ferme la session sur cet appareil ; les itinéraires restent sur le mobile et dans le cloud.
+L'équipe Fita peut utiliser GitHub dans **Avancé · GitHub** (jeton seulement dans l'app ; ne l'envoie ni par chat ni par e-mail).
+
+## Fita sur l'ordinateur (Windows)
+paraules: ordinateur, windows, pc, programme, bureau, grand écran, portable, installer sur le pc, ordinador, computer, desktop
+porta: marca:ft-nav
+Sur l'ordinateur, Fita s'affiche autrement : une barre de boutons à gauche, le panneau de l'itinéraire toujours ouvert à côté et la carte sur le reste de l'écran. C'est le cas sur le web quand la fenêtre est assez large, et aussi dans le programme **Fita pour Windows**, qui s'installe depuis les *Releases* de GitHub avec le fichier `Fita-…-Windows.exe` (Windows avertit la première fois : « Informations complémentaires » → « Exécuter quand même »).
+Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enregistrer, Ctrl+S : l'itinéraire dans le dossier des itinéraires et ses GPX dans celui des traces), **Desar com a…** (Enregistrer sous, tu choisis où), **Obre una ruta o un GPX…** (Ouvrir, Ctrl+O) et le choix des deux dossiers (par défaut Documents\Fita\Rutes et Documents\Fita\Tracks). Tu peux glisser un GPX sur la fenêtre pour l'ouvrir. Raccourcis : **Ctrl+O** ouvrir un GPX, **Ctrl+F** chercher un lieu, **Ctrl+1** carte, **Ctrl+2** itinéraires, **Ctrl+3** météo, **Ctrl+4** fiches, **Ctrl+5** réglages. Sur l'ordinateur, il n'y a pas de bouton Naviguer : la navigation est pour le mobile. Tu peux aussi les changer dans **Réglages → Dossiers**. **Échap** quitte le plein écran.
 
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.7** : **profil altimétrique sur la carte** (⋯ → ⛰️ Profil), semi-transparent, coloré par ubac et adret, % de pente, plan A et plans B ou une seule couleur ; sur l'ordinateur, **Échap** quitte le plein écran et **Réglages → Dossiers**.
+- **1.7** : **☁️ Cloud** pour les clients : entrer avec l'e-mail et un code, 2 itinéraires avec la formule gratuite, itinéraires illimités et traces pour les fiches avec la formule payante.
+- **1.7** : de meilleurs plans B : raccourcis qui sautent une boucle ou un sommet et rejoignent le plan A ; refuges et sorties vers une route seulement si on y arrive nettement avant la fin, et en descendant ; dénivelé plus réaliste en corrigeant les altitudes avec le modèle du terrain.
+- **1.7** : le **Fast-track** cherche par défaut le chemin le plus court (le plus rapide, en préférant les sentiers balisés) ; dans « Quel chemin il cherche », on peut choisir le plus doux.
+- **1.7** : un seul bouton **+ Nouvel itinéraire** (dessiner, charger un GPX ou ouvrir un itinéraire) ; en touchant la carte de l'itinéraire : modifier, partager, fiches, changer ou fermer l'itinéraire ; le **résumé du jour** (arrivée, heure limite, marge et plans B) toujours visible ; onglets courts (Résumé, Horaire, Profil, Plans B, Calques) ; dans **Mes itinéraires**, toucher un itinéraire l'ouvre et le reste est sous ⋯.
+- **1.7** : un affichage propre à l'ordinateur (barre à gauche, panneau de l'itinéraire fixe et grande carte), glisser un GPX pour l'ouvrir, raccourcis clavier et le programme **Fita pour Windows**.
+- **1.7** : moins de doublons : le menu **Plus** en trois groupes (Préparer la sortie, Pendant la sortie et Réglages), le 112 seulement sur le bouton **SOS**, un seul **Enregistrer** dans l'éditeur, « cloud » au lieu de « dépôt », **Mon profil** pour les fiches, des avis qui ne cachent pas les boutons et des chemins beaucoup plus rapides sur la carte.
 - **1.6** : « Partager → Trace GPX » permet de choisir le plan : le plan A pour la montre, chaque plan B seul ou tous ensemble.
 - **1.3** : moins de boutons sur la carte : **⋯ Plus** regroupe Afficher les sentiers, Partager et, en navigation, Noms et Météo ; **Itinéraire** et **Où je suis** sont un seul bouton qui passe de tout l'itinéraire à l'endroit où tu es.
-- **1.7** : en navigation, le bouton ⛅ Météo affiche sur la carte la météo des points restants (icône, température, heure d'arrivée au rythme actuel et vent moyen/rafale ; si aucun n'est visible, une bande en bas avec les trois prochains) ; dans Météo sur l'itinéraire, le point sélectionné est toujours marqué.
+- **1.2** : en navigation, le bouton ⛅ Météo affiche sur la carte la météo des points restants (icône, température, heure d'arrivée au rythme actuel et vent moyen/rafale ; si aucun n'est visible, une bande en bas avec les trois prochains) ; dans Météo sur l'itinéraire, le point sélectionné est toujours marqué.
 - **1.5** : pour les secteurs de Catalogne, le bulletin avalanches de l'ICGC avec ses icônes (dans l'app) et les pages officielles du BPA (dans la fiche du guide) ; carte des fronts du jour de la sortie ; le bulletin avalanches ressemble au BPA officiel (niveau, situation principale et secondaire, distribution par orientation et altitude, taille, origine naturelle ou accidentelle et tendance), dans l'app et dans la fiche du guide ; la fiche ajoute la carte des vigilances du Meteocat (Catalogne) ou de Windy (ailleurs).
 - **1.4** : la fiche technique du guide sort en PDF de plusieurs pages (plan A, cartes et fiches des plans B, A+, plan C, météo, couverture, avalanches et annexes, avec les traces jointes ; style et matériel par catégories comme une fiche faite à la main) ; «Partager» envoie un message WhatsApp pour les clients (rendez-vous, météo, vêtements, eau, nourriture, parking et liens) ou la trace ; les points automatiques disent «Avant la montée» et il y en a aux carrefours complexes.
 - **1.2** : dans Météo → Neige et avalanches, les problèmes d'avalanche du bulletin (principal et secondaire, orientations et altitude), la tendance et les 7 derniers jours ; dans le vent heure par heure, la rafale est séparée par « / » (9/67).
 - **1.1** : les sentiers se chargent et s'affichent beaucoup plus vite ; à la première ouverture, on choisit la langue et un itinéraire d'exemple est chargé ; visite guidée (y compris la distance, le temps, le dénivelé et la planification) et aide dans **Réglages → Aide** (« Demande à Fita »), dans les cinq langues.
-- **1.0** : première version de Fita dans le dépôt de l'équipe.
+- **1.0** : première version de Fita dans le cloud de l'équipe.

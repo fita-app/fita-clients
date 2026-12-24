@@ -213,7 +213,7 @@ img,svg,iframe,video{max-width:100%}
 <script src="natiu.js"></script>
 <script src="i18n.js"></script>
 <link rel="preconnect" href="https://api.open-meteo.com" crossorigin><link rel="preconnect" href="https://api.rainviewer.com" crossorigin><link rel="preconnect" href="https://tilecache.rainviewer.com" crossorigin><link rel="preconnect" href="https://server.arcgisonline.com" crossorigin><link rel="preconnect" href="https://embed.windy.com" crossorigin><link rel="preconnect" href="https://static-m.meteo.cat" crossorigin>
-<link rel="stylesheet" href="fita.css?v=1797932462759">
+<link rel="stylesheet" href="fita.css?v=1798073219759">
 </head>
 <body>
 <div id="ft-splash" aria-hidden="true"><style>
@@ -374,9 +374,9 @@ img,svg,iframe,video{max-width:100%}
       <div><div class="v m dn" id="act-dn">–</div><div class="l">desnivell − real</div></div>
     </div>
     <div class="sub" id="act-sub"></div>
-    <div class="botons" style="margin-top:8px"><button class="btn t" id="act-b">Començar a gravar</button><button class="btn s" id="act-gpx">Descarregar GPX</button><button class="btn s" id="act-puja">Pujar al repositori</button><button class="btn s" id="act-esb">Esborrar</button></div>
+    <div class="botons" style="margin-top:8px"><button class="btn t" id="act-b">Començar a gravar</button><button class="btn s" id="act-gpx">Descarregar GPX</button><button class="btn s" id="act-puja">Pujar al núvol</button><button class="btn s" id="act-esb">Esborrar</button></div>
     <pre class="log" id="act-log"></pre>
-    <p class="nota" style="margin-top:6px">Grava el recorregut real amb el GPS: km, desnivells, temps total i en moviment, i l'hora real de pas per cada punt. En iniciar la ruta et pregunta si la vols gravar (també pots tocar «Començar a gravar»). Quan acabeu, toca «Finalitzar» i puja-la al repositori. Mentre grava, la pantalla es manté encesa: amb el mòbil bloquejat, el navegador pot deixar de rebre el GPS i el tros que falti es compta en línia recta. Desnivell: sobre el track, alçades del model del terreny; fora del track, altímetre GPS corregit (filtre de 5 m).</p>
+    <p class="nota" style="margin-top:6px">Grava el recorregut real amb el GPS: km, desnivells, temps total i en moviment, i l'hora real de pas per cada punt. En iniciar la ruta et pregunta si la vols gravar (també pots tocar «Començar a gravar»). Quan acabeu, toca «Finalitzar» i puja-la al núvol. Mentre grava, la pantalla es manté encesa: amb el mòbil bloquejat, el navegador pot deixar de rebre el GPS i el tros que falti es compta en línia recta. Desnivell: sobre el track, alçades del model del terreny; fora del track, altímetre GPS corregit (filtre de 5 m).</p>
   </section>
 </main>
 
@@ -424,9 +424,9 @@ img,svg,iframe,video{max-width:100%}
     <div id="lib-llista"></div>
   </section>
   <section class="card" id="repo-sec">
-    <h2>Rutes al repositori <b>les que has pujat des de qualsevol mòbil</b></h2>
-    <p class="nota">Les rutes que puges amb «Pujar al repositori» es poden baixar aquí des d'un altre mòbil o navegador. En obrir l'app, les que falten es baixen soles.</p>
-    <div class="botons"><button class="btn s" id="repo-busca">Buscar rutes al repositori</button></div>
+    <h2>Rutes al núvol <b>les que has pujat des de qualsevol mòbil</b></h2>
+    <p class="nota">Les rutes que puges amb «Pujar al núvol» es poden baixar aquí des d'un altre mòbil o navegador. En obrir l'app, les que falten es baixen soles.</p>
+    <div class="botons"><button class="btn s" id="repo-busca">Buscar rutes al núvol</button></div>
     <pre class="log" id="repo-log"></pre><div id="repo-llista"></div>
   </section>
   <section class="card">
@@ -471,9 +471,11 @@ img,svg,iframe,video{max-width:100%}
     <select id="sel-lang" style="width:100%;padding:8px;border:1px solid #d9d3c6;border-radius:8px;font:inherit" data-noi18n></select>
   </section>
   <section class="card">
-    <h2>El guia <b>surt a les fitxes i al briefing</b></h2>
+    <h2>El meu perfil <b>surt a les fitxes i al briefing</b></h2>
     <label class="camp">Nom del guia<input id="c-gnom" placeholder="Nom"></label>
     <label class="camp">Telèfon del guia<input id="c-gtel" type="tel" placeholder="600 000 000"></label>
+    <label class="camp">Empresa<input id="c-gemp" placeholder="Fita"></label>
+    <label class="camp">Titulació<input id="c-gtit" placeholder="Guia de muntanya"></label>
   </section>
   <section class="card">
     <h2>Claude (opcional)</h2>
@@ -486,7 +488,9 @@ img,svg,iframe,video{max-width:100%}
     <p class="nota">Com fer-ho: entra amb el teu compte (o crea'n un) → <b>Create key</b> → posa-li un nom (p. ex. «Fita») → <b>copia la clau sencera</b> (comença per «sk-ant-» i només es veu un cop) → enganxa-la aquí a dalt → «Comprovar la clau». Cal tenir saldo al compte de l'API (apartat Billing): la subscripció de Claude.ai (Pro o Max) no serveix per a l'API, es paga a part.</p>
   </section>
   <section class="card" id="g-sec">
-    <h2>GitHub <b>pujar rutes, activitats i fitxes</b></h2>
+    <h2>Núvol <b>les teves rutes, a qualsevol mòbil o ordinador</b></h2>
+    <div id="nv-box"></div>
+    <details id="nv-gh" style="margin-top:10px"><summary class="nota">Avançat · GitHub (equip de Fita)</summary>
     <p class="nota">Per pujar al repositori des del mòbil cal un token de GitHub. Es crea un sol cop: a github.com, Settings → Developer settings → Personal access tokens → <b>Fine-grained tokens</b> → Generate new token. A «Repository access» tria <b>Only select repositories</b> i el repositori de les rutes (i el dels clients, si en tens); a «Permissions → Repository permissions → Contents» tria <b>Read and write</b>. Copia el token i enganxa'l aquí.</p>
     <p class="nota" style="margin-top:6px">El token es desa només en aquest mòbil i només serveix per a aquest repositori. Si perds el mòbil, esborra'l a GitHub.</p>
     <label class="camp">Token<input id="g-tok" type="password" autocomplete="off" placeholder="github_pat_…"></label>
@@ -496,6 +500,14 @@ img,svg,iframe,video{max-width:100%}
     <div class="botons"><button class="btn s" id="g-prova">Comprovar el token</button></div>
     <pre class="log" id="g-log"></pre>
     <p class="nota">Rutes: <i>app-rutes/rutes/mobil/</i> · Activitats fetes: <i>app-rutes/activitats/</i> · Fitxes: a la carpeta de cada ruta.</p>
+    </details>
+  </section>
+  <section class="card" id="pc-sec" hidden>
+    <h2>Carpetes <b>on es desen les rutes i els tracks</b></h2>
+    <p class="nota">Rutes (Ctrl+S): <i id="pc-rutes">…</i></p>
+    <div class="botons"><button class="btn s" id="pc-tria-r">Canviar la carpeta de rutes</button><button class="btn s" id="pc-obre-r">Obrir-la</button></div>
+    <p class="nota">Tracks GPX: <i id="pc-tracks">…</i></p>
+    <div class="botons"><button class="btn s" id="pc-tria-t">Canviar la carpeta de tracks</button><button class="btn s" id="pc-obre-t">Obrir-la</button></div>
   </section>
   <section class="card" id="mem-sec">
     <h2>Memòria del mòbil <b>rutes, mapes i còpies</b></h2>
@@ -594,6 +606,6 @@ img,svg,iframe,video{max-width:100%}
 </main>
 <script src="core.js"></script>
 <script>(()=>{const s=document.getElementById('sel-lang'); if(s&&window.LANGS){ s.innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}"${k===LANG?' selected':''}>${v}</option>`).join(''); s.onchange=()=>setLang(s.value); }})(); arrencaApp();</script>
-<script src="fita.js?v=1797932462759"></script>
+<script src="fita.js?v=1798073219759"></script>
 </body>
 </html>

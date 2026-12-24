@@ -20,7 +20,7 @@ Toca un resultado y el mapa va allí. En el editor de rutas también está el bo
 ## Crear una ruta nueva
 paraules: crear, nueva, nuevo, hacer una ruta, dibujar, trazar, planificar, crear ruta, nova, dibuixar, new route, draw, plan
 porta: nova
-1. Toca **+ Crear ruta** (en el mapa principal o en Más).
+1. Toca el botón **+ Nueva ruta** del mapa → **Dibujar una ruta nueva**.
 2. Busca el lugar con **🔍 Buscar lugar** o mueve el mapa hasta la zona.
 3. Abre **Herramientas** (a la izquierda) y elige **Salida 🟢** u **Objetivo 🏁**.
 4. Toca el mapa para ir añadiendo puntos. Con **Fast-track ⚡** la ruta sigue los caminos sola; con **A mano ✍️** hace líneas rectas entre los puntos.
@@ -30,7 +30,7 @@ También puedes empezar cargando un GPX con **📂 Cargar GPX**.
 ## Cargar un GPX (por ejemplo de Wikiloc)
 paraules: gpx, importar, cargar, track, archivo, fichero, wikiloc, kml, descargar ruta, carregar, fitxer, load, import, file
 porta: gpx
-1. Toca **📂 Cargar GPX** en el mapa principal (o en el editor).
+1. Toca **+ Nueva ruta** → **Cargar un GPX** en el mapa principal (o **📂 Cargar GPX** en el editor).
 2. Elige el archivo GPX del móvil o del ordenador.
 3. Sale un menú para elegir qué quieres que haga la app: importar los puntos que trae el GPX, calcular puntos de paso automáticos, calcular planes B y calcular el desnivel con el modelo del terreno.
 4. Toca **Crear** y la ruta queda guardada en **Rutas**.
@@ -53,10 +53,10 @@ En **📚 Rutas** (abajo) están todas tus rutas.
 ## Editar una ruta
 paraules: editar, modificar, cambiar, corregir, arreglar, mover puntos, canviar, edit, modify
 porta: vista:vedit
-Toca **✏️ Editar ruta** (en el mapa principal) o **Más → Editar**.
+Toca la tarjeta de la ruta (arriba) → **✏️ Editar la ruta**, o **Más → Editar**.
 - **Herramientas**: añadir tramo, salida, objetivo, rehacer tramo, punto de paso, borrar punto o tramo, dividir en días, empezar de nuevo.
 - **Plan A / planes B**: elige qué editas con el botón del plan (a la izquierda).
-- **Fast-track ⚡ / A mano ✍️**: seguir los caminos o hacer líneas rectas.
+- **Fast-track ⚡ / A mano ✍️**: seguir los caminos o hacer líneas rectas. En «Qué camino busca» eliges si el Fast-track va por el camino **más corto** (por defecto: el más rápido, prefiriendo los senderos señalizados GR, PR y SL, que son los que hace todo el mundo) o por el **más suave** (evita las pendientes fuertes aunque sea más largo).
 - **↶** deshace el último cambio; **Descartar** lo deja como estaba; **Guardar** lo guarda y lo vuelve a calcular todo.
 
 ## Dividir una ruta en varios días
@@ -78,19 +78,20 @@ porta: vista:vedit
 Los puntos de paso (P1, P2…) marcan lugares importantes: collados, fuentes, cruces, refugios. La app puede calcular automáticos al guardar: cimas, collados, fuentes, «Antes de la subida» (para beber, quitarse una capa y agruparse), puntos de descanso y los **cruces complejos**, donde es fácil equivocarse de camino y hay que reagrupar al grupo.
 - Para añadir uno a mano: **Herramientas → 📌 Punto de paso** y toca el mapa.
 - Para cambiar su nombre o las notas: botón **🚩 Puntos de paso** del editor.
-- En **Más → Puntos y explicaciones** tienes el guion de cada punto para explicar al grupo.
+- En **Más → Briefing y puntos** tienes el guion de cada punto para explicar al grupo.
 
 ## Distancia, tiempo y desnivel
 paraules: distancia, tiempo, horas, duración, desnivel, subida, bajada, kilómetros, km, cuánto falta, hecho hasta ahora, perfil, distància, temps, desnivell, time, elevation, distance, profile
 porta: pestanya:final
-En el panel de debajo del mapa principal, la pestaña **📏 Distancia / Tiempo / Desnivel** te dice los kilómetros, las horas y el desnivel de la ruta: el total, lo que ya habéis hecho y lo que os falta hasta el final (o hasta el punto que elijas). Mientras camináis se actualiza solo con el GPS.
+En el panel de debajo del mapa principal, la pestaña **📏 Resumen** te dice los kilómetros, las horas y el desnivel de la ruta: el total, lo que ya habéis hecho y lo que os falta hasta el final (o hasta el punto que elijas). Mientras camináis se actualiza solo con el GPS.
 En la pestaña **⛰️ Perfil** tienes el perfil de la ruta, con las zonas de umbría y de solana.
 Estira el panel hacia arriba para verlo entero.
+**Perfil en el mapa**: en el menú **⋯** del mapa, **⛰️ Perfil** muestra u oculta el perfil altimétrico debajo del mapa, semitransparente. Se puede colorear por **Umbría / solana**, **% de pendiente**, **Plan A y planes B** o **Un solo color**. Pasando el ratón o el dedo por el perfil ves en el mapa dónde está ese punto, con la altitud, los km y la pendiente; tocándolo, el mapa se centra allí.
 
 ## Planificación: horarios de paso y hora límite
 paraules: planificación, planificar, horario, horarios, hora de paso, hora límite, hora de vuelta, darse la vuelta, ritmo, tramos, a qué hora, llegaremos, planificació, horari, hora límit, planning, schedule, turn back time, pace
 porta: pestanya:trams
-La pestaña **📋 Planificación**, en el panel de debajo del mapa principal, es el horario de la salida: para cada tramo y punto de paso, a qué hora llegaréis según vuestro ritmo y la hora de salida, y la **hora límite** de cada punto: la última hora a la que podéis pasar para llegar al final a la hora que queréis.
+La pestaña **🕒 Horario** (también se abre tocando el resumen del día, encima de las pestañas), en el panel de debajo del mapa principal, es el horario de la salida: para cada tramo y punto de paso, a qué hora llegaréis según vuestro ritmo y la hora de salida, y la **hora límite** de cada punto: la última hora a la que podéis pasar para llegar al final a la hora que queréis.
 - El día de la salida, compara la hora real con la prevista y sabes al momento si vais bien de tiempo.
 - La hora de salida, el ritmo y las paradas se cambian en el editor, en **Nombre, fecha y horas**.
 - El resumen de arriba del panel te dice a qué hora llegaréis y, si vais tarde, qué plan B os conviene y hasta qué hora lo podéis decidir. Si la ruta no cabe en un día, también te lo dice. Tócalo para abrir la planificación.
@@ -166,12 +167,13 @@ El botón rojo **SOS** (arriba a la derecha) abre **Emergencias 112**: dónde es
 paraules: ficha, fichas, cliente, clientes, pdf, imprimir, ficha técnica, briefing, compartir con clientes, fitxa, client, sheet, print
 porta: vista:vfit
 En **Más → Fichas** preparas la **ficha del cliente** y la **ficha técnica del guía** de la ruta activa: material, comida y agua, meteo, plan alternativo, precio y condiciones, teléfonos… Se pueden imprimir, guardar en PDF o publicar con un enlace para enviar a los clientes.
+El nombre, el teléfono, la empresa y la titulación del guía se ponen una sola vez en **Configuración → Mi perfil** y salen solos en todas las fichas. En la ficha, en «Guía y empresa», solo hay que cambiarlo si una salida es distinta.
 La **ficha técnica del guía** sale en PDF A4 de varias páginas, como una ficha hecha a mano: portada con logística, material y seguridad; para cada día, el plan A con horas límite y una columna para la hora real, el perfil, el mapa de los planes B con los puntos clave en UTM y las fichas de cada plan B; los planes A+; el plan C; la previsión del día (como en la pestaña Meteo), el hora a hora, la meteo sobre la ruta, los avisos meteorológicos de la zona, el mapa de frentes y los umbrales de decisión; la cobertura del 112; el boletín de aludes con el peligro principal y el secundario bien destacados (siempre que haya en la zona), y los anexos de reconocimiento y pasos delicados. Los tracks GPX van adjuntos dentro del PDF. Al final del formulario hay campos para la pernocta, los vehículos, cuándo se activan los B, los umbrales y el reconocimiento.
 
 ## Compartir una ruta (WhatsApp o GPX)
 paraules: compartir, enviar, exportar, gpx, descargar, pasar la ruta, whatsapp, compartir ruta, share, export, send
 porta: marca:m-comp
-En el mapa principal, toca **⋯ Más** → **📤 Compartir** y elige:
+Toca la tarjeta de la ruta (arriba) → **📤 Compartir**, o en el mapa **⋯ Más** → **📤 Compartir**, y elige:
 - **💬 Mensaje para los clientes (WhatsApp)**: un mensaje con el día, la hora de encuentro y de empezar a caminar, el punto de encuentro, el aviso de llegar pronto porque el aparcamiento se llena, una meteo sencilla, el calzado y la ropa, el agua, la comida y los enlaces de la ficha y del track (si ya los has subido desde **Fichas**).
 - **🗺️ Track GPX**: elige qué compartes. **Plan A** (para el reloj: COROS, Garmin, Suunto…), con los cruces de los planes B como puntos de paso; **un plan B o A+** solo; o **todos los planes juntos**, un track por plan, para Land, Wikiloc u OsmAnd. Los relojes y COROS juntan todos los tracks de un archivo en uno solo (y dibujan líneas rectas entre ellos): para seguirlo, comparte un solo plan.
 
@@ -180,21 +182,36 @@ paraules: sin cobertura, offline, sin internet, sin conexión, descargar mapas, 
 porta: conf:mem-sec
 Las rutas quedan guardadas en el móvil. Los mapas y caminos que has mirado también se guardan, y en **Configuración → Memoria del móvil** puedes ver qué ocupa cada cosa. Antes de salir, mira la ruta entera en los mapas que usarás para que queden guardados.
 
-## Guardar las rutas en la nube (GitHub)
-paraules: github, nube, sincronizar, copia, backup, subir rutas, token, compartir con el compañero, repositorio, núvol, sincronitzar, sync, cloud
+## Guardar las rutas en la nube
+paraules: github, nube, sincronizar, copia, backup, subir rutas, token, compartir con el compañero, repositorio, núvol, sincronitzar, sync, cloud, correu, codi, pla de pagament, gratuït, email, code, plan
 porta: conf:g-sec
-En **Configuración → GitHub** puedes conectar un repositorio para guardar las rutas y verlas desde otros móviles.
-1. Crea un *fine-grained token* en GitHub, con acceso solo a los repositorios de rutas y de clientes y permiso «Contents: Read and write».
-2. Pégalo en **Configuración → GitHub** (solo dentro de la app; no lo pases por chat ni por correo).
+En **Configuración → ☁️ Nube** entras con tu correo: te llega un código de 6 cifras y ya estás dentro, sin contraseñas. Después, en **Mis rutas**, el botón **☁️ Subir a la nube** guarda la ruta y la tienes en cualquier móvil u ordenador donde entres con el mismo correo.
+- **Plan gratuito**: hasta 2 rutas en la nube.
+- **Plan de pago**: rutas ilimitadas y los tracks (GPX) subidos a la nube, enlazados a las fichas para los clientes. Se activa con un código en **Configuración → ☁️ Nube → Pasar al plan de pago**.
+- **Salir de la nube** cierra la sesión en ese aparato; las rutas se quedan en el móvil y en la nube.
+El equipo de Fita puede usar GitHub en **Avanzado · GitHub** (token solo dentro de la app; no lo pases por chat ni por correo).
+
+## Fita en el ordenador (Windows)
+paraules: ordenador, windows, pc, programa, escritorio, pantalla grande, portátil, instalar en el pc, ordinador, computer, desktop
+porta: marca:ft-nav
+En el ordenador, Fita se ve distinta: una barra de botones a la izquierda, el panel de la ruta siempre abierto al lado y el mapa en el resto de la pantalla. Pasa en la web cuando la ventana es bastante ancha y también en el programa **Fita para Windows**, que se instala desde *Releases* de GitHub con el archivo `Fita-…-Windows.exe` (Windows avisa la primera vez: «Más información» → «Ejecutar de todas formas»).
+En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta en la carpeta de rutas y sus GPX en la de tracks), **Desar com a…** (eliges dónde), **Obre una ruta o un GPX…** (Ctrl+O) y las opciones para elegir las dos carpetas (por defecto, Documentos\Fita\Rutes y Documentos\Fita\Tracks). Puedes arrastrar un GPX a la ventana para abrirlo. Atajos: **Ctrl+O** abrir un GPX, **Ctrl+F** buscar un lugar, **Ctrl+1** mapa, **Ctrl+2** rutas, **Ctrl+3** meteo, **Ctrl+4** fichas, **Ctrl+5** configuración. En el ordenador no está el botón Navegar: la navegación es para el móvil. También las puedes cambiar en **Configuración → Carpetas**. **Esc** sale de la pantalla completa.
 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.7**: **perfil altimétrico sobre el mapa** (⋯ → ⛰️ Perfil), semitransparente, con colores por umbría y solana, % de pendiente, plan A y planes B o un solo color; en el ordenador, **Esc** sale de la pantalla completa y **Configuración → Carpetas**.
+- **1.7**: **☁️ Nube** para los clientes: entrar con el correo y un código, 2 rutas en el plan gratuito y rutas ilimitadas y tracks para las fichas en el plan de pago.
+- **1.7**: planes B mejores: atajos que se saltan un bucle o una cima y vuelven al plan A; refugios y salidas a carretera solo si se llega claramente antes que al final y bajando; desnivel más realista al corregir las altitudes con el modelo del terreno.
+- **1.7**: el **Fast-track** busca por defecto el camino más corto (el más rápido, prefiriendo los senderos señalizados); en «Qué camino busca» se puede elegir el más suave.
+- **1.7**: un solo botón **+ Nueva ruta** (dibujar, cargar un GPX o abrir una ruta); tocando la tarjeta de la ruta: editar, compartir, fichas, cambiar o cerrar la ruta; el **resumen del día** (llegada, hora límite, margen y planes B) siempre a la vista; pestañas cortas (Resumen, Horario, Perfil, Planes B, Capas); en **Mis rutas**, tocar una ruta la abre y el resto va al ⋯.
+- **1.7**: pantalla propia para el ordenador (barra a la izquierda, panel de la ruta fijo y mapa grande), arrastrar un GPX para abrirlo, atajos de teclado y el programa **Fita para Windows**.
+- **1.7**: menos duplicados: el menú **Más** en tres grupos (Preparar la salida, Durante la salida y Configuración), el 112 solo en el botón **SOS**, un solo **Guardar** en el editor, «nube» en lugar de «repositorio», **Mi perfil** para las fichas, avisos que no tapan los botones y caminos mucho más rápidos en el mapa.
 - **1.6**: «Compartir → Track GPX» deja elegir el plan: el plan A para el reloj, cada plan B solo o todos juntos.
 - **1.3**: menos botones en el mapa: **⋯ Más** agrupa Mostrar caminos, Compartir y, en navegación, Nombres y Meteo; **Ruta** y **Dónde estoy** son un solo botón que cambia entre ver toda la ruta e ir a donde estás.
-- **1.7**: en navegación, el botón ⛅ Meteo muestra en el mapa la meteo de los puntos que quedan (icono, temperatura, hora de llegada con el ritmo actual y viento medio/racha; si no hay ninguno a la vista, una franja abajo con los tres próximos); en Meteo sobre la ruta, el punto seleccionado siempre sale marcado.
+- **1.2**: en navegación, el botón ⛅ Meteo muestra en el mapa la meteo de los puntos que quedan (icono, temperatura, hora de llegada con el ritmo actual y viento medio/racha; si no hay ninguno a la vista, una franja abajo con los tres próximos); en Meteo sobre la ruta, el punto seleccionado siempre sale marcado.
 - **1.5**: en los sectores de Cataluña, el boletín de aludes del ICGC con sus iconos (en la app) y las páginas oficiales del BPA (en la ficha del guía); mapa de frentes del día de la salida; el boletín de aludes sale como el del BPA (grado, situación primaria y secundaria, distribución por orientaciones y cotas, tamaño, origen natural o accidental y tendencia), en la app y en la ficha del guía; en la ficha, el mapa de avisos del Meteocat (Cataluña) o de Windy (fuera).
 - **1.4**: la ficha técnica del guía sale en PDF de varias páginas (plan A, mapas y fichas de los planes B, A+, plan C, meteo, cobertura, aludes y anexos, con los tracks adjuntos; estilo y material por categorías como una ficha hecha a mano); «Compartir» envía un mensaje por WhatsApp para los clientes (encuentro, meteo, ropa, agua, comida, aparcamiento y enlaces) o el track; los puntos automáticos dicen «Antes de la subida» y se añaden en los cruces complejos.
 - **1.2**: en Meteo → Nieve y aludes, los problemas de aludes del boletín (principal y secundario, orientaciones y altitud), la tendencia y los últimos 7 días; en el viento hora a hora, la racha se separa con «/» (9/67).
 - **1.1**: los caminos se cargan y se dibujan mucho más rápido; al abrir la app por primera vez se elige el idioma y se carga una ruta de muestra; visita guiada (también de la distancia, el tiempo, el desnivel y la planificación) y ayuda en **Configuración → Ayuda** («Pregunta a Fita»), en los cinco idiomas.
-- **1.0**: primera versión de Fita en el repositorio del equipo.
+- **1.0**: primera versión de Fita en la nube del equipo.
