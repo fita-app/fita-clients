@@ -86,6 +86,7 @@ porta: pestanya:final
 Nel pannello sotto la mappa principale, la scheda **📏 Riepilogo** indica i chilometri, le ore e il dislivello del percorso: il totale, quello che avete già fatto e quello che manca fino alla fine (o fino al punto che scegli). Mentre camminate si aggiorna da sola con il GPS.
 La scheda **⛰️ Profilo** mostra il profilo del percorso, con i versanti all'ombra e al sole.
 Trascina il pannello verso l'alto per vederlo tutto.
+**Profilo sulla mappa**: nel menu **⋯** della mappa, **⛰️ Profilo** mostra o nasconde il profilo altimetrico sotto la mappa, semitrasparente. Si può colorare per **Bacìo / solatìo**, **% di pendenza**, **Piano A e piani B** o **Un solo colore**. Passando il mouse o il dito sul profilo vedi quel punto sulla mappa, con quota, km e pendenza; toccandolo, la mappa si centra lì.
 
 ## Pianificazione: orari di passaggio e ora limite
 paraules: pianificazione, pianificare, orario, orari, ora di passaggio, ora limite, ora di rientro, tornare indietro, ritmo, tratti, a che ora, arriveremo, planificación, horario, planificació, planning, schedule, pace
@@ -194,11 +195,12 @@ Il team di Fita può usare GitHub in **Avanzate · GitHub** (token solo dentro l
 paraules: computer, windows, pc, programma, desktop, schermo grande, portatile, installare sul pc, ordinador, ordenador
 porta: marca:ft-nav
 Sul computer, Fita si vede diversamente: una barra di pulsanti a sinistra, il pannello del percorso sempre aperto accanto e la mappa nel resto dello schermo. Succede sul web quando la finestra è abbastanza larga e anche nel programma **Fita per Windows**, che si installa dalle *Releases* di GitHub con il file `Fita-…-Windows.exe` (Windows avvisa la prima volta: «Ulteriori informazioni» → «Esegui comunque»).
-Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il percorso nella cartella dei percorsi e i suoi GPX in quella delle tracce), **Desar com a…** (Salva come, scegli dove), **Obre una ruta o un GPX…** (Apri, Ctrl+O) e le opzioni per scegliere le due cartelle (per impostazione predefinita Documenti\Fita\Rutes e Documenti\Fita\Tracks). Puoi trascinare un GPX sulla finestra per aprirlo. Scorciatoie: **Ctrl+O** aprire un GPX, **Ctrl+F** cercare un luogo, **Ctrl+1** mappa, **Ctrl+2** percorsi, **Ctrl+3** meteo, **Ctrl+4** schede, **Ctrl+5** impostazioni. Sul computer non c'è il pulsante Navigare: la navigazione è per il telefono.
+Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il percorso nella cartella dei percorsi e i suoi GPX in quella delle tracce), **Desar com a…** (Salva come, scegli dove), **Obre una ruta o un GPX…** (Apri, Ctrl+O) e le opzioni per scegliere le due cartelle (per impostazione predefinita Documenti\Fita\Rutes e Documenti\Fita\Tracks). Puoi trascinare un GPX sulla finestra per aprirlo. Scorciatoie: **Ctrl+O** aprire un GPX, **Ctrl+F** cercare un luogo, **Ctrl+1** mappa, **Ctrl+2** percorsi, **Ctrl+3** meteo, **Ctrl+4** schede, **Ctrl+5** impostazioni. Sul computer non c'è il pulsante Navigare: la navigazione è per il telefono. Puoi cambiarle anche in **Impostazioni → Cartelle**. **Esc** esce dallo schermo intero.
 
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.7**: **profilo altimetrico sulla mappa** (⋯ → ⛰️ Profilo), semitrasparente, colorato per bacìo e solatìo, % di pendenza, piano A e piani B o un solo colore; sul computer, **Esc** esce dallo schermo intero e **Impostazioni → Cartelle**.
 - **1.7**: **☁️ Cloud** per i clienti: entrare con l'email e un codice, 2 percorsi nel piano gratuito e percorsi illimitati e tracce per le schede nel piano a pagamento.
 - **1.7**: piani B migliori: scorciatoie che saltano un anello o una cima e tornano al piano A; rifugi e uscite su strada solo se ci si arriva chiaramente prima che alla fine e in discesa; dislivello più realistico correggendo le quote con il modello del terreno.
 - **1.7**: il **Fast-track** cerca per impostazione predefinita il sentiero più corto (il più veloce, preferendo i sentieri segnalati); in «Quale sentiero cerca» si può scegliere il più dolce.

@@ -86,6 +86,7 @@ porta: pestanya:final
 Dans le panneau sous la carte principale, l'onglet **📏 Résumé** indique les kilomètres, les heures et le dénivelé de l'itinéraire : le total, ce que vous avez déjà fait et ce qu'il reste jusqu'à la fin (ou jusqu'au point que tu choisis). Pendant la marche, il se met à jour tout seul avec le GPS.
 L'onglet **⛰️ Profil** montre le profil de l'itinéraire, avec les versants à l'ombre et au soleil.
 Tire le panneau vers le haut pour tout voir.
+**Profil sur la carte** : dans le menu **⋯** de la carte, **⛰️ Profil** affiche ou masque le profil altimétrique sous la carte, semi-transparent. On peut le colorer par **Ubac / adret**, **% de pente**, **Plan A et plans B** ou **Une seule couleur**. En passant la souris ou le doigt sur le profil, tu vois ce point sur la carte, avec l'altitude, les km et la pente ; en le touchant, la carte s'y centre.
 
 ## Planification : horaires de passage et heure limite
 paraules: planification, planifier, horaire, horaires, heure de passage, heure limite, heure de retour, faire demi-tour, rythme, tronçons, à quelle heure, arriverons, planificación, horario, planificació, planning, schedule, pace
@@ -194,11 +195,12 @@ L'équipe Fita peut utiliser GitHub dans **Avancé · GitHub** (jeton seulement 
 paraules: ordinateur, windows, pc, programme, bureau, grand écran, portable, installer sur le pc, ordinador, computer, desktop
 porta: marca:ft-nav
 Sur l'ordinateur, Fita s'affiche autrement : une barre de boutons à gauche, le panneau de l'itinéraire toujours ouvert à côté et la carte sur le reste de l'écran. C'est le cas sur le web quand la fenêtre est assez large, et aussi dans le programme **Fita pour Windows**, qui s'installe depuis les *Releases* de GitHub avec le fichier `Fita-…-Windows.exe` (Windows avertit la première fois : « Informations complémentaires » → « Exécuter quand même »).
-Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enregistrer, Ctrl+S : l'itinéraire dans le dossier des itinéraires et ses GPX dans celui des traces), **Desar com a…** (Enregistrer sous, tu choisis où), **Obre una ruta o un GPX…** (Ouvrir, Ctrl+O) et le choix des deux dossiers (par défaut Documents\Fita\Rutes et Documents\Fita\Tracks). Tu peux glisser un GPX sur la fenêtre pour l'ouvrir. Raccourcis : **Ctrl+O** ouvrir un GPX, **Ctrl+F** chercher un lieu, **Ctrl+1** carte, **Ctrl+2** itinéraires, **Ctrl+3** météo, **Ctrl+4** fiches, **Ctrl+5** réglages. Sur l'ordinateur, il n'y a pas de bouton Naviguer : la navigation est pour le mobile.
+Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enregistrer, Ctrl+S : l'itinéraire dans le dossier des itinéraires et ses GPX dans celui des traces), **Desar com a…** (Enregistrer sous, tu choisis où), **Obre una ruta o un GPX…** (Ouvrir, Ctrl+O) et le choix des deux dossiers (par défaut Documents\Fita\Rutes et Documents\Fita\Tracks). Tu peux glisser un GPX sur la fenêtre pour l'ouvrir. Raccourcis : **Ctrl+O** ouvrir un GPX, **Ctrl+F** chercher un lieu, **Ctrl+1** carte, **Ctrl+2** itinéraires, **Ctrl+3** météo, **Ctrl+4** fiches, **Ctrl+5** réglages. Sur l'ordinateur, il n'y a pas de bouton Naviguer : la navigation est pour le mobile. Tu peux aussi les changer dans **Réglages → Dossiers**. **Échap** quitte le plein écran.
 
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.7** : **profil altimétrique sur la carte** (⋯ → ⛰️ Profil), semi-transparent, coloré par ubac et adret, % de pente, plan A et plans B ou une seule couleur ; sur l'ordinateur, **Échap** quitte le plein écran et **Réglages → Dossiers**.
 - **1.7** : **☁️ Cloud** pour les clients : entrer avec l'e-mail et un code, 2 itinéraires avec la formule gratuite, itinéraires illimités et traces pour les fiches avec la formule payante.
 - **1.7** : de meilleurs plans B : raccourcis qui sautent une boucle ou un sommet et rejoignent le plan A ; refuges et sorties vers une route seulement si on y arrive nettement avant la fin, et en descendant ; dénivelé plus réaliste en corrigeant les altitudes avec le modèle du terrain.
 - **1.7** : le **Fast-track** cherche par défaut le chemin le plus court (le plus rapide, en préférant les sentiers balisés) ; dans « Quel chemin il cherche », on peut choisir le plus doux.

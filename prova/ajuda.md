@@ -96,6 +96,7 @@ porta: pestanya:final
 Al panell de sota del mapa principal, la pestanya **📏 Resum** et diu els quilòmetres, les hores i el desnivell de la ruta: el total, el que ja heu fet i el que us falta fins al final (o fins al punt que triïs). Mentre camineu s'actualitza sol amb el GPS.
 A la pestanya **⛰️ Perfil** tens el perfil de la ruta, amb les zones d'obaga i de solell.
 Estira el panell cap amunt per veure-ho sencer.
+**Perfil al mapa**: al menú **⋯** del mapa, **⛰️ Perfil** mostra o amaga el perfil altimètric a sota del mapa, semitransparent. Es pot pintar per **Obaga / solell**, **% de pendent**, **Pla A i plans B** o **Un sol color**. Passant el ratolí o el dit pel perfil veus al mapa on és aquell punt, amb l'alçada, els km i el pendent; tocant-lo, el mapa s'hi centra.
 
 ## Planificació: horaris de pas i hora límit
 paraules: planificació, planificar, horari, horaris, hora de pas, hora límit, hora de tornada, girar cua, ritme, trams, a quina hora, arribarem, planificación, horario, hora límite, ritmo, planning, schedule, turn back time, pace
@@ -204,11 +205,12 @@ L'equip de Fita pot fer servir GitHub a **Avançat · GitHub** (token només din
 paraules: ordinador, windows, pc, programa, escriptori, pantalla gran, portàtil, instal·lar al pc, ordenador, computer, desktop
 porta: marca:ft-nav
 A l'ordinador, Fita es veu diferent: una barra de botons a l'esquerra, el panell de la ruta sempre obert al costat i el mapa a la resta de la pantalla. Passa a la web quan la finestra és prou ample i també al programa **Fita per a Windows**, que s'instal·la des de *Releases* de GitHub amb el fitxer `Fita-…-Windows.exe` (Windows avisa el primer cop: «Més informació» → «Executa igualment»).
-Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la carpeta de les rutes i els seus GPX a la dels tracks), **Desar com a…** (tries on), **Obre una ruta o un GPX…** (Ctrl+O) i les opcions per triar les dues carpetes (per defecte, Documents\Fita\Rutes i Documents\Fita\Tracks). Pots arrossegar un GPX a la finestra per obrir-lo. Dreceres: **Ctrl+O** obrir un GPX, **Ctrl+F** cercar un lloc, **Ctrl+1** mapa, **Ctrl+2** rutes, **Ctrl+3** meteo, **Ctrl+4** fitxes, **Ctrl+5** configuració. A l'ordinador no hi ha el botó Navegar: la navegació és per al mòbil.
+Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la carpeta de les rutes i els seus GPX a la dels tracks), **Desar com a…** (tries on), **Obre una ruta o un GPX…** (Ctrl+O) i les opcions per triar les dues carpetes (per defecte, Documents\Fita\Rutes i Documents\Fita\Tracks). Pots arrossegar un GPX a la finestra per obrir-lo. Dreceres: **Ctrl+O** obrir un GPX, **Ctrl+F** cercar un lloc, **Ctrl+1** mapa, **Ctrl+2** rutes, **Ctrl+3** meteo, **Ctrl+4** fitxes, **Ctrl+5** configuració. A l'ordinador no hi ha el botó Navegar: la navegació és per al mòbil. També les pots canviar a **Configuració → Carpetes**. **Esc** surt de la pantalla completa.
 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.7**: **perfil altimètric a sobre del mapa** (⋯ → ⛰️ Perfil), semitransparent, amb colors per obaga i solell, % de pendent, pla A i plans B o un sol color; a l'ordinador, **Esc** surt de la pantalla completa i **Configuració → Carpetes**.
 - **1.7**: **☁️ Núvol** per als clients: entrar amb el correu i un codi, 2 rutes al pla gratuït i rutes il·limitades i tracks per a les fitxes al pla de pagament.
 - **1.7**: plans B millors: dreceres que se salten un bucle o un cim i tornen al pla A; refugis i sortides a carretera només si s'hi arriba clarament abans que al final i baixant; desnivell més realista en corregir les alçades amb el model del terreny.
 - **1.7**: el **Fast-track** busca per defecte el camí més curt (el més ràpid, preferint els senders senyalitzats); a «Quin camí busca» es pot triar el més suau.

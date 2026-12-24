@@ -86,6 +86,7 @@ porta: pestanya:final
 En el panel de debajo del mapa principal, la pestaña **📏 Resumen** te dice los kilómetros, las horas y el desnivel de la ruta: el total, lo que ya habéis hecho y lo que os falta hasta el final (o hasta el punto que elijas). Mientras camináis se actualiza solo con el GPS.
 En la pestaña **⛰️ Perfil** tienes el perfil de la ruta, con las zonas de umbría y de solana.
 Estira el panel hacia arriba para verlo entero.
+**Perfil en el mapa**: en el menú **⋯** del mapa, **⛰️ Perfil** muestra u oculta el perfil altimétrico debajo del mapa, semitransparente. Se puede colorear por **Umbría / solana**, **% de pendiente**, **Plan A y planes B** o **Un solo color**. Pasando el ratón o el dedo por el perfil ves en el mapa dónde está ese punto, con la altitud, los km y la pendiente; tocándolo, el mapa se centra allí.
 
 ## Planificación: horarios de paso y hora límite
 paraules: planificación, planificar, horario, horarios, hora de paso, hora límite, hora de vuelta, darse la vuelta, ritmo, tramos, a qué hora, llegaremos, planificació, horari, hora límit, planning, schedule, turn back time, pace
@@ -194,11 +195,12 @@ El equipo de Fita puede usar GitHub en **Avanzado · GitHub** (token solo dentro
 paraules: ordenador, windows, pc, programa, escritorio, pantalla grande, portátil, instalar en el pc, ordinador, computer, desktop
 porta: marca:ft-nav
 En el ordenador, Fita se ve distinta: una barra de botones a la izquierda, el panel de la ruta siempre abierto al lado y el mapa en el resto de la pantalla. Pasa en la web cuando la ventana es bastante ancha y también en el programa **Fita para Windows**, que se instala desde *Releases* de GitHub con el archivo `Fita-…-Windows.exe` (Windows avisa la primera vez: «Más información» → «Ejecutar de todas formas»).
-En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta en la carpeta de rutas y sus GPX en la de tracks), **Desar com a…** (eliges dónde), **Obre una ruta o un GPX…** (Ctrl+O) y las opciones para elegir las dos carpetas (por defecto, Documentos\Fita\Rutes y Documentos\Fita\Tracks). Puedes arrastrar un GPX a la ventana para abrirlo. Atajos: **Ctrl+O** abrir un GPX, **Ctrl+F** buscar un lugar, **Ctrl+1** mapa, **Ctrl+2** rutas, **Ctrl+3** meteo, **Ctrl+4** fichas, **Ctrl+5** configuración. En el ordenador no está el botón Navegar: la navegación es para el móvil.
+En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta en la carpeta de rutas y sus GPX en la de tracks), **Desar com a…** (eliges dónde), **Obre una ruta o un GPX…** (Ctrl+O) y las opciones para elegir las dos carpetas (por defecto, Documentos\Fita\Rutes y Documentos\Fita\Tracks). Puedes arrastrar un GPX a la ventana para abrirlo. Atajos: **Ctrl+O** abrir un GPX, **Ctrl+F** buscar un lugar, **Ctrl+1** mapa, **Ctrl+2** rutas, **Ctrl+3** meteo, **Ctrl+4** fichas, **Ctrl+5** configuración. En el ordenador no está el botón Navegar: la navegación es para el móvil. También las puedes cambiar en **Configuración → Carpetas**. **Esc** sale de la pantalla completa.
 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.7**: **perfil altimétrico sobre el mapa** (⋯ → ⛰️ Perfil), semitransparente, con colores por umbría y solana, % de pendiente, plan A y planes B o un solo color; en el ordenador, **Esc** sale de la pantalla completa y **Configuración → Carpetas**.
 - **1.7**: **☁️ Nube** para los clientes: entrar con el correo y un código, 2 rutas en el plan gratuito y rutas ilimitadas y tracks para las fichas en el plan de pago.
 - **1.7**: planes B mejores: atajos que se saltan un bucle o una cima y vuelven al plan A; refugios y salidas a carretera solo si se llega claramente antes que al final y bajando; desnivel más realista al corregir las altitudes con el modelo del terreno.
 - **1.7**: el **Fast-track** busca por defecto el camino más corto (el más rápido, prefiriendo los senderos señalizados); en «Qué camino busca» se puede elegir el más suave.

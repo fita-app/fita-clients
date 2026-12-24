@@ -86,6 +86,7 @@ porta: pestanya:final
 In the panel below the main map, the **📏 Summary** tab shows the kilometres, hours and elevation of the route: the total, what you have already done and what is left to the end (or to the point you choose). While you walk it updates by itself with the GPS.
 The **⛰️ Profile** tab shows the route profile, with the shady and sunny slopes.
 Drag the panel up to see it all.
+**Profile on the map**: in the map's **⋯** menu, **⛰️ Profile** shows or hides the elevation profile under the map, semi-transparent. It can be coloured by **Shady / sunny side**, **% gradient**, **Plan A and plan Bs** or **Single colour**. Moving the mouse or your finger along the profile shows that point on the map, with altitude, km and gradient; tapping it centres the map there.
 
 ## Planning: passing times and turn-back time
 paraules: planning, plan, schedule, timetable, passing time, turn-back time, turnaround, cut-off, pace, sections, what time, arrive, planificación, horario, planificació, horari, hora límit
@@ -194,11 +195,12 @@ The Fita team can use GitHub under **Advanced · GitHub** (token only inside the
 paraules: computer, windows, pc, program, desktop, big screen, laptop, install on pc, ordinador, ordenador
 porta: marca:ft-nav
 On a computer, Fita looks different: a button bar on the left, the route panel always open beside it and the map filling the rest of the screen. This happens on the web when the window is wide enough and also in the **Fita for Windows** program, installed from GitHub *Releases* with the `Fita-…-Windows.exe` file (Windows warns the first time: «More info» → «Run anyway»).
-In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: the route to the routes folder and its GPX files to the tracks folder), **Desar com a…** (Save as, you choose where), **Obre una ruta o un GPX…** (Open, Ctrl+O) and options to choose both folders (by default Documents\Fita\Rutes and Documents\Fita\Tracks). You can drag a GPX onto the window to open it. Shortcuts: **Ctrl+O** open a GPX, **Ctrl+F** search for a place, **Ctrl+1** map, **Ctrl+2** routes, **Ctrl+3** weather, **Ctrl+4** sheets, **Ctrl+5** settings. On the computer there is no Navigate button: navigation is for the phone.
+In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: the route to the routes folder and its GPX files to the tracks folder), **Desar com a…** (Save as, you choose where), **Obre una ruta o un GPX…** (Open, Ctrl+O) and options to choose both folders (by default Documents\Fita\Rutes and Documents\Fita\Tracks). You can drag a GPX onto the window to open it. Shortcuts: **Ctrl+O** open a GPX, **Ctrl+F** search for a place, **Ctrl+1** map, **Ctrl+2** routes, **Ctrl+3** weather, **Ctrl+4** sheets, **Ctrl+5** settings. On the computer there is no Navigate button: navigation is for the phone. You can also change them in **Settings → Folders**. **Esc** exits full screen.
 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.7**: **elevation profile on the map** (⋯ → ⛰️ Profile), semi-transparent, coloured by shady and sunny side, % gradient, plan A and plan Bs or a single colour; on the computer, **Esc** exits full screen and **Settings → Folders**.
 - **1.7**: **☁️ Cloud** for clients: sign in with email and a code, 2 routes on the free plan and unlimited routes and tracks for the sheets on the paid plan.
 - **1.7**: better plan Bs: shortcuts that skip a loop or a summit and rejoin plan A; huts and road exits only if you get there clearly sooner than to the end, and downhill; more realistic elevation gain when correcting heights with the terrain model.
 - **1.7**: **Fast-track** now looks for the shortest path by default (the quickest, preferring waymarked trails); under «Which path it looks for» you can choose the gentlest.

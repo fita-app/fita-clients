@@ -647,3 +647,20 @@ body.ft-windows #mem-sec{display:none!important}
 .nv-estat.pag{background:#fff7e0;border-left-color:#d4a017}
 .nv-estat b{font:700 15px Inter,system-ui,sans-serif;color:var(--pis)}.nv-estat span{font:600 13px Inter,system-ui,sans-serif;color:var(--pis)}.nv-estat small{color:var(--gris);font-size:12.5px}
 .nv-pag{border:1px solid var(--vora);border-radius:12px;padding:8px 10px;margin:8px 0}.nv-pag summary{font-weight:700;cursor:pointer}
+/* perfil altimètric a sobre del mapa */
+#ft-perf{position:absolute;left:0;right:0;bottom:0;height:118px;z-index:6;background:rgba(255,255,255,.74);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);border-top:1px solid rgba(30,42,46,.12);display:flex;flex-direction:column;touch-action:none}
+#ft-perf[hidden]{display:none}
+body.ft-gran #ft-perf{height:190px}
+#ft-perf .fp-bar{display:flex;align-items:center;gap:8px;padding:4px 6px 0 8px;min-height:26px}
+#ft-perf .fp-modes{display:flex;gap:4px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+#ft-perf .fp-modes button{font:600 11px/1 Inter,system-ui,sans-serif;padding:5px 9px;border-radius:12px;border:1px solid rgba(30,42,46,.18);background:rgba(255,255,255,.85);color:#1E2A2E;white-space:nowrap;cursor:pointer}
+#ft-perf .fp-modes button.on{background:#1E2A2E;color:#fff;border-color:#1E2A2E}
+#ft-perf .fp-lleg{display:flex;gap:8px;flex:1;min-width:0;overflow:hidden;font:600 10.5px/1 Inter,system-ui,sans-serif;color:#3b4549;white-space:nowrap}
+#ft-perf .fp-lleg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:3px;vertical-align:-1px}
+#ft-perf .fp-x{border:0;background:rgba(255,255,255,.9);width:26px;height:26px;border-radius:50%;font-size:13px;cursor:pointer;color:#1E2A2E;flex:none}
+#ft-perf .fp-sv{flex:1;width:100%;min-height:0;cursor:crosshair}
+#ft-perf .fp-info{position:absolute;top:30px;background:#1E2A2E;color:#fff;font:700 11px/1 Inter,system-ui,sans-serif;padding:4px 7px;border-radius:6px;pointer-events:none;white-space:nowrap}
+#ft-perf-mk{position:absolute;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#fff;border:3px solid #1E2A2E;box-shadow:0 1px 4px rgba(0,0,0,.35);z-index:7;pointer-events:none}
+#ft-perf-mk[hidden]{display:none}
+@media (max-width:999px){ #ft-perf .fp-lleg{display:none} }
+body.nav #ft-perf,body.nav #ft-perf-mk{display:none}
