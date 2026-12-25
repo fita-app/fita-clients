@@ -126,10 +126,12 @@ You can turn on more than one: they stack.
 paraules: 3d, 3D, terrain, 3d view, 3d map, tilt, rotate map, relleu, relieve, relief, rilievo
 porta: 3d
 Tap **3D** (on the right of the map, below Maps): it opens on the same area you were viewing, with or without a route (e.g. search for “Aneto” and tap 3D). Your chosen map is draped over the terrain, with the route for every day, the plan Bs, the points and where you are (GPS).
-- With **two fingers**: drag up or down to tilt it and twist them to rotate it. The compass on the right turns it back to north.
-- **⤢** shows the whole route again; **2D** goes back to the normal map.
-- It works without coverage if you downloaded the maps beforehand (Settings → Memory): the download also includes the terrain.
-- The 3D view uses more battery: for navigating, the 2D map is better.
+- **Everything works as in 2D**: searching, changing maps and layers, paths and trails, and tapping a line to pick **plan A, B or A+**.
+- **Navigating in 3D**: enter Navigate with 3D open (or tap 3D while navigating). The map follows you and turns the way you walk, with the same junction and off-route alerts. If a wall blocks the view, it looks from higher up.
+- With **two fingers**: drag up or down to tilt it and twist them to rotate it. The red and grey arrow (shown when the map is rotated) puts north back at the top; while navigating, a second tap makes it turn with you again.
+- **2D** goes back to the normal map, in the same place.
+- It works without coverage if you have downloaded the route's maps («Download maps for use without signal», in the route's layers tab): the terrain is included. Routes downloaded before 1.28 need downloading again.
+- 3D uses more battery than 2D.
 
 ## Show paths and trails
 paraules: paths, trails, gr, pr, sl, footpaths, tracks, show paths, waymarks, osm, caminos, senderos, camins, senders
@@ -229,7 +231,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
-- **1.28**: **3D map**: tap **3D** on the right of the map to see the route and plan Bs over the terrain; tilt and rotate it with two fingers. Also offline, with downloaded maps.
+- **1.28**: **3D map**: tap **3D** on the right of the map and the same map is laid over the terrain, with or without a route. You can search, change layers, tap plans A, B and A+ and **navigate**: the map follows you and turns with you. Also offline, with downloaded maps.
 - **1.27**: on the avalanche map, on a multi-day trek, you can pick the day (Day 1, Day 2…) to see whether each day's route crosses avalanche terrain.
 - **1.26**: **🥾 Paths and difficulty** in the schedule: SAC grade of each section, waymarked trails and a warning about unmarked paths (also in the route sheets); option to adjust time by difficulty. In Weather along your way, the freezing level and snow depth at each point. In the editor, if «the gentlest» takes too long a detour, the shortest path is used and you are told.
 - **1.25**: the route rose in the avalanche bulletin is shown small inside the map (tap it to enlarge it). The watch texts no longer refer only to COROS: they apply to Garmin, COROS, Suunto, Polar…

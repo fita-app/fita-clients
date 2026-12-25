@@ -126,10 +126,12 @@ Puedes activar más de uno: se apilan.
 paraules: 3d, 3D, relieve, vista 3d, mapa 3d, inclinar, girar el mapa, relleu, terrain, tilt, relief, rilievo
 porta: 3d
 Toca **3D** (a la derecha del mapa, debajo de Mapas): se abre en la misma zona que mirabas, con ruta o sin ella (p. ej. busca «Aneto» y toca 3D). El mapa que tienes elegido se extiende sobre el relieve, con la ruta de todos los días, los planes B, los puntos y dónde estás (GPS).
-- Con **dos dedos**: arrastra arriba o abajo para inclinarlo y gíralos para girarlo. La brújula de la derecha lo vuelve al norte.
-- **⤢** vuelve a ver toda la ruta; **2D** vuelve al mapa normal.
-- Sin cobertura funciona si antes has descargado los mapas (Configuración → Memoria): la descarga incluye también el relieve.
-- La vista 3D gasta más batería: para navegar, mejor el mapa 2D.
+- Funciona **lo mismo que en 2D**: buscar, cambiar de mapa y de capas, caminos y senderos, y tocar una línea para elegir el **plan A, B o A+**.
+- **Navegar en 3D**: entra en Navegar con el 3D abierto (o toca 3D mientras navegas). El mapa te sigue y gira hacia donde caminas, con los mismos avisos de cruce y de desvío. Si una pared te tapa, se mira más desde arriba.
+- Con **dos dedos**: arrastra arriba o abajo para inclinarlo y gíralos para girarlo. La flecha roja y gris (sale cuando el mapa está girado) vuelve a poner el norte arriba; navegando, un segundo toque hace que vuelva a girar contigo.
+- **2D** vuelve al mapa normal, en el mismo sitio.
+- Sin cobertura funciona si has descargado los mapas de la ruta (botón «Descargar mapas para ir sin cobertura», en **Capas**): incluye el relieve. Las rutas descargadas antes de la 1.28 hay que volver a descargarlas.
+- El 3D gasta más batería que el 2D.
 
 ## Mostrar caminos y senderos
 paraules: caminos, senderos, gr, pr, sl, sendas, pistas, mostrar caminos, marcas, osm, camins, senders, trails, paths
@@ -229,7 +231,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
-- **1.28**: **mapa en 3D**: toca **3D** a la derecha del mapa para ver la ruta y los planes B sobre el relieve; inclínalo y gíralo con dos dedos. También sin cobertura, con los mapas descargados.
+- **1.28**: **mapa en 3D**: toca **3D** a la derecha del mapa y el mismo mapa se pone sobre el relieve, con ruta o sin ella. Puedes buscar, cambiar de capas, tocar los planes A, B y A+ y **navegar**: el mapa te sigue y gira contigo. También sin cobertura, con los mapas descargados.
 - **1.27**: en el mapa de aludes, en una travesía, puedes elegir el día (Día 1, Día 2…) para ver si la ruta de cada día pasa por terreno de aludes.
 - **1.26**: **🥾 Caminos y dificultad** en el horario: grado SAC de cada tramo, senderos señalizados y aviso de las sendas sin marcar (también en las fichas); opción de tiempo según la dificultad. En Meteo a vuestro paso, la isoterma cero y el espesor de nieve en cada punto. En el editor, si «el más suave» da demasiada vuelta, se coge el camino más corto y te lo dice.
 - **1.25**: la rosa de la ruta del boletín de aludes sale pequeña dentro del mapa (tócala para ampliarla). Los textos de los relojes ya no hablan solo de COROS: valen para Garmin, COROS, Suunto, Polar…
