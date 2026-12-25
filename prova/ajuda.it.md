@@ -122,6 +122,15 @@ Tocca **Mappe** (a destra della mappa). Vedrai:
 - **Tutto il mondo** e, ripiegate, le **mappe di altri paesi**.
 Puoi attivarne più di una: si sovrappongono.
 
+## Mappa in 3D
+paraules: 3d, 3D, rilievo, vista 3d, mappa 3d, inclinare, ruotare la mappa, relleu, relieve, terrain, tilt, relief
+porta: 3d
+Tocca **3D** (a destra della mappa, sotto Mappe). La mappa scelta viene stesa sul rilievo, con il percorso di tutti i giorni, i piani B, i punti e la tua posizione (GPS).
+- Con **due dita**: trascina su o giù per inclinarla e ruotale per girarla. La bussola a destra la riporta a nord.
+- **⤢** mostra di nuovo tutto il percorso; **2D** torna alla mappa normale.
+- Senza copertura funziona se prima hai scaricato le mappe (Impostazioni → Memoria): il download include anche il rilievo.
+- La vista 3D consuma più batteria: per navigare è meglio la mappa 2D.
+
 ## Mostrare i sentieri
 paraules: sentieri, cammini, gr, pr, sl, mulattiere, sterrate, mostra sentieri, segnavia, osm, caminos, camins, senders, trails, paths
 porta: marca:m-cam
@@ -170,7 +179,6 @@ In **⛅ Meteo** (in basso) c'è la sezione **❄️ Neve e valanghe**:
 - La **rosa delle esposizioni e delle quote** (piccola dentro la mappa, in basso a sinistra; toccala per ingrandirla) del percorso, le zone di distacco e le traiettorie possibili.
 - L'**Avaluator**, con le osservazioni sul campo che spunti. Appare chiuso con il risultato; toccalo per aprirlo o chiuderlo.
 È un aiuto: non sostituisce il tuo giudizio né le informazioni ufficiali.
-In una traversata, scegli il giorno con i pulsanti **Giorno 1, Giorno 2…**: la mappa delle valanghe disegna il percorso di quel giorno e lo incrocia con il bollettino.
 
 ## Sicurezza e passaggi delicati
 paraules: sicurezza, pericolo, passaggi delicati, esposto, arrampicata, catene, via ferrata, difficoltà, seguretat, seguridad, safety, exposed
@@ -220,7 +228,7 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
-- **1.27**: sulla mappa delle valanghe, in una traversata, puoi scegliere il giorno (Giorno 1, Giorno 2…) per vedere se il percorso di ogni giorno passa per terreno valanghivo.
+- **1.28**: **mappa in 3D**: tocca **3D** a destra della mappa per vedere il percorso e i piani B sul rilievo; inclinala e ruotala con due dita. Anche senza copertura, con le mappe scaricate.
 - **1.26**: **🥾 Sentieri e difficoltà** nell'orario: grado SAC di ogni tratto, sentieri segnati e avviso dei sentieri non segnati (anche nelle schede); opzione di tempo secondo la difficoltà. In Meteo al vostro passaggio, lo zero termico e lo spessore di neve in ogni punto. Nell'editor, se «il più dolce» fa troppo giro, si prende il sentiero più corto e te lo dice.
 - **1.25**: la rosa del percorso del bollettino valanghe compare piccola dentro la mappa (toccala per ingrandirla). I testi degli orologi non parlano più solo di COROS: valgono per Garmin, COROS, Suunto, Polar…
 - **1.24**: nel menu **Altro**, **Impostazioni** è accanto ad Attività; dove un piano B passa per il sentiero del piano A, tocca due volte per scegliere il piano B.

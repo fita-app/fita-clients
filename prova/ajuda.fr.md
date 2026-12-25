@@ -122,6 +122,15 @@ Touche **Cartes** (à droite de la carte). Tu verras :
 - **Le monde entier** et, repliées, les **cartes d'autres pays**.
 Tu peux en activer plusieurs : elles s'empilent.
 
+## Carte en 3D
+paraules: 3d, 3D, relief, vue 3d, carte 3d, incliner, tourner la carte, relleu, relieve, terrain, tilt, rilievo
+porta: 3d
+Touche **3D** (à droite de la carte, sous Cartes). La carte choisie est posée sur le relief, avec l'itinéraire de tous les jours, les plans B, les points et ta position (GPS).
+- Avec **deux doigts** : glisse vers le haut ou le bas pour l'incliner et tourne-les pour la faire pivoter. La boussole à droite la remet au nord.
+- **⤢** montre de nouveau tout l'itinéraire ; **2D** revient à la carte normale.
+- Sans réseau, elle fonctionne si tu as téléchargé les cartes avant (Configuration → Mémoire) : le téléchargement inclut aussi le relief.
+- La vue 3D consomme plus de batterie : pour naviguer, mieux vaut la carte 2D.
+
 ## Afficher les sentiers
 paraules: sentiers, chemins, gr, pr, sl, pistes, afficher les sentiers, balisage, osm, caminos, camins, senders, trails, paths
 porta: marca:m-cam
@@ -170,7 +179,6 @@ Dans **⛅ Météo** (en bas), il y a la section **❄️ Neige et avalanches** 
 - La **rose des orientations et des altitudes** (petite dans la carte, en bas à gauche ; touche-la pour l'agrandir) de l'itinéraire, les zones de départ et les trajectoires possibles.
 - L'**Avaluator**, avec les observations de terrain que tu coches. Il s'affiche replié avec le résultat ; touche-le pour l'ouvrir ou le fermer.
 C'est une aide : elle ne remplace ni ton jugement ni l'information officielle.
-Dans une traversée, choisis le jour avec les boutons **Jour 1, Jour 2…** : la carte des avalanches dessine l'itinéraire de ce jour et le croise avec le bulletin.
 
 ## Sécurité et passages délicats
 paraules: sécurité, danger, passages délicats, aérien, escalade, chaînes, via ferrata, difficulté, seguretat, seguridad, safety, exposed
@@ -220,7 +228,7 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
-- **1.27** : sur la carte des avalanches, dans une traversée, tu peux choisir le jour (Jour 1, Jour 2…) pour voir si l'itinéraire de chaque jour passe par du terrain avalancheux.
+- **1.28** : **carte en 3D** : touche **3D** à droite de la carte pour voir l'itinéraire et les plans B sur le relief ; incline-la et fais-la pivoter avec deux doigts. Aussi sans réseau, avec les cartes téléchargées.
 - **1.26** : **🥾 Chemins et difficulté** dans l'horaire : degré SAC de chaque tronçon, sentiers balisés et avertissement des sentiers non balisés (aussi dans les fiches) ; option de temps selon la difficulté. Dans Météo à votre passage, l'isotherme zéro et l'épaisseur de neige à chaque point. Dans l'éditeur, si « le plus doux » fait un trop grand détour, le chemin le plus court est pris et on te le dit.
 - **1.25** : la rose de l'itinéraire du bulletin d'avalanches s'affiche petite dans la carte (touche-la pour l'agrandir). Les textes des montres ne parlent plus seulement de COROS : ils valent pour Garmin, COROS, Suunto, Polar…
 - **1.24** : dans le menu **Plus**, **Réglages** est à côté d'Activités ; là où un plan B passe par le chemin du plan A, touche deux fois pour choisir le plan B.

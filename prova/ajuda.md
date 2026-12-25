@@ -132,6 +132,15 @@ Toca **Mapes** (a la dreta del mapa). Surten:
 - **Tot el món** i, plegats, **mapes d'altres països**.
 Pots activar-ne més d'un: s'apilen.
 
+## Mapa en 3D
+paraules: 3d, 3D, relleu, vista 3d, mapa 3d, inclinar, girar el mapa, relieve, terrain, tilt, relief, rilievo
+porta: 3d
+Toca **3D** (a la dreta del mapa, sota de Mapes). El mapa que tens triat s'estén sobre el relleu, amb la ruta de tots els dies, els plans B, els punts i on ets (GPS).
+- Amb **dos dits**: arrossega amunt o avall per inclinar-lo i gira'ls per girar-lo. La brúixola de la dreta el torna al nord.
+- **⤢** torna a veure tota la ruta; **2D** torna al mapa normal.
+- Sense cobertura funciona si abans has descarregat els mapes (Configuració → Memòria): la descàrrega inclou també el relleu.
+- La vista 3D gasta més bateria: per navegar, millor el mapa 2D.
+
 ## Mostrar camins i senders
 paraules: camins, senders, gr, pr, sl, corriols, pistes, mostrar camins, marques, osm, caminos, senderos, trails, paths
 porta: marca:m-cam
@@ -180,7 +189,6 @@ A **⛅ Meteo** (a baix) hi ha la secció **❄️ Neu i allaus**:
 - La **rosa d'orientacions i altituds** (petita dins del mapa, a baix a l'esquerra; toca-la per ampliar-la) de la ruta, les zones de sortida i les trajectòries possibles.
 - L'**Avaluator**, amb les observacions de camp que marquis. Surt plegat amb el resultat; toca'l per obrir-lo o tancar-lo.
 És una ajuda: no substitueix el teu criteri ni la informació oficial.
-En una travessa, tria el dia amb els botons **Dia 1, Dia 2…**: el mapa d'allaus dibuixa la ruta d'aquell dia i la creua amb el butlletí.
 
 ## Seguretat i passos delicats
 paraules: seguretat, perill, passos delicats, aeri, grimpada, cadenes, vies ferrades, dificultat, seguridad, peligro, safety, danger, exposed
@@ -230,7 +238,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
-- **1.27**: al mapa d'allaus, en una travessa, pots triar el dia (Dia 1, Dia 2…) per veure si la ruta de cada dia passa per terreny d'allaus.
+- **1.28**: **mapa en 3D**: toca **3D** a la dreta del mapa per veure la ruta i els plans B sobre el relleu; inclina'l i gira'l amb dos dits. També sense cobertura, amb els mapes descarregats.
 - **1.26**: **🥾 Camins i dificultat** a l'horari: grau SAC de cada tram, senders senyalitzats i avís dels corriols sense marcar (també a les fitxes); opció de temps segons la dificultat. A Meteo al vostre pas, la isozero i el gruix de neu a cada punt. A l'editor, si «el més suau» fa massa volta, s'agafa el camí més curt i t'ho diu.
 - **1.25**: la roseta de la ruta del butlletí d'allaus surt petita dins del mapa (toca-la per ampliar-la). Els textos dels rellotges ja no parlen només de COROS: valen per a Garmin, COROS, Suunto, Polar…
 - **1.24**: al menú **Més**, **Configuració** és al costat d'Activitats; on un pla B passa pel mateix camí que el pla A, toca dos cops per triar el pla B.
