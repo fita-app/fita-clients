@@ -110,7 +110,7 @@ Al panell de sota del mapa principal, la pestanya **📏 Resum** et diu els quil
 Estira el panell cap amunt per veure-ho sencer.
 **Perfil al mapa** (també en navegació): al menú **⋯** del mapa, **⛰️ Perfil** mostra o amaga el perfil altimètric a sota del mapa, semitransparent. Es pot pintar per **Obaga / solell**, **% de pendent** o **Un sol color**. Passant el ratolí o el dit pel perfil veus al mapa on és aquell punt, amb l'alçada, els km i el pendent; tocant-lo, el mapa s'hi centra.
 
-**Tocar un pla al mapa**: toca la línia del pla A o d'un pla B (o A+) i surt el seu resum: km, desnivell, temps en marxa, d'on surt i on torna, i quant guanyes o perds respecte al pla A. El pla tocat queda ressaltat i la resta, més apagada. Torna-hi a tocar (o ✕) per treure-ho.
+**Tocar un pla al mapa**: toca la línia del pla A o d'un pla B (o A+) i surt el seu resum: km, desnivell, temps en marxa, d'on surt i on torna, i quant guanyes o perds respecte al pla A. El pla tocat queda ressaltat i la resta, més apagada. Torna-hi a tocar (o ✕) per treure-ho. On dos plans comparteixen camí (p. ex. un pla B que torna pel mateix camí del pla A), el primer toc tria el pla A, el segon el pla B i el següent ho treu.
 
 **Plans B en navegació (com al TwoNav)**: uns 150 m abans de la cruïlla d'un pla B, Fita et pregunta si vols fer-lo. **Sí** → passa a seguir el pla B (el mapa el ressalta i els km, el temps i l'arribada es compten pel pla B). **No** → el pla B queda descartat per a aquesta sortida. Amb el botó **🔀 Pla A ▾** de la navegació pots canviar de pla quan vulguis. A **Configuració** pots desactivar la pregunta o canviar la distància (100, 150 o 300 m).
 
@@ -227,6 +227,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.24**: al menú **Més**, **Configuració** és al costat d'Activitats; on un pla B passa pel mateix camí que el pla A, toca dos cops per triar el pla B.
 - **1.23**: el mapa ja no es talla als extrems (es pot donar la volta al món); sense cap ruta, el mapa s'obre veient tota la península; l'escala del mapa funciona també amb el zoom allunyat. Després de donar la volta al món, el mapa de cada zona es tria bé.
 - **1.22**: el mapa ja no queda en blanc fora de la zona del mapa triat (p. ex. ICGC a l'Aneto): s'hi posa sol el mapa recomanat d'aquella zona; Catalunya, Andorra, Aragó i el Rosselló es distingeixen millor a les fronteres.
 - **1.21**: dividir en dies és més fàcil: requadre **Dies** a l'editor amb una targeta per dia, **✨ Proposar** (reparteix la ruta en els dies que diguis, amb hores semblants i buscant refugis) i **tendes** al mapa que pots arrossegar, posar-hi nom o treure. A **Horari**, **Resum de la travessa** amb l'horari de cada dia; els dies es trien sota la targeta de la ruta i el del dia es tria sol. Al mapa, el tram ja fet es torna gris; toca la línia d'un altre dia per triar-lo; **🗑️ Treure el dia** escurça una travessa i **🔗 Ajuntar** uneix dies. A l'editor, el botó **Color** canvia el color del pla que edites (pla A, plans B, A+ o el dia).
