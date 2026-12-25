@@ -170,6 +170,7 @@ Dans **⛅ Météo** (en bas), il y a la section **❄️ Neige et avalanches** 
 - La **rose des orientations et des altitudes** (petite dans la carte, en bas à gauche ; touche-la pour l'agrandir) de l'itinéraire, les zones de départ et les trajectoires possibles.
 - L'**Avaluator**, avec les observations de terrain que tu coches. Il s'affiche replié avec le résultat ; touche-le pour l'ouvrir ou le fermer.
 C'est une aide : elle ne remplace ni ton jugement ni l'information officielle.
+Dans une traversée, choisis le jour avec les boutons **Jour 1, Jour 2…** : la carte des avalanches dessine l'itinéraire de ce jour et le croise avec le bulletin.
 
 ## Sécurité et passages délicats
 paraules: sécurité, danger, passages délicats, aérien, escalade, chaînes, via ferrata, difficulté, seguretat, seguridad, safety, exposed
@@ -219,6 +220,7 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.27** : sur la carte des avalanches, dans une traversée, tu peux choisir le jour (Jour 1, Jour 2…) pour voir si l'itinéraire de chaque jour passe par du terrain avalancheux.
 - **1.26** : **🥾 Chemins et difficulté** dans l'horaire : degré SAC de chaque tronçon, sentiers balisés et avertissement des sentiers non balisés (aussi dans les fiches) ; option de temps selon la difficulté. Dans Météo à votre passage, l'isotherme zéro et l'épaisseur de neige à chaque point. Dans l'éditeur, si « le plus doux » fait un trop grand détour, le chemin le plus court est pris et on te le dit.
 - **1.25** : la rose de l'itinéraire du bulletin d'avalanches s'affiche petite dans la carte (touche-la pour l'agrandir). Les textes des montres ne parlent plus seulement de COROS : ils valent pour Garmin, COROS, Suunto, Polar…
 - **1.24** : dans le menu **Plus**, **Réglages** est à côté d'Activités ; là où un plan B passe par le chemin du plan A, touche deux fois pour choisir le plan B.

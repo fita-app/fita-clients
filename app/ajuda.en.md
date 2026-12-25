@@ -170,6 +170,7 @@ In **⛅ Weather** (at the bottom) there is the **❄️ Snow and avalanches** s
 - The route's **aspect and elevation rose** (small inside the map, bottom left; tap it to enlarge it), release zones and possible runout paths.
 - The **Avaluator**, with the field observations you tick. It shows folded with the result; tap it to open or close it.
 It is an aid: it does not replace your judgement or official information.
+On a multi-day trek, pick the day with the **Day 1, Day 2…** buttons: the avalanche map draws that day's route and crosses it with the bulletin.
 
 ## Safety and tricky sections
 paraules: safety, danger, tricky sections, exposed, scrambling, chains, via ferrata, difficulty, seguretat, seguridad, perill, peligro
@@ -219,6 +220,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.27**: on the avalanche map, on a multi-day trek, you can pick the day (Day 1, Day 2…) to see whether each day's route crosses avalanche terrain.
 - **1.26**: **🥾 Paths and difficulty** in the schedule: SAC grade of each section, waymarked trails and a warning about unmarked paths (also in the route sheets); option to adjust time by difficulty. In Weather along your way, the freezing level and snow depth at each point. In the editor, if «the gentlest» takes too long a detour, the shortest path is used and you are told.
 - **1.25**: the route rose in the avalanche bulletin is shown small inside the map (tap it to enlarge it). The watch texts no longer refer only to COROS: they apply to Garmin, COROS, Suunto, Polar…
 - **1.24**: in the **More** menu, **Settings** is next to Activities; where a plan B runs along plan A's path, tap twice to pick the plan B.
