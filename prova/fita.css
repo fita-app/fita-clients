@@ -736,3 +736,6 @@ body:not(.ft-gran):has(#ft-sh[data-s="2"]) #ft-dies,body:not(.ft-gran):has(#ft-s
 #fe-pcol{z-index:12}
 body:has(#fe-pcol.on) #ed-avis{display:none!important}
 body.ft-gran #fe-pcol{left:calc(var(--pan) + 80px)}
+/* roseta de la ruta, petita dins del mapa d'allaus (un toc l'amplia) */
+.hv-map .hv-rosm{position:absolute;left:8px;bottom:8px;width:96px;height:96px;padding:3px;border:0;border-radius:50%;background:rgba(255,255,255,.88);box-shadow:0 1px 5px rgba(0,0,0,.3);z-index:4;cursor:pointer;transition:width .15s,height .15s}
+.hv-map .hv-rosm.gran{width:210px;height:210px}

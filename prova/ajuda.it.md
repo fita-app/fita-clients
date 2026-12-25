@@ -165,7 +165,7 @@ porta: sec:vmet:hivern-card
 In **⛅ Meteo** (in basso) c'è la sezione **❄️ Neve e valanghe**:
 - Il **bollettino ufficiale** della zona (EAWS) su una mappa interattiva, o una stima a partire dal meteo dove non c'è.
 - I **problemi valanghivi** del bollettino (principale e secondario), con le esposizioni e la quota in cui si trovano, la **tendenza** e il grado degli ultimi 7 giorni.
-- La **rosa delle esposizioni e delle quote** del percorso, le zone di distacco e le traiettorie possibili.
+- La **rosa delle esposizioni e delle quote** (piccola dentro la mappa, in basso a sinistra; toccala per ingrandirla) del percorso, le zone di distacco e le traiettorie possibili.
 - L'**Avaluator**, con le osservazioni sul campo che spunti. Appare chiuso con il risultato; toccalo per aprirlo o chiuderlo.
 È un aiuto: non sostituisce il tuo giudizio né le informazioni ufficiali.
 
@@ -217,6 +217,7 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.25**: la rosa del percorso del bollettino valanghe compare piccola dentro la mappa (toccala per ingrandirla).
 - **1.24**: nel menu **Altro**, **Impostazioni** è accanto ad Attività; dove un piano B passa per il sentiero del piano A, tocca due volte per scegliere il piano B.
 - **1.23**: la mappa non si taglia più ai bordi (si può fare il giro del mondo); senza nessun percorso, la mappa si apre mostrando tutta la penisola iberica; la scala della mappa funziona anche con lo zoom lontano. Dopo aver fatto il giro del mondo, la mappa di ogni zona si sceglie bene.
 - **1.22**: la mappa non resta più bianca fuori dalla zona della mappa scelta (p. es. ICGC sull'Aneto): si usa da sola la mappa consigliata di quella zona; Catalogna, Andorra, Aragona e Rossiglione si distinguono meglio ai confini.

@@ -175,7 +175,7 @@ porta: sec:vmet:hivern-card
 A **⛅ Meteo** (a baix) hi ha la secció **❄️ Neu i allaus**:
 - El **butlletí oficial** de la zona (EAWS) en un mapa interactiu, o una estimació a partir de la meteo on no n'hi ha.
 - Els **problemes d'allaus** del butlletí (principal i secundari), amb les orientacions i l'altitud on són, la **tendència** i el grau dels últims 7 dies.
-- La **rosa d'orientacions i altituds** de la ruta, les zones de sortida i les trajectòries possibles.
+- La **rosa d'orientacions i altituds** (petita dins del mapa, a baix a l'esquerra; toca-la per ampliar-la) de la ruta, les zones de sortida i les trajectòries possibles.
 - L'**Avaluator**, amb les observacions de camp que marquis. Surt plegat amb el resultat; toca'l per obrir-lo o tancar-lo.
 És una ajuda: no substitueix el teu criteri ni la informació oficial.
 
@@ -227,6 +227,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.25**: la roseta de la ruta del butlletí d'allaus surt petita dins del mapa (toca-la per ampliar-la).
 - **1.24**: al menú **Més**, **Configuració** és al costat d'Activitats; on un pla B passa pel mateix camí que el pla A, toca dos cops per triar el pla B.
 - **1.23**: el mapa ja no es talla als extrems (es pot donar la volta al món); sense cap ruta, el mapa s'obre veient tota la península; l'escala del mapa funciona també amb el zoom allunyat. Després de donar la volta al món, el mapa de cada zona es tria bé.
 - **1.22**: el mapa ja no queda en blanc fora de la zona del mapa triat (p. ex. ICGC a l'Aneto): s'hi posa sol el mapa recomanat d'aquella zona; Catalunya, Andorra, Aragó i el Rosselló es distingeixen millor a les fronteres.

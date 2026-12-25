@@ -165,7 +165,7 @@ porta: sec:vmet:hivern-card
 In **⛅ Weather** (at the bottom) there is the **❄️ Snow and avalanches** section:
 - The **official bulletin** for the area (EAWS) on an interactive map, or an estimate from the weather where there is none.
 - The bulletin's **avalanche problems** (main and secondary), with the aspects and elevations where they are, the **trend** and the danger level of the last 7 days.
-- The route's **aspect and elevation rose**, release zones and possible runout paths.
+- The route's **aspect and elevation rose** (small inside the map, bottom left; tap it to enlarge it), release zones and possible runout paths.
 - The **Avaluator**, with the field observations you tick. It shows folded with the result; tap it to open or close it.
 It is an aid: it does not replace your judgement or official information.
 
@@ -217,6 +217,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.25**: the route rose in the avalanche bulletin is shown small inside the map (tap it to enlarge it).
 - **1.24**: in the **More** menu, **Settings** is next to Activities; where a plan B runs along plan A's path, tap twice to pick the plan B.
 - **1.23**: the map no longer cuts off at the edges (you can go round the world); with no route, the map opens showing the whole Iberian Peninsula; the map scale also works when zoomed out. After going round the world, each area's map is picked correctly.
 - **1.22**: the map no longer goes blank outside the area of the chosen map (e.g. ICGC at Aneto): the recommended map for that area is used automatically; Catalonia, Andorra, Aragon and Roussillon are told apart better at the borders.

@@ -165,7 +165,7 @@ porta: sec:vmet:hivern-card
 En **⛅ Meteo** (abajo) está la sección **❄️ Nieve y aludes**:
 - El **boletín oficial** de la zona (EAWS) en un mapa interactivo, o una estimación a partir de la meteo donde no lo hay.
 - Los **problemas de aludes** del boletín (principal y secundario), con las orientaciones y la altitud donde están, la **tendencia** y el grado de los últimos 7 días.
-- La **rosa de orientaciones y altitudes** de la ruta, las zonas de salida y las trayectorias posibles.
+- La **rosa de orientaciones y altitudes** (pequeña dentro del mapa, abajo a la izquierda; tócala para ampliarla) de la ruta, las zonas de salida y las trayectorias posibles.
 - El **Avaluator**, con las observaciones de campo que marques. Sale plegado con el resultado; tócalo para abrirlo o cerrarlo.
 Es una ayuda: no sustituye tu criterio ni la información oficial.
 
@@ -217,6 +217,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.25**: la rosa de la ruta del boletín de aludes sale pequeña dentro del mapa (tócala para ampliarla).
 - **1.24**: en el menú **Más**, **Configuración** está al lado de Actividades; donde un plan B pasa por el mismo camino que el plan A, toca dos veces para elegir el plan B.
 - **1.23**: el mapa ya no se corta en los extremos (se puede dar la vuelta al mundo); sin ninguna ruta, el mapa se abre viendo toda la península; la escala del mapa funciona también con el zoom alejado. Después de dar la vuelta al mundo, el mapa de cada zona se elige bien.
 - **1.22**: el mapa ya no queda en blanco fuera de la zona del mapa elegido (p. ej. ICGC en el Aneto): se pone solo el mapa recomendado de esa zona; Cataluña, Andorra, Aragón y el Rosellón se distinguen mejor en las fronteras.

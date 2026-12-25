@@ -165,7 +165,7 @@ porta: sec:vmet:hivern-card
 Dans **⛅ Météo** (en bas), il y a la section **❄️ Neige et avalanches** :
 - Le **bulletin officiel** de la zone (EAWS) sur une carte interactive, ou une estimation à partir de la météo là où il n'y en a pas.
 - Les **problèmes d'avalanche** du bulletin (principal et secondaire), avec les orientations et l'altitude concernées, la **tendance** et le niveau des 7 derniers jours.
-- La **rose des orientations et des altitudes** de l'itinéraire, les zones de départ et les trajectoires possibles.
+- La **rose des orientations et des altitudes** (petite dans la carte, en bas à gauche ; touche-la pour l'agrandir) de l'itinéraire, les zones de départ et les trajectoires possibles.
 - L'**Avaluator**, avec les observations de terrain que tu coches. Il s'affiche replié avec le résultat ; touche-le pour l'ouvrir ou le fermer.
 C'est une aide : elle ne remplace ni ton jugement ni l'information officielle.
 
@@ -217,6 +217,7 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.25** : la rose de l'itinéraire du bulletin d'avalanches s'affiche petite dans la carte (touche-la pour l'agrandir).
 - **1.24** : dans le menu **Plus**, **Réglages** est à côté d'Activités ; là où un plan B passe par le chemin du plan A, touche deux fois pour choisir le plan B.
 - **1.23** : la carte n'est plus coupée aux extrémités (on peut faire le tour du monde) ; sans itinéraire, la carte s'ouvre sur toute la péninsule Ibérique ; l'échelle de la carte marche aussi en zoom éloigné. Après avoir fait le tour du monde, la carte de chaque zone est bien choisie.
 - **1.22** : la carte ne reste plus blanche hors de la zone de la carte choisie (p. ex. ICGC à l'Aneto) : la carte recommandée de la zone s'affiche toute seule ; Catalogne, Andorre, Aragon et Roussillon se distinguent mieux aux frontières.
