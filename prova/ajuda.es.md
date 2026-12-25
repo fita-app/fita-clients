@@ -125,7 +125,7 @@ Puedes activar más de uno: se apilan.
 ## Mapa en 3D
 paraules: 3d, 3D, relieve, vista 3d, mapa 3d, inclinar, girar el mapa, relleu, terrain, tilt, relief, rilievo
 porta: 3d
-Toca **3D** (a la derecha del mapa, debajo de Mapas). El mapa que tienes elegido se extiende sobre el relieve, con la ruta de todos los días, los planes B, los puntos y dónde estás (GPS).
+Toca **3D** (a la derecha del mapa, debajo de Mapas): se abre en la misma zona que mirabas, con ruta o sin ella (p. ej. busca «Aneto» y toca 3D). El mapa que tienes elegido se extiende sobre el relieve, con la ruta de todos los días, los planes B, los puntos y dónde estás (GPS).
 - Con **dos dedos**: arrastra arriba o abajo para inclinarlo y gíralos para girarlo. La brújula de la derecha lo vuelve al norte.
 - **⤢** vuelve a ver toda la ruta; **2D** vuelve al mapa normal.
 - Sin cobertura funciona si antes has descargado los mapas (Configuración → Memoria): la descarga incluye también el relieve.
@@ -179,6 +179,7 @@ En **⛅ Meteo** (abajo) está la sección **❄️ Nieve y aludes**:
 - La **rosa de orientaciones y altitudes** (pequeña dentro del mapa, abajo a la izquierda; tócala para ampliarla) de la ruta, las zonas de salida y las trayectorias posibles.
 - El **Avaluator**, con las observaciones de campo que marques. Sale plegado con el resultado; tócalo para abrirlo o cerrarlo.
 Es una ayuda: no sustituye tu criterio ni la información oficial.
+En una travesía, elige el día con los botones **Día 1, Día 2…**: el mapa de aludes dibuja la ruta de ese día y la cruza con el boletín.
 
 ## Seguridad y pasos delicados
 paraules: seguridad, peligro, pasos delicados, aéreo, trepada, cadenas, vías ferratas, dificultad, seguretat, perill, safety, danger, exposed
@@ -229,6 +230,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
 - **1.28**: **mapa en 3D**: toca **3D** a la derecha del mapa para ver la ruta y los planes B sobre el relieve; inclínalo y gíralo con dos dedos. También sin cobertura, con los mapas descargados.
+- **1.27**: en el mapa de aludes, en una travesía, puedes elegir el día (Día 1, Día 2…) para ver si la ruta de cada día pasa por terreno de aludes.
 - **1.26**: **🥾 Caminos y dificultad** en el horario: grado SAC de cada tramo, senderos señalizados y aviso de las sendas sin marcar (también en las fichas); opción de tiempo según la dificultad. En Meteo a vuestro paso, la isoterma cero y el espesor de nieve en cada punto. En el editor, si «el más suave» da demasiada vuelta, se coge el camino más corto y te lo dice.
 - **1.25**: la rosa de la ruta del boletín de aludes sale pequeña dentro del mapa (tócala para ampliarla). Los textos de los relojes ya no hablan solo de COROS: valen para Garmin, COROS, Suunto, Polar…
 - **1.24**: en el menú **Más**, **Configuración** está al lado de Actividades; donde un plan B pasa por el mismo camino que el plan A, toca dos veces para elegir el plan B.

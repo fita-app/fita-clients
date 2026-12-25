@@ -376,7 +376,7 @@ body.fita .ed-modes{display:none!important}
 body.ft-metlliure #fm-dies,body.ft-metlliure #fm-ara-c,body.ft-metlliure #fm-h-c,body.ft-metlliure #fm-m-c,body.ft-metlliure #mpas,body.ft-metlliure #meteo,body.ft-metlliure #av-sel button[data-z="reg"]{display:none!important}
 
 /* icona papir (mapes) */
-.ft-papir{display:block;margin:0 auto;width:24px;height:24px}
+.ft-papir{display:block;color:var(--ac);margin:0 auto;width:24px;height:24px}
 
 /* botó final del desplegable de l'editor */
 #fe-gen{padding:14px 2px 6px;border-top:1px solid #e3ded2;margin-top:12px}
