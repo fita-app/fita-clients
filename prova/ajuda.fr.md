@@ -111,6 +111,7 @@ L'onglet **🕒 Horaire**, dans le panneau sous la carte principale, est l'horai
 - Le jour de la sortie, compare l'heure réelle avec l'heure prévue et tu sais tout de suite si vous êtes dans les temps.
 - L'heure de départ, le rythme et les pauses se modifient dans l'éditeur, dans **Nom, date et heures**.
 - Le résumé en haut du panneau indique à quelle heure vous arriverez et, si vous êtes en retard, quel plan B vous convient et jusqu'à quelle heure vous pouvez décider. Si l'itinéraire ne tient pas en une journée, il te le dit aussi. Touche-le pour ouvrir la planification.
+- **🥾 Chemins et difficulté** (sous l'horaire) : le degré de difficulté SAC de l'itinéraire (de T1 à T6, et les via ferrata), avec une marque sur chaque tronçon T3 ou plus difficile, et les sentiers balisés que vous suivez (GR, PR…), dans l'ordre. Il t'avertit des tronçons sur des sentiers non balisés. Les données viennent d'OpenStreetMap. Si tu coches **Temps selon la difficulté du chemin**, les tronçons difficiles comptent plus de temps dans l'horaire.
 
 ## Cartes et couches
 paraules: carte, cartes, couches, topographique, satellite, photo aérienne, icgc, ign, opentopomap, changer de carte, fond de carte, mapas, capas, mapes, layers
@@ -158,6 +159,7 @@ Dans **⛅ Météo** (en bas), tu as :
 - **La météo à votre passage** : la prévision à chaque point à l'heure où vous y passerez.
 - **La météo de la zone**, les **alertes** officielles (AEMET) et le radar.
 L'itinéraire doit avoir une date et une heure de départ.
+- Dans **Météo à votre passage**, la colonne **0 °C · neige** : l'altitude de l'isotherme zéro (en orange si elle est sous le point : il y gèle) et l'épaisseur de neige prévue à chaque point.
 
 ## Neige et avalanches
 paraules: neige, avalanche, avalanches, hiver, bulletin, risque d'avalanche, avaluator, raquettes, ski, neu, allaus, nieve, aludes, snow
@@ -217,6 +219,7 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.26** : **🥾 Chemins et difficulté** dans l'horaire : degré SAC de chaque tronçon, sentiers balisés et avertissement des sentiers non balisés (aussi dans les fiches) ; option de temps selon la difficulté. Dans Météo à votre passage, l'isotherme zéro et l'épaisseur de neige à chaque point.
 - **1.25** : la rose de l'itinéraire du bulletin d'avalanches s'affiche petite dans la carte (touche-la pour l'agrandir). Les textes des montres ne parlent plus seulement de COROS : ils valent pour Garmin, COROS, Suunto, Polar…
 - **1.24** : dans le menu **Plus**, **Réglages** est à côté d'Activités ; là où un plan B passe par le chemin du plan A, touche deux fois pour choisir le plan B.
 - **1.23** : la carte n'est plus coupée aux extrémités (on peut faire le tour du monde) ; sans itinéraire, la carte s'ouvre sur toute la péninsule Ibérique ; l'échelle de la carte marche aussi en zoom éloigné. Après avoir fait le tour du monde, la carte de chaque zone est bien choisie.

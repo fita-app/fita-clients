@@ -111,6 +111,7 @@ The **🕒 Schedule** tab, in the panel below the main map, is the timetable of 
 - On the day, compare the real time with the planned one and you know at once whether you are on schedule.
 - Start time, pace and stops are changed in the editor, under **Name, date and times**.
 - The summary at the top of the panel tells you when you will arrive and, if you are running late, which plan B suits you and until what time you can decide. If the route doesn't fit in one day, it tells you that too. Tap it to open the planning.
+- **🥾 Paths and difficulty** (below the schedule): the route's SAC difficulty grade (T1 to T6, and via ferratas), with a mark on each section of T3 or harder, and the waymarked trails you follow (GR, PR…), in order. It warns you about sections on unmarked paths. The data comes from OpenStreetMap. If you tick **Time according to path difficulty**, difficult sections count more time in the schedule.
 
 ## Maps and layers
 paraules: map, maps, layers, topographic, satellite, aerial photo, icgc, ign, opentopomap, change map, base map, mapas, capas, mapes, capes
@@ -158,6 +159,7 @@ In **⛅ Weather** (at the bottom) you have:
 - **Weather along your way**: the forecast at each point at the time you'll pass.
 - **Area weather**, official **warnings** (AEMET) and radar.
 The route needs a start date and time.
+- In **Weather along your way**, the **0 °C · snow** column: the freezing level (in orange if it is below the point: it freezes there) and the forecast snow depth at each point.
 
 ## Snow and avalanches
 paraules: snow, avalanche, avalanches, winter, bulletin, avalanche danger, avaluator, snowshoes, ski, neu, allaus, nieve, aludes
@@ -217,6 +219,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.26**: **🥾 Paths and difficulty** in the schedule: SAC grade of each section, waymarked trails and a warning about unmarked paths (also in the route sheets); option to adjust time by difficulty. In Weather along your way, the freezing level and snow depth at each point.
 - **1.25**: the route rose in the avalanche bulletin is shown small inside the map (tap it to enlarge it). The watch texts no longer refer only to COROS: they apply to Garmin, COROS, Suunto, Polar…
 - **1.24**: in the **More** menu, **Settings** is next to Activities; where a plan B runs along plan A's path, tap twice to pick the plan B.
 - **1.23**: the map no longer cuts off at the edges (you can go round the world); with no route, the map opens showing the whole Iberian Peninsula; the map scale also works when zoomed out. After going round the world, each area's map is picked correctly.

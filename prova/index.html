@@ -110,6 +110,21 @@ input[type=range]{width:100%;accent-color:var(--ter)}
 .pb table{font-size:12px;margin-top:6px}
 .pb .viu{font-size:13px;margin-top:6px}
 .nota{font-size:12px;color:var(--gris);line-height:1.45}
+/* camins i dificultat (OpenStreetMap) */
+.camins{margin-top:12px;border-top:1px solid var(--vora,#e3e7e3);padding-top:10px}
+.cm-tit{margin:0 0 6px}
+.cm-res{margin:0 0 6px;font-size:14px}
+.cm-bar{display:flex;height:10px;border-radius:5px;overflow:hidden;background:#eef1ee}
+.cm-bar span{display:block;min-width:2px}
+.cm-lleg{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px;font-size:12px}
+.cm-l{display:inline-flex;align-items:center;gap:4px}.cm-l i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.cm-seq{display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:12.5px}
+.cm-s{background:#e7f3ec;color:#15603b;border-radius:10px;padding:3px 8px;font-weight:700}.cm-s small{font-weight:500;color:#4d6b5a}
+.cm-sm{background:#f1f3f0;color:#5d6862;font-weight:600}
+.cm-f{color:#9aa39e}
+.cm-av{margin:8px 0 0;padding:8px 10px;border-radius:10px;background:#fdf2e6;color:#8a3b12;font-size:12.5px}
+.cm-opt{display:flex;align-items:center;gap:6px;margin:10px 0 4px;font-weight:600;font-size:13px}
+.sacb{display:inline-block;color:#fff;font-weight:800;font-size:10px;line-height:1;padding:3px 5px;border-radius:6px;vertical-align:1px}
 .avis{background:#fbe5e0;color:#8f2f1c;border-radius:12px;padding:10px 12px;font-weight:700;font-size:14px;margin-bottom:10px;display:none}
 .avis.on{display:block}
 .guio{border-left:6px solid #3d6c86}
@@ -213,7 +228,7 @@ img,svg,iframe,video{max-width:100%}
 <script src="natiu.js"></script>
 <script src="i18n.js"></script>
 <link rel="preconnect" href="https://api.open-meteo.com" crossorigin><link rel="preconnect" href="https://api.rainviewer.com" crossorigin><link rel="preconnect" href="https://tilecache.rainviewer.com" crossorigin><link rel="preconnect" href="https://server.arcgisonline.com" crossorigin><link rel="preconnect" href="https://embed.windy.com" crossorigin><link rel="preconnect" href="https://static-m.meteo.cat" crossorigin>
-<link rel="stylesheet" href="fita.css?v=1798220164281">
+<link rel="stylesheet" href="fita.css?v=1798220710643">
 </head>
 <body>
 <div id="ft-splash" aria-hidden="true"><style>
@@ -345,6 +360,7 @@ img,svg,iframe,video{max-width:100%}
   <section class="card">
     <h2>Trams <b id="sortida"></b></h2>
     <table><thead><tr><th>Punt</th><th>km<br><small class="acu">acum.</small></th><th>D+<br><small class="acu">acum.</small></th><th>D−<br><small class="acu">acum.</small></th><th>Temps<br><small class="acu">acum.</small></th><th>Previst</th><th>Real</th><th>Ritme<br><small class="acu">km/h</small></th><th title="Hora de pas prevista + marge (1 h 30, o menys si no arribaríeu a l'hora objectiu)">Límit</th></tr></thead><tbody id="trams"></tbody></table>
+    <div class="camins"><p class="cm-tit"><b>🥾 Camins i dificultat</b></p><div id="camins-c"></div></div>
     <details style="margin-top:8px"><summary class="nota" style="font-weight:700;cursor:pointer">Parades previstes (toca per editar)</summary><div id="par-ed"></div>
     <p class="nota">Minuts de parada a cada punt. Compten a les hores previstes, a les hores límit, a «Fins al final» i als plans B. Per defecte, primera parada de 10 min al primer punt (aigua i capes).</p></details>
     <details class="calc"><summary>Detalls dels càlculs</summary><p class="nota">Temps de marxa per tram (ritme de senderisme) = màx(dist./3,5 km/h ; D+/300 + D−/400) × 1,2, o amb les teves velocitats si les has posat a «El meu ritme». «Previst»: hora d'arribada des de la sortida prevista, amb les parades previstes (+min = parada en aquell punt). «Real» s'apunta sol quan passes pel punt, també amb el mòbil bloquejat. «Límit»: l'última hora de pas per arribar al final a l'hora objectiu. Si amb el ritme previst no hi arribeu, el límit queda abans del previst: cal un pla B. Si es passa, podeu seguir fins al pla B que toqui (vegeu l'hora de decisió de cada pla B). En vermell, si hi heu passat després del límit.</p></details>
@@ -609,6 +625,6 @@ img,svg,iframe,video{max-width:100%}
 </main>
 <script src="core.js"></script>
 <script>(()=>{const s=document.getElementById('sel-lang'); if(s&&window.LANGS){ s.innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}"${k===LANG?' selected':''}>${v}</option>`).join(''); s.onchange=()=>setLang(s.value); }})(); arrencaApp();</script>
-<script src="fita.js?v=1798220164281"></script>
-<div style="position:fixed;left:50%;transform:translateX(-50%);top:0;z-index:99999;background:#c0392b;color:#fff;font:700 11px system-ui;padding:2px 10px;border-radius:0 0 8px 8px;pointer-events:none">PROVA · main</div></body>
+<script src="fita.js?v=1798220710643"></script>
+<div style="position:fixed;left:50%;transform:translateX(-50%);top:0;z-index:99999;background:#c0392b;color:#fff;font:700 11px system-ui;padding:2px 10px;border-radius:0 0 8px 8px;pointer-events:none">PROVA · camins-sac</div></body>
 </html>
