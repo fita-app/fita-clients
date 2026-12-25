@@ -165,7 +165,7 @@ porta: sec:vmet:hivern-card
 In **⛅ Meteo** (in basso) c'è la sezione **❄️ Neve e valanghe**:
 - Il **bollettino ufficiale** della zona (EAWS) su una mappa interattiva, o una stima a partire dal meteo dove non c'è.
 - I **problemi valanghivi** del bollettino (principale e secondario), con le esposizioni e la quota in cui si trovano, la **tendenza** e il grado degli ultimi 7 giorni.
-- La **rosa delle esposizioni e delle quote** del percorso, le zone di distacco e le traiettorie possibili.
+- La **rosa delle esposizioni e delle quote** (piccola dentro la mappa, in basso a sinistra; toccala per ingrandirla) del percorso, le zone di distacco e le traiettorie possibili.
 - L'**Avaluator**, con le osservazioni sul campo che spunti. Appare chiuso con il risultato; toccalo per aprirlo o chiuderlo.
 È un aiuto: non sostituisce il tuo giudizio né le informazioni ufficiali.
 
@@ -191,7 +191,7 @@ paraules: condividere, inviare, esportare, gpx, scaricare, passare il percorso, 
 porta: marca:m-comp
 Tocca la scheda del percorso (in alto) → **📤 Condividi**, oppure sulla mappa **⋯ Altro** → **📤 Condividi**, e scegli:
 - **💬 Messaggio per i clienti (WhatsApp)**: un messaggio con il giorno, l'ora di ritrovo e di partenza a piedi, il punto di ritrovo, l'avviso di arrivare presto perché il parcheggio si riempie, un meteo semplice, calzature e abbigliamento, acqua, cibo e i link della scheda e della traccia (se li hai già caricati da **Schede**).
-- **🗺️ Traccia GPX**: scegli cosa condividere. **Piano A** (per l'orologio: COROS, Garmin, Suunto…), con i bivi dei piani B come punti di passaggio; **un solo piano B o A+**; oppure **tutti i piani insieme**, una traccia per piano, per Land, Wikiloc o OsmAnd. Gli orologi e COROS uniscono tutte le tracce di un file in una sola (e tracciano linee rette tra loro): per seguirla, condividi un solo piano.
+- **🗺️ Traccia GPX**: scegli cosa condividere. **Piano A** (per l'orologio GPS: Garmin, COROS, Suunto, Polar…), con i bivi dei piani B come punti di passaggio; **un solo piano B o A+**; oppure **tutti i piani insieme**, una traccia per piano, per Land, Wikiloc o OsmAnd. Gli orologi e COROS uniscono tutte le tracce di un file in una sola (e tracciano linee rette tra loro): per seguirla, condividi un solo piano.
 
 ## Funzionare senza copertura
 paraules: senza copertura, offline, senza internet, senza connessione, scaricare mappe, salvare mappe, sin cobertura, sense cobertura, offline maps
@@ -217,6 +217,7 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.25**: la rosa del percorso del bollettino valanghe compare piccola dentro la mappa (toccala per ingrandirla). I testi degli orologi non parlano più solo di COROS: valgono per Garmin, COROS, Suunto, Polar…
 - **1.24**: nel menu **Altro**, **Impostazioni** è accanto ad Attività; dove un piano B passa per il sentiero del piano A, tocca due volte per scegliere il piano B.
 - **1.23**: la mappa non si taglia più ai bordi (si può fare il giro del mondo); senza nessun percorso, la mappa si apre mostrando tutta la penisola iberica; la scala della mappa funziona anche con lo zoom lontano. Dopo aver fatto il giro del mondo, la mappa di ogni zona si sceglie bene.
 - **1.22**: la mappa non resta più bianca fuori dalla zona della mappa scelta (p. es. ICGC sull'Aneto): si usa da sola la mappa consigliata di quella zona; Catalogna, Andorra, Aragona e Rossiglione si distinguono meglio ai confini.
