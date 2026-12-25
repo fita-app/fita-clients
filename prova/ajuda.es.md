@@ -122,7 +122,7 @@ Con una ruta abierta, el mapa ocupa toda la pantalla. Abajo está la tarjeta de 
 - **⋯**: editar, compartir, briefing, invertir el sentido, cambiar de ruta y todos los menús.
 - Arriba: **✕** cierra la ruta (queda guardada en Rutas), la **lupa** busca un lugar y **SOS** abre las emergencias.
 - A la derecha: dónde estás o toda la ruta, mapas y capas, y 3D.
-- Toca el mapa para esconder la tarjeta y vuelve a tocarlo para que salga.
+- **Baja la tarjeta** (o toca el mapa) para ver más mapa: queda el nombre. Tócalo, estíralo hacia arriba o vuelve a tocar el mapa para que salga otra vez con el perfil. En el ordenador, si cierras el perfil, el botón **Perfil** de debajo del mapa lo vuelve a abrir.
 
 ## Mapas y capas
 paraules: mapa, mapas, capas, topográfico, satélite, foto aérea, icgc, ign, opentopomap, cambiar mapa, mapes, capes, layers, satellite, base map

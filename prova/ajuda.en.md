@@ -122,7 +122,7 @@ With a route open, the map fills the screen. At the bottom is the route card: na
 - **⋯**: edit, share, briefing, reverse direction, switch route and all menus.
 - At the top: **✕** closes the route (it stays saved in Routes), the **magnifier** searches for a place and **SOS** opens the emergency page.
 - On the right: where you are or the whole route, maps and layers, and 3D.
-- Tap the map to hide the card and tap again to bring it back.
+- **Pull the card down** (or tap the map) to see more map: its name stays. Tap it, pull it up or tap the map again to bring it back with the profile. On a computer, if you close the profile, the **Profile** button at the bottom of the map opens it again.
 
 ## Maps and layers
 paraules: map, maps, layers, topographic, satellite, aerial photo, icgc, ign, opentopomap, change map, base map, mapas, capas, mapes, capes

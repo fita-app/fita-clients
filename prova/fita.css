@@ -800,7 +800,9 @@ body.ft-rutamapa:not(.ft-gran) #ft-sh{max-height:calc(100dvh - var(--st) - 66px)
 body.ft-rutamapa:not(.ft-gran) #ft-rr{display:block;flex:0 0 auto;padding:0 14px calc(14px + var(--sb))}
 body.ft-rutamapa:not(.ft-gran) #ft-sh[data-s="1"] #ft-rr,body.ft-rutamapa:not(.ft-gran) #ft-sh[data-s="2"] #ft-rr{padding-bottom:6px}
 #ft-sh:is([data-s="1"],[data-s="2"]) :is(#rr-perf,.rr-b){display:none!important}
-#ft-sh[data-s="-1"] #ft-rr{visibility:hidden}
+body.ft-rutamapa:not(.ft-gran) #ft-sh[data-s="-1"]{box-shadow:0 -4px 20px rgba(0,0,0,.16)}
+body.ft-rutamapa:not(.ft-gran) #ft-sh[data-s="-1"] #ft-h{padding:9px 0 6px}
+#ft-sh[data-s="-1"] :is(#rr-perf,.rr-b,#ft-c){visibility:hidden}
 .rr-t{display:flex;align-items:center;gap:8px}
 #rr-nom{flex:1;min-width:0;border:0;background:none;text-align:left;padding:2px 0;color:var(--pis);cursor:pointer}
 #rr-nom b{display:block;font:700 17px/1.25 Inter,system-ui,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -827,3 +829,6 @@ body.fita.ft-rutamapa:not(.ft-gran):not(.nav) #m-avis{top:calc(var(--st) + var(-
   body.ft-rutamapa:not(.ft-gran) #ft-sh{max-height:calc(100dvh - var(--st) - 66px)}
   body.ft-rutamapa:not(.ft-gran):not(.nav) #tmap .attr{bottom:4px}
 }
+/* ordinador: tornar a obrir el perfil del mapa */
+#ft-perf-ob{position:absolute;left:12px;bottom:34px;z-index:6;display:flex;align-items:center;gap:8px;height:44px;border:0;border-radius:22px;background:#fff;color:var(--pis);font:700 14px/1 Inter,system-ui,sans-serif;padding:0 16px 0 13px;box-shadow:0 2px 10px rgba(0,0,0,.2);cursor:pointer}
+#ft-perf-ob[hidden]{display:none}

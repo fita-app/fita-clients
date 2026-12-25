@@ -122,7 +122,7 @@ Avec un itinéraire ouvert, la carte occupe tout l'écran. En bas se trouve la f
 - **⋯** : modifier, partager, briefing, inverser le sens, changer d'itinéraire et tous les menus.
 - En haut : **✕** ferme l'itinéraire (il reste enregistré dans Itinéraires), la **loupe** cherche un lieu et **SOS** ouvre les urgences.
 - À droite : ta position ou tout l'itinéraire, cartes et couches, et 3D.
-- Touche la carte pour cacher la fiche, et touche-la encore pour la faire revenir.
+- **Baisse la fiche** (ou touche la carte) pour voir plus de carte : le nom reste. Touche-le, tire-le vers le haut ou touche encore la carte pour la faire revenir avec le profil. Sur ordinateur, si tu fermes le profil, le bouton **Profil** en bas de la carte le rouvre.
 
 ## Cartes et couches
 paraules: carte, cartes, couches, topographique, satellite, photo aérienne, icgc, ign, opentopomap, changer de carte, fond de carte, mapas, capas, mapes, layers

@@ -122,7 +122,7 @@ Con un percorso aperto, la mappa occupa tutto lo schermo. In basso c'è la sched
 - **⋯**: modificare, condividere, briefing, invertire il senso, cambiare percorso e tutti i menu.
 - In alto: **✕** chiude il percorso (resta salvato in Percorsi), la **lente** cerca un luogo e **SOS** apre le emergenze.
 - A destra: dove sei o tutto il percorso, mappe e livelli, e 3D.
-- Tocca la mappa per nascondere la scheda e toccala di nuovo per farla tornare.
+- **Abbassa la scheda** (o tocca la mappa) per vedere più mappa: resta il nome. Toccalo, tiralo su o tocca di nuovo la mappa per farla tornare con il profilo. Al computer, se chiudi il profilo, il pulsante **Profilo** in basso sulla mappa lo riapre.
 
 ## Mappe e livelli
 paraules: mappa, mappe, livelli, topografica, satellite, foto aerea, icgc, ign, opentopomap, cambiare mappa, mappa di base, mapas, capas, mapes, layers
