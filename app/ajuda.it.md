@@ -111,6 +111,7 @@ La scheda **🕒 Orario**, nel pannello sotto la mappa principale, è l'orario d
 - Il giorno dell'uscita, confronta l'ora reale con quella prevista e sai subito se siete in orario.
 - L'ora di partenza, il ritmo e le soste si cambiano nell'editor, in **Nome, data e orari**.
 - Il riepilogo in alto nel pannello ti dice a che ora arriverete e, se siete in ritardo, quale piano B vi conviene e fino a che ora potete decidere. Se il percorso non sta in un giorno, te lo dice. Toccalo per aprire la pianificazione.
+- **🥾 Sentieri e difficoltà** (sotto l'orario): il grado di difficoltà SAC del percorso (da T1 a T6, e le vie ferrate), con un segno su ogni tratto T3 o più difficile, e i sentieri segnati che percorrete (GR, PR…), in ordine. Ti avvisa dei tratti su sentieri non segnati. I dati vengono da OpenStreetMap. Se spunti **Tempo secondo la difficoltà del sentiero**, i tratti difficili contano più tempo nell'orario (T3 +20 %, T4 +35 %, T5 +55 %, T6 +75 %, via ferrata +50 %, solo nella parte difficile); con «faccio tutto il percorso e arrivo in orario» l'arrivo non cambia e il ritmo necessario si adegua.
 
 ## Mappe e livelli
 paraules: mappa, mappe, livelli, topografica, satellite, foto aerea, icgc, ign, opentopomap, cambiare mappa, mappa di base, mapas, capas, mapes, layers
@@ -158,6 +159,7 @@ In **⛅ Meteo** (in basso) hai:
 - **Il meteo al vostro passaggio**: la previsione in ogni punto all'ora in cui passerete.
 - **Il meteo della zona**, le **allerte** ufficiali (AEMET) e il radar.
 Il percorso deve avere una data e un'ora di partenza.
+- In **Meteo al vostro passaggio**, la colonna **0 °C · neve**: la quota dello zero termico (in arancione se è sotto il punto: lì gela) e lo spessore di neve previsto in ogni punto.
 
 ## Neve e valanghe
 paraules: neve, valanga, valanghe, inverno, bollettino, pericolo valanghe, avaluator, ciaspole, sci, neu, allaus, nieve, aludes, snow, avalanche
@@ -217,6 +219,7 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.26**: **🥾 Sentieri e difficoltà** nell'orario: grado SAC di ogni tratto, sentieri segnati e avviso dei sentieri non segnati (anche nelle schede); opzione di tempo secondo la difficoltà. In Meteo al vostro passaggio, lo zero termico e lo spessore di neve in ogni punto. Nell'editor, se «il più dolce» fa troppo giro, si prende il sentiero più corto e te lo dice.
 - **1.25**: la rosa del percorso del bollettino valanghe compare piccola dentro la mappa (toccala per ingrandirla). I testi degli orologi non parlano più solo di COROS: valgono per Garmin, COROS, Suunto, Polar…
 - **1.24**: nel menu **Altro**, **Impostazioni** è accanto ad Attività; dove un piano B passa per il sentiero del piano A, tocca due volte per scegliere il piano B.
 - **1.23**: la mappa non si taglia più ai bordi (si può fare il giro del mondo); senza nessun percorso, la mappa si apre mostrando tutta la penisola iberica; la scala della mappa funziona anche con lo zoom lontano. Dopo aver fatto il giro del mondo, la mappa di ogni zona si sceglie bene.

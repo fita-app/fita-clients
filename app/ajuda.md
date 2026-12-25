@@ -121,6 +121,7 @@ La pestanya **🕒 Horari**, al panell de sota del mapa principal, és l'horari 
 - El dia de la sortida, compara l'hora real amb la prevista i saps al moment si aneu bé de temps.
 - L'hora de sortida, el ritme i les parades es canvien a l'editor, a **Nom, data i hores**.
 - El resum de dalt del panell et diu a quina hora arribareu i, si aneu tard, quin pla B us convé i fins a quina hora ho podeu decidir. Si la ruta no cap en un dia, també t'ho diu. Toca'l per obrir la planificació.
+- **🥾 Camins i dificultat** (a sota de l'horari): el grau de dificultat SAC de la ruta (de T1 a T6, i les vies ferrades), amb una marca a cada tram T3 o més difícil, i els senders senyalitzats per on passeu (GR, PR…), en ordre. T'avisa dels trams per corriols sense senyalitzar. Les dades són d'OpenStreetMap. Si marques **Temps segons la dificultat del camí**, els trams difícils compten més temps a l'horari (T3 +20 %, T4 +35 %, T5 +55 %, T6 +75 %, via ferrata +50 %, només en la part difícil); amb «faig tota la ruta i arribo a l'hora» l'arribada no canvia i s'ajusta el ritme que cal portar.
 
 ## Mapes i capes
 paraules: mapa, mapes, capes, topogràfic, satèl·lit, foto aèria, icgc, ign, opentopomap, canviar mapa, mapas, capas, satélite, layers, satellite, base map
@@ -168,6 +169,7 @@ A **⛅ Meteo** (a baix) tens:
 - **Meteo al vostre pas**: la previsió a cada punt a l'hora que hi passareu.
 - **Meteo de la zona** i **avisos** oficials (AEMET) i radar.
 Cal que la ruta tingui data i hora de sortida.
+- A **Meteo al vostre pas**, la columna **0 °C · neu**: l'alçada de la isozero (en taronja si és per sota del punt: hi glaça) i el gruix de neu previst a cada punt.
 
 ## Neu i allaus
 paraules: neu, allaus, allau, hivern, butlletí, perill d'allaus, avaluator, raquetes, esquí, nieve, aludes, avalancha, snow, avalanche
@@ -227,6 +229,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.26**: **🥾 Camins i dificultat** a l'horari: grau SAC de cada tram, senders senyalitzats i avís dels corriols sense marcar (també a les fitxes); opció de temps segons la dificultat. A Meteo al vostre pas, la isozero i el gruix de neu a cada punt. A l'editor, si «el més suau» fa massa volta, s'agafa el camí més curt i t'ho diu.
 - **1.25**: la roseta de la ruta del butlletí d'allaus surt petita dins del mapa (toca-la per ampliar-la). Els textos dels rellotges ja no parlen només de COROS: valen per a Garmin, COROS, Suunto, Polar…
 - **1.24**: al menú **Més**, **Configuració** és al costat d'Activitats; on un pla B passa pel mateix camí que el pla A, toca dos cops per triar el pla B.
 - **1.23**: el mapa ja no es talla als extrems (es pot donar la volta al món); sense cap ruta, el mapa s'obre veient tota la península; l'escala del mapa funciona també amb el zoom allunyat. Després de donar la volta al món, el mapa de cada zona es tria bé.
