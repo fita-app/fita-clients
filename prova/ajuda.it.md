@@ -111,7 +111,7 @@ La scheda **🕒 Orario**, nel pannello sotto la mappa principale, è l'orario d
 - Il giorno dell'uscita, confronta l'ora reale con quella prevista e sai subito se siete in orario.
 - L'ora di partenza, il ritmo e le soste si cambiano nell'editor, in **Nome, data e orari**.
 - Il riepilogo in alto nel pannello ti dice a che ora arriverete e, se siete in ritardo, quale piano B vi conviene e fino a che ora potete decidere. Se il percorso non sta in un giorno, te lo dice. Toccalo per aprire la pianificazione.
-- **🥾 Sentieri e difficoltà** (sotto l'orario): il grado di difficoltà SAC del percorso (da T1 a T6, e le vie ferrate), con un segno su ogni tratto T3 o più difficile, e i sentieri segnati che percorrete (GR, PR…), in ordine. Ti avvisa dei tratti su sentieri non segnati. I dati vengono da OpenStreetMap. Se spunti **Tempo secondo la difficoltà del sentiero**, i tratti difficili contano più tempo nell'orario.
+- **🥾 Sentieri e difficoltà** (sotto l'orario): il grado di difficoltà SAC del percorso (da T1 a T6, e le vie ferrate), con un segno su ogni tratto T3 o più difficile, e i sentieri segnati che percorrete (GR, PR…), in ordine. Ti avvisa dei tratti su sentieri non segnati. I dati vengono da OpenStreetMap. Se spunti **Tempo secondo la difficoltà del sentiero**, i tratti difficili contano più tempo nell'orario (T3 +20 %, T4 +35 %, T5 +55 %, T6 +75 %, via ferrata +50 %, solo nella parte difficile); con «faccio tutto il percorso e arrivo in orario» l'arrivo non cambia e il ritmo necessario si adegua.
 
 ## Mappe e livelli
 paraules: mappa, mappe, livelli, topografica, satellite, foto aerea, icgc, ign, opentopomap, cambiare mappa, mappa di base, mapas, capas, mapes, layers

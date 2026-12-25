@@ -121,7 +121,7 @@ La pestanya **🕒 Horari**, al panell de sota del mapa principal, és l'horari 
 - El dia de la sortida, compara l'hora real amb la prevista i saps al moment si aneu bé de temps.
 - L'hora de sortida, el ritme i les parades es canvien a l'editor, a **Nom, data i hores**.
 - El resum de dalt del panell et diu a quina hora arribareu i, si aneu tard, quin pla B us convé i fins a quina hora ho podeu decidir. Si la ruta no cap en un dia, també t'ho diu. Toca'l per obrir la planificació.
-- **🥾 Camins i dificultat** (a sota de l'horari): el grau de dificultat SAC de la ruta (de T1 a T6, i les vies ferrades), amb una marca a cada tram T3 o més difícil, i els senders senyalitzats per on passeu (GR, PR…), en ordre. T'avisa dels trams per corriols sense senyalitzar. Les dades són d'OpenStreetMap. Si marques **Temps segons la dificultat del camí**, els trams difícils compten més temps a l'horari.
+- **🥾 Camins i dificultat** (a sota de l'horari): el grau de dificultat SAC de la ruta (de T1 a T6, i les vies ferrades), amb una marca a cada tram T3 o més difícil, i els senders senyalitzats per on passeu (GR, PR…), en ordre. T'avisa dels trams per corriols sense senyalitzar. Les dades són d'OpenStreetMap. Si marques **Temps segons la dificultat del camí**, els trams difícils compten més temps a l'horari (T3 +20 %, T4 +35 %, T5 +55 %, T6 +75 %, via ferrata +50 %, només en la part difícil); amb «faig tota la ruta i arribo a l'hora» l'arribada no canvia i s'ajusta el ritme que cal portar.
 
 ## Mapes i capes
 paraules: mapa, mapes, capes, topogràfic, satèl·lit, foto aèria, icgc, ign, opentopomap, canviar mapa, mapas, capas, satélite, layers, satellite, base map

@@ -111,7 +111,7 @@ The **🕒 Schedule** tab, in the panel below the main map, is the timetable of 
 - On the day, compare the real time with the planned one and you know at once whether you are on schedule.
 - Start time, pace and stops are changed in the editor, under **Name, date and times**.
 - The summary at the top of the panel tells you when you will arrive and, if you are running late, which plan B suits you and until what time you can decide. If the route doesn't fit in one day, it tells you that too. Tap it to open the planning.
-- **🥾 Paths and difficulty** (below the schedule): the route's SAC difficulty grade (T1 to T6, and via ferratas), with a mark on each section of T3 or harder, and the waymarked trails you follow (GR, PR…), in order. It warns you about sections on unmarked paths. The data comes from OpenStreetMap. If you tick **Time according to path difficulty**, difficult sections count more time in the schedule.
+- **🥾 Paths and difficulty** (below the schedule): the route's SAC difficulty grade (T1 to T6, and via ferratas), with a mark on each section of T3 or harder, and the waymarked trails you follow (GR, PR…), in order. It warns you about sections on unmarked paths. The data comes from OpenStreetMap. If you tick **Time according to path difficulty**, difficult sections count more time in the schedule (T3 +20 %, T4 +35 %, T5 +55 %, T6 +75 %, via ferrata +50 %, only on the difficult part); with «I do the whole route and arrive on time» the arrival does not change and the required pace adjusts.
 
 ## Maps and layers
 paraules: map, maps, layers, topographic, satellite, aerial photo, icgc, ign, opentopomap, change map, base map, mapas, capas, mapes, capes

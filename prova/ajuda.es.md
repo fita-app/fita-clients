@@ -111,7 +111,7 @@ La pestaña **🕒 Horario**, en el panel de debajo del mapa principal, es el ho
 - El día de la salida, compara la hora real con la prevista y sabes al momento si vais bien de tiempo.
 - La hora de salida, el ritmo y las paradas se cambian en el editor, en **Nombre, fecha y horas**.
 - El resumen de arriba del panel te dice a qué hora llegaréis y, si vais tarde, qué plan B os conviene y hasta qué hora lo podéis decidir. Si la ruta no cabe en un día, también te lo dice. Tócalo para abrir la planificación.
-- **🥾 Caminos y dificultad** (debajo del horario): el grado de dificultad SAC de la ruta (de T1 a T6, y las vías ferratas), con una marca en cada tramo T3 o más difícil, y los senderos señalizados por donde pasáis (GR, PR…), en orden. Te avisa de los tramos por sendas sin señalizar. Los datos son de OpenStreetMap. Si marcas **Tiempo según la dificultad del camino**, los tramos difíciles cuentan más tiempo en el horario.
+- **🥾 Caminos y dificultad** (debajo del horario): el grado de dificultad SAC de la ruta (de T1 a T6, y las vías ferratas), con una marca en cada tramo T3 o más difícil, y los senderos señalizados por donde pasáis (GR, PR…), en orden. Te avisa de los tramos por sendas sin señalizar. Los datos son de OpenStreetMap. Si marcas **Tiempo según la dificultad del camino**, los tramos difíciles cuentan más tiempo en el horario (T3 +20 %, T4 +35 %, T5 +55 %, T6 +75 %, vía ferrata +50 %, solo en la parte difícil); con «hago toda la ruta y llego a la hora» la llegada no cambia y se ajusta el ritmo necesario.
 
 ## Mapas y capas
 paraules: mapa, mapas, capas, topográfico, satélite, foto aérea, icgc, ign, opentopomap, cambiar mapa, mapes, capes, layers, satellite, base map
