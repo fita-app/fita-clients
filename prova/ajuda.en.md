@@ -191,7 +191,7 @@ paraules: share, send, export, gpx, download, pass on the route, whatsapp, share
 porta: marca:m-comp
 Tap the route card (at the top) → **📤 Share**, or on the map **⋯ More** → **📤 Share**, and choose:
 - **💬 Message for clients (WhatsApp)**: a message with the day, meeting and start time, meeting point, a reminder to arrive early because the car park fills up, a simple forecast, footwear and clothing, water, food and the links to the sheet and the track (if you have already uploaded them from **Sheets**).
-- **🗺️ GPX track**: choose what to share. **Plan A** (for the watch: COROS, Garmin, Suunto…), with the plan B junctions as waypoints; **a single plan B or A+**; or **all plans together**, one track per plan, for Land, Wikiloc or OsmAnd. Watches and COROS merge all the tracks in a file into one (and draw straight lines between them): to follow it, share a single plan.
+- **🗺️ GPX track**: choose what to share. **Plan A** (for the GPS watch: Garmin, COROS, Suunto, Polar…), with the plan B junctions as waypoints; **a single plan B or A+**; or **all plans together**, one track per plan, for Land, Wikiloc or OsmAnd. Watches and COROS merge all the tracks in a file into one (and draw straight lines between them): to follow it, share a single plan.
 
 ## Working without signal
 paraules: no signal, offline, no internet, no connection, download maps, save maps, offline maps, sin cobertura, sense cobertura
@@ -217,7 +217,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
-- **1.25**: the route rose in the avalanche bulletin is shown small inside the map (tap it to enlarge it).
+- **1.25**: the route rose in the avalanche bulletin is shown small inside the map (tap it to enlarge it). The watch texts no longer refer only to COROS: they apply to Garmin, COROS, Suunto, Polar…
 - **1.24**: in the **More** menu, **Settings** is next to Activities; where a plan B runs along plan A's path, tap twice to pick the plan B.
 - **1.23**: the map no longer cuts off at the edges (you can go round the world); with no route, the map opens showing the whole Iberian Peninsula; the map scale also works when zoomed out. After going round the world, each area's map is picked correctly.
 - **1.22**: the map no longer goes blank outside the area of the chosen map (e.g. ICGC at Aneto): the recommended map for that area is used automatically; Catalonia, Andorra, Aragon and Roussillon are told apart better at the borders.

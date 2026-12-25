@@ -191,7 +191,7 @@ paraules: compartir, enviar, exportar, gpx, descargar, pasar la ruta, whatsapp, 
 porta: marca:m-comp
 Toca la tarjeta de la ruta (arriba) → **📤 Compartir**, o en el mapa **⋯ Más** → **📤 Compartir**, y elige:
 - **💬 Mensaje para los clientes (WhatsApp)**: un mensaje con el día, la hora de encuentro y de empezar a caminar, el punto de encuentro, el aviso de llegar pronto porque el aparcamiento se llena, una meteo sencilla, el calzado y la ropa, el agua, la comida y los enlaces de la ficha y del track (si ya los has subido desde **Fichas**).
-- **🗺️ Track GPX**: elige qué compartes. **Plan A** (para el reloj: COROS, Garmin, Suunto…), con los cruces de los planes B como puntos de paso; **un plan B o A+** solo; o **todos los planes juntos**, un track por plan, para Land, Wikiloc u OsmAnd. Los relojes y COROS juntan todos los tracks de un archivo en uno solo (y dibujan líneas rectas entre ellos): para seguirlo, comparte un solo plan.
+- **🗺️ Track GPX**: elige qué compartes. **Plan A** (para el reloj GPS: Garmin, COROS, Suunto, Polar…), con los cruces de los planes B como puntos de paso; **un plan B o A+** solo; o **todos los planes juntos**, un track por plan, para Land, Wikiloc u OsmAnd. Los relojes y COROS juntan todos los tracks de un archivo en uno solo (y dibujan líneas rectas entre ellos): para seguirlo, comparte un solo plan.
 
 ## Funcionar sin cobertura
 paraules: sin cobertura, offline, sin internet, sin conexión, descargar mapas, guardar mapas, sense cobertura, offline maps
@@ -217,7 +217,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
-- **1.25**: la rosa de la ruta del boletín de aludes sale pequeña dentro del mapa (tócala para ampliarla).
+- **1.25**: la rosa de la ruta del boletín de aludes sale pequeña dentro del mapa (tócala para ampliarla). Los textos de los relojes ya no hablan solo de COROS: valen para Garmin, COROS, Suunto, Polar…
 - **1.24**: en el menú **Más**, **Configuración** está al lado de Actividades; donde un plan B pasa por el mismo camino que el plan A, toca dos veces para elegir el plan B.
 - **1.23**: el mapa ya no se corta en los extremos (se puede dar la vuelta al mundo); sin ninguna ruta, el mapa se abre viendo toda la península; la escala del mapa funciona también con el zoom alejado. Después de dar la vuelta al mundo, el mapa de cada zona se elige bien.
 - **1.22**: el mapa ya no queda en blanco fuera de la zona del mapa elegido (p. ej. ICGC en el Aneto): se pone solo el mapa recomendado de esa zona; Cataluña, Andorra, Aragón y el Rosellón se distinguen mejor en las fronteras.

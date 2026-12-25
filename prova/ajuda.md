@@ -201,7 +201,7 @@ paraules: compartir, enviar, exportar, gpx, descarregar, passar la ruta, whatsap
 porta: marca:m-comp
 Toca la targeta de la ruta (a dalt) → **📤 Compartir**, o al mapa **⋯ Més** → **📤 Compartir**, i tria:
 - **💬 Missatge per als clients (WhatsApp)**: un missatge amb el dia, l'hora de trobada i de començar a caminar, el punt de trobada, l'avís d'arribar d'hora perquè l'aparcament s'omple, una meteo senzilla, el calçat i la roba, l'aigua, el menjar i els enllaços de la fitxa i del track (si ja els has pujat des de **Fitxes**).
-- **🗺️ Track GPX**: tria què comparteixes. **Pla A** (per al rellotge: COROS, Garmin, Suunto…), amb les cruïlles dels plans B com a punts de pas; **un pla B o A+** sol; o **tots els plans junts**, un track per pla, per a Land, Wikiloc o OsmAnd. Els rellotges i COROS ajunten tots els tracks d'un fitxer en un de sol (i hi dibuixen línies rectes entre l'un i l'altre): per seguir-lo, comparteix un sol pla.
+- **🗺️ Track GPX**: tria què comparteixes. **Pla A** (per al rellotge GPS: Garmin, COROS, Suunto, Polar…), amb les cruïlles dels plans B com a punts de pas; **un pla B o A+** sol; o **tots els plans junts**, un track per pla, per a Land, Wikiloc o OsmAnd. Els rellotges i COROS ajunten tots els tracks d'un fitxer en un de sol (i hi dibuixen línies rectes entre l'un i l'altre): per seguir-lo, comparteix un sol pla.
 
 ## Funcionar sense cobertura
 paraules: sense cobertura, offline, sense internet, sense connexió, descarregar mapes, desar mapes, sin cobertura, sin conexión, offline maps
@@ -227,7 +227,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
-- **1.25**: la roseta de la ruta del butlletí d'allaus surt petita dins del mapa (toca-la per ampliar-la).
+- **1.25**: la roseta de la ruta del butlletí d'allaus surt petita dins del mapa (toca-la per ampliar-la). Els textos dels rellotges ja no parlen només de COROS: valen per a Garmin, COROS, Suunto, Polar…
 - **1.24**: al menú **Més**, **Configuració** és al costat d'Activitats; on un pla B passa pel mateix camí que el pla A, toca dos cops per triar el pla B.
 - **1.23**: el mapa ja no es talla als extrems (es pot donar la volta al món); sense cap ruta, el mapa s'obre veient tota la península; l'escala del mapa funciona també amb el zoom allunyat. Després de donar la volta al món, el mapa de cada zona es tria bé.
 - **1.22**: el mapa ja no queda en blanc fora de la zona del mapa triat (p. ex. ICGC a l'Aneto): s'hi posa sol el mapa recomanat d'aquella zona; Catalunya, Andorra, Aragó i el Rosselló es distingeixen millor a les fronteres.

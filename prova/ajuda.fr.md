@@ -191,7 +191,7 @@ paraules: partager, envoyer, exporter, gpx, télécharger, passer l'itinéraire,
 porta: marca:m-comp
 Touche la carte de l'itinéraire (en haut) → **📤 Partager**, ou sur la carte **⋯ Plus** → **📤 Partager**, et choisis :
 - **💬 Message pour les clients (WhatsApp)** : un message avec le jour, l'heure du rendez-vous et du départ à pied, le point de rendez-vous, le rappel d'arriver tôt car le parking se remplit, une météo simple, les chaussures et vêtements, l'eau, la nourriture et les liens de la fiche et de la trace (si tu les as déjà mis en ligne depuis **Fiches**).
-- **🗺️ Trace GPX** : choisis ce que tu partages. **Plan A** (pour la montre : COROS, Garmin, Suunto…), avec les bifurcations des plans B comme points de passage ; **un plan B ou A+** seul ; ou **tous les plans ensemble**, une trace par plan, pour Land, Wikiloc ou OsmAnd. Les montres et COROS fusionnent toutes les traces d'un fichier en une seule (et tracent des lignes droites entre elles) : pour la suivre, partage un seul plan.
+- **🗺️ Trace GPX** : choisis ce que tu partages. **Plan A** (pour la montre GPS : Garmin, COROS, Suunto, Polar…), avec les bifurcations des plans B comme points de passage ; **un plan B ou A+** seul ; ou **tous les plans ensemble**, une trace par plan, pour Land, Wikiloc ou OsmAnd. Les montres et COROS fusionnent toutes les traces d'un fichier en une seule (et tracent des lignes droites entre elles) : pour la suivre, partage un seul plan.
 
 ## Fonctionner sans réseau
 paraules: sans réseau, hors ligne, offline, sans internet, sans connexion, télécharger des cartes, enregistrer les cartes, sin cobertura, sense cobertura
@@ -217,7 +217,7 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
-- **1.25** : la rose de l'itinéraire du bulletin d'avalanches s'affiche petite dans la carte (touche-la pour l'agrandir).
+- **1.25** : la rose de l'itinéraire du bulletin d'avalanches s'affiche petite dans la carte (touche-la pour l'agrandir). Les textes des montres ne parlent plus seulement de COROS : ils valent pour Garmin, COROS, Suunto, Polar…
 - **1.24** : dans le menu **Plus**, **Réglages** est à côté d'Activités ; là où un plan B passe par le chemin du plan A, touche deux fois pour choisir le plan B.
 - **1.23** : la carte n'est plus coupée aux extrémités (on peut faire le tour du monde) ; sans itinéraire, la carte s'ouvre sur toute la péninsule Ibérique ; l'échelle de la carte marche aussi en zoom éloigné. Après avoir fait le tour du monde, la carte de chaque zone est bien choisie.
 - **1.22** : la carte ne reste plus blanche hors de la zone de la carte choisie (p. ex. ICGC à l'Aneto) : la carte recommandée de la zone s'affiche toute seule ; Catalogne, Andorre, Aragon et Roussillon se distinguent mieux aux frontières.
