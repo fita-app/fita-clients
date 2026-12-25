@@ -100,7 +100,7 @@ En el panel de debajo del mapa principal, la pestaña **📏 Resumen** te dice l
 Estira el panel hacia arriba para verlo entero.
 **Perfil en el mapa** (también en navegación): en el menú **⋯** del mapa, **⛰️ Perfil** muestra u oculta el perfil altimétrico debajo del mapa, semitransparente. Se puede colorear por **Umbría / solana**, **% de pendiente** o **Un solo color**. Pasando el ratón o el dedo por el perfil ves en el mapa dónde está ese punto, con la altitud, los km y la pendiente; tocándolo, el mapa se centra allí.
 
-**Tocar un plan en el mapa**: toca la línea del plan A o de un plan B (o A+) y sale su resumen: km, desnivel, tiempo en marcha, de dónde sale y dónde vuelve, y cuánto ganas o pierdes respecto al plan A. El plan tocado queda resaltado y el resto, más apagado. Vuelve a tocarlo (o ✕) para quitarlo.
+**Tocar un plan en el mapa**: toca la línea del plan A o de un plan B (o A+) y sale su resumen: km, desnivel, tiempo en marcha, de dónde sale y dónde vuelve, y cuánto ganas o pierdes respecto al plan A. El plan tocado queda resaltado y el resto, más apagado. Vuelve a tocarlo (o ✕) para quitarlo. Donde dos planes comparten camino (p. ej. un plan B que vuelve por el mismo camino del plan A), el primer toque elige el plan A, el segundo el plan B y el siguiente lo quita.
 
 **Planes B en navegación (como en TwoNav)**: unos 150 m antes del cruce de un plan B, Fita te pregunta si quieres hacerlo. **Sí** → pasa a seguir el plan B (el mapa lo resalta y los km, el tiempo y la llegada se cuentan por el plan B). **No** → el plan B queda descartado para esta salida. Con el botón **🔀 Plan A ▾** de la navegación puedes cambiar de plan cuando quieras. En **Configuración** puedes desactivar la pregunta o cambiar la distancia (100, 150 o 300 m).
 
@@ -217,6 +217,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.24**: en el menú **Más**, **Configuración** está al lado de Actividades; donde un plan B pasa por el mismo camino que el plan A, toca dos veces para elegir el plan B.
 - **1.23**: el mapa ya no se corta en los extremos (se puede dar la vuelta al mundo); sin ninguna ruta, el mapa se abre viendo toda la península; la escala del mapa funciona también con el zoom alejado. Después de dar la vuelta al mundo, el mapa de cada zona se elige bien.
 - **1.22**: el mapa ya no queda en blanco fuera de la zona del mapa elegido (p. ej. ICGC en el Aneto): se pone solo el mapa recomendado de esa zona; Cataluña, Andorra, Aragón y el Rosellón se distinguen mejor en las fronteras.
 - **1.21**: dividir en días es más fácil: recuadro **Días** en el editor con una tarjeta por día, **✨ Proponer** (reparte la ruta en los días que digas, con horas parecidas y buscando refugios) y **tiendas** en el mapa que puedes arrastrar, ponerles nombre o quitar. En **Horario**, **Resumen de la travesía** con el horario de cada día; los días se eligen debajo de la tarjeta de la ruta y el de hoy se elige solo. En el mapa, el tramo ya hecho se vuelve gris; toca la línea de otro día para elegirlo; **🗑️ Quitar el día** acorta una travesía y **🔗 Unir** junta días. En el editor, el botón **Color** cambia el color del plan que editas (plan A, planes B, A+ o el día).

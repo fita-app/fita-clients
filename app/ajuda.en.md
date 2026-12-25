@@ -100,7 +100,7 @@ In the panel below the main map, the **📏 Summary** tab shows the kilometres, 
 Drag the panel up to see it all.
 **Profile on the map** (also when navigating): in the map's **⋯** menu, **⛰️ Profile** shows or hides the elevation profile under the map, semi-transparent. It can be coloured by **Shady / sunny side**, **% gradient** or **Single colour**. Moving the mouse or your finger along the profile shows that point on the map, with altitude, km and gradient; tapping it centres the map there.
 
-**Tap a plan on the map**: tap the line of plan A or of a plan B (or A+) to see its summary: km, elevation, time on the move, where it leaves and rejoins, and how much you gain or lose compared with plan A. The tapped plan is highlighted and the rest is faded. Tap it again (or ✕) to clear it.
+**Tap a plan on the map**: tap the line of plan A or of a plan B (or A+) to see its summary: km, elevation, time on the move, where it leaves and rejoins, and how much you gain or lose compared with plan A. The tapped plan is highlighted and the rest is faded. Tap it again (or ✕) to clear it. Where two plans share a path (e.g. a plan B that returns along plan A's path), the first tap picks plan A, the second plan B and the next one clears it.
 
 **Plan Bs when navigating (as in TwoNav)**: about 150 m before a plan B junction, Fita asks whether you want to take it. **Yes** → it follows plan B (highlighted on the map, with km, time and arrival counted along plan B). **No** → that plan B is skipped for this outing. With the **🔀 Plan A ▾** button while navigating you can switch plans at any time. In **Settings** you can turn the question off or change the distance (100, 150 or 300 m).
 
@@ -217,6 +217,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.24**: in the **More** menu, **Settings** is next to Activities; where a plan B runs along plan A's path, tap twice to pick the plan B.
 - **1.23**: the map no longer cuts off at the edges (you can go round the world); with no route, the map opens showing the whole Iberian Peninsula; the map scale also works when zoomed out. After going round the world, each area's map is picked correctly.
 - **1.22**: the map no longer goes blank outside the area of the chosen map (e.g. ICGC at Aneto): the recommended map for that area is used automatically; Catalonia, Andorra, Aragon and Roussillon are told apart better at the borders.
 - **1.21**: splitting into days is easier: **Days** box in the editor with one card per day, **✨ Suggest** (splits the route into the number of days you choose, with similar hours and looking for huts) and **tents** on the map that you can drag, name or remove. In **Schedule**, a **Trek summary** with each day's times; days are picked below the route card and today's day is picked automatically. On the map, the walked section turns grey; tap another day's line to pick it; **🗑️ Remove day** shortens a trek and **🔗 Join** merges days. In the editor, the **Colour** button changes the colour of the plan you are editing (plan A, plan Bs, A+s or the day).
