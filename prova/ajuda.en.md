@@ -219,7 +219,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
-- **1.26**: **🥾 Paths and difficulty** in the schedule: SAC grade of each section, waymarked trails and a warning about unmarked paths (also in the route sheets); option to adjust time by difficulty. In Weather along your way, the freezing level and snow depth at each point.
+- **1.26**: **🥾 Paths and difficulty** in the schedule: SAC grade of each section, waymarked trails and a warning about unmarked paths (also in the route sheets); option to adjust time by difficulty. In Weather along your way, the freezing level and snow depth at each point. In the editor, if «the gentlest» takes too long a detour, the shortest path is used and you are told.
 - **1.25**: the route rose in the avalanche bulletin is shown small inside the map (tap it to enlarge it). The watch texts no longer refer only to COROS: they apply to Garmin, COROS, Suunto, Polar…
 - **1.24**: in the **More** menu, **Settings** is next to Activities; where a plan B runs along plan A's path, tap twice to pick the plan B.
 - **1.23**: the map no longer cuts off at the edges (you can go round the world); with no route, the map opens showing the whole Iberian Peninsula; the map scale also works when zoomed out. After going round the world, each area's map is picked correctly.

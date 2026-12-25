@@ -219,7 +219,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
-- **1.26**: **🥾 Caminos y dificultad** en el horario: grado SAC de cada tramo, senderos señalizados y aviso de las sendas sin marcar (también en las fichas); opción de tiempo según la dificultad. En Meteo a vuestro paso, la isoterma cero y el espesor de nieve en cada punto.
+- **1.26**: **🥾 Caminos y dificultad** en el horario: grado SAC de cada tramo, senderos señalizados y aviso de las sendas sin marcar (también en las fichas); opción de tiempo según la dificultad. En Meteo a vuestro paso, la isoterma cero y el espesor de nieve en cada punto. En el editor, si «el más suave» da demasiada vuelta, se coge el camino más corto y te lo dice.
 - **1.25**: la rosa de la ruta del boletín de aludes sale pequeña dentro del mapa (tócala para ampliarla). Los textos de los relojes ya no hablan solo de COROS: valen para Garmin, COROS, Suunto, Polar…
 - **1.24**: en el menú **Más**, **Configuración** está al lado de Actividades; donde un plan B pasa por el mismo camino que el plan A, toca dos veces para elegir el plan B.
 - **1.23**: el mapa ya no se corta en los extremos (se puede dar la vuelta al mundo); sin ninguna ruta, el mapa se abre viendo toda la península; la escala del mapa funciona también con el zoom alejado. Después de dar la vuelta al mundo, el mapa de cada zona se elige bien.
