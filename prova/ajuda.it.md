@@ -20,7 +20,7 @@ Tocca un risultato e la mappa ci va. Nell'editor dei percorsi c'è anche il puls
 ## Creare un nuovo percorso
 paraules: creare, nuovo, nuova, fare un percorso, disegnare, tracciare, pianificare, escursione, crear, nova, new route, draw
 porta: nova
-1. Tocca il pulsante **+ Nuovo percorso** della mappa → **Disegnare un nuovo percorso**.
+1. Apri **Percorsi** (in basso) e tocca **+ Nuovo percorso** → **Disegnare un nuovo percorso**. (Se non hai ancora nessun percorso, il pulsante è anche sulla mappa.)
 2. Cerca il luogo con **🔍 Cerca luogo** o sposta la mappa fino alla zona.
 3. Apri **Strumenti** (a sinistra) e scegli **Partenza 🟢** o **Obiettivo 🏁**.
 4. Tocca la mappa per aggiungere punti. Con **Fast-track ⚡** il percorso segue i sentieri da solo; con **A mano ✍️** traccia linee rette tra i punti.
@@ -33,7 +33,7 @@ Puoi anche iniziare caricando un GPX con **📂 Carica GPX**.
 ## Caricare un GPX (per esempio da Wikiloc)
 paraules: gpx, importare, caricare, traccia, file, wikiloc, kml, scaricare percorso, cargar, carregar, load, import
 porta: gpx
-1. Tocca **+ Nuovo percorso** → **Caricare un GPX** sulla mappa principale (o **📂 Carica GPX** nell'editor).
+1. In **Percorsi**, tocca **+ Nuovo percorso** → **Caricare un GPX** (o **📂 Carica GPX** nell'editor).
 2. Scegli il file GPX dal telefono o dal computer.
 3. Un menu ti fa scegliere cosa deve fare l'app: importare i punti del GPX, calcolare punti di passaggio automatici, calcolare piani B e calcolare il dislivello con il modello del terreno.
 4. Tocca **Crea** e il percorso viene salvato in **Percorsi**.
@@ -56,7 +56,7 @@ In **📚 Percorsi** (in basso) ci sono tutti i tuoi percorsi.
 ## Modificare un percorso
 paraules: modificare, cambiare, correggere, sistemare, spostare punti, editar, edit
 porta: vista:vedit
-Tocca la scheda del percorso (in alto) → **✏️ Modificare il percorso**, o **Altro → Modifica**.
+Con il percorso aperto, tocca **⋯** sulla scheda in basso → **Modificare il percorso**. Al computer, tocca la scheda in alto.
 - **Strumenti**: aggiungi tratto, partenza, obiettivo, rifai tratto, punto di passaggio, elimina punto o tratto, ricomincia.
 - **Piano A / piani B**: scegli cosa modifichi con il pulsante del piano (a sinistra).
 - **Fast-track ⚡ / A mano ✍️**: seguire i sentieri o tracciare linee rette. In «Quale sentiero cerca» scegli se il Fast-track prende il sentiero **più corto** (predefinito: il più veloce, preferendo i sentieri segnalati GR, PR e SL, quelli che fanno tutti) o il **più dolce** (evita le pendenze forti anche se è più lungo).
@@ -98,7 +98,7 @@ paraules: distanza, tempo, ore, durata, dislivello, salita, discesa, chilometri,
 porta: pestanya:final
 Nel pannello sotto la mappa principale, la scheda **📏 Riepilogo** indica i chilometri, le ore e il dislivello del percorso: il totale, quello che avete già fatto e quello che manca fino alla fine (o fino al punto che scegli). Mentre camminate si aggiorna da sola con il GPS.
 Trascina il pannello verso l'alto per vederlo tutto.
-**Profilo sulla mappa** (anche in navigazione): nel menu **⋯** della mappa, **⛰️ Profilo** mostra o nasconde il profilo altimetrico sotto la mappa, semitrasparente. Si può colorare per **Bacìo / solatìo**, **% di pendenza** o **Un solo colore**. Passando il mouse o il dito sul profilo vedi quel punto sulla mappa, con quota, km e pendenza; toccandolo, la mappa si centra lì.
+**Profilo sulla mappa** (anche in navigazione): tocca il profilo piccolo della scheda del percorso, o **Mappe e livelli → Profilo**: mostra o nasconde il profilo altimetrico sotto la mappa, semitrasparente. Si può colorare per **Bacìo / solatìo**, **% di pendenza** o **Un solo colore**. Passando il mouse o il dito sul profilo vedi quel punto sulla mappa, con quota, km e pendenza; toccandolo, la mappa si centra lì.
 
 **Toccare un piano sulla mappa**: tocca la linea del piano A o di un piano B (o A+) per vederne il riepilogo: km, dislivello, tempo di cammino, da dove parte e dove si ricongiunge, e quanto guadagni o perdi rispetto al piano A. Il piano toccato viene evidenziato e il resto attenuato. Toccalo di nuovo (o ✕) per toglierlo. Dove due piani condividono il sentiero (p. es. un piano B che torna per il sentiero del piano A), il primo tocco sceglie il piano A, il secondo il piano B e il successivo lo toglie.
 
@@ -113,14 +113,26 @@ La scheda **🕒 Orario**, nel pannello sotto la mappa principale, è l'orario d
 - Il riepilogo in alto nel pannello ti dice a che ora arriverete e, se siete in ritardo, quale piano B vi conviene e fino a che ora potete decidere. Se il percorso non sta in un giorno, te lo dice. Toccalo per aprire la pianificazione.
 - **🥾 Sentieri e difficoltà** (sotto l'orario): il grado di difficoltà SAC del percorso (da T1 a T6, e le vie ferrate), con un segno su ogni tratto T3 o più difficile, e i sentieri segnati che percorrete (GR, PR…), in ordine. Ti avvisa dei tratti su sentieri non segnati. I dati vengono da OpenStreetMap. Se spunti **Tempo secondo la difficoltà del sentiero**, i tratti difficili contano più tempo nell'orario (T3 +20 %, T4 +35 %, T5 +55 %, T6 +75 %, via ferrata +50 %, solo nella parte difficile); con «faccio tutto il percorso e arrivo in orario» l'arrivo non cambia e il ritmo necessario si adegua.
 
+## La schermata del percorso
+paraules: percorso aperto, scheda, pannello, chiudere il percorso, dov'è, menu, pulsanti, schermata, profilo piccolo, piani, ruta oberta, ruta abierta, open route, card
+porta: pestanya:final
+Con un percorso aperto, la mappa occupa tutto lo schermo. In basso c'è la scheda del percorso: nome, km, dislivello, ore, profilo e piani.
+- Tocca **A**, **B1**, **B2**… o la linea sulla mappa per vedere ogni piano. Tocca di nuovo per non evidenziarlo più.
+- **Tira su la scheda** (o tocca il nome): Riepilogo, Orario, Piani B, Meteo, Neve, Sicurezza e Schede.
+- **⋯**: modificare, condividere, briefing, invertire il senso, cambiare percorso e tutti i menu.
+- In alto: **✕** chiude il percorso (resta salvato in Percorsi), la **lente** cerca un luogo e **SOS** apre le emergenze.
+- A destra: dove sei o tutto il percorso, mappe e livelli, e 3D.
+- Tocca la mappa per nascondere la scheda e toccala di nuovo per farla tornare.
+
 ## Mappe e livelli
 paraules: mappa, mappe, livelli, topografica, satellite, foto aerea, icgc, ign, opentopomap, cambiare mappa, mappa di base, mapas, capas, mapes, layers
 porta: capes
-Tocca **Mappe** (a destra della mappa). Vedrai:
-- I **livelli** sopra: mappa di calore di Strava, pendenze oltre i 30° e copertura teorica del 112 (in Catalogna).
-- Le **mappe consigliate** per il paese del percorso (per esempio ICGC in Catalogna).
-- **Tutto il mondo** e, ripiegate, le **mappe di altri paesi**.
-Puoi attivarne più di una: si sovrappongono.
+Tocca il pulsante dei livelli (a destra della mappa). Trovi:
+- **La mappa**: un'anteprima di ogni mappa della zona che guardi (ICGC in Catalogna, IGN, ortofoto…) e di quelle mondiali. Toccane una per cambiare.
+- **Livelli**: **pendenze oltre 30°** (tocca 30–35°, 35–40°, 40–45° o > 45° per scegliere quali si vedono), sentieri, mappa di calore di Strava e copertura del 112 (in Catalogna). Il livello delle pendenze viene dal modello del terreno: orienta, ma non sostituisce il bollettino valanghe.
+- **Il percorso**: **colore in base alla pendenza** (verde, meno del 10 %; giallo, 10–20 %; arancione, 20–30 %; rosso, oltre il 30 %), piani B e A+, frecce di direzione e passaggi delicati. Navigando, anche i nomi e il meteo dei punti.
+- **Profilo**, **Bussola** e **Scarica mappe** per andare senza copertura.
+- **Altre opzioni**: mappe di altri paesi, sovrapporne più di una, opacità e scelta dei piani B uno a uno.
 
 ## Mappa in 3D
 paraules: 3d, 3D, rilievo, vista 3d, mappa 3d, inclinare, ruotare la mappa, relleu, relieve, terrain, tilt, relief
@@ -130,14 +142,14 @@ Tocca **3D** (a destra della mappa, sotto Mappe): si apre sulla stessa zona che 
 - **Navigare in 3D**: entra in Naviga con il 3D aperto (o tocca 3D mentre navighi). La mappa ti segue e gira nella direzione di marcia, con gli stessi avvisi di bivio e di deviazione. Se una parete ti copre, la vista si alza.
 - Con **due dita**: trascina su o giù per inclinarla e ruotale per girarla. La freccia rossa e grigia (appare quando la mappa è ruotata) riporta il nord in alto; navigando, un secondo tocco la fa di nuovo girare con te.
 - **2D** torna alla mappa normale, nello stesso punto.
-- Senza copertura funziona se hai scaricato le mappe del percorso («Scarica le mappe per l'uso senza copertura», nella scheda dei livelli del percorso): il rilievo è incluso. I percorsi scaricati prima della 1.28 vanno scaricati di nuovo.
+- Senza copertura funziona se hai scaricato le mappe del percorso (**Mappe e livelli → Scarica mappe**): il rilievo è incluso. I percorsi scaricati prima della 1.28 vanno scaricati di nuovo.
 - Il 3D consuma più batteria del 2D.
 
 ## Mostrare i sentieri
 paraules: sentieri, cammini, gr, pr, sl, mulattiere, sterrate, mostra sentieri, segnavia, osm, caminos, camins, senders, trails, paths
 porta: marca:m-cam
-Il pulsante **Mostra sentieri**, nel menu **⋯ Altro** della mappa (il segnavia bianco e rosso dei GR) mostra o nasconde i sentieri di OpenStreetMap e i percorsi segnati GR, PR e SL.
-- Con il pulsante attivo, quando lasci ferma la mappa su una nuova zona, i sentieri si scaricano da soli.
+In **Mappe e livelli** (il pulsante dei livelli, a destra della mappa), **Sentieri e percorsi** mostra o nasconde i sentieri di OpenStreetMap e i percorsi segnati GR, PR e SL.
+- Con il livello attivo, quando lasci ferma la mappa su una nuova zona, i sentieri si scaricano da soli.
 - Se la mappa è troppo lontana, ti dirà di avvicinarti.
 - Le zone che guardi vengono salvate per vederle senza copertura.
 
@@ -147,7 +159,8 @@ porta: nav
 1. Tocca **➤ Navigare** (in basso).
 2. La mappa va a schermo intero, con il nord in alto, e ti segue.
 3. Se sposti la mappa con il dito, smette di seguirti; tocca **⦿ Seguimi** per tornare.
-4. **🏷️ Nomi** mostra o nasconde il nome dei punti.
+4. In **Mappe e livelli** puoi mostrare o nascondere i **nomi dei punti** e il **meteo dei punti rimanenti**.
+5. **SOS** apre le emergenze; con la freccia indietro torni a navigare.
 L'app ti avvisa se devii dal percorso o se arrivi a un punto di passaggio. Su Android continua a funzionare a schermo spento.
 
 ## Zoom durante la navigazione
@@ -203,7 +216,7 @@ La **scheda tecnica della guida** esce in PDF A4 di più pagine, come una scheda
 ## Condividere un percorso (WhatsApp o GPX)
 paraules: condividere, inviare, esportare, gpx, scaricare, passare il percorso, whatsapp, compartir, exportar, share, export
 porta: marca:m-comp
-Tocca la scheda del percorso (in alto) → **📤 Condividi**, oppure sulla mappa **⋯ Altro** → **📤 Condividi**, e scegli:
+Con il percorso aperto, tocca **⋯** sulla scheda in basso → **Condividi** (al computer, la scheda in alto), e scegli:
 - **💬 Messaggio per i clienti (WhatsApp)**: un messaggio con il giorno, l'ora di ritrovo e di partenza a piedi, il punto di ritrovo, l'avviso di arrivare presto perché il parcheggio si riempie, un meteo semplice, calzature e abbigliamento, acqua, cibo e i link della scheda e della traccia (se li hai già caricati da **Schede**).
 - **🗺️ Traccia GPX**: scegli cosa condividere. **Piano A** (per l'orologio GPS: Garmin, COROS, Suunto, Polar…), con i bivi dei piani B come punti di passaggio; **un solo piano B o A+**; oppure **tutti i piani insieme**, una traccia per piano, per Land, Wikiloc o OsmAnd. Gli orologi e COROS uniscono tutte le tracce di un file in una sola (e tracciano linee rette tra loro): per seguirla, condividi un solo piano.
 
@@ -231,6 +244,7 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.29**: **schermata pulita**: con il percorso aperto, una sola scheda in basso (profilo, piani e Naviga) da tirare su per vedere orario, meteo, neve e schede, e solo tre pulsanti a destra. Nuovo **Mappe e livelli**, con un'anteprima di ogni mappa. **Pendenze** per fasce (30, 35, 40 e 45°) e **percorso colorato in base alla pendenza**, anche in 3D. **SOS** anche navigando. Icone nuove.
 - **1.28**: **mappa in 3D**: tocca **3D** a destra della mappa e la stessa mappa si stende sul rilievo, con o senza percorso. Puoi cercare, cambiare livelli, toccare i piani A, B e A+ e **navigare**: la mappa ti segue e gira con te. Anche senza copertura, con le mappe scaricate.
 - **1.27**: sulla mappa delle valanghe, in una traversata, puoi scegliere il giorno (Giorno 1, Giorno 2…) per vedere se il percorso di ogni giorno passa per terreno valanghivo.
 - **1.26**: **🥾 Sentieri e difficoltà** nell'orario: grado SAC di ogni tratto, sentieri segnati e avviso dei sentieri non segnati (anche nelle schede); opzione di tempo secondo la difficoltà. In Meteo al vostro passaggio, lo zero termico e lo spessore di neve in ogni punto. Nell'editor, se «il più dolce» fa troppo giro, si prende il sentiero più corto e te lo dice.

@@ -740,4 +740,90 @@ body.ft-gran #fe-pcol{left:calc(var(--pan) + 80px)}
 .hv-map .hv-rosm{position:absolute;left:8px;bottom:8px;width:96px;height:96px;padding:3px;border:0;border-radius:50%;background:rgba(255,255,255,.88);box-shadow:0 1px 5px rgba(0,0,0,.3);z-index:4;cursor:pointer;transition:width .15s,height .15s}
 .hv-map .hv-rosm.gran{width:210px;height:210px}
 
-body.fita #tmap .mbtn #ft-b3d .ft-3d{font:800 15px system-ui,sans-serif;color:var(--ac);letter-spacing:.5px}
+body.fita #tmap .mbtn #ft-b3d .ft-3d{font:800 15px Inter,system-ui,sans-serif;letter-spacing:.2px}
+
+/* ---------- pantalla neta (1.29): icones pròpies, menys botons, panell de capes i targeta de la ruta ---------- */
+.fi{display:block;flex:none}
+#ft-tabs button,#nv-tabs button{display:inline-flex;align-items:center;gap:6px}
+#ft-nav button b{filter:none!important;height:24px;display:flex;align-items:center}
+#ft-nav button.on::before{height:32px;top:5px}
+#ft-mes .gr button b{height:28px;display:flex;align-items:center;color:var(--ac)}
+#ft-mes .ll button .fi{color:var(--ac)}
+section.card.ft-pl>h2 .ft-ic{color:var(--ac)}
+.ft-pop button{display:flex;align-items:center;gap:12px}.ft-pop button .fi{color:var(--ac)}.ft-pop button.perill .fi{color:inherit}
+#ft-ruta .ic,#ft-qb .lu{color:var(--ac);opacity:1}
+/* columna de botons del mapa: tots iguals, rodons i sense text (el nom surt en mantenir-hi el dit o el ratolí) */
+body.fita #tmap .mbtn{gap:10px}
+body.fita #tmap .mbtn button,body.fita #tmap .mbtn #ft-bruta,body.fita #tmap .mbtn #ft-bcapes{width:48px;height:48px;border-radius:50%;color:var(--pis);display:flex;align-items:center;justify-content:center;padding:0}
+body.fita #tmap .mbtn #m-seg.on{color:#fff}
+body.fita #tmap .mbtn #m-bru,body.fita #tmap .mbtn #m-nav,body.fita #tmap .mbtn #ft-mbmes,body.fita #ft-mbmenu{display:none!important}
+body.fita #tmap .mbtn #m-nord{display:none}body.fita.v3-on #tmap .mbtn #m-nord.gir{display:flex}
+.ft-papir{color:inherit}
+/* «Nova ruta» viu a «Les meves rutes»; al mapa només si encara no n'hi ha cap */
+body.fita:not(.ft-caprut):not(.ft-gran) #ft-mais{display:none}
+#ft-maisl{display:flex!important;align-items:center;justify-content:center;gap:8px;width:100%;margin-bottom:12px!important}
+/* mapes i capes */
+#ft-capes .fs{right:10px;width:min(calc(100vw - 20px),400px);max-height:min(76dvh,680px);border-radius:20px;padding:12px 14px 14px;overscroll-behavior:contain}
+#ft-capes.on{background:rgba(10,20,15,.12)}
+#ft-capes .cap button{display:flex;align-items:center;justify-content:center;color:var(--pis)}
+#cp-mapes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#cp-mapes button{border:0;background:none;padding:0;font:600 12px/1.25 Inter,system-ui,sans-serif;color:var(--pis);text-align:center;cursor:pointer}
+#cp-mapes .cp-t{display:block;height:62px;border-radius:12px;overflow:hidden;background:#dfe6dc;outline:1px solid var(--vora);outline-offset:-1px;margin-bottom:4px}
+#cp-mapes .cp-t img{display:block;width:100%;height:100%;object-fit:cover}
+#cp-mapes .on .cp-t{outline:3px solid var(--ac);outline-offset:-3px}#cp-mapes .on small{color:var(--ac)}
+#cp-mapes small{font:inherit;display:block}
+#ft-capes h4{margin:16px 0 2px;font:700 12px/1.2 Inter,system-ui,sans-serif;letter-spacing:.04em;color:var(--gris)}
+.cp-f{display:flex;align-items:center;gap:12px;min-height:48px;border-bottom:1px solid var(--vora);cursor:pointer}
+.cp-f .cp-i{color:var(--ac)}.cp-f .cp-n{flex:1;font:600 15px/1.25 Inter,system-ui,sans-serif;color:var(--pis)}.cp-f small{display:block;font:500 12px/1.3 Inter,system-ui,sans-serif;color:var(--gris)}
+.cp-f input{appearance:none;-webkit-appearance:none;width:46px;height:27px;border-radius:14px;background:#cfd6d1;position:relative;flex:none;margin:0;cursor:pointer;transition:background .15s}
+.cp-f input::after{content:'';position:absolute;left:3px;top:3px;width:21px;height:21px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .15s}
+.cp-f input:checked{background:var(--ac)}.cp-f input:checked::after{transform:translateX(19px)}.cp-f input:focus-visible{outline:3px solid #f5a623;outline-offset:2px}
+.cp-f.ft-marc{outline:3px solid #f5a623;border-radius:10px}
+.cp-p{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:8px 0;border-bottom:1px solid var(--vora)}
+.cp-p button,.cp-p span{display:flex;flex-direction:column;align-items:center;gap:5px;font:600 12px/1 Inter,system-ui,sans-serif;color:var(--pis);border:1px solid var(--vora);border-radius:10px;background:#fff;padding:7px 2px;min-height:44px;justify-content:center;white-space:nowrap}
+.cp-p span{border:0;padding:4px 0;min-height:0}
+.cp-p i{display:block;width:70%;height:8px;border-radius:4px}
+.cp-p button:not(.on){color:var(--gris);background:#f4f6f4}.cp-p button:not(.on) i{opacity:.2}
+#cp-eines{display:flex;gap:8px;margin-top:14px}#cp-eines:empty{display:none}
+#cp-eines button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;border:0;border-radius:14px;background:var(--sor);color:var(--pis);font:600 12px/1.2 Inter,system-ui,sans-serif;padding:10px 4px;min-height:58px;cursor:pointer}
+#cp-mes{margin-top:10px}#cp-mes>summary{padding:12px 2px;font:600 14px Inter,system-ui,sans-serif;color:var(--gris);cursor:pointer}
+/* ruta oberta al mòbil */
+#ft-rx,#ft-rl,#ft-rr{display:none}
+body.ft-rutamapa:not(.ft-gran){--ft-top:58px;--ft-nav:0px}body.ft-rutamapa.ft-dies:not(.ft-gran){--ft-top:98px}
+body.ft-rutamapa:not(.ft-gran):not(.nav) #ft-nav{display:none}
+body.ft-rutamapa:not(.ft-gran) #ft-top{flex-wrap:nowrap}
+body.ft-rutamapa:not(.ft-gran) #ft-ruta,body.ft-rutamapa:not(.ft-gran) #ft-rtanca,body.ft-rutamapa:not(.ft-gran):not(.ft-cerca) #ft-qw{display:none}
+body.ft-rutamapa:not(.ft-gran) #ft-sos{margin-left:auto}
+body.ft-rutamapa:not(.ft-gran) #ft-rx,body.ft-rutamapa:not(.ft-gran):not(.ft-cerca) #ft-rl{display:flex;align-items:center;justify-content:center;width:48px;height:48px;border:0;border-radius:50%;background:#fff;color:var(--pis);box-shadow:0 2px 10px rgba(0,0,0,.18);flex:none}
+body.ft-rutamapa:not(.ft-gran) #ft-dies{top:calc(var(--st) + 64px)}
+body.ft-rutamapa:not(.ft-gran) #ft-sh{max-height:calc(100dvh - var(--st) - 66px);padding-bottom:0}
+body.ft-rutamapa:not(.ft-gran) #ft-rr{display:block;flex:0 0 auto;padding:0 14px calc(14px + var(--sb))}
+body.ft-rutamapa:not(.ft-gran) #ft-sh[data-s="1"] #ft-rr,body.ft-rutamapa:not(.ft-gran) #ft-sh[data-s="2"] #ft-rr{padding-bottom:6px}
+#ft-sh:is([data-s="1"],[data-s="2"]) :is(#rr-perf,.rr-b){display:none!important}
+#ft-sh[data-s="-1"] #ft-rr{visibility:hidden}
+.rr-t{display:flex;align-items:center;gap:8px}
+#rr-nom{flex:1;min-width:0;border:0;background:none;text-align:left;padding:2px 0;color:var(--pis);cursor:pointer}
+#rr-nom b{display:block;font:700 17px/1.25 Inter,system-ui,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#rr-nom small{display:block;font:500 13.5px/1.35 Inter,system-ui,sans-serif;color:var(--gris)}
+#rr-mes{width:44px;height:44px;border:0;border-radius:50%;background:#eef1ee;color:var(--pis);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer}
+#rr-perf{display:block;position:relative;width:100%;height:46px;border:0;background:none;padding:0;margin:8px 0 0;cursor:pointer}#rr-perf[hidden]{display:none}
+#rr-perf svg{display:block;width:100%;height:100%}
+#rr-perf span{position:absolute;right:0;top:-2px;font:600 11px/1 Inter,system-ui,sans-serif;color:var(--gris);text-shadow:0 0 3px #fff,0 0 3px #fff}#rr-perf span+span{top:auto;bottom:3px}
+.rr-b{display:flex;align-items:center;gap:10px;margin-top:12px}
+#rr-pl{flex:1;min-width:0;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 14px 2px 2px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 18px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 18px),transparent)}#rr-pl::-webkit-scrollbar{display:none}
+#rr-pl button{flex:none;display:flex;align-items:center;gap:6px;min-width:44px;height:40px;justify-content:center;border:1.5px solid var(--vora);border-radius:20px;background:#fff;color:var(--pis);font:700 14px/1 Inter,system-ui,sans-serif;padding:0 12px;cursor:pointer}
+#rr-pl i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+#rr-pl .on{background:var(--c);border-color:var(--c);color:#fff}#rr-pl .on i{background:#fff}
+#rr-nav{flex:none;display:flex;align-items:center;gap:8px;height:46px;border:0;border-radius:23px;background:var(--ac);color:#fff;font:700 15px/1 Inter,system-ui,sans-serif;padding:0 18px 0 16px;cursor:pointer}
+body.ft-rutamapa:not(.ft-gran) #vruta>#ft-resum{margin-top:2px}
+#ft-tabs button.va{background:var(--sor);border-color:transparent}
+body.ft-rutamapa:not(.ft-gran):not(.nav) #tmap .attr{top:auto;bottom:calc(var(--shp,150px) + 4px);left:8px}
+body.v3-on.ft-rutamapa:not(.nav):not(.ft-gran) #tmap .attr{margin-top:0}
+body.fita.ft-caprut.v3-on:not(.nav) #tmap .attr{margin-top:54px}body.v3-on:not(.ft-caprut):not(.nav) #tmap .attr{margin-top:0}
+body.fita.ft-rutamapa:not(.ft-gran):not(.nav) #m-avis{top:calc(var(--st) + var(--ft-top) + 10px)!important}
+#pla-act .pa-b{display:flex;align-items:center;gap:6px}
+@media (orientation:landscape) and (max-height:560px){
+  body.fita.ft-rutamapa:not(.ft-gran):not(.nav) #tmap .mbtn{top:calc(var(--st) + 10px);right:calc(min(48vw,440px) + 12px)}
+  body.ft-rutamapa:not(.ft-gran) #ft-sh{max-height:calc(100dvh - var(--st) - 66px)}
+  body.ft-rutamapa:not(.ft-gran):not(.nav) #tmap .attr{bottom:4px}
+}

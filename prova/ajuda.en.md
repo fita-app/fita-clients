@@ -20,7 +20,7 @@ Tap a result and the map goes there. In the route editor there is also the **�
 ## Create a new route
 paraules: create, new, make a route, draw, plot, plan, new route, crear, nova, dibuixar
 porta: nova
-1. Tap the map's **+ New route** button → **Draw a new route**.
+1. Open **Routes** (at the bottom) and tap **+ New route** → **Draw a new route**. (If you have no routes yet, the button is also on the map.)
 2. Find the place with **🔍 Find place** or move the map to the area.
 3. Open **Tools** (on the left) and choose **Start 🟢** or **Goal 🏁**.
 4. Tap the map to add points. With **Fast-track ⚡** the route follows the paths by itself; with **By hand ✍️** it draws straight lines between points.
@@ -33,7 +33,7 @@ You can also start by loading a GPX with **📂 Load GPX**.
 ## Load a GPX (for example from Wikiloc)
 paraules: gpx, import, load, track, file, wikiloc, kml, download route, open file, cargar, carregar, importar
 porta: gpx
-1. Tap **+ New route** → **Load a GPX** on the main map (or **📂 Load GPX** in the editor).
+1. In **Routes**, tap **+ New route** → **Load a GPX** (or **📂 Load GPX** in the editor).
 2. Choose the GPX file on your phone or computer.
 3. A menu lets you choose what the app should do: import the GPX's own points, work out automatic waypoints, work out plan Bs and calculate the elevation with the terrain model.
 4. Tap **Create** and the route is saved in **Routes**.
@@ -56,7 +56,7 @@ In **📚 Routes** (at the bottom) are all your routes.
 ## Edit a route
 paraules: edit, modify, change, correct, fix, move points, editar, modificar
 porta: vista:vedit
-Tap the route card (at the top) → **✏️ Edit the route**, or **More → Edit**.
+With the route open, tap **⋯** on the card at the bottom → **Edit the route**. On a computer, tap the card at the top.
 - **Tools**: add section, start, goal, redo section, waypoint, delete point or section, start again.
 - **Plan A / plan Bs**: choose what you are editing with the plan button (on the left).
 - **Fast-track ⚡ / By hand ✍️**: follow the paths or draw straight lines. Under «Which path it looks for» you choose whether Fast-track takes the **shortest** path (default: the quickest, preferring waymarked GR, PR and SL trails, the ones everyone uses) or the **gentlest** (avoids steep slopes even if it is longer).
@@ -98,7 +98,7 @@ paraules: distance, time, hours, duration, elevation, ascent, descent, climb, ki
 porta: pestanya:final
 In the panel below the main map, the **📏 Summary** tab shows the kilometres, hours and elevation of the route: the total, what you have already done and what is left to the end (or to the point you choose). While you walk it updates by itself with the GPS.
 Drag the panel up to see it all.
-**Profile on the map** (also when navigating): in the map's **⋯** menu, **⛰️ Profile** shows or hides the elevation profile under the map, semi-transparent. It can be coloured by **Shady / sunny side**, **% gradient** or **Single colour**. Moving the mouse or your finger along the profile shows that point on the map, with altitude, km and gradient; tapping it centres the map there.
+**Profile on the map** (also when navigating): tap the small profile on the route card, or **Maps and layers → Profile**: it shows or hides the elevation profile under the map, semi-transparent. It can be coloured by **Shady / sunny side**, **% gradient** or **Single colour**. Moving the mouse or your finger along the profile shows that point on the map, with altitude, km and gradient; tapping it centres the map there.
 
 **Tap a plan on the map**: tap the line of plan A or of a plan B (or A+) to see its summary: km, elevation, time on the move, where it leaves and rejoins, and how much you gain or lose compared with plan A. The tapped plan is highlighted and the rest is faded. Tap it again (or ✕) to clear it. Where two plans share a path (e.g. a plan B that returns along plan A's path), the first tap picks plan A, the second plan B and the next one clears it.
 
@@ -113,14 +113,26 @@ The **🕒 Schedule** tab, in the panel below the main map, is the timetable of 
 - The summary at the top of the panel tells you when you will arrive and, if you are running late, which plan B suits you and until what time you can decide. If the route doesn't fit in one day, it tells you that too. Tap it to open the planning.
 - **🥾 Paths and difficulty** (below the schedule): the route's SAC difficulty grade (T1 to T6, and via ferratas), with a mark on each section of T3 or harder, and the waymarked trails you follow (GR, PR…), in order. It warns you about sections on unmarked paths. The data comes from OpenStreetMap. If you tick **Time according to path difficulty**, difficult sections count more time in the schedule (T3 +20 %, T4 +35 %, T5 +55 %, T6 +75 %, via ferrata +50 %, only on the difficult part); with «I do the whole route and arrive on time» the arrival does not change and the required pace adjusts.
 
+## The route screen
+paraules: open route, card, panel, close the route, where is, menu, buttons, screen, small profile, plans, ruta oberta, ruta abierta, targeta, tarjeta
+porta: pestanya:final
+With a route open, the map fills the screen. At the bottom is the route card: name, km, elevation gain, hours, profile and plans.
+- Tap **A**, **B1**, **B2**… or the line on the map to see each plan. Tap again to stop highlighting it.
+- **Pull the card up** (or tap its name): Summary, Schedule, Plan Bs, Weather, Snow, Safety and Sheets.
+- **⋯**: edit, share, briefing, reverse direction, switch route and all menus.
+- At the top: **✕** closes the route (it stays saved in Routes), the **magnifier** searches for a place and **SOS** opens the emergency page.
+- On the right: where you are or the whole route, maps and layers, and 3D.
+- Tap the map to hide the card and tap again to bring it back.
+
 ## Maps and layers
 paraules: map, maps, layers, topographic, satellite, aerial photo, icgc, ign, opentopomap, change map, base map, mapas, capas, mapes, capes
 porta: capes
-Tap **Maps** (on the right of the map). You will see:
-- **Layers** on top: Strava heatmap, slopes over 30° and theoretical 112 coverage (in Catalonia).
-- **Recommended maps** for the route's country (for example ICGC in Catalonia).
-- **Worldwide** and, folded away, **maps of other countries**.
-You can turn on more than one: they stack.
+Tap the layers button (on the right of the map). You will find:
+- **The map**: a sample of each map for the area you are viewing (ICGC in Catalonia, IGN, aerial photo…) and of the worldwide ones. Tap one to switch.
+- **Layers**: **slopes over 30°** (tap 30–35°, 35–40°, 40–45° or > 45° to choose which are drawn), paths and trails, Strava heatmap and 112 coverage (in Catalonia). The slope layer comes from the terrain model: it is a guide and does not replace the avalanche bulletin.
+- **The route**: **colour by steepness** (green, under 10 %; yellow, 10–20 %; orange, 20–30 %; red, over 30 %), plans B and A+, direction arrows and tricky passages. When navigating, also the point names and weather.
+- **Profile**, **Compass** and **Download maps** for use without coverage.
+- **More options**: maps of other countries, stacking several maps, opacity, and choosing plan Bs one by one.
 
 ## 3D map
 paraules: 3d, 3D, terrain, 3d view, 3d map, tilt, rotate map, relleu, relieve, relief, rilievo
@@ -130,14 +142,14 @@ Tap **3D** (on the right of the map, below Maps): it opens on the same area you 
 - **Navigating in 3D**: enter Navigate with 3D open (or tap 3D while navigating). The map follows you and turns the way you walk, with the same junction and off-route alerts. If a wall blocks the view, it looks from higher up.
 - With **two fingers**: drag up or down to tilt it and twist them to rotate it. The red and grey arrow (shown when the map is rotated) puts north back at the top; while navigating, a second tap makes it turn with you again.
 - **2D** goes back to the normal map, in the same place.
-- It works without coverage if you have downloaded the route's maps («Download maps for use without signal», in the route's layers tab): the terrain is included. Routes downloaded before 1.28 need downloading again.
+- It works without coverage if you have downloaded the route's maps (**Maps and layers → Download maps**): the terrain is included. Routes downloaded before 1.28 need downloading again.
 - 3D uses more battery than 2D.
 
 ## Show paths and trails
 paraules: paths, trails, gr, pr, sl, footpaths, tracks, show paths, waymarks, osm, caminos, senderos, camins, senders
 porta: marca:m-cam
-The **Show paths** button, in the map's **⋯ More** menu (the white and red GR waymark) shows or hides OpenStreetMap paths and the official GR, PR and SL trails.
-- With the button on, when you leave the map still on a new area, the paths download by themselves.
+In **Maps and layers** (the layers button, on the right of the map), **Paths and trails** shows or hides OpenStreetMap paths and the official GR, PR and SL trails.
+- With the layer on, when you leave the map still on a new area, the paths download by themselves.
 - If the map is zoomed out too far, it will tell you to zoom in.
 - The areas you look at are saved so you can see them without signal.
 
@@ -147,7 +159,8 @@ porta: nav
 1. Tap **➤ Navigate** (at the bottom).
 2. The map goes full screen, north up, and follows you.
 3. If you move the map with your finger, it stops following you; tap **⦿ Follow me** to go back.
-4. **🏷️ Names** shows or hides the point names.
+4. In **Maps and layers** you can show or hide the **point names** and the **weather at the remaining points**.
+5. **SOS** opens the emergency page; the back arrow returns you to navigation.
 The app warns you if you go off route or reach a waypoint. On Android it keeps working with the screen off.
 
 ## Zoom while navigating
@@ -203,7 +216,7 @@ The **guide's technical sheet** comes out as a multi-page A4 PDF, like a hand-ma
 ## Share a route (WhatsApp or GPX)
 paraules: share, send, export, gpx, download, pass on the route, whatsapp, share route, compartir, exportar
 porta: marca:m-comp
-Tap the route card (at the top) → **📤 Share**, or on the map **⋯ More** → **📤 Share**, and choose:
+With the route open, tap **⋯** on the card at the bottom → **Share** (on a computer, the card at the top), and choose:
 - **💬 Message for clients (WhatsApp)**: a message with the day, meeting and start time, meeting point, a reminder to arrive early because the car park fills up, a simple forecast, footwear and clothing, water, food and the links to the sheet and the track (if you have already uploaded them from **Sheets**).
 - **🗺️ GPX track**: choose what to share. **Plan A** (for the GPS watch: Garmin, COROS, Suunto, Polar…), with the plan B junctions as waypoints; **a single plan B or A+**; or **all plans together**, one track per plan, for Land, Wikiloc or OsmAnd. Watches and COROS merge all the tracks in a file into one (and draw straight lines between them): to follow it, share a single plan.
 
@@ -231,6 +244,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.29**: **cleaner screen**: with a route open, a single card at the bottom (profile, plans and Navigate) that you pull up for schedule, weather, snow and sheets, and only three buttons on the right. New **Maps and layers**, with a sample of each map. **Slopes** by bands (30, 35, 40 and 45°) and **route coloured by steepness**, also in 3D. **SOS** while navigating too. New icons.
 - **1.28**: **3D map**: tap **3D** on the right of the map and the same map is laid over the terrain, with or without a route. You can search, change layers, tap plans A, B and A+ and **navigate**: the map follows you and turns with you. Also offline, with downloaded maps.
 - **1.27**: on the avalanche map, on a multi-day trek, you can pick the day (Day 1, Day 2…) to see whether each day's route crosses avalanche terrain.
 - **1.26**: **🥾 Paths and difficulty** in the schedule: SAC grade of each section, waymarked trails and a warning about unmarked paths (also in the route sheets); option to adjust time by difficulty. In Weather along your way, the freezing level and snow depth at each point. In the editor, if «the gentlest» takes too long a detour, the shortest path is used and you are told.

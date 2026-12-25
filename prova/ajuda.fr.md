@@ -20,7 +20,7 @@ Touche un résultat et la carte s'y rend. Dans l'éditeur d'itinéraires, il y a
 ## Créer un nouvel itinéraire
 paraules: créer, nouveau, nouvelle, faire un itinéraire, dessiner, tracer, planifier, randonnée, crear, nova, new route, draw
 porta: nova
-1. Touche le bouton **+ Nouvel itinéraire** de la carte → **Dessiner un nouvel itinéraire**.
+1. Ouvre **Itinéraires** (en bas) et touche **+ Nouvel itinéraire** → **Dessiner un nouvel itinéraire**. (Si tu n'as encore aucun itinéraire, le bouton est aussi sur la carte.)
 2. Cherche le lieu avec **🔍 Chercher un lieu** ou déplace la carte jusqu'à la zone.
 3. Ouvre **Outils** (à gauche) et choisis **Départ 🟢** ou **Objectif 🏁**.
 4. Touche la carte pour ajouter des points. Avec **Fast-track ⚡**, l'itinéraire suit les sentiers tout seul ; avec **À la main ✍️**, il trace des lignes droites entre les points.
@@ -33,7 +33,7 @@ Tu peux aussi commencer en chargeant un GPX avec **📂 Charger un GPX**.
 ## Charger un GPX (par exemple de Wikiloc)
 paraules: gpx, importer, charger, trace, fichier, wikiloc, kml, télécharger itinéraire, cargar, carregar, load, import, file
 porta: gpx
-1. Touche **+ Nouvel itinéraire** → **Charger un GPX** sur la carte principale (ou **📂 Charger un GPX** dans l'éditeur).
+1. Dans **Itinéraires**, touche **+ Nouvel itinéraire** → **Charger un GPX** (ou **📂 Charger un GPX** dans l'éditeur).
 2. Choisis le fichier GPX du téléphone ou de l'ordinateur.
 3. Un menu te permet de choisir ce que l'app doit faire : importer les points du GPX, calculer des points de passage automatiques, calculer des plans B et calculer le dénivelé avec le modèle de terrain.
 4. Touche **Créer** et l'itinéraire est enregistré dans **Itinéraires**.
@@ -56,7 +56,7 @@ Dans **📚 Itinéraires** (en bas), il y a tous tes itinéraires.
 ## Modifier un itinéraire
 paraules: modifier, éditer, changer, corriger, réparer, déplacer des points, editar, edit
 porta: vista:vedit
-Touche la carte de l'itinéraire (en haut) → **✏️ Modifier l'itinéraire**, ou **Plus → Modifier**.
+Avec l'itinéraire ouvert, touche **⋯** sur la fiche du bas → **Modifier l'itinéraire**. Sur ordinateur, touche la fiche du haut.
 - **Outils** : ajouter un tronçon, départ, objectif, refaire un tronçon, point de passage, supprimer un point ou un tronçon, recommencer.
 - **Plan A / plans B** : choisis ce que tu modifies avec le bouton du plan (à gauche).
 - **Fast-track ⚡ / À la main ✍️** : suivre les sentiers ou tracer des lignes droites. Dans « Quel chemin il cherche », tu choisis si le Fast-track prend le chemin **le plus court** (par défaut : le plus rapide, en préférant les sentiers balisés GR, PR et SL, ceux que tout le monde fait) ou **le plus doux** (évite les fortes pentes même s'il est plus long).
@@ -98,7 +98,7 @@ paraules: distance, temps, heures, durée, dénivelé, montée, descente, kilom�
 porta: pestanya:final
 Dans le panneau sous la carte principale, l'onglet **📏 Résumé** indique les kilomètres, les heures et le dénivelé de l'itinéraire : le total, ce que vous avez déjà fait et ce qu'il reste jusqu'à la fin (ou jusqu'au point que tu choisis). Pendant la marche, il se met à jour tout seul avec le GPS.
 Tire le panneau vers le haut pour tout voir.
-**Profil sur la carte** (aussi en navigation) : dans le menu **⋯** de la carte, **⛰️ Profil** affiche ou masque le profil altimétrique sous la carte, semi-transparent. On peut le colorer par **Ubac / adret**, **% de pente** ou **Une seule couleur**. En passant la souris ou le doigt sur le profil, tu vois ce point sur la carte, avec l'altitude, les km et la pente ; en le touchant, la carte s'y centre.
+**Profil sur la carte** (aussi en navigation) : touche le petit profil de la fiche de l'itinéraire, ou **Cartes et couches → Profil** : il affiche ou masque le profil altimétrique sous la carte, semi-transparent. On peut le colorer par **Ubac / adret**, **% de pente** ou **Une seule couleur**. En passant la souris ou le doigt sur le profil, tu vois ce point sur la carte, avec l'altitude, les km et la pente ; en le touchant, la carte s'y centre.
 
 **Toucher un plan sur la carte** : touche la ligne du plan A ou d'un plan B (ou A+) pour voir son résumé : km, dénivelé, temps de marche, d'où il part et où il rejoint, et ce que tu gagnes ou perds par rapport au plan A. Le plan touché est mis en évidence et le reste, atténué. Touche-le encore (ou ✕) pour l'enlever. Là où deux plans partagent le chemin (p. ex. un plan B qui revient par le chemin du plan A), le premier toucher choisit le plan A, le deuxième le plan B et le suivant l'enlève.
 
@@ -113,14 +113,26 @@ L'onglet **🕒 Horaire**, dans le panneau sous la carte principale, est l'horai
 - Le résumé en haut du panneau indique à quelle heure vous arriverez et, si vous êtes en retard, quel plan B vous convient et jusqu'à quelle heure vous pouvez décider. Si l'itinéraire ne tient pas en une journée, il te le dit aussi. Touche-le pour ouvrir la planification.
 - **🥾 Chemins et difficulté** (sous l'horaire) : le degré de difficulté SAC de l'itinéraire (de T1 à T6, et les via ferrata), avec une marque sur chaque tronçon T3 ou plus difficile, et les sentiers balisés que vous suivez (GR, PR…), dans l'ordre. Il t'avertit des tronçons sur des sentiers non balisés. Les données viennent d'OpenStreetMap. Si tu coches **Temps selon la difficulté du chemin**, les tronçons difficiles comptent plus de temps dans l'horaire (T3 +20 %, T4 +35 %, T5 +55 %, T6 +75 %, via ferrata +50 %, seulement sur la partie difficile) ; avec « je fais tout l'itinéraire et j'arrive à l'heure » l'arrivée ne change pas et le rythme nécessaire s'ajuste.
 
+## L'écran de l'itinéraire
+paraules: itinéraire ouvert, fiche, panneau, fermer l'itinéraire, où est, menu, boutons, écran, petit profil, plans, ruta oberta, ruta abierta, open route, card
+porta: pestanya:final
+Avec un itinéraire ouvert, la carte occupe tout l'écran. En bas se trouve la fiche de l'itinéraire : nom, km, dénivelé, heures, profil et plans.
+- Touche **A**, **B1**, **B2**… ou la ligne sur la carte pour voir chaque plan. Touche à nouveau pour ne plus le mettre en évidence.
+- **Tire la fiche vers le haut** (ou touche le nom) : Résumé, Horaire, Plans B, Météo, Neige, Sécurité et Fiches.
+- **⋯** : modifier, partager, briefing, inverser le sens, changer d'itinéraire et tous les menus.
+- En haut : **✕** ferme l'itinéraire (il reste enregistré dans Itinéraires), la **loupe** cherche un lieu et **SOS** ouvre les urgences.
+- À droite : ta position ou tout l'itinéraire, cartes et couches, et 3D.
+- Touche la carte pour cacher la fiche, et touche-la encore pour la faire revenir.
+
 ## Cartes et couches
 paraules: carte, cartes, couches, topographique, satellite, photo aérienne, icgc, ign, opentopomap, changer de carte, fond de carte, mapas, capas, mapes, layers
 porta: capes
-Touche **Cartes** (à droite de la carte). Tu verras :
-- Les **couches** par-dessus : carte de chaleur Strava, pentes de plus de 30° et couverture théorique du 112 (en Catalogne).
-- Les **cartes recommandées** pour le pays de l'itinéraire (par exemple ICGC en Catalogne).
-- **Le monde entier** et, repliées, les **cartes d'autres pays**.
-Tu peux en activer plusieurs : elles s'empilent.
+Touche le bouton des couches (à droite de la carte). Tu y trouves :
+- **La carte** : un aperçu de chaque carte de la zone regardée (ICGC en Catalogne, IGN, photo aérienne…) et de celles du monde entier. Touche-en une pour changer.
+- **Couches** : **pentes de plus de 30°** (touche 30–35°, 35–40°, 40–45° ou > 45° pour choisir lesquelles s'affichent), chemins et sentiers, carte de chaleur Strava et couverture du 112 (en Catalogne). La couche des pentes vient du modèle de terrain : elle oriente mais ne remplace pas le bulletin d'avalanches.
+- **L'itinéraire** : **couleur selon la pente** (vert, moins de 10 % ; jaune, 10–20 % ; orange, 20–30 % ; rouge, plus de 30 %), plans B et A+, flèches de sens et passages délicats. En navigation, aussi les noms et la météo des points.
+- **Profil**, **Boussole** et **Télécharger les cartes** pour partir sans réseau.
+- **Plus d'options** : cartes d'autres pays, superposer plusieurs cartes, opacité et choix des plans B un par un.
 
 ## Carte en 3D
 paraules: 3d, 3D, relief, vue 3d, carte 3d, incliner, tourner la carte, relleu, relieve, terrain, tilt, rilievo
@@ -130,14 +142,14 @@ Touche **3D** (à droite de la carte, sous Cartes) : elle s'ouvre sur la zone qu
 - **Naviguer en 3D** : entre dans Naviguer avec la 3D ouverte (ou touche 3D pendant la navigation). La carte te suit et tourne dans le sens de ta marche, avec les mêmes alertes de croisement et de sortie d'itinéraire. Si une paroi te cache, la vue se prend de plus haut.
 - Avec **deux doigts** : glisse vers le haut ou le bas pour l'incliner et tourne-les pour la faire pivoter. La flèche rouge et grise (visible quand la carte est tournée) remet le nord en haut ; en navigation, un second appui la fait de nouveau tourner avec toi.
 - **2D** revient à la carte normale, au même endroit.
-- Sans réseau, elle fonctionne si tu as téléchargé les cartes de l'itinéraire («Télécharger les cartes pour l'usage hors réseau», dans l'onglet des couches de l'itinéraire) : le relief est inclus. Les itinéraires téléchargés avant la 1.28 doivent l'être à nouveau.
+- Sans réseau, elle fonctionne si tu as téléchargé les cartes de l'itinéraire (**Cartes et couches → Télécharger les cartes**) : le relief est inclus. Les itinéraires téléchargés avant la 1.28 doivent l'être à nouveau.
 - La 3D consomme plus de batterie que la 2D.
 
 ## Afficher les sentiers
 paraules: sentiers, chemins, gr, pr, sl, pistes, afficher les sentiers, balisage, osm, caminos, camins, senders, trails, paths
 porta: marca:m-cam
-Le bouton **Afficher les sentiers**, dans le menu **⋯ Plus** de la carte (le balisage blanc et rouge des GR) affiche ou masque les chemins d'OpenStreetMap et les sentiers balisés GR, PR et SL.
-- Bouton activé, quand tu laisses la carte immobile sur une nouvelle zone, les sentiers se téléchargent tout seuls.
+Dans **Cartes et couches** (le bouton des couches, à droite de la carte), **Chemins et sentiers** affiche ou masque les chemins d'OpenStreetMap et les sentiers balisés GR, PR et SL.
+- Couche activée, quand tu laisses la carte immobile sur une nouvelle zone, les sentiers se téléchargent tout seuls.
 - Si la carte est trop dézoomée, elle te dira de zoomer.
 - Les zones que tu regardes sont enregistrées pour les voir sans réseau.
 
@@ -147,7 +159,8 @@ porta: nav
 1. Touche **➤ Naviguer** (en bas).
 2. La carte passe en plein écran, nord en haut, et te suit.
 3. Si tu déplaces la carte avec le doigt, elle arrête de te suivre ; touche **⦿ Me suivre** pour revenir.
-4. **🏷️ Noms** affiche ou masque le nom des points.
+4. Dans **Cartes et couches**, tu peux afficher ou masquer les **noms des points** et la **météo des points restants**.
+5. **SOS** ouvre les urgences ; la flèche retour te ramène à la navigation.
 L'app t'avertit si tu t'écartes de l'itinéraire ou si tu arrives à un point de passage. Sur Android, elle continue de fonctionner écran éteint.
 
 ## Zoom pendant la navigation
@@ -203,7 +216,7 @@ La **fiche technique du guide** sort en PDF A4 de plusieurs pages, comme une fic
 ## Partager un itinéraire (WhatsApp ou GPX)
 paraules: partager, envoyer, exporter, gpx, télécharger, passer l'itinéraire, whatsapp, compartir, exportar, share, export
 porta: marca:m-comp
-Touche la carte de l'itinéraire (en haut) → **📤 Partager**, ou sur la carte **⋯ Plus** → **📤 Partager**, et choisis :
+Avec l'itinéraire ouvert, touche **⋯** sur la fiche du bas → **Partager** (sur ordinateur, la fiche du haut), et choisis :
 - **💬 Message pour les clients (WhatsApp)** : un message avec le jour, l'heure du rendez-vous et du départ à pied, le point de rendez-vous, le rappel d'arriver tôt car le parking se remplit, une météo simple, les chaussures et vêtements, l'eau, la nourriture et les liens de la fiche et de la trace (si tu les as déjà mis en ligne depuis **Fiches**).
 - **🗺️ Trace GPX** : choisis ce que tu partages. **Plan A** (pour la montre GPS : Garmin, COROS, Suunto, Polar…), avec les bifurcations des plans B comme points de passage ; **un plan B ou A+** seul ; ou **tous les plans ensemble**, une trace par plan, pour Land, Wikiloc ou OsmAnd. Les montres et COROS fusionnent toutes les traces d'un fichier en une seule (et tracent des lignes droites entre elles) : pour la suivre, partage un seul plan.
 
@@ -231,6 +244,7 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.29** : **écran épuré** : avec l'itinéraire ouvert, une seule fiche en bas (profil, plans et Naviguer) à tirer pour voir l'horaire, la météo, la neige et les fiches, et seulement trois boutons à droite. Nouveau **Cartes et couches**, avec un aperçu de chaque carte. **Pentes** par tranches (30, 35, 40 et 45°) et **itinéraire coloré selon la pente**, aussi en 3D. **SOS** aussi en navigation. Nouvelles icônes.
 - **1.28** : **carte en 3D** : touche **3D** à droite de la carte et la même carte se pose sur le relief, avec ou sans itinéraire. Tu peux chercher, changer de couches, toucher les plans A, B et A+ et **naviguer** : la carte te suit et tourne avec toi. Aussi sans réseau, avec les cartes téléchargées.
 - **1.27** : sur la carte des avalanches, dans une traversée, tu peux choisir le jour (Jour 1, Jour 2…) pour voir si l'itinéraire de chaque jour passe par du terrain avalancheux.
 - **1.26** : **🥾 Chemins et difficulté** dans l'horaire : degré SAC de chaque tronçon, sentiers balisés et avertissement des sentiers non balisés (aussi dans les fiches) ; option de temps selon la difficulté. Dans Météo à votre passage, l'isotherme zéro et l'épaisseur de neige à chaque point. Dans l'éditeur, si « le plus doux » fait un trop grand détour, le chemin le plus court est pris et on te le dit.
