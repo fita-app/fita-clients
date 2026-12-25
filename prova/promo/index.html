@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fita · App de rutes de muntanya amb plans B</title>
+<meta name="description" content="Fita: crea i planifica rutes de muntanya, afegeix plans B, mira la meteo al teu pas i el perill d'allaus, i navega-les amb avisos. Per a Android, Windows i web.">
+<meta name="theme-color" content="#1f7a4d">
+<link rel="icon" href="fita-icona.png">
+<style>
+:root{--ter:#1f7a4d;--ter2:#15603b;--ac2:#e7f3ec;--pis:#17241e;--gris:#5d6862;--sor:#f5f6f3;--vora:#e3e7e3;--groc:#ffc43d;--lila:#7a3cc8;--tar:#C55A11;--verd:#2e8b57}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--pis);background:var(--sor)}
+a{color:var(--ter)}
+img,svg{display:block}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+/* capçalera */
+header{position:sticky;top:0;z-index:20;background:rgba(245,246,243,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--vora)}
+header .w{display:flex;align-items:center;gap:14px;height:62px}
+.logo{display:flex;align-items:center;gap:9px;font:800 21px/1 Inter,system-ui,sans-serif;letter-spacing:.05em;color:var(--pis);text-decoration:none}
+.logo svg{width:34px;height:34px}
+nav{display:flex;gap:4px;margin-left:auto}
+nav a{color:var(--pis);text-decoration:none;font-weight:600;font-size:14.5px;padding:8px 10px;border-radius:10px}
+nav a:hover{background:var(--ac2)}
+.idi{display:flex;border:1px solid var(--vora);border-radius:20px;overflow:hidden;background:#fff}
+.idi button{border:0;background:none;padding:6px 9px;font:600 12.5px Inter,system-ui,sans-serif;color:var(--gris);cursor:pointer}
+.idi button.on{background:var(--ter);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:9px;border:0;border-radius:14px;padding:13px 20px;font:700 16px/1.1 Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(23,36,30,.16)}
+.btn.p{background:var(--ter);color:#fff}
+.btn.s{background:#fff;color:var(--pis);box-shadow:0 0 0 1px var(--vora) inset}
+.btn small{display:block;font:500 12px/1.2 Inter,system-ui,sans-serif;opacity:.85;margin-top:3px}
+.btn .ic{font-size:22px}
+header .btn{padding:9px 14px;font-size:14px;border-radius:12px}
+@media (max-width:820px){nav{display:none}.idi{margin-left:auto}}
+@media (max-width:480px){header .btn{display:none}}
+/* portada */
+.hero{padding:56px 0 40px;background:radial-gradient(1200px 500px at 85% -10%,#d9eee2 0,transparent 60%)}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.eti{display:inline-block;background:var(--ac2);color:var(--ter2);font-weight:700;font-size:13px;padding:5px 11px;border-radius:20px;margin-bottom:14px}
+h1{font:800 clamp(34px,5vw,54px)/1.05 Inter,system-ui,sans-serif;margin:0 0 16px;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--ter)}
+.hero p.l{font-size:18.5px;color:var(--gris);margin:0 0 26px;max-width:36em}
+.desc{display:flex;flex-wrap:wrap;gap:12px}
+.mini{margin-top:16px;font-size:13.5px;color:var(--gris)}
+@media (max-width:900px){.hero .w{grid-template-columns:1fr}.hero .mob{width:250px}}
+/* mòbil */
+.mob-w{display:flex;justify-content:center}
+.mob{width:300px;max-width:82vw;aspect-ratio:9/18.5;background:#101814;border-radius:42px;padding:11px;box-shadow:0 30px 60px rgba(23,36,30,.25),0 0 0 2px #2a3a32 inset;position:relative}
+.mob .pant{width:100%;height:100%;border-radius:32px;overflow:hidden;background:#eef2ea;position:relative}
+.mob .pant>svg{width:100%;height:100%}
+.mob .not{position:absolute;top:18px;left:50%;transform:translateX(-50%);width:90px;height:22px;background:#101814;border-radius:12px;z-index:3}
+/* seccions */
+section{padding:64px 0}
+h2{font:800 clamp(28px,3.6vw,38px)/1.15 Inter,system-ui,sans-serif;margin:0 0 10px;letter-spacing:-.01em}
+.sub{color:var(--gris);font-size:17px;margin:0 0 34px;max-width:44em}
+/* característiques interactives */
+.car{display:grid;grid-template-columns:330px 1fr;gap:28px;align-items:start}
+.tabs{display:flex;flex-direction:column;gap:6px}
+.tab{display:flex;gap:12px;align-items:center;text-align:left;border:0;background:#fff;border-radius:14px;padding:12px 14px;font:600 15.5px/1.25 Inter,system-ui,sans-serif;color:var(--pis);cursor:pointer;box-shadow:0 0 0 1px var(--vora) inset;transition:background .15s,box-shadow .15s}
+.tab .e{font-size:22px;width:30px;text-align:center;flex:none}
+.tab small{display:block;font-weight:500;color:var(--gris);font-size:13px;margin-top:2px}
+.tab.on{background:var(--ter);color:#fff;box-shadow:none}
+.tab.on small{color:#d6efe0}
+.pan{background:#fff;border-radius:22px;box-shadow:0 0 0 1px var(--vora) inset;padding:26px;display:grid;grid-template-columns:1fr 250px;gap:26px;align-items:center;min-height:470px}
+.pan h3{font:800 25px/1.2 Inter,system-ui,sans-serif;margin:0 0 10px}
+.pan p{margin:0 0 14px;color:var(--gris)}
+.pan ul{margin:0;padding:0;list-style:none}
+.pan li{padding:7px 0 7px 30px;position:relative}
+.pan li:before{content:"";position:absolute;left:4px;top:13px;width:14px;height:14px;border-radius:50%;background:var(--ac2);box-shadow:0 0 0 4px #f3faf6}
+.pan li:after{content:"";position:absolute;left:8px;top:16px;width:6px;height:4px;border:solid var(--ter);border-width:0 0 2px 2px;transform:rotate(-45deg)}
+.pan .mob{width:240px;border-radius:36px;padding:9px}
+.pan .mob .pant{border-radius:28px}
+.pan .mob .not{top:15px;width:70px;height:18px}
+.fade{animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (max-width:980px){.car{grid-template-columns:1fr}.tabs{flex-direction:row;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}.tab{flex:0 0 auto}.tab small{display:none}}
+@media (max-width:720px){.pan{grid-template-columns:1fr;padding:20px}.pan .mob-w{order:-1}}
+/* demo */
+.demo{background:var(--pis);color:#fff;border-radius:26px;padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.demo h2{color:#fff}
+.demo .sub{color:#b8c6bd;margin-bottom:22px}
+.ctl{margin:0 0 16px}
+.ctl label{display:flex;justify-content:space-between;font-weight:600;font-size:14.5px;margin-bottom:6px}
+.ctl label b{color:var(--groc)}
+input[type=range]{width:100%;accent-color:var(--groc)}
+.res{background:#22332a;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:14px;justify-content:center}
+.res .xif{font:800 46px/1 Inter,system-ui,sans-serif}
+.res .lin{display:flex;justify-content:space-between;border-bottom:1px solid #33473c;padding:8px 0;font-size:15px}
+.res .lin b{font-weight:700}
+.veredicte{border-radius:14px;padding:14px 16px;font-weight:600;font-size:15px;line-height:1.4}
+.veredicte.ok{background:#1f7a4d}
+.veredicte.mal{background:#8a3b12}
+@media (max-width:820px){.demo{grid-template-columns:1fr;padding:24px}}
+/* plataformes */
+.plat{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pc{background:#fff;border-radius:22px;box-shadow:0 0 0 1px var(--vora) inset;padding:24px;display:flex;flex-direction:column;gap:12px}
+.pc .gr{font-size:38px}
+.pc h3{margin:0;font:800 21px/1.2 Inter,system-ui,sans-serif}
+.pc p{margin:0;color:var(--gris);font-size:15px}
+.pc .btn{justify-content:center;margin-top:auto}
+.ver{font-size:13px;color:var(--gris);min-height:1.2em}
+.btn.p .ver{color:#d6efe0}
+.pas{margin:4px 0 0;padding-left:20px;color:var(--gris);font-size:14px}
+.pas li{margin:3px 0}
+@media (max-width:900px){.plat{grid-template-columns:1fr}}
+/* altres */
+.gr4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.mi{background:#fff;border-radius:18px;padding:18px;box-shadow:0 0 0 1px var(--vora) inset}
+.mi .e{font-size:26px}
+.mi h4{margin:8px 0 4px;font-size:16px}
+.mi p{margin:0;color:var(--gris);font-size:14px}
+@media (max-width:900px){.gr4{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.gr4{grid-template-columns:1fr}}
+details{background:#fff;border-radius:16px;box-shadow:0 0 0 1px var(--vora) inset;padding:4px 18px;margin:0 0 10px}
+summary{cursor:pointer;font-weight:700;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:22px;line-height:1;color:var(--ter)}
+details[open] summary:after{content:"–"}
+details p{margin:0 0 16px;color:var(--gris)}
+footer{background:var(--pis);color:#b8c6bd;padding:34px 0;font-size:14px}
+footer .w{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+footer a{color:#fff}
+.cta{background:var(--ter);color:#fff;border-radius:26px;padding:36px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.cta h2{color:#fff;margin:0}
+.cta .btn.s{box-shadow:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* animacions dels dibuixos */
+.dib{stroke-dasharray:900;stroke-dashoffset:900;animation:dib 2.6s ease forwards}
+@keyframes dib{to{stroke-dashoffset:0}}
+.pols{animation:pols 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pols{50%{transform:scale(1.35);opacity:.55}}
+.entra{opacity:0;animation:entra .5s ease forwards}
+@keyframes entra{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <a class="logo" href="#"><svg viewBox="180 260 664 520" aria-hidden="true"><ellipse cx="512" cy="705" rx="160" ry="60" fill="#1f7a4d"/><ellipse cx="512" cy="618" rx="130" ry="52" fill="#1f7a4d"/><ellipse cx="512" cy="543" rx="100" ry="46" fill="#1f7a4d"/><ellipse cx="512" cy="478" rx="72" ry="40" fill="#1f7a4d"/><rect x="504" y="300" width="16" height="152" fill="#17241e"/><polygon points="520,302 640,342 520,382" fill="#ffc43d"/></svg>FITA</a>
+  <nav><a href="#funcions" data-t="nav1">Funcions</a><a href="#prova" data-t="nav2">Prova-ho</a><a href="#descarrega" data-t="nav3">Descarrega</a><a href="#preguntes" data-t="nav4">Preguntes</a></nav>
+  <div class="idi" role="group" aria-label="Idioma"><button data-l="ca" class="on">CA</button><button data-l="es">ES</button><button data-l="en">EN</button></div>
+  <a class="btn p" href="#descarrega" data-t="hdesc">Descarrega</a>
+</div></header>
+
+<div class="hero"><div class="w">
+  <div>
+    <span class="eti" data-t="eti">⛰️ Per a guies i gent de muntanya</span>
+    <h1 data-t="h1" data-h>Planifica la sortida. <em>I el pla B.</em></h1>
+    <p class="l" data-t="hl">Fita és l'app per crear rutes de muntanya, saber a quina hora passareu per cada punt, preparar les variants per si cal girar cua, i seguir-les sobre el terreny amb la meteo i el perill d'allaus a la vista.</p>
+    <div class="desc">
+      <a class="btn p" href="#" data-dl="android"><span class="ic">🤖</span><span><span data-t="bAnd">Descarrega per a Android</span><small class="ver" data-v="android">APK</small></span></a>
+      <a class="btn s" href="#" data-dl="windows"><span class="ic">🪟</span><span><span data-t="bWin">Descarrega per a Windows</span><small class="ver" data-v="windows">.exe</small></span></a>
+    </div>
+    <p class="mini"><span data-t="mini">Tens un iPhone o vols provar-la ara?</span> <a href="https://fita-app.github.io/fita-clients/app/" data-t="miniA">Obre la versió web</a></p>
+  </div>
+  <div class="mob-w"><div class="mob"><div class="not"></div><div class="pant" id="hero-pant"></div></div></div>
+</div></div>
+
+<section id="funcions"><div class="w">
+  <h2 data-t="fT">Tot el que necessites per a una sortida, en una app</h2>
+  <p class="sub" data-t="fS">Toca cada funció per veure com és.</p>
+  <div class="car">
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="pan" id="pan" role="tabpanel" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section id="prova" style="padding-top:20px"><div class="w">
+  <div class="demo">
+    <div>
+      <h2 data-t="dT">Arribareu a l'hora?</h2>
+      <p class="sub" data-t="dS">Prova com calcula Fita l'horari d'una sortida. Mou els controls.</p>
+      <div class="ctl"><label><span data-t="dKm">Distància</span><b id="o-km"></b></label><input type="range" id="i-km" min="3" max="30" step="0.5" value="14"></div>
+      <div class="ctl"><label><span data-t="dUp">Desnivell positiu</span><b id="o-up"></b></label><input type="range" id="i-up" min="100" max="2000" step="50" value="850"></div>
+      <div class="ctl"><label><span data-t="dSo">Hora de sortida</span><b id="o-so"></b></label><input type="range" id="i-so" min="300" max="720" step="15" value="510"></div>
+      <div class="ctl"><label><span data-t="dLi">Hem de ser al final abans de</span><b id="o-li"></b></label><input type="range" id="i-li" min="600" max="1260" step="15" value="960"></div>
+      <div class="ctl"><label><span data-t="dPa">Parades</span><b id="o-pa"></b></label><input type="range" id="i-pa" min="0" max="120" step="5" value="40"></div>
+    </div>
+    <div class="res">
+      <div><div style="color:#b8c6bd;font-size:14px" data-t="rArr">Arribada prevista</div><div class="xif" id="r-arr">–</div></div>
+      <div class="lin"><span data-t="rMar">Temps en marxa</span><b id="r-mar">–</b></div>
+      <div class="lin"><span data-t="rRit">Ritme per arribar just a l'hora</span><b id="r-rit">–</b></div>
+      <div class="lin"><span data-t="rLim">Hora límit al punt més alt</span><b id="r-lim">–</b></div>
+      <div class="veredicte" id="r-ver"></div>
+    </div>
+  </div>
+</div></section>
+
+<section style="padding-top:20px"><div class="w">
+  <h2 data-t="mT">I moltes coses més</h2>
+  <p class="sub" data-t="mS">Pensada per a qui guia grups, però útil per a qualsevol sortida.</p>
+  <div class="gr4" id="mes"></div>
+</div></section>
+
+<section id="descarrega"><div class="w">
+  <h2 data-t="pT">Descarrega Fita</h2>
+  <p class="sub" data-t="pS">Gratuïta per començar. Les teves rutes es guarden al dispositiu i, si vols, al núvol per tenir-les a tots els aparells.</p>
+  <div class="plat">
+    <div class="pc"><div class="gr">🤖</div><h3>Android</h3><p data-t="aP">L'app completa per al mòbil: navegació amb GPS i avisos encara que tinguis la pantalla apagada.</p>
+      <ol class="pas"><li data-t="a1">Descarrega l'APK i obre-la.</li><li data-t="a2">Si el mòbil t'ho demana, permet instal·lar apps d'aquesta font.</li><li data-t="a3">Les versions noves s'instal·len a sobre sense perdre res.</li></ol>
+      <div class="ver" data-v2="android"></div>
+      <a class="btn p" href="#" data-dl="android"><span class="ic">⬇️</span><span data-t="bAndC">Descarrega l'APK</span></a></div>
+    <div class="pc"><div class="gr">🪟</div><h3>Windows</h3><p data-t="wP">Per preparar les rutes amb calma a la pantalla gran: panell fix, menús i dreceres de teclat.</p>
+      <ol class="pas"><li data-t="w1">Descarrega l'instal·lador i obre'l.</li><li data-t="w2">El primer cop Windows avisa: «Més informació» → «Executa igualment».</li><li data-t="w3">Les rutes del núvol són les mateixes que al mòbil.</li></ol>
+      <div class="ver" data-v2="windows"></div>
+      <a class="btn p" href="#" data-dl="windows"><span class="ic">⬇️</span><span data-t="bWinC">Descarrega per a Windows</span></a></div>
+    <div class="pc"><div class="gr">🌐</div><h3 data-t="iT">Web i iPhone</h3><p data-t="iP">Sense instal·lar res, des del navegador. A l'iPhone, afegeix-la a la pantalla d'inici i s'obrirà com una app.</p>
+      <ol class="pas"><li data-t="i1">Obre la web amb Safari.</li><li data-t="i2">Compartir → «Afegeix a la pantalla d'inici».</li></ol>
+      <div class="ver"></div>
+      <a class="btn s" href="https://fita-app.github.io/fita-clients/app/"><span class="ic">↗️</span><span data-t="bWeb">Obre la versió web</span></a></div>
+  </div>
+</div></section>
+
+<section id="preguntes" style="padding-top:20px"><div class="w" style="max-width:820px">
+  <h2 data-t="qT">Preguntes</h2>
+  <div id="faq" style="margin-top:22px"></div>
+</div></section>
+
+<section style="padding-top:10px"><div class="w">
+  <div class="cta"><h2 data-t="cT">A punt per a la propera sortida?</h2>
+    <div class="desc"><a class="btn s" href="#" data-dl="android">🤖 Android</a><a class="btn s" href="#" data-dl="windows">🪟 Windows</a><a class="btn s" href="https://fita-app.github.io/fita-clients/app/">🌐 Web</a></div></div>
+</div></section>
+
+<footer><div class="w"><span>© 2026 Fita · <span data-t="peu">Fet a Catalunya, per a la muntanya.</span></span><span><a href="https://fita-app.github.io/fita-clients/app/" data-t="peuA">Obre l'app</a></span></div></footer>
+
+<script>
+"use strict";
+// ---------- textos (CA / ES / EN) ----------
+const TX={
+ca:{nav1:'Funcions',nav2:'Prova-ho',nav3:'Descarrega',nav4:'Preguntes',hdesc:'Descarrega',eti:'⛰️ Per a guies i gent de muntanya',h1:'Planifica la sortida. <em>I el pla B.</em>',hl:"Fita és l'app per crear rutes de muntanya, saber a quina hora passareu per cada punt, preparar les variants per si cal girar cua, i seguir-les sobre el terreny amb la meteo i el perill d'allaus a la vista.",bAnd:'Descarrega per a Android',bWin:'Descarrega per a Windows',mini:'Tens un iPhone o vols provar-la ara?',miniA:'Obre la versió web',fT:'Tot el que necessites per a una sortida, en una app',fS:'Toca cada funció per veure com és.',dT:"Arribareu a l'hora?",dS:"Prova com calcula Fita l'horari d'una sortida. Mou els controls.",dKm:'Distància',dUp:'Desnivell positiu',dSo:'Hora de sortida',dLi:'Hem de ser al final abans de',dPa:'Parades',rArr:'Arribada prevista',rMar:'Temps en marxa',rRit:"Ritme per arribar just a l'hora",rLim:'Hora límit al punt més alt',mT:'I moltes coses més',mS:'Pensada per a qui guia grups, però útil per a qualsevol sortida.',pT:'Descarrega Fita',pS:"Gratuïta per començar. Les teves rutes es guarden al dispositiu i, si vols, al núvol per tenir-les a tots els aparells.",aP:"L'app completa per al mòbil: navegació amb GPS i avisos encara que tinguis la pantalla apagada.",a1:"Descarrega l'APK i obre-la.",a2:"Si el mòbil t'ho demana, permet instal·lar apps d'aquesta font.",a3:"Les versions noves s'instal·len a sobre sense perdre res.",bAndC:"Descarrega l'APK",wP:'Per preparar les rutes amb calma a la pantalla gran: panell fix, menús i dreceres de teclat.',w1:"Descarrega l'instal·lador i obre'l.",w2:'El primer cop Windows avisa: «Més informació» → «Executa igualment».',w3:'Les rutes del núvol són les mateixes que al mòbil.',bWinC:'Descarrega per a Windows',iT:'Web i iPhone',iP:"Sense instal·lar res, des del navegador. A l'iPhone, afegeix-la a la pantalla d'inici i s'obrirà com una app.",i1:'Obre la web amb Safari.',i2:"Compartir → «Afegeix a la pantalla d'inici».",bWeb:'Obre la versió web',qT:'Preguntes',cT:'A punt per a la propera sortida?',peu:'Fet a Catalunya, per a la muntanya.',peuA:"Obre l'app",
+ versio:'Versió {v}',dar:'Darrera versió: {v}',
+ ok:"✅ Hi arribeu amb {m} de marge. Tot i així, Fita et dirà a cada punt si aneu bé de temps.",mal:"⚠️ Arribaríeu {m} tard. Fita t'avisaria a temps i et proposaria el pla B més curt per tornar a l'hora.",
+ kmh:'{v} km/h',hm:'{h} h {m} min',
+ F:[
+  {id:'crear',e:'✏️',t:'Crear rutes',s:'Dibuixa, enganxa a camins o importa un GPX',h:'Crea la ruta en un minut',p:"Toca el mapa i el traç s'enganxa sol als camins i senders. O carrega un GPX de Wikiloc, del rellotge o d'on vulguis.",l:["S'enganxa als camins d'OpenStreetMap","Importa GPX, KML i waypoints (també de TwoNav)","Punts de pas amb nom: P1, P2, el coll, la font…","Mapes de cada zona: ICGC, IGN, IGN França, OpenTopoMap"]},
+  {id:'plan',e:'🕒',t:"Planificar l'horari",s:'Hora de pas i hora límit a cada punt',h:"Sabràs a quina hora passareu per cada punt",p:"Amb l'hora de sortida i el vostre ritme, Fita calcula l'horari de pas i l'hora límit de cada punt: l'última hora a què hi podeu passar per arribar a temps.",l:['Distància, temps i desnivell per trams','Ritme del grup i parades','Avís si la ruta no cap en un dia','Durant la sortida, hora real contra la prevista']},
+  {id:'plansb',e:'🔀',t:'Plans B i variants',s:'Per si cal girar cua o escurçar',h:'Sempre tens un pla B preparat',p:"Afegeix variants a la ruta: dreceres, sortides a un poble o a un refugi, o un pla A+ si aneu sobrats. Al mapa es veuen tots, i en navegar Fita et pregunta a cada cruïlla quin pla seguiu.",l:["Plans B i ampliacions A+ amb colors propis","Cada pla B amb la seva hora límit","Pregunta a la cruïlla: «Pla A o pla B1?»","Toca un pla al mapa per veure'n els km i el temps"]},
+  {id:'meteo',e:'⛅',t:'Meteo al vostre pas',s:"La previsió a l'hora que passareu",h:"La meteo de cada punt, a l'hora que hi sereu",p:"No és la previsió del poble: és la del punt de la ruta a l'hora que hi passareu. Amb el vent, la pluja, la temperatura i els avisos oficials.",l:['Previsió per punt i per hora de pas','Avisos meteorològics oficials i radar','Meteo de la zona per als propers dies','Ideal per decidir l\'hora de sortida']},
+  {id:'allaus',e:'❄️',t:'Neu i allaus',s:'Butlletí, pendents i roseta de la ruta',h:"El perill d'allaus damunt de la ruta",p:"A l'hivern, Fita mostra el butlletí oficial d'allaus de la zona i el creua amb la ruta: on passeu per pendents de més de 30°, les orientacions i alçades del problema, i una roseta de la ruta.",l:['Butlletí oficial (EAWS) i problemes d\'allaus','Pendents ≥ 30°, zones de sortida i trajectòries','Roseta d\'orientacions i alçades de la ruta','Avaluator amb les teves observacions']},
+  {id:'nav',e:'➤',t:'Navegar amb avisos',s:'GPS, avisos i SOS',h:'Segueix la ruta amb la tranquil·litat dels avisos',p:"El dia de la sortida, Fita et segueix al mapa i t'avisa si et desvies, quan arribes a un punt de pas o a la cruïlla d'un pla B. A l'Android funciona amb la pantalla apagada.",l:["Avís de desviament i d'arribada a cada punt",'Funciona sense cobertura (mapes desats)','Botó SOS amb les teves coordenades','Connecta el pulsòmetre del rellotge']},
+  {id:'dies',e:'⛺',t:'Travesses de diversos dies',s:'Nits, refugis i horari de cada dia',h:'Travesses dividides en dies',p:"Fita proposa com repartir una travessa en dies d'hores semblants i busca refugis on dormir. Mou les tendes pel mapa i mira l'horari de cada dia.",l:['Proposta automàtica de dies','Tendes al mapa que pots arrossegar','Resum de la travessa: sortida i arribada de cada dia','Ajunta o treu dies quan vulguis']},
+  {id:'fitxes',e:'📄',t:'Fitxes per als clients',s:'Fitxa del client i del guia, en PDF o amb enllaç',h:'Les fitxes, fetes soles',p:"Prepara la fitxa del client i la fitxa tècnica del guia a partir de la ruta: material, horaris, meteo, pla alternatiu i telèfons. Imprimeix-la, desa-la en PDF o envia un enllaç.",l:['Fitxa del client i fitxa tècnica del guia','Mapa, perfil i plans B a la fitxa','Envia-la amb un enllaç o en PDF','El teu perfil i empresa surten sols']}
+ ],
+ M:[['☁️','Al núvol','Les rutes, al mòbil i a l\'ordinador.'],['⌚','Rellotges GPS','Exporta la ruta per a Garmin, COROS, Suunto, Polar…'],['🗺️','Mapes per zona','Tria sol el millor mapa de cada país.'],['❓','Pregunta a Fita','Un manual que respon el que busques.'],['🎨','Colors','Tria el color de cada pla.'],['📴','Sense cobertura','Les rutes i els mapes es queden desats.'],['🆘','SOS i 112','Les teves coordenades a punt.'],['🌍','5 idiomes','Català, castellà, anglès, francès i italià.']],
+ Q:[['És gratuïta?',"Sí, per començar. Al núvol pots guardar 2 rutes de franc; amb el pla de pagament tens rutes il·limitades i els tracks a les fitxes."],['Funciona sense cobertura?',"Sí. Les rutes es guarden al dispositiu i els mapes que has mirat també. Abans de sortir, mira la ruta sencera als mapes que faràs servir."],['Puc fer servir els meus GPX de Wikiloc o del rellotge?',"Sí: carrega qualsevol GPX o KML i Fita en fa una ruta. També pots exportar la ruta per al teu rellotge GPS."],['Per què Windows avisa en instal·lar-la?',"Perquè l'instal·lador encara no està signat. Toca «Més informació» i després «Executa igualment»."],['I a l\'iPhone?',"Fes servir la versió web: obre-la amb Safari i afegeix-la a la pantalla d'inici. Té les mateixes funcions, excepte els avisos amb la pantalla apagada."],['La informació d\'allaus substitueix el meu criteri?',"No. És una ajuda per preparar la sortida: no substitueix el teu criteri ni la informació oficial."]]
+},
+es:{nav1:'Funciones',nav2:'Pruébalo',nav3:'Descarga',nav4:'Preguntas',hdesc:'Descarga',eti:'⛰️ Para guías y gente de montaña',h1:'Planifica la salida. <em>Y el plan B.</em>',hl:'Fita es la app para crear rutas de montaña, saber a qué hora pasaréis por cada punto, preparar las variantes por si hay que darse la vuelta, y seguirlas sobre el terreno con la meteo y el peligro de aludes a la vista.',bAnd:'Descarga para Android',bWin:'Descarga para Windows',mini:'¿Tienes un iPhone o quieres probarla ya?',miniA:'Abre la versión web',fT:'Todo lo que necesitas para una salida, en una app',fS:'Toca cada función para ver cómo es.',dT:'¿Llegaréis a la hora?',dS:'Prueba cómo calcula Fita el horario de una salida. Mueve los controles.',dKm:'Distancia',dUp:'Desnivel positivo',dSo:'Hora de salida',dLi:'Tenemos que estar al final antes de las',dPa:'Paradas',rArr:'Llegada prevista',rMar:'Tiempo en marcha',rRit:'Ritmo para llegar justo a la hora',rLim:'Hora límite en el punto más alto',mT:'Y mucho más',mS:'Pensada para quien guía grupos, pero útil para cualquier salida.',pT:'Descarga Fita',pS:'Gratuita para empezar. Tus rutas se guardan en el dispositivo y, si quieres, en la nube para tenerlas en todos tus aparatos.',aP:'La app completa para el móvil: navegación con GPS y avisos aunque tengas la pantalla apagada.',a1:'Descarga el APK y ábrelo.',a2:'Si el móvil te lo pide, permite instalar apps de esta fuente.',a3:'Las versiones nuevas se instalan encima sin perder nada.',bAndC:'Descarga el APK',wP:'Para preparar las rutas con calma en la pantalla grande: panel fijo, menús y atajos de teclado.',w1:'Descarga el instalador y ábrelo.',w2:'La primera vez Windows avisa: «Más información» → «Ejecutar de todas formas».',w3:'Las rutas de la nube son las mismas que en el móvil.',bWinC:'Descarga para Windows',iT:'Web e iPhone',iP:'Sin instalar nada, desde el navegador. En el iPhone, añádela a la pantalla de inicio y se abrirá como una app.',i1:'Abre la web con Safari.',i2:'Compartir → «Añadir a pantalla de inicio».',bWeb:'Abre la versión web',qT:'Preguntas',cT:'¿A punto para la próxima salida?',peu:'Hecho en Cataluña, para la montaña.',peuA:'Abre la app',
+ versio:'Versión {v}',dar:'Última versión: {v}',
+ ok:'✅ Llegáis con {m} de margen. Aun así, Fita te dirá en cada punto si vais bien de tiempo.',mal:'⚠️ Llegaríais {m} tarde. Fita te avisaría a tiempo y te propondría el plan B más corto para volver a la hora.',
+ kmh:'{v} km/h',hm:'{h} h {m} min',
+ F:[
+  {id:'crear',e:'✏️',t:'Crear rutas',s:'Dibuja, ajusta a caminos o importa un GPX',h:'Crea la ruta en un minuto',p:'Toca el mapa y el trazo se ajusta solo a caminos y senderos. O carga un GPX de Wikiloc, del reloj o de donde quieras.',l:['Se ajusta a los caminos de OpenStreetMap','Importa GPX, KML y waypoints (también de TwoNav)','Puntos de paso con nombre: P1, P2, el collado, la fuente…','Mapas de cada zona: ICGC, IGN, IGN Francia, OpenTopoMap']},
+  {id:'plan',e:'🕒',t:'Planificar el horario',s:'Hora de paso y hora límite en cada punto',h:'Sabrás a qué hora pasaréis por cada punto',p:'Con la hora de salida y vuestro ritmo, Fita calcula el horario de paso y la hora límite de cada punto: la última hora a la que podéis pasar para llegar a tiempo.',l:['Distancia, tiempo y desnivel por tramos','Ritmo del grupo y paradas','Aviso si la ruta no cabe en un día','Durante la salida, hora real frente a la prevista']},
+  {id:'plansb',e:'🔀',t:'Planes B y variantes',s:'Por si hay que darse la vuelta o acortar',h:'Siempre tienes un plan B preparado',p:'Añade variantes a la ruta: atajos, salidas a un pueblo o a un refugio, o un plan A+ si vais sobrados. En el mapa se ven todos, y al navegar Fita te pregunta en cada cruce qué plan seguís.',l:['Planes B y ampliaciones A+ con colores propios','Cada plan B con su hora límite','Pregunta en el cruce: «¿Plan A o plan B1?»','Toca un plan en el mapa para ver sus km y su tiempo']},
+  {id:'meteo',e:'⛅',t:'Meteo a vuestro paso',s:'La previsión a la hora que pasaréis',h:'La meteo de cada punto, a la hora que estaréis allí',p:'No es la previsión del pueblo: es la del punto de la ruta a la hora que pasaréis. Con el viento, la lluvia, la temperatura y los avisos oficiales.',l:['Previsión por punto y por hora de paso','Avisos meteorológicos oficiales y radar','Meteo de la zona para los próximos días','Ideal para decidir la hora de salida']},
+  {id:'allaus',e:'❄️',t:'Nieve y aludes',s:'Boletín, pendientes y rosa de la ruta',h:'El peligro de aludes sobre la ruta',p:'En invierno, Fita muestra el boletín oficial de aludes de la zona y lo cruza con la ruta: dónde pasáis por pendientes de más de 30°, las orientaciones y altitudes del problema, y una rosa de la ruta.',l:['Boletín oficial (EAWS) y problemas de aludes','Pendientes ≥ 30°, zonas de salida y trayectorias','Rosa de orientaciones y altitudes de la ruta','Avaluator con tus observaciones']},
+  {id:'nav',e:'➤',t:'Navegar con avisos',s:'GPS, avisos y SOS',h:'Sigue la ruta con la tranquilidad de los avisos',p:'El día de la salida, Fita te sigue en el mapa y te avisa si te desvías, cuando llegas a un punto de paso o al cruce de un plan B. En Android funciona con la pantalla apagada.',l:['Aviso de desvío y de llegada a cada punto','Funciona sin cobertura (mapas guardados)','Botón SOS con tus coordenadas','Conecta el pulsómetro del reloj']},
+  {id:'dies',e:'⛺',t:'Travesías de varios días',s:'Noches, refugios y horario de cada día',h:'Travesías divididas en días',p:'Fita propone cómo repartir una travesía en días de horas parecidas y busca refugios donde dormir. Mueve las tiendas por el mapa y mira el horario de cada día.',l:['Propuesta automática de días','Tiendas en el mapa que puedes arrastrar','Resumen de la travesía: salida y llegada de cada día','Une o quita días cuando quieras']},
+  {id:'fitxes',e:'📄',t:'Fichas para los clientes',s:'Ficha del cliente y del guía, en PDF o con enlace',h:'Las fichas, hechas solas',p:'Prepara la ficha del cliente y la ficha técnica del guía a partir de la ruta: material, horarios, meteo, plan alternativo y teléfonos. Imprímela, guárdala en PDF o envía un enlace.',l:['Ficha del cliente y ficha técnica del guía','Mapa, perfil y planes B en la ficha','Envíala con un enlace o en PDF','Tu perfil y empresa salen solos']}
+ ],
+ M:[['☁️','En la nube','Las rutas, en el móvil y en el ordenador.'],['⌚','Relojes GPS','Exporta la ruta para Garmin, COROS, Suunto, Polar…'],['🗺️','Mapas por zona','Elige solo el mejor mapa de cada país.'],['❓','Pregunta a Fita','Un manual que responde lo que buscas.'],['🎨','Colores','Elige el color de cada plan.'],['📴','Sin cobertura','Las rutas y los mapas se quedan guardados.'],['🆘','SOS y 112','Tus coordenadas a punto.'],['🌍','5 idiomas','Catalán, castellano, inglés, francés e italiano.']],
+ Q:[['¿Es gratuita?','Sí, para empezar. En la nube puedes guardar 2 rutas gratis; con el plan de pago tienes rutas ilimitadas y los tracks en las fichas.'],['¿Funciona sin cobertura?','Sí. Las rutas se guardan en el dispositivo y los mapas que has mirado también. Antes de salir, mira la ruta entera en los mapas que vayas a usar.'],['¿Puedo usar mis GPX de Wikiloc o del reloj?','Sí: carga cualquier GPX o KML y Fita hace una ruta. También puedes exportar la ruta para tu reloj GPS.'],['¿Por qué Windows avisa al instalarla?','Porque el instalador aún no está firmado. Toca «Más información» y después «Ejecutar de todas formas».'],['¿Y en el iPhone?','Usa la versión web: ábrela con Safari y añádela a la pantalla de inicio. Tiene las mismas funciones, excepto los avisos con la pantalla apagada.'],['¿La información de aludes sustituye mi criterio?','No. Es una ayuda para preparar la salida: no sustituye tu criterio ni la información oficial.']]
+},
+en:{nav1:'Features',nav2:'Try it',nav3:'Download',nav4:'FAQ',hdesc:'Download',eti:'⛰️ For mountain guides and hikers',h1:'Plan the hike. <em>And plan B.</em>',hl:'Fita is the app to create mountain routes, know what time you will reach each point, prepare the alternatives in case you need to turn back, and follow them on the ground with the weather and avalanche danger in view.',bAnd:'Download for Android',bWin:'Download for Windows',mini:'Got an iPhone or want to try it now?',miniA:'Open the web version',fT:'Everything you need for a day out, in one app',fS:'Tap each feature to see what it looks like.',dT:'Will you make it in time?',dS:'Try how Fita works out the schedule of a hike. Move the controls.',dKm:'Distance',dUp:'Elevation gain',dSo:'Start time',dLi:'We must be at the end before',dPa:'Breaks',rArr:'Expected arrival',rMar:'Moving time',rRit:'Pace to arrive just in time',rLim:'Turn-back time at the highest point',mT:'And much more',mS:'Designed for people who guide groups, but useful for any hike.',pT:'Download Fita',pS:'Free to start. Your routes are saved on the device and, if you like, in the cloud to have them on every device.',aP:'The full app for your phone: GPS navigation and alerts even with the screen off.',a1:'Download the APK and open it.',a2:'If your phone asks, allow installing apps from this source.',a3:'New versions install on top without losing anything.',bAndC:'Download the APK',wP:'To prepare routes calmly on a big screen: fixed panel, menus and keyboard shortcuts.',w1:'Download the installer and open it.',w2:'The first time Windows warns you: «More info» → «Run anyway».',w3:'Your cloud routes are the same as on your phone.',bWinC:'Download for Windows',iT:'Web and iPhone',iP:'Nothing to install, right in the browser. On iPhone, add it to the home screen and it opens like an app.',i1:'Open the website in Safari.',i2:'Share → «Add to Home Screen».',bWeb:'Open the web version',qT:'FAQ',cT:'Ready for your next hike?',peu:'Made in Catalonia, for the mountains.',peuA:'Open the app',
+ versio:'Version {v}',dar:'Latest version: {v}',
+ ok:'✅ You arrive with {m} to spare. Even so, Fita will tell you at each point whether you are on time.',mal:'⚠️ You would arrive {m} late. Fita would warn you in time and suggest the shortest plan B to be back on time.',
+ kmh:'{v} km/h',hm:'{h} h {m} min',
+ F:[
+  {id:'crear',e:'✏️',t:'Create routes',s:'Draw, snap to paths or import a GPX',h:'Create the route in a minute',p:'Tap the map and the line snaps to paths and trails by itself. Or load a GPX from Wikiloc, your watch or anywhere.',l:['Snaps to OpenStreetMap paths','Imports GPX, KML and waypoints (also from TwoNav)','Named waypoints: P1, P2, the pass, the spring…','Maps for each area: ICGC, IGN, IGN France, OpenTopoMap']},
+  {id:'plan',e:'🕒',t:'Plan the schedule',s:'Passing time and turn-back time at each point',h:'Know what time you will reach each point',p:'With the start time and your pace, Fita works out the passing time and the turn-back time at each point: the latest time you can pass it and still arrive on time.',l:['Distance, time and elevation by section','Group pace and breaks','Warning if the route does not fit in a day','During the hike, real time versus planned']},
+  {id:'plansb',e:'🔀',t:'Plan Bs and variants',s:'In case you need to turn back or cut it short',h:'Always have a plan B ready',p:'Add variants to the route: shortcuts, exits to a village or a hut, or a plan A+ if you have time to spare. The map shows them all, and while navigating Fita asks at each junction which plan you are following.',l:['Plan Bs and A+ extensions with their own colours','Each plan B with its turn-back time','Question at the junction: «Plan A or plan B1?»','Tap a plan on the map to see its km and time']},
+  {id:'meteo',e:'⛅',t:'Weather along your way',s:'The forecast at the time you pass',h:'The weather at each point, at the time you will be there',p:'Not the forecast for the village: the forecast for each point of the route at the time you pass it. With wind, rain, temperature and official warnings.',l:['Forecast per point and passing time','Official weather warnings and radar','Area forecast for the coming days','Great for choosing the start time']},
+  {id:'allaus',e:'❄️',t:'Snow and avalanches',s:'Bulletin, slopes and route rose',h:'Avalanche danger on top of your route',p:'In winter, Fita shows the official avalanche bulletin for the area and crosses it with your route: where you cross slopes steeper than 30°, the aspects and elevations of the problem, and a route rose.',l:['Official bulletin (EAWS) and avalanche problems','Slopes ≥ 30°, release zones and runout paths','Aspect and elevation rose of the route','Avaluator with your field observations']},
+  {id:'nav',e:'➤',t:'Navigate with alerts',s:'GPS, alerts and SOS',h:'Follow the route with peace of mind',p:'On the day, Fita follows you on the map and warns you if you go off route, when you reach a waypoint or a plan B junction. On Android it works with the screen off.',l:['Off-route and waypoint alerts','Works without coverage (saved maps)','SOS button with your coordinates','Connect your watch heart-rate monitor']},
+  {id:'dies',e:'⛺',t:'Multi-day treks',s:'Nights, huts and each day\'s schedule',h:'Treks split into days',p:'Fita suggests how to split a trek into days of similar hours and looks for huts to sleep in. Drag the tents on the map and check each day\'s schedule.',l:['Automatic day suggestion','Tents on the map you can drag','Trek summary: start and arrival of each day','Join or remove days whenever you like']},
+  {id:'fitxes',e:'📄',t:'Sheets for clients',s:'Client and guide sheets, as PDF or a link',h:'Route sheets, done for you',p:'Prepare the client sheet and the guide\'s technical sheet from the route: gear, schedule, weather, alternative plan and phone numbers. Print it, save it as a PDF or send a link.',l:['Client sheet and guide technical sheet','Map, profile and plan Bs in the sheet','Send it as a link or a PDF','Your profile and company appear automatically']}
+ ],
+ M:[['☁️','In the cloud','Your routes, on phone and computer.'],['⌚','GPS watches','Export the route for Garmin, COROS, Suunto, Polar…'],['🗺️','Maps by area','Picks the best map for each country.'],['❓','Ask Fita','A manual that answers what you look for.'],['🎨','Colours','Choose the colour of each plan.'],['📴','No coverage','Routes and maps stay saved.'],['🆘','SOS and 112','Your coordinates ready.'],['🌍','5 languages','Catalan, Spanish, English, French and Italian.']],
+ Q:[['Is it free?','Yes, to start. You can store 2 routes in the cloud for free; with the paid plan you get unlimited routes and tracks in the route sheets.'],['Does it work without coverage?','Yes. Routes are saved on the device and so are the maps you have looked at. Before you go, look at the whole route on the maps you will use.'],['Can I use my GPX files from Wikiloc or my watch?','Yes: load any GPX or KML and Fita turns it into a route. You can also export the route for your GPS watch.'],['Why does Windows warn me when installing?','Because the installer is not signed yet. Tap «More info» and then «Run anyway».'],['What about iPhone?','Use the web version: open it in Safari and add it to the home screen. It has the same features, except alerts with the screen off.'],['Does the avalanche information replace my judgement?','No. It helps you prepare the outing: it does not replace your judgement or the official information.']]
+}};
+let L=(()=>{ try{ const s=localStorage.getItem('fita-web-idioma'); if(TX[s]) return s; }catch(e){} const n=(navigator.language||'ca').slice(0,2); return TX[n]?n:'ca'; })();
+const T=k=>TX[L][k]||TX.ca[k]||k, F=(s,o)=>s.replace(/\{(\w+)\}/g,(_,k)=>o[k]);
+// ---------- descàrregues (fitxers públics al repositori fita-clients) ----------
+const REPO='fita-app/fita-clients', DL={android:{tag:'descarrega-android',f:'Fita.apk'},windows:{tag:'descarrega-windows',f:'Fita-Windows.exe'}}, VER={};
+for(const k in DL) DL[k].url=`https://github.com/${REPO}/releases/download/${DL[k].tag}/${DL[k].f}`;
+function posaDescarregues(){ document.querySelectorAll('[data-dl]').forEach(a=>a.href=DL[a.dataset.dl].url);
+  document.querySelectorAll('[data-v]').forEach(e=>{ const v=VER[e.dataset.v]; e.textContent=v?F(T('versio'),{v}):(e.dataset.v==='android'?'APK':'.exe'); });
+  document.querySelectorAll('[data-v2]').forEach(e=>{ const v=VER[e.dataset.v2]; e.textContent=v?F(T('dar'),{v}):''; }); }
+for(const k in DL) fetch(`https://api.github.com/repos/${REPO}/releases/tags/${DL[k].tag}`).then(r=>r.ok?r.json():null).then(j=>{ const m=j&&/(\d+\.\d+(?:\.\d+)?)/.exec(j.name||''); if(m){ VER[k]=m[1]; posaDescarregues(); } }).catch(()=>{});
+// ---------- dibuixos (SVG) ----------
+const FONS=`<rect width="300" height="620" fill="#eaf0e4"/><g fill="none" stroke="#c9d8bf" stroke-width="1.2">${[0,1,2,3,4,5,6,7,8].map(i=>`<path d="M-20 ${90+i*62} C 60 ${60+i*62}, 120 ${130+i*62}, 200 ${92+i*62} S 300 ${70+i*62}, 330 ${100+i*62}"/>`).join('')}</g><path d="M40 0 C 70 120 30 220 90 330 S 120 520 70 620" stroke="#a9cde6" stroke-width="3" fill="none"/>`;
+const BARRA=(t,s)=>`<g><rect x="14" y="52" width="272" height="46" rx="23" fill="#fff" filter="url(#om)"/><text x="34" y="80" font-size="17">🥾</text><text x="60" y="73" font-size="13" font-weight="700" fill="#17241e">${t}</text><text x="60" y="88" font-size="10" fill="#66706b">${s}</text></g>`;
+const DEFS=`<defs><filter id="om" x="-20%" y="-40%" width="140%" height="180%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity=".18"/></filter></defs>`;
+const PT=(x,y,n,c='#17241e')=>`<g><circle cx="${x}" cy="${y}" r="7" fill="#fff" stroke="${c}" stroke-width="3"/><text x="${x+11}" y="${y-8}" font-size="12" font-weight="800" fill="#17241e" stroke="#fff" stroke-width="3" paint-order="stroke">${n}</text></g>`;
+const RUTA_A='M70 540 C 90 470 140 460 150 410 S 120 320 170 280 S 230 200 210 150';
+const TENDA=(x,y)=>`<g transform="translate(${x},${y})"><circle r="13" fill="#1f2d55" stroke="#fff" stroke-width="2"/><circle cx="-5" cy="-6" r="1" fill="#fff"/><circle cx="4" cy="-5" r="3" fill="#fde68a"/><circle cx="5.4" cy="-6.2" r="2.6" fill="#1f2d55"/><path d="M-7 7 0-4 7 7Z" fill="#f59e3b"/></g>`;
+const SC={
+ hero:()=>`<svg viewBox="0 0 300 620">${DEFS}${FONS}
+  <path d="M150 410 C 200 430 230 470 250 540" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M150 410 C 200 430 230 470 250 540" fill="none" stroke="${'#C55A11'}" stroke-width="4" stroke-dasharray="9 7" stroke-linecap="round"/>
+  <path d="${RUTA_A}" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path class="dib" d="${RUTA_A}" fill="none" stroke="#7a3cc8" stroke-width="5" stroke-linecap="round"/>
+  ${PT(150,410,'P1')}${PT(170,280,'P2')}${PT(210,150,'Cim')}<text x="232" y="560" font-size="11" font-weight="800" fill="#C55A11" stroke="#fff" stroke-width="3" paint-order="stroke">B1</text>
+  <circle class="pols" cx="120" cy="470" r="13" fill="#1a73e8" opacity=".25"/><circle cx="120" cy="470" r="7" fill="#1a73e8" stroke="#fff" stroke-width="2.5"/>
+  ${BARRA('Puig de Sant Miquel','12,4 km · 4 h 10 · +860 m')}
+  <g class="entra" style="animation-delay:1.8s"><rect x="14" y="470" width="272" height="128" rx="18" fill="#fff" filter="url(#om)"/><text x="30" y="496" font-size="12" font-weight="800" fill="#17241e">🔀 Cruïlla del pla B1 a 300 m</text><text x="30" y="514" font-size="10.5" fill="#66706b">Aneu 20 min tard. El pla B1 us estalvia 1 h 15.</text>
+  <rect x="30" y="530" width="114" height="44" rx="12" fill="#7a3cc8"/><text x="87" y="557" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Pla A</text><rect x="156" y="530" width="114" height="44" rx="12" fill="#C55A11"/><text x="213" y="557" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Pla B1</text></g></svg>`,
+ crear:()=>`<svg viewBox="0 0 300 620">${DEFS}${FONS}<path d="M60 560 L 100 480 L 160 470 L 150 380 L 200 320 L 190 230 L 230 160" fill="none" stroke="#e5e9e3" stroke-width="4" stroke-dasharray="2 6"/>
+  <path d="M60 560 C 80 520 90 490 100 480 S 150 480 160 470 S 140 400 150 380 S 190 340 200 320 S 180 250 190 230 S 220 175 230 160" fill="none" stroke="#fff" stroke-width="8"/><path class="dib" d="M60 560 C 80 520 90 490 100 480 S 150 480 160 470 S 140 400 150 380 S 190 340 200 320 S 180 250 190 230 S 220 175 230 160" fill="none" stroke="#1d4ed8" stroke-width="5" stroke-linecap="round"/>
+  ${PT(100,480,'P1')}${PT(150,380,'P2')}${PT(190,230,'Coll')}<g class="entra" style="animation-delay:2.2s"><circle cx="230" cy="160" r="9" fill="#d63a2b" stroke="#fff" stroke-width="3"/><text x="244" y="150" font-size="16">👆</text></g>
+  ${BARRA('Ruta nova','Toca el mapa per afegir punts')}<g><rect x="14" y="540" width="272" height="60" rx="16" fill="#fff" filter="url(#om)"/><text x="34" y="567" font-size="12" font-weight="700" fill="#17241e">✏️ Dibuixar  ·  📂 GPX  ·  📍 Punts</text><text x="34" y="586" font-size="10.5" fill="#66706b">S'enganxa sol als camins</text></g></svg>`,
+ plan:()=>{ const f=[['Sortida','08:30','—'],['P1 · Font','09:25','11:40'],['P2 · Coll','10:50','13:05'],['Cim','11:35','13:50'],['P3 · Refugi','12:40','14:55'],['Final','14:20','16:30']];
+  return `<svg viewBox="0 0 300 620">${DEFS}<rect width="300" height="620" fill="#f5f6f3"/>${BARRA('Puig de Sant Miquel','Horari de la sortida')}
+  <rect x="14" y="112" width="272" height="64" rx="16" fill="#1f7a4d"/><text x="30" y="138" font-size="11" fill="#d6efe0">Arribada prevista</text><text x="30" y="164" font-size="24" font-weight="800" fill="#fff">14:20</text><text x="270" y="158" font-size="11" fill="#d6efe0" text-anchor="end">2 h 10 de marge</text>
+  <rect x="14" y="188" width="272" height="${f.length*52+42}" rx="16" fill="#fff" filter="url(#om)"/><text x="30" y="214" font-size="10" font-weight="700" fill="#66706b">PUNT</text><text x="190" y="214" font-size="10" font-weight="700" fill="#66706b" text-anchor="end">PAS</text><text x="270" y="214" font-size="10" font-weight="700" fill="#b7791f" text-anchor="end">LÍMIT</text>
+  ${f.map((r,i)=>`<g class="entra" style="animation-delay:${.15*i}s"><line x1="30" x2="270" y1="${226+i*52}" y2="${226+i*52}" stroke="#eef1ee"/><text x="30" y="${256+i*52}" font-size="13" font-weight="600" fill="#17241e">${r[0]}</text><text x="190" y="${256+i*52}" font-size="13" font-weight="700" fill="#17241e" text-anchor="end">${r[1]}</text><text x="270" y="${256+i*52}" font-size="13" font-weight="700" fill="#b7791f" text-anchor="end">${r[2]}</text></g>`).join('')}</svg>`; },
+ plansb:()=>`<svg viewBox="0 0 300 620">${DEFS}${FONS}
+  <path d="M150 410 C 210 420 240 470 256 540" fill="none" stroke="#fff" stroke-width="7"/><path class="dib" d="M150 410 C 210 420 240 470 256 540" fill="none" stroke="#C55A11" stroke-width="4" stroke-dasharray="9 7"/>
+  <path d="M170 280 C 110 300 70 360 60 440" fill="none" stroke="#fff" stroke-width="7"/><path class="dib" style="animation-delay:.4s" d="M170 280 C 110 300 70 360 60 440" fill="none" stroke="#C55A11" stroke-width="4" stroke-dasharray="9 7"/>
+  <path d="M210 150 C 250 130 270 110 280 80" fill="none" stroke="#fff" stroke-width="7"/><path class="dib" style="animation-delay:.8s" d="M210 150 C 250 130 270 110 280 80" fill="none" stroke="#2e8b57" stroke-width="4" stroke-dasharray="1.5 6" stroke-linecap="round"/>
+  <path d="${RUTA_A}" fill="none" stroke="#fff" stroke-width="8"/><path d="${RUTA_A}" fill="none" stroke="#7a3cc8" stroke-width="5"/>
+  ${PT(150,410,'P1')}${PT(170,280,'P2')}${PT(210,150,'Cim')}<text x="238" y="520" font-size="12" font-weight="800" fill="#C55A11" stroke="#fff" stroke-width="3" paint-order="stroke">B1</text><text x="40" y="430" font-size="12" font-weight="800" fill="#C55A11" stroke="#fff" stroke-width="3" paint-order="stroke">B2</text><text x="252" y="104" font-size="12" font-weight="800" fill="#2e8b57" stroke="#fff" stroke-width="3" paint-order="stroke">A+</text>
+  ${BARRA('Puig de Sant Miquel','Pla A + 2 plans B + 1 A+')}
+  <g class="entra" style="animation-delay:1.4s"><rect x="14" y="520" width="272" height="80" rx="16" fill="#fff" filter="url(#om)"/><text x="30" y="546" font-size="12.5" font-weight="800" fill="#C55A11">Pla B1 · sortida a Sant Antoni</text><text x="30" y="566" font-size="11" fill="#17241e">3,2 km · 1 h 05 · −420 m</text><text x="30" y="584" font-size="11" font-weight="700" fill="#b7791f">Decidiu-ho abans de les 12:10</text></g></svg>`,
+ meteo:()=>{ const m=[[150,410,'09:25','☀️','8°'],[170,280,'10:50','⛅','6°'],[210,150,'11:35','🌬️','3° · 45 km/h']];
+  return `<svg viewBox="0 0 300 620">${DEFS}${FONS}<path d="${RUTA_A}" fill="none" stroke="#fff" stroke-width="8"/><path d="${RUTA_A}" fill="none" stroke="#7a3cc8" stroke-width="5"/>
+  ${m.map((q,i)=>`<g class="entra" style="animation-delay:${.35*i}s"><circle cx="${q[0]}" cy="${q[1]}" r="6" fill="#fff" stroke="#17241e" stroke-width="3"/><rect x="${q[0]-(i==2?150:14)}" y="${q[1]-58}" width="${i==2?134:104}" height="44" rx="12" fill="#fff" filter="url(#om)"/><text x="${q[0]-(i==2?142:6)}" y="${q[1]-30}" font-size="18">${q[3]}</text><text x="${q[0]-(i==2?116:20)+(i==2?0:0)+26}" y="${q[1]-38}" font-size="10" fill="#66706b">${q[2]}</text><text x="${q[0]-(i==2?116:20)+26}" y="${q[1]-23}" font-size="12" font-weight="800" fill="#17241e">${q[4]}</text></g>`).join('')}
+  ${BARRA('Meteo al vostre pas','Dissabte · sortida 08:30')}<g class="entra" style="animation-delay:1.2s"><rect x="14" y="520" width="272" height="80" rx="16" fill="#fff" filter="url(#om)"/><text x="30" y="546" font-size="12.5" font-weight="800" fill="#b7791f">⚠️ Avís groc per vent</text><text x="30" y="566" font-size="11" fill="#17241e">Ratxes de 60 km/h a partir de les 14 h</text><text x="30" y="584" font-size="11" fill="#66706b">Sortiu abans: al cim cap a les 11:00</text></g></svg>`; },
+ allaus:()=>`<svg viewBox="0 0 300 620">${DEFS}<rect width="300" height="620" fill="#f1f3f0"/><g opacity=".75"><path d="M120 220 C 180 200 230 260 250 330 C 200 360 150 330 120 280 Z" fill="#f6d548"/><path d="M150 240 C 190 230 220 270 230 320 C 200 330 170 310 150 280 Z" fill="#f08a24"/><path d="M175 255 C 195 255 210 280 212 305 C 195 305 180 290 175 270 Z" fill="#c43b7a"/><path d="M40 380 C 80 360 110 400 120 450 C 80 460 50 430 40 400 Z" fill="#f6d548"/></g>
+  <path d="M60 560 C 90 480 110 430 140 380 S 190 300 200 240 S 220 160 230 120" fill="none" stroke="#fff" stroke-width="8"/><path d="M60 560 C 90 480 110 430 140 380 S 190 300 200 240 S 220 160 230 120" fill="none" stroke="#7a3cc8" stroke-width="5"/>
+  ${BARRA('❄️ Neu i allaus','Butlletí ICGC · perill 3 marcat')}
+  <g transform="translate(64,190)"><circle r="46" fill="#fff" filter="url(#om)"/>${[0,45,90,135,180,225,270,315].map(a=>`<line x1="0" y1="0" x2="${(42*Math.sin(a*Math.PI/180)).toFixed(1)}" y2="${(-42*Math.cos(a*Math.PI/180)).toFixed(1)}" stroke="#c9cfca"/>`).join('')}<circle r="28" fill="none" stroke="#c9cfca"/><circle r="14" fill="none" stroke="#c9cfca"/><path d="M0 0 L-16 -38 A42 42 0 0 1 16 -38 Z" fill="#f08a24" opacity=".8"/><path d="M0 0 L16 -38 A42 42 0 0 1 38 -16 Z" fill="#f6d548" opacity=".8"/><circle cx="-6" cy="-22" r="4" fill="#17241e"/><circle cx="12" cy="-18" r="4" fill="#17241e"/><text y="-50" font-size="9" font-weight="800" text-anchor="middle">N</text></g>
+  <g class="entra" style="animation-delay:.6s"><rect x="14" y="470" width="272" height="128" rx="16" fill="#fff" filter="url(#om)"/><rect x="30" y="488" width="34" height="34" rx="8" fill="#f08a24"/><text x="47" y="511" font-size="16" font-weight="800" fill="#fff" text-anchor="middle">3</text><text x="74" y="502" font-size="12.5" font-weight="800" fill="#17241e">Neu ventada · N-NE</text><text x="74" y="518" font-size="10.5" fill="#66706b">per sobre de 2.200 m</text><text x="30" y="548" font-size="11" fill="#17241e">La ruta passa 650 m per pendents ≥ 30°</text><text x="30" y="568" font-size="11" fill="#17241e">en orientacions del problema.</text><text x="30" y="586" font-size="10.5" font-weight="700" fill="#b42318">Valoreu el pla B1 per la carena sud.</text></g></svg>`,
+ nav:()=>`<svg viewBox="0 0 300 620">${DEFS}${FONS}<path d="${RUTA_A}" fill="none" stroke="#fff" stroke-width="8"/><path d="${RUTA_A}" fill="none" stroke="#7a3cc8" stroke-width="5"/><path d="M70 540 C 90 470 140 460 150 410" fill="none" stroke="#8f9894" stroke-width="5.5"/>
+  ${PT(170,280,'P2')}${PT(210,150,'Cim')}<g transform="translate(150,410)"><circle class="pols" r="16" fill="#1a73e8" opacity=".25"/><path d="M0 -12 L9 10 L0 5 L-9 10 Z" fill="#1a73e8" stroke="#fff" stroke-width="2"/></g>
+  <g><rect x="14" y="52" width="272" height="70" rx="18" fill="#1f7a4d"/><text x="30" y="80" font-size="11" fill="#d6efe0">Següent: P2 · Coll</text><text x="30" y="106" font-size="22" font-weight="800" fill="#fff">1,4 km · 35 min</text><text x="270" y="102" font-size="11" fill="#d6efe0" text-anchor="end">A l'hora ✓</text></g>
+  <g class="entra" style="animation-delay:.8s"><rect x="14" y="140" width="272" height="56" rx="16" fill="#fff" filter="url(#om)"/><text x="30" y="164" font-size="12" font-weight="800" fill="#b42318">↩️ T'estàs desviant de la ruta</text><text x="30" y="182" font-size="10.5" fill="#66706b">El camí és 40 m a la teva esquerra</text></g>
+  <g><circle cx="262" cy="560" r="26" fill="#d63a2b" filter="url(#om)"/><text x="262" y="565" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">SOS</text></g></svg>`,
+ dies:()=>`<svg viewBox="0 0 300 620">${DEFS}${FONS}
+  <path d="M40 560 C 80 520 70 470 110 440" fill="none" stroke="#fff" stroke-width="7"/><path class="dib" d="M40 560 C 80 520 70 470 110 440" fill="none" stroke="#1d4ed8" stroke-width="5"/>
+  <path d="M110 440 C 160 410 140 350 190 320" fill="none" stroke="#fff" stroke-width="7"/><path class="dib" style="animation-delay:.5s" d="M110 440 C 160 410 140 350 190 320" fill="none" stroke="#c2410c" stroke-width="5"/>
+  <path d="M190 320 C 240 290 220 220 260 180" fill="none" stroke="#fff" stroke-width="7"/><path class="dib" style="animation-delay:1s" d="M190 320 C 240 290 220 220 260 180" fill="none" stroke="#15803d" stroke-width="5"/>
+  ${TENDA(110,440)}${TENDA(190,320)}<text x="126" y="444" font-size="11" font-weight="700" fill="#1f2d55" stroke="#fff" stroke-width="3" paint-order="stroke">Refugi de Colomina</text><text x="206" y="324" font-size="11" font-weight="700" fill="#1f2d55" stroke="#fff" stroke-width="3" paint-order="stroke">Refugi Ventosa</text>
+  ${BARRA('Carros de Foc','3 dies · 38 km · +2.650 m')}
+  <g class="entra" style="animation-delay:1.4s"><rect x="14" y="500" width="272" height="100" rx="16" fill="#fff" filter="url(#om)"/><text x="30" y="524" font-size="11" font-weight="800" fill="#17241e">Resum de la travessa</text>${[['Dia 1','08:00 → 14:30','#1d4ed8'],['Dia 2','08:30 → 15:10','#c2410c'],['Dia 3','08:00 → 13:45','#15803d']].map((d,i)=>`<circle cx="36" cy="${543+i*19}" r="5" fill="${d[2]}"/><text x="48" y="${547+i*19}" font-size="11" font-weight="700" fill="#17241e">${d[0]}</text><text x="270" y="${547+i*19}" font-size="11" fill="#17241e" text-anchor="end">${d[1]}</text>`).join('')}</g></svg>`,
+ fitxes:()=>`<svg viewBox="0 0 300 620">${DEFS}<rect width="300" height="620" fill="#e9ece8"/><g class="entra"><rect x="30" y="70" width="240" height="330" rx="10" fill="#fff" filter="url(#om)"/><rect x="30" y="70" width="240" height="56" rx="10" fill="#1f7a4d"/><rect x="30" y="110" width="240" height="16" fill="#1f7a4d"/><text x="46" y="96" font-size="10" fill="#d6efe0">FITXA DEL CLIENT</text><text x="46" y="114" font-size="14" font-weight="800" fill="#fff">Puig de Sant Miquel</text>
+  <rect x="46" y="140" width="208" height="96" rx="8" fill="#eaf0e4"/><path d="M60 225 C 90 190 120 200 140 170 S 200 160 238 150" fill="none" stroke="#b3171d" stroke-width="3"/><path d="M140 170 C 170 190 190 210 220 228" fill="none" stroke="#C55A11" stroke-width="2.5" stroke-dasharray="6 5"/>
+  ${['🕗 Trobada 08:15 · Can Boixerol','🥾 12,4 km · +860 m · 4 h 10','🎒 Material: botes, frontal, 1,5 l aigua','⛅ Sol, vent fluix al cim','🔀 Pla alternatiu: sortida a Sant Antoni','📞 Guia: 6XX XXX XXX'].map((t,i)=>`<text x="46" y="${262+i*22}" font-size="10.5" fill="#17241e">${t}</text>`).join('')}</g>
+  <g class="entra" style="animation-delay:.5s"><rect x="14" y="430" width="272" height="170" rx="16" fill="#fff" filter="url(#om)"/><text x="30" y="458" font-size="12.5" font-weight="800" fill="#17241e">Comparteix la fitxa</text>${[['🔗','Enllaç per als clients'],['📄','PDF per imprimir'],['🧭','Fitxa tècnica del guia']].map((b,i)=>`<rect x="30" y="${474+i*40}" width="240" height="32" rx="10" fill="#f3f5f2"/><text x="44" y="${495+i*40}" font-size="13">${b[0]}</text><text x="66" y="${494+i*40}" font-size="11.5" font-weight="600" fill="#17241e">${b[1]}</text>`).join('')}</g></svg>`
+};
+// ---------- pinta ----------
+let CUR='crear';
+function pintaTabs(){ const fs=T('F'); document.getElementById('tabs').innerHTML=fs.map(f=>`<button class="tab${f.id===CUR?' on':''}" role="tab" aria-selected="${f.id===CUR}" data-id="${f.id}"><span class="e">${f.e}</span><span>${f.t}<small>${f.s}</small></span></button>`).join('');
+  document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{ CUR=b.dataset.id; pintaTabs(); pintaPan(); }); }
+function pintaPan(){ const f=T('F').find(x=>x.id===CUR); const p=document.getElementById('pan');
+  p.innerHTML=`<div class="fade"><h3>${f.e} ${f.h}</h3><p>${f.p}</p><ul>${f.l.map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="mob-w fade"><div class="mob"><div class="not"></div><div class="pant">${SC[f.id]()}</div></div></div>`; }
+function pintaMes(){ document.getElementById('mes').innerHTML=T('M').map(m=>`<div class="mi"><div class="e">${m[0]}</div><h4>${m[1]}</h4><p>${m[2]}</p></div>`).join(''); }
+function pintaFaq(){ document.getElementById('faq').innerHTML=T('Q').map((q,i)=>`<details${i===0?' open':''}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join(''); }
+// demo de l'horari (com a Fita: temps horitzontal i vertical, el més gran + la meitat del petit)
+const $=id=>document.getElementById(id), hh=m=>{ m=((Math.round(m)%1440)+1440)%1440; return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0'); };
+const durada=m=>{ m=Math.round(Math.abs(m)); return F(T('hm'),{h:Math.floor(m/60),m:String(m%60).padStart(2,'0')}); };
+function calcula(){ const km=+$('i-km').value, up=+$('i-up').value, so=+$('i-so').value, li=+$('i-li').value, pa=+$('i-pa').value;
+  $('o-km').textContent=km.toLocaleString(L)+' km'; $('o-up').textContent='+'+up.toLocaleString(L)+' m'; $('o-so').textContent=hh(so); $('o-li').textContent=hh(li); $('o-pa').textContent=pa+' min';
+  const th=km/4, tv=up/400+up/600, mar=(Math.max(th,tv)+Math.min(th,tv)/2)*60, arr=so+mar+pa, marge=li-arr;
+  $('r-arr').textContent=hh(arr); $('r-mar').textContent=durada(mar);
+  const disp=li-so-pa; $('r-rit').textContent=disp>0?F(T('kmh'),{v:(km/(disp/60)).toFixed(1).replace('.',L==='en'?'.':',')}):'–';
+  // hora límit al cim (~55 % del temps): l'última hora per arribar al final a temps
+  $('r-lim').textContent=hh(li-pa/2-mar*0.45);
+  const v=$('r-ver'); v.className='veredicte '+(marge>=0?'ok':'mal'); v.textContent=F(T(marge>=0?'ok':'mal'),{m:durada(marge)}); }
+function traduix(){ document.documentElement.lang=L; document.querySelectorAll('[data-t]').forEach(e=>{ const v=T(e.dataset.t); if(e.hasAttribute('data-h')) e.innerHTML=v; else e.textContent=v; });
+  document.querySelectorAll('.idi button').forEach(b=>b.classList.toggle('on',b.dataset.l===L));
+  $('hero-pant').innerHTML=SC.hero(); pintaTabs(); pintaPan(); pintaMes(); pintaFaq(); posaDescarregues(); calcula(); }
+document.querySelectorAll('.idi button').forEach(b=>b.onclick=()=>{ L=b.dataset.l; try{ localStorage.setItem('fita-web-idioma',L); }catch(e){} traduix(); });
+['i-km','i-up','i-so','i-li','i-pa'].forEach(id=>$(id).oninput=calcula);
+traduix();
+</script>
+</body>
+</html>
