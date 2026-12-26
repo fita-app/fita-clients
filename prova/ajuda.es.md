@@ -62,6 +62,7 @@ Abajo hay una tarjeta con los km, el desnivel y el tiempo de lo que editas, los 
 - **Rehacer**: cambia un trozo. Toca dónde empieza, dónde acaba y, punto por punto, por dónde debe pasar; cuando acabes, **Hecho**.
 - **Borrar**: un punto, un trozo o toda la ruta.
 - **Punto de paso**: toca la ruta donde lo quieres y ponle nombre. Los **planes B y A+** también pueden tener puntos de paso: elige el plan en la tarjeta, toca **Punto de paso** y toca el camino. Salen en el mapa (2D y 3D), en la pestaña **Planes B** con km, desnivel y hora, como punto siguiente cuando sigues el plan, en el GPX y en la ficha del guía.
+- **Peligro**: toca el lugar exacto (sobre el plan A, un plan B o fuera del camino), elige tipo y gravedad y descríbelo en una frase. Sale en el mapa principal, navegando, en el briefing y en la ficha del guía. Para cambiarlo, moverlo o borrarlo, tócalo con la misma herramienta.
 - **A, B1, B2…**: elige qué plan editas; **+** añade uno (plan B o A+). En un plan B, **Nombre y tipo** cambia sus datos.
 - **⋯** (o estira la tarjeta hacia arriba) abre el resto: nombre, fecha y horas, días y noches, puntos de paso, color, invertir el sentido, GPX, waypoints y rutas similares. En **Camino que busca** eliges el **más corto** (por defecto: el más rápido, prefiriendo los senderos señalizados GR, PR y SL, que son los que hace todo el mundo) o el **más suave** (evita las pendientes fuertes aunque sea más largo).
 - **↶** deshace el último cambio y **Guardar** lo guarda y lo vuelve a calcular todo. Si sales con **←** sin guardar, te pregunta si quieres guardar o descartar los cambios.
@@ -218,7 +219,15 @@ En una travesía, elige el día con los botones **Día 1, Día 2…**: el mapa d
 ## Seguridad y pasos delicados
 paraules: seguridad, peligro, pasos delicados, aéreo, trepada, cadenas, vías ferratas, dificultad, seguretat, perill, safety, danger, exposed
 porta: vista:vseg
-En **Más → Seguridad** salen los pasos delicados de la ruta: según el mapa (pasos equipados, vías ferratas, caminos mal marcados, vados…), según el relieve (pendientes muy fuertes o tramos aéreos) y los que añadas tú. Que no salga nada no quiere decir que no haya dificultades.
+En **Más → Seguridad** la app busca sola los pasos delicados: según el mapa (pasos equipados, vías ferratas, caminos mal marcados, vados…) y según el relieve (pendientes muy fuertes o tramos aéreos). Los ves **numerados en el mapa**, en 2D o 3D, y debajo **uno cada vez**: desliza o toca un número.
+
+- **Poner en el mapa**: lo aceptas. Sale en el mapa principal, en la navegación, en el briefing y en la **ficha del guía**. El número pasa de vacío a lleno.
+- **Descartar**: no está o no hace falta. Se puede recuperar en **Todos los peligros → Descartados**.
+- Los que son iguales (p. ej. tres vados) van juntos: acéptalos todos o míralos **de uno en uno**.
+- **Nota**: cómo es el paso, material, dónde asegurar… Va a la ficha del guía.
+- El número junto a **Seguridad** dice cuántos quedan por revisar. Hasta que no los aceptes, no salen en ningún otro sitio.
+
+Los tuyos se añaden en el **editor**, con la herramienta **Peligro**. Que la app no encuentre nada no quiere decir que no haya dificultades.
 
 En el mapa son los **triángulos** (de lejos, puntos): **toca uno** y sale ahí mismo qué peligro es, su gravedad y dónde está. **Ver más** lo abre en Seguridad.
 
@@ -265,7 +274,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
-- **1.30**: en el **editor**, solo el plan que editas lleva color; los demás salen en gris y con su nombre; también puedes poner **puntos de paso en los planes B y A+**, con su hora. **Mapas y capas**, sin listas repetidas. Logo nuevo. Nuevo: **Tus mapas**, para abrir mapas tuyos en MBTiles o PMTiles, también de OpenStreetMap. Las dos barras de **opacidad** están a la vista en **Mapas y capas**; «Más opciones» ya no está. Toca un **triángulo de paso delicado** en el mapa y te explica el peligro ahí mismo. **3D en el ordenador**: flechas para girar e inclinar el mapa. Capa **Zonas de aludes** del ICGC en el mapa principal, en el editor y en 3D.
+- **1.30**: en el **editor**, solo el plan que editas lleva color; los demás salen en gris y con su nombre; también puedes poner **puntos de paso en los planes B y A+**, con su hora. **Mapas y capas**, sin listas repetidas. Logo nuevo. Nuevo: **Tus mapas**, para abrir mapas tuyos en MBTiles o PMTiles, también de OpenStreetMap. Las dos barras de **opacidad** están a la vista en **Mapas y capas**; «Más opciones» ya no está. Toca un **triángulo de paso delicado** en el mapa y te explica el peligro ahí mismo. **3D en el ordenador**: flechas para girar e inclinar el mapa. Capa **Zonas de aludes** del ICGC en el mapa principal, en el editor y en 3D. **Seguridad con mapa**: los peligros que encuentra la app salen numerados en el mapa (2D y 3D) y los revisas de uno en uno; solo los que aceptas van al mapa principal, al briefing y a la ficha del guía. En el **editor**, herramienta nueva **Peligro** para poner los tuyos.
 - **1.29**: en **3D**, nombres de cimas, collados, refugios y pueblos de pie sobre el relieve, y los de los puntos de la ruta siempre legibles. Navegando, la meteo de los puntos se ve más grande y, si el punto siguiente no sale en la pantalla, abajo están los tres próximos. **Aludes**: si no hay boletín para el día de la salida, se muestra el más cercano, bien avisado.
 - **1.28**: **Editor nuevo**, con la misma pantalla limpia: una tarjeta con las cifras, los planes y cuatro herramientas (Dibujar, Rehacer, Borrar y Punto de paso), y el resto en **⋯**. **+** en el mapa para dibujar una ruta en el lugar que miras. El editor y el mapa cuentan igual el desnivel y el tiempo. **Pantalla limpia**: con la ruta abierta, una sola tarjeta abajo (perfil, planes y Navegar) que se estira para ver horario, meteo, nieve y fichas, y solo tres botones a la derecha. **Mapas y capas** nuevo, con una muestra de cada mapa. **Pendientes** por tramos (30, 35, 40 y 45°) y **ruta pintada según la inclinación**, también en 3D. **SOS** también navegando. Iconos nuevos. La tarjeta se pliega sola al tocar el mapa. Navegando, la **brújula** a la derecha en lugar del botón «Seguirme».
 - **1.28**: **mapa en 3D**: toca **3D** a la derecha del mapa y el mismo mapa se pone sobre el relieve, con ruta o sin ella. Puedes buscar, cambiar de capas, tocar los planes A, B y A+ y **navegar**: el mapa te sigue y gira contigo. También sin cobertura, con los mapas descargados.

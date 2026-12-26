@@ -62,6 +62,7 @@ At the bottom there is a card with the km, elevation and time of what you are ed
 - **Redraw**: changes a section. Tap where it starts, where it ends and then, point by point, where it should go; when finished, **Done**.
 - **Delete**: one point, a section or the whole route.
 - **Waypoint**: tap the route where you want it and name it. **Plans B and A+** can have waypoints too: choose the plan on the card, tap **Waypoint** and tap the trail. They show on the map (2D and 3D), in the **Plans B** tab with km, climb and time, as the next point when you follow the plan, in the GPX and in the guide's sheet.
+- **Hazard**: tap the exact spot (on plan A, on a plan B or off the path), choose type and severity and describe it in one sentence. It shows on the main map, while navigating, in the briefing and in the guide sheet. To change, move or delete it, tap it with the same tool.
 - **A, B1, B2…**: choose which plan you are editing; **+** adds one (plan B or A+). On a plan B, **Name and type** changes its details.
 - **⋯** (or pull the card up) opens the rest: name, date and times, days and nights, waypoints, colour, reverse direction, GPX, waypoint files and similar routes. Under **Path to look for** you choose the **shorter** one (default: the quickest, preferring waymarked GR, PR and SL trails, the ones everyone uses) or the **gentler** one (avoids steep slopes even if it is longer).
 - **↶** undoes the last change and **Save** saves it and recalculates everything. If you leave with **←** without saving, it asks whether to save or discard the changes.
@@ -218,7 +219,15 @@ On a multi-day trek, pick the day with the **Day 1, Day 2…** buttons: the aval
 ## Safety and tricky sections
 paraules: safety, danger, tricky sections, exposed, scrambling, chains, via ferrata, difficulty, seguretat, seguridad, perill, peligro
 porta: vista:vseg
-In **More → Safety** you see the route's tricky sections: from the map (equipped passages, via ferratas, poorly marked paths, fords…), from the terrain (very steep slopes or exposed sections) and the ones you add. Nothing showing does not mean there are no difficulties.
+In **More → Safety** the app looks for tricky sections on its own: from the map (equipped passages, via ferratas, poorly marked paths, fords…) and from the terrain (very steep slopes or exposed sections). You see them **numbered on the map**, in 2D or 3D, and below it **one at a time**: swipe or tap a number.
+
+- **Put on the map**: you accept it. It shows on the main map, in navigation, in the briefing and in the **guide sheet**. Its number goes from hollow to filled.
+- **Discard**: it isn't there or you don't need it. You can get it back in **All hazards → Discarded**.
+- Identical ones (e.g. three fords) are grouped: accept them all or look at them **one by one**.
+- **Note**: what the section is like, gear, where to belay… It goes in the guide sheet.
+- The number next to **Safety** is how many are left to review. Until you accept them, they show nowhere else.
+
+Add your own in the **editor**, with the **Hazard** tool. If the app finds nothing, that does not mean there are no difficulties.
 
 On the map they are the **triangles** (dots from far away): **tap one** to see right there what the danger is, how serious and where. **See more** opens it in Safety.
 
@@ -265,7 +274,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
-- **1.30**: in the **editor**, only the plan you are editing is coloured; the others are grey, with their name; you can also add **waypoints to plans B and A+**, each with its time. **Maps and layers**, without repeated lists. New logo. New: **Your maps**, to open your own MBTiles or PMTiles maps, including OpenStreetMap. The two **opacity** sliders are now in plain view in **Maps and layers**; “More options” is gone. Tap a **hazard triangle** on the map to see right there what the danger is. **3D on a computer**: arrows to rotate and tilt the map. ICGC **Avalanche zones** layer on the main map, in the editor and in 3D.
+- **1.30**: in the **editor**, only the plan you are editing is coloured; the others are grey, with their name; you can also add **waypoints to plans B and A+**, each with its time. **Maps and layers**, without repeated lists. New logo. New: **Your maps**, to open your own MBTiles or PMTiles maps, including OpenStreetMap. The two **opacity** sliders are now in plain view in **Maps and layers**; “More options” is gone. Tap a **hazard triangle** on the map to see right there what the danger is. **3D on a computer**: arrows to rotate and tilt the map. ICGC **Avalanche zones** layer on the main map, in the editor and in 3D. **Safety with a map**: the hazards the app finds are numbered on the map (2D and 3D) and you review them one at a time; only the ones you accept go to the main map, the briefing and the guide sheet. In the **editor**, a new **Hazard** tool to add your own.
 - **1.29**: in **3D**, names of peaks, passes, huts and villages stand upright on the terrain, and route point names are always readable. While navigating, the weather at each point is larger and, if the next point is off screen, the next three appear at the bottom. **Avalanches**: if there is no bulletin for the day of the outing, the closest one is shown with a clear notice.
 - **1.28**: **New editor**, with the same clean screen: a card with the figures, the plans and four tools (Draw, Redraw, Delete and Waypoint), and the rest under **⋯**. **+** on the map to draw a route at the place you are looking at. The editor and the map now count elevation and time the same way. **Cleaner screen**: with a route open, a single card at the bottom (profile, plans and Navigate) that you pull up for schedule, weather, snow and sheets, and only three buttons on the right. New **Maps and layers**, with a sample of each map. **Slopes** by bands (30, 35, 40 and 45°) and **route coloured by steepness**, also in 3D. **SOS** while navigating too. New icons. The card folds by itself when you touch the map. While navigating, the **compass** on the right instead of the “Follow me” button.
 - **1.28**: **3D map**: tap **3D** on the right of the map and the same map is laid over the terrain, with or without a route. You can search, change layers, tap plans A, B and A+ and **navigate**: the map follows you and turns with you. Also offline, with downloaded maps.

@@ -62,6 +62,7 @@ In basso c'è una scheda con i km, il dislivello e il tempo di ciò che modifich
 - **Rifai**: cambia un tratto. Tocca dove inizia, dove finisce e, punto per punto, dove deve passare; alla fine, **Fatto**.
 - **Elimina**: un punto, un tratto o tutto il percorso.
 - **Punto di passaggio**: tocca il percorso dove lo vuoi e dagli un nome. Anche i **piani B e A+** possono avere punti di passaggio: scegli il piano nella scheda, tocca **Punto di passaggio** e poi il sentiero. Compaiono sulla mappa (2D e 3D), nella scheda **Piani B** con km, dislivello e ora, come punto successivo quando segui il piano, nel GPX e nella scheda della guida.
+- **Pericolo**: tocca il punto esatto (sul piano A, su un piano B o fuori dal sentiero), scegli tipo e gravità e descrivilo in una frase. Compare sulla mappa principale, durante la navigazione, nel briefing e nella scheda della guida. Per cambiarlo, spostarlo o cancellarlo, toccalo con lo stesso strumento.
 - **A, B1, B2…**: scegli quale piano modifichi; **+** ne aggiunge uno (piano B o A+). In un piano B, **Nome e tipo** ne cambia i dati.
 - **⋯** (o tira su la scheda) apre il resto: nome, data e orari, giorni e notti, punti di passaggio, colore, invertire il senso, GPX, waypoint e percorsi simili. In **Sentiero da cercare** scegli il **più corto** (predefinito: il più veloce, preferendo i sentieri segnalati GR, PR e SL, quelli che fanno tutti) o il **più dolce** (evita le pendenze forti anche se è più lungo).
 - **↶** annulla l'ultima modifica e **Salva** salva e ricalcola tutto. Se esci con **←** senza salvare, ti chiede se salvare o scartare le modifiche.
@@ -218,7 +219,15 @@ In una traversata, scegli il giorno con i pulsanti **Giorno 1, Giorno 2…**: la
 ## Sicurezza e passaggi delicati
 paraules: sicurezza, pericolo, passaggi delicati, esposto, arrampicata, catene, via ferrata, difficoltà, seguretat, seguridad, safety, exposed
 porta: vista:vseg
-In **Altro → Sicurezza** vedi i passaggi delicati del percorso: secondo la mappa (passaggi attrezzati, vie ferrate, sentieri mal segnati, guadi…), secondo il rilievo (pendenze molto forti o tratti esposti) e quelli che aggiungi tu. Se non compare nulla, non vuol dire che non ci siano difficoltà.
+In **Altro → Sicurezza** l'app cerca da sola i passaggi delicati: secondo la mappa (passaggi attrezzati, vie ferrate, sentieri mal segnati, guadi…) e secondo il rilievo (pendenze molto forti o tratti esposti). Li vedi **numerati sulla mappa**, in 2D o 3D, e sotto **uno alla volta**: scorri o tocca un numero.
+
+- **Mettere sulla mappa**: lo accetti. Compare sulla mappa principale, nella navigazione, nel briefing e nella **scheda della guida**. Il numero passa da vuoto a pieno.
+- **Scarta**: non c'è o non serve. Si può recuperare in **Tutti i pericoli → Scartati**.
+- Quelli uguali (p. es. tre guadi) sono raggruppati: accettali tutti o guardali **uno alla volta**.
+- **Nota**: com'è il passaggio, materiale, dove assicurare… Va nella scheda della guida.
+- Il numero accanto a **Sicurezza** dice quanti ne restano da controllare. Finché non li accetti, non compaiono altrove.
+
+I tuoi si aggiungono nell'**editor**, con lo strumento **Pericolo**. Se l'app non trova nulla, non vuol dire che non ci siano difficoltà.
 
 Sulla mappa sono i **triangoli** (da lontano, punti): **toccane uno** e vedi lì stesso che pericolo è, quanto è grave e dove. **Vedi altro** lo apre in Sicurezza.
 
@@ -265,7 +274,7 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
-- **1.30**: nell'**editor**, solo il piano che modifichi è a colori; gli altri sono in grigio, con il loro nome; puoi anche mettere **punti di passaggio nei piani B e A+**, con la loro ora. **Mappe e livelli**, senza elenchi ripetuti. Nuovo logo. Nuovo: **Le tue mappe**, per aprire le tue mappe MBTiles o PMTiles, anche di OpenStreetMap. Le due barre di **opacità** sono in vista in **Mappe e livelli**; «Altre opzioni» non c'è più. Tocca un **triangolo di passaggio delicato** sulla mappa e ti spiega il pericolo lì stesso. **3D al computer**: frecce per ruotare e inclinare la mappa. Livello **Zone valanghive** dell'ICGC sulla mappa principale, nell'editor e in 3D.
+- **1.30**: nell'**editor**, solo il piano che modifichi è a colori; gli altri sono in grigio, con il loro nome; puoi anche mettere **punti di passaggio nei piani B e A+**, con la loro ora. **Mappe e livelli**, senza elenchi ripetuti. Nuovo logo. Nuovo: **Le tue mappe**, per aprire le tue mappe MBTiles o PMTiles, anche di OpenStreetMap. Le due barre di **opacità** sono in vista in **Mappe e livelli**; «Altre opzioni» non c'è più. Tocca un **triangolo di passaggio delicato** sulla mappa e ti spiega il pericolo lì stesso. **3D al computer**: frecce per ruotare e inclinare la mappa. Livello **Zone valanghive** dell'ICGC sulla mappa principale, nell'editor e in 3D. **Sicurezza con mappa**: i pericoli trovati dall'app sono numerati sulla mappa (2D e 3D) e li controlli uno alla volta; solo quelli che accetti vanno sulla mappa principale, nel briefing e nella scheda della guida. Nell'**editor**, nuovo strumento **Pericolo** per mettere i tuoi.
 - **1.29**: in **3D**, i nomi di cime, colli, rifugi e paesi stanno dritti sul rilievo e quelli dei punti del percorso sono sempre leggibili. Navigando, il meteo dei punti è più grande e, se il punto successivo non è sullo schermo, in basso ci sono i tre prossimi. **Valanghe**: se non c'è un bollettino per il giorno dell'uscita, si mostra il più vicino, con un avviso chiaro.
 - **1.28**: **Editor nuovo**, con la stessa schermata pulita: una scheda con le cifre, i piani e quattro strumenti (Disegna, Rifai, Elimina e Punto di passaggio), e il resto in **⋯**. **+** sulla mappa per disegnare un percorso nel luogo che guardi. L'editor e la mappa contano il dislivello e il tempo allo stesso modo. **Schermata pulita**: con il percorso aperto, una sola scheda in basso (profilo, piani e Naviga) da tirare su per vedere orario, meteo, neve e schede, e solo tre pulsanti a destra. Nuovo **Mappe e livelli**, con un'anteprima di ogni mappa. **Pendenze** per fasce (30, 35, 40 e 45°) e **percorso colorato in base alla pendenza**, anche in 3D. **SOS** anche navigando. Icone nuove. La scheda si piega da sola quando tocchi la mappa. Navigando, la **bussola** a destra al posto del pulsante «Seguimi».
 - **1.28**: **mappa in 3D**: tocca **3D** a destra della mappa e la stessa mappa si stende sul rilievo, con o senza percorso. Puoi cercare, cambiare livelli, toccare i piani A, B e A+ e **navigare**: la mappa ti segue e gira con te. Anche senza copertura, con le mappe scaricate.
