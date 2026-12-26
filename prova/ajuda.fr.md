@@ -225,7 +225,7 @@ Dans **Plus → Sécurité**, l'app cherche toute seule les passages délicats :
 
 - **Mettre sur la carte** : tu l'acceptes. Il apparaît sur la carte principale, en navigation, dans le briefing et dans la **fiche du guide**. Son numéro passe de vide à plein.
 - **Écarter** : il n'y est pas ou il ne sert pas. Tu peux le récupérer dans **Tous les dangers → Écartés**.
-- Ceux qui sont identiques (p. ex. trois gués) sont regroupés : accepte-les tous ou regarde-les **un par un**.
+- Le **numéro** est l'ordre dans lequel tu les rencontres sur l'itinéraire. S'il y en a plusieurs identiques (p. ex. trois gués), tu peux les accepter ou les écarter tous d'un coup.
 - **Note** : comment est le passage, matériel, où assurer… Elle va dans la fiche du guide.
 - Le numéro à côté de **Sécurité** indique combien il en reste à vérifier. Tant que tu ne les acceptes pas, ils n'apparaissent nulle part ailleurs.
 

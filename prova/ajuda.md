@@ -235,7 +235,7 @@ A **Més → Seguretat** l'app busca sola els passos delicats: segons el mapa (p
 
 - **Posar al mapa**: l'acceptes. Surt al mapa principal, a la navegació, al briefing i a la **fitxa del guia**. El número passa de buit a ple.
 - **Descartar**: no hi és o no cal. Es pot recuperar a **Tots els perills → Descartats**.
-- Els que són iguals (p. ex. tres guals) van junts: accepta'ls tots o mira'ls **d'un en un**.
+- El **número** és l'ordre en què els trobes fent la ruta. Si n'hi ha uns quants d'iguals (p. ex. tres guals), els pots acceptar o descartar tots de cop.
 - **Nota**: com és el pas, material, on assegurar… Va a la fitxa del guia.
 - El número al costat de **Seguretat** diu quants en queden per revisar. Fins que no els acceptis, no surten enlloc més.
 

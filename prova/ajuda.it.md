@@ -225,7 +225,7 @@ In **Altro → Sicurezza** l'app cerca da sola i passaggi delicati: secondo la m
 
 - **Mettere sulla mappa**: lo accetti. Compare sulla mappa principale, nella navigazione, nel briefing e nella **scheda della guida**. Il numero passa da vuoto a pieno.
 - **Scarta**: non c'è o non serve. Si può recuperare in **Tutti i pericoli → Scartati**.
-- Quelli uguali (p. es. tre guadi) sono raggruppati: accettali tutti o guardali **uno alla volta**.
+- Il **numero** è l'ordine in cui li incontri lungo il percorso. Se ce ne sono diversi uguali (p. es. tre guadi), puoi accettarli o scartarli tutti insieme.
 - **Nota**: com'è il passaggio, materiale, dove assicurare… Va nella scheda della guida.
 - Il numero accanto a **Sicurezza** dice quanti ne restano da controllare. Finché non li accetti, non compaiono altrove.
 

@@ -225,7 +225,7 @@ En **Más → Seguridad** la app busca sola los pasos delicados: según el mapa 
 
 - **Poner en el mapa**: lo aceptas. Sale en el mapa principal, en la navegación, en el briefing y en la **ficha del guía**. El número pasa de vacío a lleno.
 - **Descartar**: no está o no hace falta. Se puede recuperar en **Todos los peligros → Descartados**.
-- Los que son iguales (p. ej. tres vados) van juntos: acéptalos todos o míralos **de uno en uno**.
+- El **número** es el orden en que los encuentras haciendo la ruta. Si hay varios iguales (p. ej. tres vados), puedes aceptarlos o descartarlos todos a la vez.
 - **Nota**: cómo es el paso, material, dónde asegurar… Va a la ficha del guía.
 - El número junto a **Seguridad** dice cuántos quedan por revisar. Hasta que no los aceptes, no salen en ningún otro sitio.
 

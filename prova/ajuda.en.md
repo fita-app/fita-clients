@@ -225,7 +225,7 @@ In **More → Safety** the app looks for tricky sections on its own: from the ma
 
 - **Put on the map**: you accept it. It shows on the main map, in navigation, in the briefing and in the **guide sheet**. Its number goes from hollow to filled.
 - **Discard**: it isn't there or you don't need it. You can get it back in **All hazards → Discarded**.
-- Identical ones (e.g. three fords) are grouped: accept them all or look at them **one by one**.
+- The **number** is the order in which you meet them along the route. If several are the same (e.g. three fords), you can accept or discard them all at once.
 - **Note**: what the section is like, gear, where to belay… It goes in the guide sheet.
 - The number next to **Safety** is how many are left to review. Until you accept them, they show nowhere else.
 
