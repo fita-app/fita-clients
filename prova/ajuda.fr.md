@@ -273,12 +273,22 @@ paraules: sans réseau, hors ligne, offline, sans internet, sans connexion, tél
 porta: conf:mem-sec
 Les itinéraires sont enregistrés sur le téléphone. Les cartes et les sentiers que tu as consultés sont aussi gardés, et dans **Réglages → Mémoire du téléphone** tu peux voir ce que chaque chose occupe. Avant de partir, regarde tout l'itinéraire sur les cartes que tu utiliseras pour qu'elles soient enregistrées.
 
+## Ton compte, les 30 jours gratuits et la formule
+paraules: compte, essai, gratuit, 30 jours, démo, 10 minutes, payer, prix, tarif, abonnement, code, activer, expiré, hors connexion, sans réseau, prova, cuenta, prueba, trial, price, account
+porta: conf:g-sec
+Pour utiliser Fita, tu entres avec ton e-mail : tu reçois un code à 6 chiffres, sans mot de passe ni carte. Le même compte sert sur Android, Windows et iPhone.
+- **30 jours gratuits** : ils commencent la première fois que tu entres, tout compris. Ils comptent par e-mail, même si tu réinstalles l'app.
+- **Ensuite** : 20 € par mois, 50 € tous les 3 mois ou 200 € par an. La formule s'active avec un code (`FITA-XXXX-XXXX`) dans **Réglages → Cloud → Activer la formule**. Les jours d'essai restants s'ajoutent.
+- **Si la formule se termine**, tes itinéraires ne sont pas perdus : tu peux les voir et les télécharger. Créer, naviguer et faire des fiches s'arrêtent.
+- **Sans réseau**, Fita marche jusqu'à 14 jours d'affilée. Ensuite, il faut l'ouvrir un instant avec une connexion. Elle ne se bloque jamais en pleine sortie, et le 112 est toujours là.
+La **démo** du site dure 10 minutes, avec un itinéraire d'exemple et une navigation simulée. On ne peut rien y enregistrer.
+
 ## Enregistrer les itinéraires dans le cloud
 paraules: github, cloud, nuage, synchroniser, copie, sauvegarde, envoyer les itinéraires, token, partager avec le partenaire, dépôt, nube, núvol, sync, correu, codi, pla de pagament, gratuït, email, code, plan
 porta: conf:g-sec
 Dans **Réglages → ☁️ Cloud**, tu entres avec ton e-mail : tu reçois un code à 6 chiffres et c'est fait, sans mot de passe. Ensuite, dans **Mes itinéraires**, le bouton **☁️ Envoyer dans le cloud** enregistre l'itinéraire et tu le retrouves sur tout mobile ou ordinateur où tu entres avec le même e-mail.
-- **Formule gratuite** : jusqu'à 2 itinéraires dans le cloud.
-- **Formule payante** : itinéraires illimités et traces (GPX) envoyées dans le cloud, liées aux fiches pour les clients. Elle s'active avec un code dans **Réglages → ☁️ Cloud → Passer à la formule payante**.
+- **Pendant les 30 jours d'essai et avec une formule active** : itinéraires illimités et traces (GPX) dans le cloud, liées aux fiches des clients.
+- **Sans formule** : les itinéraires que tu as restent dans le cloud et tu peux les télécharger, et tu peux en avoir jusqu'à 2 nouveaux.
 - **Se déconnecter du cloud** ferme la session sur cet appareil ; les itinéraires restent sur le mobile et dans le cloud.
 L'équipe Fita peut utiliser GitHub dans **Avancé · GitHub** (jeton seulement dans l'app ; ne l'envoie ni par chat ni par e-mail).
 
@@ -292,6 +302,7 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.35** : **compte et 30 jours gratuits** : on entre avec un e-mail et un code, et le même compte sert sur tous les appareils. Quand la formule se termine, on peut encore voir et télécharger ses itinéraires. Le site propose une **démo** de 10 minutes pour essayer Fita sans s'inscrire.
 - **1.34** : **points de passage** : le code et le nom que tu mets dans l'éditeur sont les mêmes que sur la carte et partout ailleurs, et le **code ne disparaît plus** quand tu changes le nom. Si tu mets un code déjà utilisé plus loin, les suivants avancent d'un numéro. Nouveau : **Numéroter dans l'ordre**.
 - **1.33** : sur la carte principale, si tu déplaces la carte pour regarder l'itinéraire, **elle ne revient plus toute seule là où tu es**. Dans **Réglages → Contrôle**, tu choisis si elle y revient seulement en navigation, toujours ou jamais.
 - **1.32** : **Chercher des lieux d'intérêt** une deuxième fois n'en trouve plus moins : celles que tu avais écartées ou supprimées réapparaissent, et ce qui avait déjà été trouvé est conservé. **Langues** : les alertes des plans B sont complètes en espagnol, anglais, français et italien, et les noms de lieux ne sont plus traduits.

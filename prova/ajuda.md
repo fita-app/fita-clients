@@ -283,12 +283,22 @@ paraules: sense cobertura, offline, sense internet, sense connexió, descarregar
 porta: conf:mem-sec
 Les rutes queden desades al mòbil. Els mapes i camins que has mirat també es guarden, i a **Configuració → Memòria del mòbil** pots veure què ocupa cada cosa. Abans de sortir, mira la ruta sencera als mapes que faràs servir perquè quedin desats.
 
+## El teu compte, els 30 dies gratis i el pla
+paraules: compte, prova, gratis, 30 dies, demo, 10 minuts, pagar, preu, tarifa, subscripció, codi, activar, caducat, sense connexió, sense cobertura, cuenta, precio, trial, price, account, subscription
+porta: conf:g-sec
+Per fer servir Fita entres amb el teu correu: t'arriba un codi de 6 xifres, sense contrasenyes ni targeta. El mateix compte serveix a l'Android, al Windows i a l'iPhone.
+- **30 dies gratis**: comencen el primer cop que entres i ho tens tot obert. Compten per correu, encara que tornis a instal·lar l'app.
+- **Després**: 20 € al mes, 50 € cada 3 mesos o 200 € l'any. El pla s'activa amb un codi (`FITA-XXXX-XXXX`) a **Configuració → Núvol → Activar el pla**. Els dies de prova que et quedin se sumen.
+- **Si el pla s'acaba**, les rutes no es perden: les pots veure i descarregar. El que queda aturat és crear-ne, navegar i fer fitxes.
+- **Sense cobertura** Fita funciona fins a 14 dies seguits. Després cal obrir-la un moment amb connexió. A mitja ruta no es bloqueja mai, i el 112 hi és sempre.
+La **demo** de la web dura 10 minuts, amb una ruta de mostra i la navegació simulada. No s'hi pot desar res.
+
 ## Guardar les rutes al núvol
 paraules: github, núvol, sincronitzar, còpia, backup, pujar rutes, token, compartir amb el company, repositori, nube, sincronizar, sync, cloud, correu, codi, pla de pagament, gratuït, email, code, plan
 porta: conf:g-sec
 A **Configuració → ☁️ Núvol** entres amb el teu correu: t'arriba un codi de 6 xifres i ja hi ets, sense contrasenyes. Després, a **Les meves rutes**, el botó **☁️ Penjar al núvol** desa la ruta i la tens a qualsevol mòbil o ordinador on entris amb el mateix correu.
-- **Pla gratuït**: fins a 2 rutes al núvol.
-- **Pla de pagament**: rutes il·limitades i els tracks (GPX) penjats al núvol, enllaçats a les fitxes per als clients. S'activa amb un codi a **Configuració → ☁️ Núvol → Passar al pla de pagament**.
+- **Durant els 30 dies de prova i amb el pla actiu**: rutes il·limitades i els tracks (GPX) penjats al núvol, enllaçats a les fitxes per als clients.
+- **Sense pla**: les rutes que hi tens es queden al núvol i les pots descarregar, i n'hi pots tenir fins a 2 de noves.
 - **Sortir del núvol** tanca la sessió en aquell aparell; les rutes es queden al mòbil i al núvol.
 L'equip de Fita pot fer servir GitHub a **Avançat · GitHub** (token només dins de l'app; no el passis per xat ni per correu).
 
@@ -302,6 +312,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.35**: **compte i 30 dies gratis**: s'entra amb el correu i un codi, i el mateix compte serveix a tots els aparells. Quan s'acaba el pla, les rutes es continuen veient i descarregant. A la web hi ha una **demo** de 10 minuts per provar Fita sense registrar-se.
 - **1.34**: **punts de pas**: el codi i el nom que hi poses a l'editor són els mateixos que es veuen al mapa i a tot arreu, i el **codi ja no desapareix** quan canvies el nom. Si poses un codi que ja hi és més endavant, els següents corren un número. Nou: **Numerar en ordre**.
 - **1.33**: al mapa principal, si mous el mapa per mirar la ruta, **ja no torna sol on ets**. A **Configuració → Control** tries si vols que hi torni només navegant, sempre o mai.
 - **1.32**: **Buscar llocs d'interès** una altra vegada ja no en troba menys: tornen a sortir les que havies descartat o esborrat, i es conserva el que ja s'havia trobat. **Idiomes**: els avisos dels plans B surten sencers en castellà, anglès, francès i italià, i els noms dels llocs ja no es tradueixen.

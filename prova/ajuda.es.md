@@ -273,12 +273,22 @@ paraules: sin cobertura, offline, sin internet, sin conexión, descargar mapas, 
 porta: conf:mem-sec
 Las rutas quedan guardadas en el móvil. Los mapas y caminos que has mirado también se guardan, y en **Configuración → Memoria del móvil** puedes ver qué ocupa cada cosa. Antes de salir, mira la ruta entera en los mapas que usarás para que queden guardados.
 
+## Tu cuenta, los 30 días gratis y el plan
+paraules: cuenta, prueba, gratis, 30 días, demo, 10 minutos, pagar, precio, tarifa, suscripción, código, activar, caducado, sin conexión, sin cobertura, compte, preu, trial, price, account, subscription
+porta: conf:g-sec
+Para usar Fita entras con tu correo: te llega un código de 6 cifras, sin contraseñas ni tarjeta. La misma cuenta sirve en Android, en Windows y en iPhone.
+- **30 días gratis**: empiezan la primera vez que entras y lo tienes todo abierto. Cuentan por correo, aunque vuelvas a instalar la app.
+- **Después**: 20 € al mes, 50 € cada 3 meses o 200 € al año. El plan se activa con un código (`FITA-XXXX-XXXX`) en **Configuración → Nube → Activar el plan**. Los días de prueba que te queden se suman.
+- **Si el plan se acaba**, las rutas no se pierden: puedes verlas y descargarlas. Lo que queda parado es crear, navegar y hacer fichas.
+- **Sin cobertura** Fita funciona hasta 14 días seguidos. Después hay que abrirla un momento con conexión. A media ruta no se bloquea nunca, y el 112 está siempre.
+La **demo** de la web dura 10 minutos, con una ruta de muestra y la navegación simulada. No se puede guardar nada.
+
 ## Guardar las rutas en la nube
 paraules: github, nube, sincronizar, copia, backup, subir rutas, token, compartir con el compañero, repositorio, núvol, sincronitzar, sync, cloud, correu, codi, pla de pagament, gratuït, email, code, plan
 porta: conf:g-sec
 En **Configuración → ☁️ Nube** entras con tu correo: te llega un código de 6 cifras y ya estás dentro, sin contraseñas. Después, en **Mis rutas**, el botón **☁️ Subir a la nube** guarda la ruta y la tienes en cualquier móvil u ordenador donde entres con el mismo correo.
-- **Plan gratuito**: hasta 2 rutas en la nube.
-- **Plan de pago**: rutas ilimitadas y los tracks (GPX) subidos a la nube, enlazados a las fichas para los clientes. Se activa con un código en **Configuración → ☁️ Nube → Pasar al plan de pago**.
+- **Durante los 30 días de prueba y con el plan activo**: rutas ilimitadas y los tracks (GPX) subidos a la nube, enlazados a las fichas para los clientes.
+- **Sin plan**: las rutas que tienes se quedan en la nube y puedes descargarlas, y puedes tener hasta 2 nuevas.
 - **Salir de la nube** cierra la sesión en ese aparato; las rutas se quedan en el móvil y en la nube.
 El equipo de Fita puede usar GitHub en **Avanzado · GitHub** (token solo dentro de la app; no lo pases por chat ni por correo).
 
@@ -292,6 +302,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.35**: **cuenta y 30 días gratis**: se entra con el correo y un código, y la misma cuenta sirve en todos los dispositivos. Cuando se acaba el plan, las rutas se siguen viendo y descargando. En la web hay una **demo** de 10 minutos para probar Fita sin registrarse.
 - **1.34**: **puntos de paso**: el código y el nombre que pones en el editor son los mismos que se ven en el mapa y en todas partes, y el **código ya no desaparece** al cambiar el nombre. Si pones un código que ya está más adelante, los siguientes corren un número. Nuevo: **Numerar en orden**.
 - **1.33**: en el mapa principal, si mueves el mapa para mirar la ruta, **ya no vuelve solo a donde estás**. En **Configuración → Control** eliges si quieres que vuelva solo navegando, siempre o nunca.
 - **1.32**: **Buscar lugares de interés** otra vez ya no encuentra menos: vuelven a salir las que habías descartado o borrado, y se conserva lo que ya se había encontrado. **Idiomas**: los avisos de los planes B salen enteros en castellano, inglés, francés e italiano, y los nombres de los lugares ya no se traducen.

@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<script>window.FITA_DEMO_APP='../prova/';</script>
+<script src="demo.js"></script>
+<meta name="robots" content="noindex">
+<script>window.FITA_PROVA=1;</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f7a4d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="icon-m-192.png">
+<meta name="application-name" content="Fita">
+<meta name="apple-mobile-web-app-title" content="Fita">
+<title>Fita</title>
+<link rel="icon" href="icon-192.png">
+<style>
+:root{--pis:#1E2A2E;--ter:#C8553D;--sor:#F3EFE6;--bla:#fff;--gris:#6b7478;--ok:#2f7d4f;--av:#b7791f}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--sor);color:var(--pis);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-tap-highlight-color:transparent}
+body{padding:env(safe-area-inset-top) 0 calc(env(safe-area-inset-bottom) + 16px)}
+nav.vistes{display:flex;gap:6px;margin:10px 0 2px}
+nav.vistes button{flex:1;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:10px;color:var(--sor);opacity:.8;font:700 14px/1.2 inherit;font-family:inherit;padding:8px 4px;display:flex;align-items:center;justify-content:center;gap:6px}
+nav.vistes button b{font-size:17px;line-height:1}
+.camp{display:block;font-size:13px;font-weight:600;margin:8px 0}
+.camp input,.camp select{display:block;width:100%;margin-top:4px;padding:9px;border:1px solid #d9d3c6;border-radius:8px;font:inherit;font-weight:400;background:#fff}
+.chk{display:flex;gap:8px;align-items:flex-start;font-size:13px;margin:8px 0}
+.log{white-space:pre-wrap;font-size:12px;color:var(--gris);margin-top:8px;max-height:260px;overflow:auto}
+.lr{border-top:1px solid #eee7da;padding:10px 0}.lr:first-child{border-top:0}
+.lr h3{font-size:16px;margin-bottom:2px}.lr.on h3::after{content:' · activa';color:var(--ok);font-size:12px}
+.dia-f{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;border:1px solid #eee7da;border-radius:10px;padding:8px;margin:8px 0}
+.dia-f b{grid-column:1/-1;font-size:13px}
+.dia-f input{width:100%;padding:7px;border:1px solid #d9d3c6;border-radius:8px;font:inherit}
+.dia-f label{font-size:11px;color:var(--gris)}
+.pbq{font-size:12px;margin-top:6px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.pbq span{background:#f3efe6;border-radius:99px;padding:2px 8px}
+.pbq a{color:#C55A11;font-weight:700}
+.pub{font:600 11px Inter,system-ui,sans-serif;color:var(--ter);background:#fbe5e0;border-radius:99px;padding:2px 7px;vertical-align:middle}
+nav.vistes button.nou::after{content:'•';color:var(--ter);font-size:20px;margin-left:2px}
+.xat textarea{width:100%;margin:6px 0;padding:8px;border:1px solid #d9d3c6;border-radius:8px;font:12px/1.4 ui-monospace,Menlo,monospace}
+nav.vistes button.on{opacity:1;background:var(--sor);color:var(--pis);border-color:var(--sor)}
+nav.vistes button.e112{border-color:#ff7a62}
+nav.vistes button.e112.on{background:var(--ter);color:#fff;border-color:var(--ter)}
+nav.vistes button.e112 b{color:#ff7a62}
+.b112{display:block;text-align:center;background:var(--ter);color:#fff;text-decoration:none;font-weight:800;font-size:24px;padding:18px;border-radius:14px;margin-bottom:10px;box-shadow:0 2px 0 #9c3f2c}
+.coord{font:600 17px/1.5 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.2px}
+.coord small{font:500 12px Inter,system-ui,sans-serif;color:var(--gris);display:block}
+.tels{width:100%;border-collapse:collapse;font-size:14px}
+.tels td{padding:7px 4px;border-top:1px solid #eee7da;vertical-align:top}
+.tels td:last-child{text-align:right;white-space:nowrap}
+.tels a{display:inline-block;background:#f3efe6;border:1px solid #d9d3c6;color:var(--pis);text-decoration:none;font-weight:700;border-radius:99px;padding:5px 10px}
+.tels a.urg{background:var(--ter);border-color:var(--ter);color:#fff}
+.tels .grup td{border-top:0;padding-top:12px;font-weight:800;color:var(--ter);font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+.prot li{margin:4px 0 4px 20px}
+.punts112{width:100%;border-collapse:collapse;font-size:12px}
+.punts112 td,.punts112 th{padding:5px 3px;border-top:1px solid #eee7da;text-align:left}
+.punts112 td:nth-child(3),.punts112 td:nth-child(4){font-family:ui-monospace,Menlo,monospace;font-size:11.5px}
+header{background:var(--pis);color:var(--sor);padding:12px 14px 0;padding-top:calc(12px + max(env(safe-area-inset-top,0px),var(--safe-area-inset-top,0px)));position:sticky;top:0;z-index:5}
+body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--safe-area-inset-bottom,0px))}
+.marca{display:flex;justify-content:space-between;align-items:baseline}
+.marca h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:20px}
+.marca h1 span{color:var(--ter)}
+.marca small{opacity:.75;font-size:12px}
+.tabs{display:flex;gap:6px;margin-top:10px}
+.tabs button{flex:1;background:transparent;color:var(--sor);border:0;border-bottom:3px solid transparent;padding:9px 4px 10px;font:600 15px inherit;font-family:inherit;opacity:.7}
+.tabs button.on{border-color:var(--ter);opacity:1}
+main{padding:10px 12px;max-width:640px;margin:0 auto}
+.estat{display:flex;gap:8px;align-items:center;font-size:13px;margin-bottom:8px;flex-wrap:wrap}
+.pill{border-radius:99px;padding:4px 10px;background:var(--bla);border:1px solid #d9d3c6;font-weight:600}
+.pill.ok{background:#e3f1e8;border-color:#b5d9c2;color:var(--ok)}
+.pill.ko{background:#fbe5e0;border-color:#efb7aa;color:var(--ter)}
+.pill.av{background:#fbf0d9;border-color:#ebcf93;color:var(--av)}
+.card{background:var(--bla);border-radius:14px;padding:12px 14px;margin-bottom:10px;box-shadow:0 1px 0 #e4ddcf}
+.card h2{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--gris);font-weight:700;margin-bottom:6px;display:flex;justify-content:space-between}
+.card h2 b{color:var(--pis);text-transform:none;letter-spacing:0;font-size:13px}
+.seg{border-left:6px solid var(--ter)}
+.nom{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:22px;margin-bottom:8px;line-height:1.15}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px}
+.v{font-size:30px;font-weight:700;line-height:1.05;font-variant-numeric:tabular-nums}
+.v small{font-size:15px;font-weight:600;margin-left:2px}
+.v.m{font-size:22px}
+.l{font-size:12px;color:var(--gris);font-weight:600}
+.sub{font-size:13px;color:var(--gris);margin-top:8px}
+.up{color:var(--ter)} .dn{color:#3d6c86}
+.barra{height:8px;background:#ece6da;border-radius:9px;overflow:hidden;margin:10px 0 2px}
+.barra i{display:block;height:100%;background:var(--ter);width:0}
+svg{display:block;width:100%;height:auto}
+.botons{display:flex;gap:8px;flex-wrap:wrap}
+.btn{flex:1;min-width:130px;border:0;border-radius:12px;padding:13px 10px;font:700 15px inherit;font-family:inherit;background:var(--pis);color:var(--sor)}
+.btn.t{background:var(--ter)}
+.btn.s{background:#e7e1d4;color:var(--pis)}
+#av-map .btn{min-width:0;flex:0 0 auto;width:auto;padding:5px 10px;font-size:13px;box-shadow:0 1px 3px #0003}#av-map .btn.on{background:var(--pis);color:var(--sor)}
+table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+th{font-size:11px;text-align:right;color:var(--gris);font-weight:700;padding:4px 3px;border-bottom:1px solid #e4ddcf}
+td{text-align:right;padding:6px 3px;border-bottom:1px solid #f0ebe1}
+th:first-child,td:first-child{text-align:left}
+tr.fet td{color:#9aa1a4}
+tr.act td{background:#fbe9e4;font-weight:700}
+.prova{display:none;margin-top:10px}
+.prova.on{display:block}
+input[type=range]{width:100%;accent-color:var(--ter)}
+.pb{border-left:5px solid #C55A11;padding:8px 0 8px 10px;margin:8px 0;border-top:1px solid #f0ebe1}
+.pb:first-child{border-top:0}
+.pb.passat{opacity:.45}
+.pb.alerta{background:#fbe5e0}.pb.avis{background:#fdf1dc}
+.pb-h{font-size:15px;font-weight:700;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.pb-h .id{color:#C55A11;font-weight:800}
+.pb-h .st{margin-left:auto;font-size:12px;font-weight:700;padding:2px 8px;border-radius:10px;background:#f3efe6}
+.pb.alerta .st{background:var(--ter);color:#fff}.pb.avis .st{background:var(--av);color:#fff}.pb.ok .st{background:#e3f1e8;color:var(--ok)}
+.pb table{font-size:12px;margin-top:6px}
+.pb .viu{font-size:13px;margin-top:6px}
+.nota{font-size:12px;color:var(--gris);line-height:1.45}
+/* camins i dificultat (OpenStreetMap) */
+.camins{margin-top:12px;border-top:1px solid var(--vora,#e3e7e3);padding-top:10px}
+.cm-tit{margin:0 0 6px}
+.cm-res{margin:0 0 6px;font-size:14px}
+.cm-bar{display:flex;height:10px;border-radius:5px;overflow:hidden;background:#eef1ee}
+.cm-bar span{display:block;min-width:2px}
+.cm-lleg{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px;font-size:12px}
+.cm-l{display:inline-flex;align-items:center;gap:4px}.cm-l i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.cm-seq{display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:12.5px}
+.cm-s{background:#e7f3ec;color:#15603b;border-radius:10px;padding:3px 8px;font-weight:700}.cm-s small{font-weight:500;color:#4d6b5a}
+.cm-sm{background:#f1f3f0;color:#5d6862;font-weight:600}
+.cm-f{color:#9aa39e}
+.cm-av{margin:8px 0 0;padding:8px 10px;border-radius:10px;background:#fdf2e6;color:#8a3b12;font-size:12.5px}
+.cm-opt{display:flex;align-items:center;gap:6px;margin:10px 0 4px;font-weight:600;font-size:13px}
+.sacb{display:inline-block;color:#fff;font-weight:800;font-size:10px;line-height:1;padding:3px 5px;border-radius:6px;vertical-align:1px}
+.avis{background:#fbe5e0;color:#8f2f1c;border-radius:12px;padding:10px 12px;font-weight:700;font-size:14px;margin-bottom:10px;display:none}
+.avis.on{display:block}
+.guio{border-left:6px solid #3d6c86}
+.nom2{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:18px;margin-bottom:6px;line-height:1.2}
+.guio ul,.det ul,#flora ul{padding-left:18px;font-size:15px;line-height:1.45}
+.guio li,.det li,#flora li{margin-bottom:6px}
+.preg{font-size:14px;background:#eef3f6;border-radius:10px;padding:8px 10px;margin-top:6px;line-height:1.4}
+.preg:empty{display:none}
+details.det{border-top:1px solid #f0ebe1;padding:8px 0}
+details.det summary{font-weight:700;font-size:15px;cursor:pointer;list-style:none}
+details.det summary::before{content:'▸ ';color:var(--ter)}
+details.det[open] summary::before{content:'▾ '}
+details.det.act summary{color:var(--ter)}
+#flora h3{font-size:15px;margin:10px 0 4px}
+#flora p{font-size:15px;line-height:1.45}
+.tmap{position:relative;height:400px;overflow:hidden;border-radius:10px;background:#eef2e8;touch-action:none;user-select:none;-webkit-user-select:none}
+#tiles{isolation:isolate;position:absolute;inset:0}.rit-ms{display:flex;gap:8px;margin-top:6px}.rit-m{flex:1;display:flex;flex-direction:column;gap:2px;text-align:left;border:2px solid #d9ded9;background:#fff;border-radius:12px;padding:8px 10px;font:inherit;color:inherit;cursor:pointer}.rit-m .ic{font-size:20px}.rit-m small{color:#667;font-size:12px;line-height:1.3}.rit-m.on{border-color:#1f7a4d;background:#eef6f1;box-shadow:0 0 0 1px #1f7a4d inset}.rit-tt{margin:12px 0 6px;font:700 15px Inter,system-ui,sans-serif}body.fita section:has(#trams)>h2{display:none!important}.rit-r{margin-top:8px;padding:8px 10px;background:#fff;border-radius:10px}.rit-sw{display:flex;gap:6px;margin:6px 0}.rit-sw button{flex:1;border:1px solid #d9ded9;background:#fff;border-radius:18px;padding:7px 10px;font:600 13px Inter,system-ui,sans-serif;color:#1f2a24}.rit-sw button.on{background:#1f7a4d;border-color:#1f7a4d;color:#fff}.rit-vs{display:grid;grid-template-columns:1fr 1fr;gap:6px}.rit-vs .camp{margin:0}.rit-res{margin:8px 0 2px;padding:7px 10px;border-radius:10px;background:#eef6f1;border-left:4px solid #2e8b57;font-size:14px}.rit-res.avis{background:#fdf5e6;border-left-color:#d08a1e}.rit-res.mal{background:#fdecea;border-left-color:#c0392b}body.fita #vruta>.estat{display:none}#tiles img,#tiles-fons img{position:absolute;pointer-events:none;max-width:none}#tiles-fons{position:absolute;inset:0;pointer-events:none}#tiles,#tosm,#tover{will-change:transform}
+#tover{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.mbtn{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px}
+.mbtn button{width:42px;height:42px;border-radius:10px;border:0;background:#fff;color:var(--pis);font:700 22px/1 system-ui,sans-serif;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+.mbtn button.on{background:var(--ter);color:#fff}
+.attr{position:absolute;left:0;bottom:0;font-size:10px;background:rgba(255,255,255,.75);padding:1px 5px;border-top-right-radius:6px}
+.capes{display:flex;flex-direction:column;gap:6px;margin-top:8px;font-size:14px;font-weight:600}
+.capes label{display:flex;align-items:center;gap:8px}
+.capes input[type=range]{flex:1}
+.capes input[type=checkbox]{width:20px;height:20px;accent-color:var(--ter)}
+.lleg{font-weight:500;color:var(--gris);font-size:12px;display:inline-flex;align-items:center;gap:4px}
+.lleg i{display:inline-block;width:18px;border-top:3px dashed;margin-left:6px}
+.lleg i.snd{border-top-width:4px;background:#fff;outline:1px solid #ccc}
+#tosm{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.vess{border-left:6px solid var(--vc,#3d6c86)}
+.vtxt{font-size:15px;line-height:1.45}
+.met-ara{font-size:14px;margin:2px 0 6px;color:var(--pis)}
+.met-ara:empty{display:none}
+.cons{padding-left:18px;font-size:15px;line-height:1.45}
+.cons li{margin-bottom:5px}
+.parada{background:#eef3f6;border-radius:10px;padding:8px 10px;font-size:14px;line-height:1.4;margin-top:6px}
+.parada:empty{display:none}
+.dies{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.dies button{border:1px solid #d9d3c6;background:#fff;border-radius:99px;padding:6px 12px;font:600 13px inherit;font-family:inherit;color:var(--pis)}
+.dies button.on{background:var(--pis);color:var(--sor);border-color:var(--pis)}
+.mres{display:grid;grid-template-columns:auto 1fr 1fr 1fr;gap:2px 8px;font-size:13px;font-variant-numeric:tabular-nums;margin-bottom:8px}
+.mres b{font-size:12px;color:var(--gris)}
+.mres small{color:var(--gris);font-size:11px}
+#met-hores{overflow-x:auto;-webkit-overflow-scrolling:touch}
+#met-hores table{min-width:520px}
+#met-hores td:first-child,#met-hores th:first-child{position:sticky;left:0;background:#fff}
+.fv{display:inline-block;font-weight:800;color:#2b6cb0;line-height:1}
+.mav{border-radius:10px;padding:7px 10px;font-size:14px;margin-bottom:6px;background:#fbf0d9;color:#7a5410}
+.mav.r{background:#fbe5e0;color:#8f2f1c}
+.mav.ok{background:#e3f1e8;color:var(--ok)}
+.taula-h{overflow-x:auto}
+.taula-h table{font-size:12px;min-width:100%}
+.taula-h td,.taula-h th{padding:4px 4px;white-space:nowrap}
+.enllacos{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.enllacos a{font-size:13px;font-weight:600;color:var(--pis);background:#e7e1d4;border-radius:99px;padding:6px 10px;text-decoration:none}
+.vrow{display:flex;align-items:center;gap:8px;font-size:14px;margin:3px 0}
+.vrow i{width:14px;height:14px;border-radius:4px;display:inline-block;flex:none}
+.pbrec.ok{background:#2e7d4f}.pbrec{background:#b02a1a;color:#fff;border-radius:10px;padding:9px 11px;font-size:14px;line-height:1.45;margin-bottom:8px}
+.lim{color:var(--ter)}
+.phora{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:8px;font-size:14px;font-weight:600}.phora input{font:inherit;padding:5px 6px;border:1px solid #cfc8bb;border-radius:8px}.phora .btn{padding:6px 10px;font-size:13px}
+.trk{display:inline-block;margin-top:6px;font-size:13px;font-weight:700;color:var(--pis);border:1.5px solid var(--pis);border-radius:8px;padding:4px 10px;text-decoration:none}
+.pared{display:grid;grid-template-columns:1fr 58px auto;gap:4px 6px;align-items:center;font-size:13px;margin:5px 0}
+.pared input{font:inherit;padding:5px 6px;border:1px solid #cfc8bb;border-radius:8px;width:100%}.pared input[data-f=t]{grid-column:1/-1}
+.bri .card h2 i{font-style:normal;background:var(--pis);color:var(--sor);border-radius:50%;width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;font-size:12px;margin-right:8px}
+.bri .card h2 label{font-size:12px;text-transform:none;letter-spacing:0;font-weight:600;display:flex;align-items:center;gap:4px}
+.bri .card.fet{opacity:.55}
+.bri-cap>summary{cursor:pointer;list-style:none}.bri-cap>summary::-webkit-details-marker{display:none}.bri-cap>summary h2::before{content:"▸ ";color:var(--ter)}.bri-cap[open]>summary h2::before{content:"▾ "}
+.bri .card{box-shadow:none;border:1px solid #e6dfd2;margin:8px 0}
+.bri ul{padding-left:18px;font-size:15px;line-height:1.5}.bri li{margin-bottom:3px}
+.bri .rosa{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:15px;line-height:1.45;align-items:center}
+.bri .rosa b{color:var(--ter)}
+.bri .xif{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:6px 0}
+.bri .xif div{background:#f4efe5;border-radius:10px;padding:8px}.bri .xif strong{display:block;font-size:13px;margin-bottom:4px}.bri .xif span{display:block;font-size:13px;line-height:1.5}
+.bri .bri-s{font-size:13px;font-weight:700;margin:8px 0 4px}
+.bri .bri-t{width:100%;margin-top:6px;font:14px/1.4 inherit;font-family:inherit;border:1px solid #d9d1c2;border-radius:8px;padding:7px}
+.mapes summary{font-size:13px;font-weight:700;cursor:pointer;margin:4px 0}.mapes label{display:flex;gap:6px;align-items:center;font-size:14px;margin:4px 0}
+.acu{color:#8a8478;font-weight:600;font-size:11px}
+.fasel{width:100%;font:inherit;font-size:15px;font-weight:600;padding:8px;border:1px solid #cfc8bb;border-radius:10px;margin:2px 0 8px;background:#fff}
+#trams tr[data-w]{cursor:pointer}#trams tr.tria>td{background:#fdeccb!important}#trams tr.tria>td:first-child{box-shadow:-5px 0 0 #f5a623}#trams tr[data-w]:focus-visible{outline:2px solid #1f7a4d;outline-offset:-2px}@media (hover:hover){#trams tr[data-w]:not(.tria):hover>td{background:#f1f5f2}}
+.tpas{width:100%;border-collapse:collapse;font-size:13px}.tpas th{font-size:11px;color:#5c6266;text-align:right;padding:3px 4px;border-bottom:1px solid #e2dccf;font-weight:700}.tpas th:first-child,.tpas td:first-child{text-align:left}.tpas td{text-align:right;padding:4px;border-bottom:1px solid #eee7da;white-space:nowrap}.tpas tr.fet td{opacity:.45}.tpas tr.ara td{background:#fbf3e3}.tpas .al{color:#c0392b;font-weight:800}.tpas .av{color:#b86e00;font-weight:800}.tpas small{color:#6b7478}
+
+.calc{margin-top:8px}.calc summary{font-size:13px;font-weight:700;cursor:pointer;color:var(--pis)}.calc p{margin-top:6px}
+/* mòbil: res no ha de fer moure la pàgina de costat */
+html,body{max-width:100%;overflow-x:clip}
+nav.vistes{gap:4px}nav.vistes button{flex:1 1 auto;min-width:0;flex-direction:column;gap:2px;font-size:11.5px;padding:6px 3px;overflow-wrap:normal;word-break:normal}
+@media (max-width:370px){nav.vistes button{font-size:10.5px;padding:6px 2px}}
+input,select,textarea{min-width:0;max-width:100%}
+.tels td:first-child{overflow-wrap:anywhere}.tels .grup td{white-space:normal;text-align:left}
+img,svg,iframe,video{max-width:100%}
+#tiles img{max-width:none}#av-map img{max-width:none!important}
+.fil{display:inline-block;color:#fff;font-size:11.5px;font-weight:700;border-radius:6px;padding:2px 7px;margin:2px 4px 4px 0}
+.filintro{font-size:13px;line-height:1.45;border-left:4px solid;padding:4px 0 4px 8px;margin:6px 0}
+#sec-zona:has(#guio-zona:empty):has(#flora:empty){display:none}
+</style>
+<script src="espai.js"></script>
+<script src="natiu.js"></script>
+<script src="i18n.js"></script>
+<script src="icones.js"></script>
+<link rel="preconnect" href="https://api.open-meteo.com" crossorigin><link rel="preconnect" href="https://api.rainviewer.com" crossorigin><link rel="preconnect" href="https://tilecache.rainviewer.com" crossorigin><link rel="preconnect" href="https://server.arcgisonline.com" crossorigin><link rel="preconnect" href="https://embed.windy.com" crossorigin><link rel="preconnect" href="https://static-m.meteo.cat" crossorigin>
+<link rel="stylesheet" href="fita.css?v=1798311317889">
+</head>
+<body>
+<div id="ft-splash" aria-hidden="true"><style>
+#ft-splash{position:fixed;inset:0;z-index:9999;background:#0f2e23;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .45s ease}
+#ft-splash.fora{opacity:0;pointer-events:none}
+#ft-splash svg{width:min(58vw,270px);height:auto;overflow:visible}
+#ft-splash .mt{opacity:0;animation:ftMunt .6s cubic-bezier(.2,.8,.3,1) forwards}
+#ft-splash .rt{clip-path:inset(100% 0 0 0);animation:ftRuta .75s ease-in-out .45s forwards}
+#ft-splash .pd{opacity:0;transform-box:fill-box;transform-origin:50% 100%;animation:ftPedra .5s cubic-bezier(.3,1.5,.5,1) forwards}
+#ft-splash .p1{animation-delay:1s}#ft-splash .p2{animation-delay:1.4s}#ft-splash .p3{animation-delay:1.8s}
+#ft-splash h1{margin:22px 0 0;font:800 36px/1 Inter,system-ui,sans-serif;color:#fff;letter-spacing:-.02em;opacity:0;animation:ftFos .5s ease 2.1s forwards}
+@keyframes ftMunt{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes ftRuta{to{clip-path:inset(0)}}
+@keyframes ftPedra{0%{opacity:0;transform:translateY(-150px) rotate(-8deg)}70%{opacity:1;transform:translateY(4px) scale(1.04,.94)}100%{opacity:1;transform:none}}
+@keyframes ftFos{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){#ft-splash *{animation-duration:.01s!important;animation-delay:0s!important}}
+</style>
+<svg viewBox="28 66 456 358" xmlns="http://www.w3.org/2000/svg">
+ <g class="mt"><path d="M282 74 L352 192 L380 210 L472 416 L40 416 L115 290 L166 290 L193 262 Z" fill="#ffffff"/><path d="M282 74 L352 192 L380 210 L472 416 L300 416 L340 340 L220 300 L300 216 L262 178 Z" fill="#8fc7a9"/></g>
+ <g class="rt"><path d="M232 416 L298 350 L172 306 L266 214 L248 178 L282 74 L274 178 L314 216 L236 300 L366 328 L318 416 Z" fill="#ffc43d"/></g>
+ <g transform="translate(134 281) scale(.67)"><g class="pd p1"><path d="M-60 0 L-70 -26 L-46 -48 L46 -50 L70 -26 L60 0 Z" fill="#ffffff"/><path d="M60 0 L70 -26 L46 -50 L30 -24 L38 0 Z" fill="#8fc7a9"/></g><g class="pd p2"><path d="M-36 -58 L-46 -80 L-24 -100 L34 -98 L50 -78 L38 -58 Z" fill="#ffffff"/><path d="M38 -58 L50 -78 L34 -98 L18 -78 L24 -58 Z" fill="#8fc7a9"/></g><g class="pd p3"><path d="M-24 -108 L-32 -132 L-8 -152 L24 -146 L34 -124 L22 -108 Z" fill="#ffc43d"/></g></g>
+</svg><h1>Fita</h1>
+<script>(function(){ try{ if(sessionStorage.getItem('petjada-desat')||sessionStorage.getItem('fita-splash-vist')){ var s0=document.getElementById('ft-splash'); if(s0) s0.remove(); return; } }catch(e){} try{ sessionStorage.setItem('fita-splash-vist','1'); }catch(e){} var t0=Date.now(); function treu(){ var s=document.getElementById('ft-splash'); if(!s) return; var falta=Math.max(0,2700-(Date.now()-t0)); setTimeout(function(){ s.classList.add('fora'); setTimeout(function(){ s.remove(); },500); },falta); }
+ if(document.readyState==='complete') treu(); else window.addEventListener('load',treu); setTimeout(treu,6000); })();</script>
+</div>
+
+<header>
+  <div class="marca"><h1>Fita <span>·</span> <i id="nom-ruta" style="font-style:normal">Rutes de senderisme</i></h1><small id="rellotge">--:--</small></div>
+  <nav class="vistes">
+    <button data-v="vruta" class="on"><b>🧭</b>Ruta</button>
+    <button data-v="vguio"><b>📖</b>Briefing i explicacions</button>
+    <button data-v="vmet"><b>⛅</b>Meteo</button>
+    <button data-v="v112" class="e112"><b>✚</b>112</button>
+    <button data-v="vlib"><b>📚</b>Rutes</button>
+    <button data-v="vconf"><b>⚙️</b>Configuració</button>
+  </nav>
+  <div class="tabs" id="tabs-dies"></div>
+</header>
+<main id="vruta">
+  <div class="estat"><span id="gps" class="pill">GPS apagat</span><span id="track" class="pill">—</span><span id="prec" class="pill" hidden></span></div>
+  <div id="avis" class="avis"></div>
+
+  <section class="card seg">
+    <h2>Següent punt <b id="tram"></b></h2>
+    <div class="nom" id="seg-nom">—</div>
+    <div class="grid">
+      <div><div class="v" id="seg-km">–</div><div class="l">km que falten</div></div>
+      <div><div class="v" id="seg-t">–</div><div class="l">temps estimat</div></div>
+      <div><div class="v m up" id="seg-up">–</div><div class="l">desnivell +</div></div>
+      <div><div class="v m dn" id="seg-dn">–</div><div class="l">desnivell −</div></div>
+    </div>
+    <div class="sub" id="seg-hora">Arribada prevista: —</div>
+  </section>
+
+  <section class="card">
+    <h2>Fet fins ara <b id="pct"></b></h2>
+    <div class="grid">
+      <div><div class="v" id="f-km">–</div><div class="l">km caminats</div></div>
+      <div><div class="v" id="f-t">–</div><div class="l">temps de ruta</div></div>
+      <div><div class="v m up" id="f-up">–</div><div class="l">desnivell + fet</div></div>
+      <div><div class="v m dn" id="f-dn">–</div><div class="l">desnivell − fet</div></div>
+    </div>
+    <div class="barra"><i id="barra"></i></div>
+    <div class="sub" id="ritme"></div>
+  </section>
+
+  <section class="card">
+    <h2>Fins al final <b id="final-nom"></b></h2>
+    <div class="grid">
+      <div><div class="v m" id="r-km">–</div><div class="l">km que falten</div></div>
+      <div><div class="v m" id="r-t">–</div><div class="l">temps estimat</div></div>
+      <div><div class="v m up" id="r-up">–</div><div class="l">desnivell +</div></div>
+      <div><div class="v m dn" id="r-dn">–</div><div class="l">desnivell −</div></div>
+    </div>
+    <div class="sub" id="r-hora"></div>
+  </section>
+
+  <section class="card" id="fa">
+    <h2>Fins a un punt <b>tria'l</b></h2>
+    <select id="fa-sel" class="fasel" aria-label="Punt"></select>
+    <div class="grid">
+      <div><div class="v m" id="fa-km">–</div><div class="l">km que falten</div></div>
+      <div><div class="v m" id="fa-t">–</div><div class="l">temps estimat</div></div>
+      <div><div class="v m up" id="fa-up">–</div><div class="l">desnivell +</div></div>
+      <div><div class="v m dn" id="fa-dn">–</div><div class="l">desnivell −</div></div>
+    </div>
+    <div class="sub" id="fa-hora"></div>
+    <p class="nota" style="margin-top:4px">També pots tocar un punt a la taula de trams. Si tries un punt que ja heu passat, calcula la tornada enrere pel mateix camí.</p>
+  </section>
+
+  <section class="card">
+    <h2>Mapa topogràfic <b id="mapa-estat"></b></h2>
+    <div class="tmap" id="tmap">
+      <div id="tiles"></div>
+      <svg id="tosm"></svg>
+      <svg id="tover"></svg>
+      <div class="mbtn"><button id="m-in" aria-label="Apropar">+</button><button id="m-out" aria-label="Allunyar">−</button><button id="m-seg" class="on" aria-label="Seguir la posició">⦿</button><button id="m-bru" aria-label="Brúixola" title="Activar la brúixola (fletxa de direcció)">🧭</button></div><div id="m-avis" hidden style="position:absolute;left:8px;right:56px;top:8px;background:rgba(255,255,255,.95);border-radius:8px;padding:6px 8px;font-size:12.5px;box-shadow:0 1px 4px rgba(0,0,0,.25);z-index:5"></div>
+      <div class="attr" id="m-attr">© OpenStreetMap ODbL</div>
+    </div>
+    <div class="capes">
+      <label><input type="checkbox" id="c-pb" checked> Plans B <span class="lleg"><i style="border-color:#C55A11;border-top-style:dashed"></i>taronja discontinu</span></label>
+      <label><input type="checkbox" id="c-osm" checked> Camins OSM <span class="lleg"><i style="border-color:#d0342c"></i>corriol <i style="border-color:#8b5a2b"></i>pista</span></label>
+      <label><input type="checkbox" id="c-snd" checked> Senders homologats <span class="lleg"><i class="snd" style="border-color:#d4201f"></i>GR <i class="snd" style="border-color:#f2c200"></i>PR <i class="snd" style="border-color:#1e9e3a"></i>SL</span></label>
+      <span class="nota" id="snd-estat"></span>
+      <label><input type="checkbox" id="c-explica" checked> Explicacions <span class="lleg">punts que has afegit</span></label>
+      <label><input type="checkbox" id="c-perill" checked> Perills de seguretat <span class="lleg">⚠️ triangles al mapa</span></label>
+ <details class="mapes"><summary>Mapes i capes (toca per triar)</summary><div id="c-mapes"></div></details>
+      <label>Opacitat del mapa <input type="range" id="c-op" min="0" max="100" step="10" value="100"> <span id="c-opv">100 %</span></label>
+      <label>Opacitat del pla A <input type="range" id="c-opa" min="10" max="100" step="10" value="100"> <span id="c-opav">100 %</span></label>
+      <span class="nota" id="osm-estat"></span>
+    </div>
+    <div class="botons" style="margin-top:8px"><button class="btn s" id="b-desc">Descarregar mapes per anar sense cobertura</button></div>
+    <div class="barra" id="desc-barra" hidden><i id="desc-i"></i></div>
+    <div id="trk-dia"></div>
+    <p class="nota" id="desc-txt" style="margin-top:6px">Descarrega'ls amb wifi abans de la sortida (tots els dies de la ruta i els mapes activats). Arrossega el mapa per moure'l; ⦿ el torna a centrar on ets. Punt blau: on ets de veritat (GPS). Punt vermell: el punt de la ruta des d'on es calculen les dades; només surt si ets fora de ruta, amb una línia fins al camí.</p>
+  </section>
+
+  <section class="card">
+    <h2>Perfil <b><span style="color:#3d6c86">■</span> obaga <span style="color:#C8553D">■</span> solell <span style="color:#b7791f">■</span> llevant <span style="color:#8a6d3b">■</span> ponent</b></h2>
+    <svg id="perfil" viewBox="0 0 600 170"></svg>
+  </section>
+
+  <section class="card">
+    <h2>Trams <b id="sortida"></b></h2>
+    <table><thead><tr><th>Punt</th><th>km<br><small class="acu">acum.</small></th><th>D+<br><small class="acu">acum.</small></th><th>D−<br><small class="acu">acum.</small></th><th>Temps<br><small class="acu">acum.</small></th><th>Previst</th><th>Real</th><th>Ritme<br><small class="acu">km/h</small></th><th title="Hora de pas prevista + marge (1 h 30, o menys si no arribaríeu a l'hora objectiu)">Límit</th></tr></thead><tbody id="trams"></tbody></table>
+    <div class="camins"><p class="cm-tit"><b>🥾 Camins i dificultat</b></p><div id="camins-c"></div></div>
+    <details style="margin-top:8px"><summary class="nota" style="font-weight:700;cursor:pointer">Parades previstes (toca per editar)</summary><div id="par-ed"></div>
+    <p class="nota">Minuts de parada a cada punt. Compten a les hores previstes, a les hores límit, a «Fins al final» i als plans B. Per defecte, primera parada de 10 min al primer punt (aigua i capes).</p></details>
+    <details class="calc"><summary>Detalls dels càlculs</summary><p class="nota">Temps de marxa per tram (ritme de senderisme) = màx(dist./3,5 km/h ; D+/300 + D−/400) × 1,2, o amb les teves velocitats si les has posat a «El meu ritme». «Previst»: hora d'arribada des de la sortida prevista, amb les parades previstes (+min = parada en aquell punt). «Real» s'apunta sol quan passes pel punt, també amb el mòbil bloquejat. «Límit»: l'última hora de pas per arribar al final a l'hora objectiu. Si amb el ritme previst no hi arribeu, el límit queda abans del previst: cal un pla B. Si es passa, podeu seguir fins al pla B que toqui (vegeu l'hora de decisió de cada pla B). En vermell, si hi heu passat després del límit.</p></details>
+  </section>
+
+  <section class="card vess" id="vess">
+    <h2>Sol, ombra i abric <b id="vess-seg"></b></h2>
+    <div class="nom2" id="vess-nom"></div>
+    <div class="met-ara" id="conf-met"></div>
+    <ul class="cons" id="conf-cons"></ul>
+    <div class="parada" id="conf-parada"></div>
+  </section>
+
+  <section class="card pbs" id="plansb">
+    <h2>Plans B <b id="pb-obj"></b></h2>
+    <div id="pb-llista"></div>
+    <p class="nota" style="margin-top:6px">Plans B calculats sobre els camins d'OpenStreetMap: comprova'ls al terreny i amb el heatmap. Al mapa, en taronja discontinu.</p>
+  </section>
+
+
+  <section class="card" id="act">
+    <h2>Activitat real <b id="act-estat">no gravant</b></h2>
+    <div class="grid">
+      <div><div class="v" id="act-km">–</div><div class="l">km reals</div></div>
+      <div><div class="v" id="act-t">–</div><div class="l">temps total</div></div>
+      <div><div class="v m up" id="act-up">–</div><div class="l">desnivell + real</div></div>
+      <div><div class="v m dn" id="act-dn">–</div><div class="l">desnivell − real</div></div>
+    </div>
+    <div class="sub" id="act-sub"></div>
+    <div class="botons" style="margin-top:8px"><button class="btn t" id="act-b">Començar a gravar</button><button class="btn s" id="act-gpx">Descarregar GPX</button><button class="btn s" id="act-puja">Pujar al núvol</button><button class="btn s" id="act-esb">Esborrar</button></div>
+    <pre class="log" id="act-log"></pre>
+    <p class="nota" style="margin-top:6px">Grava el recorregut real amb el GPS: km, desnivells, temps total i en moviment, i l'hora real de pas per cada punt. En iniciar la ruta et pregunta si la vols gravar (també pots tocar «Començar a gravar»). Quan acabeu, toca «Finalitzar» i puja-la al núvol. Mentre grava, la pantalla es manté encesa: amb el mòbil bloquejat, el navegador pot deixar de rebre el GPS i el tros que falti es compta en línia recta. Desnivell: sobre el track, alçades del model del terreny; fora del track, altímetre GPS corregit (filtre de 5 m).</p>
+  </section>
+</main>
+
+<main id="vguio" hidden>
+  <div id="exp-seg" role="tablist"><button role="tab" data-tab="exp" aria-selected="true">Explicacions</button><button role="tab" data-tab="bri" aria-selected="false">Briefing</button></div>
+  <div id="exp"></div>
+  <div id="exp-bri" hidden>
+    <div id="bri" class="bri"></div>
+    <section class="card" id="sec-zona"><h2>La zona <b>informació d'interès</b></h2><div id="guio-zona" data-noi18n></div><div id="flora"></div></section>
+  </div>
+  <section class="card guio" id="guio-ara">
+    <h2><span id="guio-tag">Per explicar</span> <b id="guio-dist"></b></h2>
+    <div class="nom2" id="guio-nom" data-noi18n></div>
+    <div id="guio-fil" data-noi18n></div>
+    <p class="preg" id="guio-preg" data-noi18n></p>
+    <div id="guio-punts" data-noi18n></div>
+  </section>
+</main>
+
+<main id="vlib" hidden>
+  <section class="card">
+    <h2>Les meves rutes</h2>
+    <div id="lib-llista"></div>
+  </section>
+  <section class="card" id="repo-sec">
+    <h2>Rutes al núvol <b>les que has pujat des de qualsevol mòbil</b></h2>
+    <p class="nota">Les rutes que puges amb «Pujar al núvol» es poden baixar aquí des d'un altre mòbil o navegador. En obrir l'app, les que falten es baixen soles.</p>
+    <div class="botons"><button class="btn s" id="repo-busca">Buscar rutes al núvol</button></div>
+    <pre class="log" id="repo-log"></pre><div id="repo-llista"></div>
+  </section>
+  <section class="card">
+    <h2>Nova ruta</h2>
+    <p class="nota">Carrega el GPX de la ruta (track i waypoints del roadbook, per exemple exportat del TwoNav). Si són diversos dies, un GPX per dia o un GPX amb un track per dia.</p>
+    <label class="camp">Nom de la ruta<input id="n-nom" placeholder="p. ex. Serra del Catllaràs"></label>
+    <label class="camp">Fitxers GPX<input id="n-gpx" type="file" accept=".gpx,application/gpx+xml" multiple></label>
+    <div id="n-dies"></div>
+    <label class="chk"><input type="checkbox" id="n-dem" checked> Corregir les alçades amb el model del terreny (recomanat si el GPX ve del TwoNav o d'un planificador)</label>
+    <label class="chk"><input type="checkbox" id="n-pb" checked> Dissenyar plans B amb els camins d'OpenStreetMap</label>
+    <label class="chk"><input type="checkbox" id="n-wpg" checked> Importar els punts de pas (waypoints) del GPX</label>
+    <label class="chk"><input type="checkbox" id="n-wpa"> Generar punts de pas automàtics (fonts, colls, cims, cruïlles…)</label>
+    <div class="botons" style="margin-top:8px"><button class="btn" id="n-fes" disabled>Crear la ruta</button></div>
+    <pre id="n-log" class="log"></pre>
+  </section>
+</main>
+
+<main id="vconf" hidden>
+  <section class="card" id="control">
+    <h2>Control</h2>
+    <div class="botons">
+      <button class="btn t" id="b-inici">Iniciar ruta</button>
+      <button class="btn" id="b-gps">Activar GPS</button>
+      <button class="btn s" id="b-llum">Pantalla sempre encesa</button>
+      <button class="btn s" id="b-prova">Mode prova</button>
+    </div>
+    <div class="prova" id="prova">
+      <p class="nota" style="margin:10px 0 4px">Mou el punt pel track per provar l'app a casa (no fa servir el GPS).</p>
+      <input type="range" id="slider" min="0" max="1000" value="0">
+      <div class="phora"><label for="prova-h">Hora simulada</label><input type="time" id="prova-h"><button class="btn s" id="prova-ara">Ara</button><button class="btn s" id="prova-prev">Hora prevista</button></div>
+      <p class="nota" style="margin:4px 0 0">Sense hora simulada, l'app suposa que passeu per cada punt a l'hora prevista. Posa una hora (o toca «Ara») per veure com aniríeu de temps i quins plans B toquen.</p>
+    </div>
+    <div class="botons" style="margin-top:8px">
+      <button class="btn s" id="b-reset">Reiniciar aquest dia</button>
+    </div>
+    <label class="camp" style="margin-top:10px">Zoom del mapa en navegar<select id="c-navz" style="width:100%;padding:8px;border:1px solid #d9d3c6;border-radius:8px;font:inherit"><option value="14">14</option><option value="15">15</option><option value="16">16</option><option value="17">17</option><option value="18">18 (per defecte)</option><option value="19">19</option></select></label>
+    <p class="nota" style="margin:4px 0 0">Com més alt, més a prop. És el zoom caminant: si aneu més ràpid (bici, cotxe), el mapa s'allunya sol. Si fas zoom amb + i − mentre navegues, també queda desat aquí.</p>
+    <label class="camp" style="margin-top:10px">Tornar sol on sóc després de moure el mapa<select id="c-retorn" style="width:100%;padding:8px;border:1px solid #d9d3c6;border-radius:8px;font:inherit"><option value="nav">Només navegant (per defecte)</option><option value="si">Sempre</option><option value="no">Mai</option></select></label>
+    <p class="nota" style="margin:4px 0 0">Hi torna 10 segons després de deixar anar el mapa. Per tornar-hi quan vulguis, toca el botó de posició del mapa.</p>
+    <label style="display:flex;gap:8px;align-items:center;margin-top:10px"><input type="checkbox" id="nv-auto"> <span>Mode navegació (mapa a tota la pantalla) en iniciar la ruta</span></label>
+    <label class="camp" style="margin-top:10px;display:flex;gap:8px;align-items:center"><input type="checkbox" id="c-pbq" style="width:auto"> <span>Preguntar a les cruïlles dels plans B</span></label>
+    <label class="camp" style="margin-top:6px">Avisar abans de la cruïlla<select id="c-pbd" style="width:100%;padding:8px;border:1px solid #d9d3c6;border-radius:8px;font:inherit"><option value="100">100 m</option><option value="150">150 m</option><option value="300">300 m</option></select></label>
+    <p class="nota" style="margin-top:10px">Funciona sense cobertura un cop oberta una vegada amb connexió. Pots dur el mòbil bloquejat: en desbloquejar-lo, l'app et torna a situar sobre el track i els km i desnivells fets inclouen tot el que has caminat mentrestant (el temps compta des de l'inici). El recorregut real es grava a «Activitat real», a sota. Els km i desnivells es calculen sobre el track (filtre de 5 m), no amb l'altímetre del mòbil.</p>
+  </section>
+  <section class="card">
+    <h2>Idioma <b>Language</b></h2>
+    <select id="sel-lang" style="width:100%;padding:8px;border:1px solid #d9d3c6;border-radius:8px;font:inherit" data-noi18n></select>
+  </section>
+  <section class="card">
+    <h2>El meu perfil <b>surt a les fitxes i al briefing</b></h2>
+    <label class="camp">Nom del guia<input id="c-gnom" placeholder="Nom"></label>
+    <label class="camp">Telèfon del guia<input id="c-gtel" type="tel" placeholder="600 000 000"></label>
+    <label class="camp">Empresa<input id="c-gemp" placeholder="Fita"></label>
+    <label class="camp">Titulació<input id="c-gtit" placeholder="Guia de muntanya"></label>
+  </section>
+  <section class="card" id="ia-sec">
+    <h2>Claude (opcional)</h2>
+    <p class="nota"><b>Sense clau:</b> a cada ruta, «Guió amb Claude (xat)» copia una petició que enganxes en un xat de Claude.ai amb la teva subscripció; després enganxes la resposta a l'app.</p>
+    <p class="nota" style="margin-top:6px"><b>Amb clau d'API</b> (es fa tot sol): Claude redacta el guió interpretatiu de cada punt, busca els telèfons d'emergència de la zona i revisa els plans B. Cada usuari fa servir la seva clau i paga el seu ús. La clau es desa només en aquest mòbil i s'envia directament a Anthropic.</p>
+    <label class="camp">Clau d'API<input id="c-key" type="password" autocomplete="off" placeholder="sk-ant-…"></label>
+    <div class="botons"><button class="btn s" id="c-prova">Comprovar la clau</button></div><pre class="log" id="c-log"></pre>
+    <label class="camp">Model<select id="c-model"><option value="claude-sonnet-5-6">Claude Sonnet 5.6 (recomanat)</option><option value="claude-haiku-5-5">Claude Haiku 5.5 (més barat)</option><option value="claude-opus-5-6">Claude Opus 5.6 (més car)</option></select></label>
+    <p class="nota">Amb Opus 5.6, Anthropic guarda les peticions durant 30 dies.</p>
+    <div class="botons" style="margin-top:6px"><a class="btn t" href="https://platform.claude.com/settings/keys" target="_blank" rel="noopener" style="text-decoration:none;text-align:center">🔑 Obtenir una clau de Claude</a><a class="btn s" href="https://platform.claude.com/settings/billing" target="_blank" rel="noopener" style="text-decoration:none;text-align:center">Saldo del compte</a></div>
+    <p class="nota">Com fer-ho: entra amb el teu compte (o crea'n un) → <b>Create key</b> → posa-li un nom (p. ex. «Fita») → <b>copia la clau sencera</b> (comença per «sk-ant-» i només es veu un cop) → enganxa-la aquí a dalt → «Comprovar la clau». Cal tenir saldo al compte de l'API (apartat Billing): la subscripció de Claude.ai (Pro o Max) no serveix per a l'API, es paga a part.</p>
+  </section>
+  <section class="card" id="g-sec">
+    <h2>Núvol <b>compte, pla i rutes a tots els aparells</b></h2>
+    <div id="fcc-compte"></div>
+    <div id="nv-box"></div>
+    <details id="nv-gh" style="margin-top:10px"><summary class="nota">Avançat · GitHub (equip de Fita)</summary>
+    <p class="nota">Per pujar al repositori des del mòbil cal un token de GitHub. Es crea un sol cop: a github.com, Settings → Developer settings → Personal access tokens → <b>Fine-grained tokens</b> → Generate new token. A «Repository access» tria <b>Only select repositories</b> i el repositori de les rutes (i el dels clients, si en tens); a «Permissions → Repository permissions → Contents» tria <b>Read and write</b>. Copia el token i enganxa'l aquí.</p>
+    <p class="nota" style="margin-top:6px">El token es desa només en aquest mòbil i només serveix per a aquest repositori. Si perds el mòbil, esborra'l a GitHub.</p>
+    <label class="camp">Token<input id="g-tok" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+    <label class="camp">Repositori de les dades (privat)<input id="g-repo" placeholder="usuari/repositori" data-noi18n></label>
+    <label class="camp">Repositori per als clients (públic, opcional)<input id="g-repoc" placeholder="usuari/repositori-clients" data-noi18n></label>
+    <p class="nota">Al repositori de les dades hi van les rutes, les activitats i les fitxes del guia: pot ser privat. Al dels clients només hi van el track i la fitxa del client que comparteixes amb ells (ha de ser públic i tenir GitHub Pages activat). Si el deixes buit, tot va al de les dades. El token ha de tenir permís d'escriptura als dos.</p>
+    <div class="botons"><button class="btn s" id="g-prova">Comprovar el token</button></div>
+    <pre class="log" id="g-log"></pre>
+    <p class="nota">Rutes: <i>app-rutes/rutes/mobil/</i> · Activitats fetes: <i>app-rutes/activitats/</i> · Fitxes: a la carpeta de cada ruta.</p>
+    </details>
+  </section>
+  <section class="card" id="pc-sec" hidden>
+    <h2>Carpetes <b>on es desen les rutes i els tracks</b></h2>
+    <p class="nota">Rutes (Ctrl+S): <i id="pc-rutes">…</i></p>
+    <div class="botons"><button class="btn s" id="pc-tria-r">Canviar la carpeta de rutes</button><button class="btn s" id="pc-obre-r">Obrir-la</button></div>
+    <p class="nota">Tracks GPX: <i id="pc-tracks">…</i></p>
+    <div class="botons"><button class="btn s" id="pc-tria-t">Canviar la carpeta de tracks</button><button class="btn s" id="pc-obre-t">Obrir-la</button></div>
+  </section>
+  <section class="card" id="mem-sec">
+    <h2>Memòria del mòbil <b>rutes, mapes i còpies</b></h2>
+    <p class="nota" id="conf-espai">Calculant l'espai…</p>
+    <div class="botons"><button class="btn s" id="mem-exp">Desar una còpia de seguretat</button><label class="btn s" style="text-align:center;cursor:pointer">Recuperar una còpia<input type="file" id="mem-imp" accept=".json,application/json" hidden></label></div>
+    <div class="botons"><button class="btn s" id="mem-mapes">Esborrar els mapes desats</button></div>
+    <h3 style="margin-top:12px">Carpeta del mòbil</h3>
+    <p class="nota" id="carp-estat"></p>
+    <div class="botons"><button class="btn s" id="carp-tria" hidden>Triar la carpeta</button><button class="btn s" id="carp-perm" hidden>Donar permís a la carpeta</button><button class="btn s" id="carp-desa" hidden>Desar-hi totes les rutes ara</button><button class="btn s" id="carp-llegeix" hidden>Obrir les rutes de la carpeta</button></div>
+    <pre class="log" id="carp-log"></pre>
+    <p class="nota">A la carpeta, cada ruta es desa com a <i>nom.petjada.json</i> (per obrir-la amb l'app en un altre navegador o mòbil) i <i>nom.gpx</i> (per al TwoNav o Wikiloc). Si tries una carpeta de Google Drive o una que se sincronitzi, tindràs les rutes també al núvol.</p>
+    <pre class="log" id="mem-log"></pre>
+    <p class="nota">La còpia de seguretat és un fitxer amb totes les rutes, notes, noms de punts i configuració (sense la clau de Claude ni el token de GitHub). Desa-la al núvol o a l'ordinador: serveix per canviar de mòbil o si el navegador esborra les dades. A l'iPhone, instal·la l'app a la pantalla d'inici perquè Safari no esborri les dades.</p>
+  </section>
+</main>
+
+
+<main id="vmet" hidden>
+  <section class="card" id="mpas">
+    <h2>Meteo al vostre pas <b id="mpas-st"></b></h2>
+    <div class="dies" id="mpas-d"></div><div class="taula-h" id="mpas-t"></div>
+    <p class="nota" id="mpas-n"></p>
+  </section>
+  <section class="card" id="meteo">
+    <h2>Meteo de la zona <b id="met-act"></b></h2>
+    <div class="dies" id="met-dies"></div>
+    <div id="met-resum"></div>
+    <div id="met-avisos"></div>
+    <div class="taula-h" id="met-hores"></div>
+    <div class="botons" style="margin-top:8px"><button class="btn s" id="b-met">Actualitzar previsió</button></div>
+    <div class="enllacos" id="met-links"></div>
+    <p class="nota" id="met-nota"></p>
+  </section>
+  <section class="card" id="avisos-card">
+    <h2>Avisos i radar <b id="av-font">Windy · Meteocat</b></h2>
+    <div class="dies" id="av-sel"><button data-z="pen" class="on">Península</button><button data-z="reg">Zona de la ruta</button><button data-z="radar">Radar de pluja</button><button data-z="fronts">Fronts</button></div>
+    <div id="av-txt"></div>
+    <div id="av-map" style="position:relative;width:100%;height:440px;border-radius:12px;overflow:hidden;background:#e9e6df"></div>
+    <p class="nota" id="av-nota" style="margin-top:6px"></p>
+    <div class="enllacos" id="av-links"></div>
+  </section>
+</main>
+
+<main id="v112" hidden>
+  <a class="b112" href="tel:112">📞 Trucar al 112</a>
+
+  <section class="card">
+    <h2>On sóc</h2>
+    <div id="e-on"><p class="nota">Activa el GPS per veure les coordenades (funciona sense cobertura).</p></div>
+    <div class="botons" style="margin-top:8px">
+      <button id="e-gps" class="btn s">Activar GPS</button>
+      <button id="e-copia" class="btn s">Copiar coordenades</button>
+      <a id="e-sms" class="btn s" style="text-decoration:none;display:inline-block;text-align:center">Enviar per SMS</a>
+    </div>
+    <p class="nota" style="margin-top:6px">Un SMS de vegades surt amb molt poca cobertura, quan una trucada no es pot fer. L'SMS s'obre amb les coordenades escrites: tu tries a qui l'envies.</p>
+  </section>
+
+  <section class="card">
+    <h2>Cobertura del 112</h2>
+    <div id="cob"></div>
+  </section>
+
+  <section class="card">
+    <h2>Protocol (PAS)</h2>
+    <ol class="prot">
+      <li><b>Protegir</b> el grup i la víctima: lloc segur, fora del perill.</li>
+      <li><b>Avisar</b> al 112: codi del punt més proper, coordenades d'aquí dalt, què ha passat, quantes persones i en quin estat, meteo i si hi ha lloc per a l'helicòpter.</li>
+      <li><b>Socórrer</b>: valorar la víctima, mantenir-la calenta i aïllada de terra, i deixar el telèfon lliure perquè us puguin trucar.</li>
+    </ol>
+    <p class="nota" style="margin-top:8px"><b>Ferit que no pot caminar o hipotèrmia amb confusió:</b> no baixar-lo a peu. Abrigar, aïllar de terra i esperar el rescat.</p>
+    <p class="nota"><b>Sense cobertura:</b> provar l'SMS, pujar a un collet o carena, o enviar dues persones amb les coordenades apuntades. El grup no es divideix sense un responsable a cada part.</p>
+    <p class="nota" id="e-acces"></p>
+    <p class="nota"><b>Alerta externa:</b> si el contacte extern no té notícies a l'hora acordada, truca al 112.</p>
+  </section>
+
+  <section class="card">
+    <h2>Telèfons</h2>
+    <table class="tels" id="e-tels"></table>
+    <div style="margin-top:10px">
+      <label class="nota" for="e-ext">Contacte extern (nom i telèfon; es desa al mòbil):</label>
+      <div style="display:flex;gap:6px;margin-top:4px"><input id="e-ext-nom" placeholder="Nom" style="flex:1;padding:8px;border:1px solid #d9d3c6;border-radius:8px;font:inherit"><input id="e-ext" type="tel" placeholder="Telèfon" style="flex:1;padding:8px;border:1px solid #d9d3c6;border-radius:8px;font:inherit"></div>
+    </div>
+    <p class="nota" style="margin-top:8px" id="e-nota-tels" data-noi18n></p>
+  </section>
+
+  <section class="card">
+    <h2>Serveis a prop <b>OpenStreetMap</b></h2>
+    <div id="e-serveis"><p class="nota">Cal cobertura la primera vegada; després queda desat.</p></div>
+  </section>
+
+  <section class="card">
+    <h2>Coordenades dels punts</h2>
+    <div id="e-punts"></div>
+    <p class="nota" style="margin-top:6px">UTM fus 31N (ETRS89).</p>
+  </section>
+</main>
+<script src="core.js"></script>
+<script src="acces.js"></script>
+<script>(()=>{const s=document.getElementById('sel-lang'); if(s&&window.LANGS){ s.innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}"${k===LANG?' selected':''}>${v}</option>`).join(''); s.onchange=()=>setLang(s.value); }})(); arrencaApp();</script>
+<script src="fita.js?v=1798311317889"></script>
+</body>
+</html>

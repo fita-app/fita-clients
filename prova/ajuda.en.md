@@ -273,12 +273,22 @@ paraules: no signal, offline, no internet, no connection, download maps, save ma
 porta: conf:mem-sec
 Routes are saved on the phone. The maps and paths you have looked at are also kept, and in **Settings → Phone storage** you can see how much each thing takes up. Before you go, look at the whole route on the maps you will use so they are saved.
 
+## Your account, the 30 free days and your plan
+paraules: account, trial, free, 30 days, demo, 10 minutes, pay, price, subscription, code, activate, expired, offline, no signal, compte, prova, gratis, cuenta, prueba, precio
+porta: conf:g-sec
+To use Fita you sign in with your email: you get a 6-digit code, with no password or card. The same account works on Android, Windows and iPhone.
+- **30 days free**: they start the first time you sign in, with everything included. They count per email, even if you reinstall the app.
+- **After that**: €20 a month, €50 every 3 months or €200 a year. Activate your plan with a code (`FITA-XXXX-XXXX`) in **Settings → Cloud → Activate your plan**. Any trial days you have left are added on.
+- **If your plan ends**, your routes aren't lost: you can view and download them. Creating, navigating and making sheets stop until you renew.
+- **With no signal** Fita works for up to 14 days in a row. After that, open it online for a moment. It never locks halfway through a route, and the 112 page is always there.
+The website **demo** lasts 10 minutes, with a sample route and simulated navigation. Nothing can be saved in it.
+
 ## Save routes to the cloud
 paraules: github, cloud, sync, synchronise, copy, backup, upload routes, token, share with partner, repository, nube, núvol, sincronizar, correu, codi, pla de pagament, gratuït, email, code, plan
 porta: conf:g-sec
 In **Settings → ☁️ Cloud** you sign in with your email: you get a 6-digit code and you're in, no passwords. Then, in **My routes**, the **☁️ Upload to the cloud** button saves the route and you have it on any phone or computer where you sign in with the same email.
-- **Free plan**: up to 2 routes in the cloud.
-- **Paid plan**: unlimited routes and the tracks (GPX) uploaded to the cloud, linked to the sheets for clients. It is activated with a code in **Settings → ☁️ Cloud → Switch to the paid plan**.
+- **During the 30-day trial and with an active plan**: unlimited routes and the tracks (GPX) uploaded to the cloud, linked from the client sheets.
+- **Without a plan**: the routes you have stay in the cloud and you can download them, and you can have up to 2 new ones.
 - **Sign out of the cloud** ends the session on that device; routes stay on the phone and in the cloud.
 The Fita team can use GitHub under **Advanced · GitHub** (token only inside the app; don't send it by chat or email).
 
@@ -292,6 +302,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.35**: **account and 30 days free**: sign in with your email and a code, and use the same account on every device. When the plan ends, you can still view and download your routes. The website has a 10-minute **demo** to try Fita without signing up.
 - **1.34**: **waypoints**: the code and name you set in the editor are now the same ones you see on the map and everywhere else, and the **code no longer disappears** when you change the name. If you use a code that already appears further on, the following ones move up one number. New: **Number in order**.
 - **1.33**: on the main map, if you move the map to look at the route, **it no longer jumps back to where you are**. In **Settings → Control** you choose whether it goes back only while navigating, always or never.
 - **1.32**: **Find points of interest** no longer finds fewer the second time: the ones you had discarded or deleted come back, and what was already found is kept. **Languages**: plan B alerts are now complete in Spanish, English, French and Italian, and place names are no longer translated.
