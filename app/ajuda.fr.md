@@ -122,6 +122,17 @@ Touche **Cartes** (à droite de la carte). Tu verras :
 - **Le monde entier** et, repliées, les **cartes d'autres pays**.
 Tu peux en activer plusieurs : elles s'empilent.
 
+## Carte en 3D
+paraules: 3d, 3D, relief, vue 3d, carte 3d, incliner, tourner la carte, relleu, relieve, terrain, tilt, rilievo
+porta: 3d
+Touche **3D** (à droite de la carte, sous Cartes) : elle s'ouvre sur la zone que tu regardais, avec ou sans itinéraire (p. ex. cherche « Aneto » et touche 3D). La carte choisie est posée sur le relief, avec l'itinéraire de tous les jours, les plans B, les points et ta position (GPS).
+- **Tout fonctionne comme en 2D** : chercher, changer de carte et de couches, chemins et sentiers, et toucher une ligne pour choisir le **plan A, B ou A+**.
+- **Naviguer en 3D** : entre dans Naviguer avec la 3D ouverte (ou touche 3D pendant la navigation). La carte te suit et tourne dans le sens de ta marche, avec les mêmes alertes de croisement et de sortie d'itinéraire. Si une paroi te cache, la vue se prend de plus haut.
+- Avec **deux doigts** : glisse vers le haut ou le bas pour l'incliner et tourne-les pour la faire pivoter. La flèche rouge et grise (visible quand la carte est tournée) remet le nord en haut ; en navigation, un second appui la fait de nouveau tourner avec toi.
+- **2D** revient à la carte normale, au même endroit.
+- Sans réseau, elle fonctionne si tu as téléchargé les cartes de l'itinéraire («Télécharger les cartes pour l'usage hors réseau», dans l'onglet des couches de l'itinéraire) : le relief est inclus. Les itinéraires téléchargés avant la 1.28 doivent l'être à nouveau.
+- La 3D consomme plus de batterie que la 2D.
+
 ## Afficher les sentiers
 paraules: sentiers, chemins, gr, pr, sl, pistes, afficher les sentiers, balisage, osm, caminos, camins, senders, trails, paths
 porta: marca:m-cam
@@ -220,6 +231,7 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.28** : **carte en 3D** : touche **3D** à droite de la carte et la même carte se pose sur le relief, avec ou sans itinéraire. Tu peux chercher, changer de couches, toucher les plans A, B et A+ et **naviguer** : la carte te suit et tourne avec toi. Aussi sans réseau, avec les cartes téléchargées.
 - **1.27** : sur la carte des avalanches, dans une traversée, tu peux choisir le jour (Jour 1, Jour 2…) pour voir si l'itinéraire de chaque jour passe par du terrain avalancheux.
 - **1.26** : **🥾 Chemins et difficulté** dans l'horaire : degré SAC de chaque tronçon, sentiers balisés et avertissement des sentiers non balisés (aussi dans les fiches) ; option de temps selon la difficulté. Dans Météo à votre passage, l'isotherme zéro et l'épaisseur de neige à chaque point. Dans l'éditeur, si « le plus doux » fait un trop grand détour, le chemin le plus court est pris et on te le dit.
 - **1.25** : la rose de l'itinéraire du bulletin d'avalanches s'affiche petite dans la carte (touche-la pour l'agrandir). Les textes des montres ne parlent plus seulement de COROS : ils valent pour Garmin, COROS, Suunto, Polar…

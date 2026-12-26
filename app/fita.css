@@ -376,7 +376,7 @@ body.fita .ed-modes{display:none!important}
 body.ft-metlliure #fm-dies,body.ft-metlliure #fm-ara-c,body.ft-metlliure #fm-h-c,body.ft-metlliure #fm-m-c,body.ft-metlliure #mpas,body.ft-metlliure #meteo,body.ft-metlliure #av-sel button[data-z="reg"]{display:none!important}
 
 /* icona papir (mapes) */
-.ft-papir{display:block;margin:0 auto;width:24px;height:24px}
+.ft-papir{display:block;color:var(--ac);margin:0 auto;width:24px;height:24px}
 
 /* botó final del desplegable de l'editor */
 #fe-gen{padding:14px 2px 6px;border-top:1px solid #e3ded2;margin-top:12px}
@@ -739,3 +739,5 @@ body.ft-gran #fe-pcol{left:calc(var(--pan) + 80px)}
 /* roseta de la ruta, petita dins del mapa d'allaus (un toc l'amplia) */
 .hv-map .hv-rosm{position:absolute;left:8px;bottom:8px;width:96px;height:96px;padding:3px;border:0;border-radius:50%;background:rgba(255,255,255,.88);box-shadow:0 1px 5px rgba(0,0,0,.3);z-index:4;cursor:pointer;transition:width .15s,height .15s}
 .hv-map .hv-rosm.gran{width:210px;height:210px}
+
+body.fita #tmap .mbtn #ft-b3d .ft-3d{font:800 15px system-ui,sans-serif;color:var(--ac);letter-spacing:.5px}
