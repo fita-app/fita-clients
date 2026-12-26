@@ -144,9 +144,10 @@ porta: capes
 Toca el botó de les capes (a la dreta del mapa). Hi ha:
 - **El mapa**: una mostra de cada mapa de la zona on ets (ICGC a Catalunya, IGN, ortofoto…) i dels de tot el món. Toca'n un per canviar-lo.
 - **Capes**: **pendents de més de 30°** (toca 30–35°, 35–40°, 40–45° o > 45° per triar quines es pinten), camins i senders, mapa de calor de Strava i cobertura del 112 (a Catalunya). La capa de pendents surt del model del terreny: orienta, però no substitueix el butlletí d'allaus.
+- **Zones d'allaus** (Catalunya): on n'han baixat o n'hi poden baixar, segons el mapa de l'ICGC. No és el perill d'avui: el butlletí és a **Meteo**.
 - **La ruta**: **color segons la inclinació** (verd, menys del 10 %; groc, 10–20 %; taronja, 20–30 %; vermell, més del 30 %), plans B i A+, fletxes de sentit i passos delicats. Navegant, també els noms i la meteo dels punts.
 - **Perfil**, **Brúixola** i **Descarregar mapes** per anar sense cobertura.
-- **Més opcions**: país o zona, opacitat del mapa i de la ruta, triar els plans B un a un i Strava amb tot el detall. Els mapes d'altres països surten sols, amb les mostres de dalt, quan el mapa és en aquell país.
+- **Opacitat**: dues barres, una per aclarir el **mapa** i l'altra per aclarir el **pla A**. Els mapes d'altres països surten sols, amb les mostres de dalt, quan el mapa és en aquell país.
 
 ## Els teus mapes
 paraules: importar mapa, mapa propi, mbtiles, pmtiles, osm, openstreetmap, sense cobertura, offline, alpina, cdem, importar mapas, import map, own map, importer carte, importare mappa
@@ -165,6 +166,7 @@ porta: 3d
 Toca **3D** (a la dreta del mapa, sota de Mapes): s'obre a la mateixa zona que miraves, amb ruta o sense (p. ex. cerca «Aneto» i toca 3D). El mapa que tens triat s'estén sobre el relleu, amb la ruta de tots els dies, els plans B, els punts i on ets (GPS).
 - Hi funciona **el mateix que al 2D**: cerca, canviar de mapa i de capes, camins i senders, i tocar una línia per triar el **pla A, B o A+**.
 - **Navegar en 3D**: entra a Navegar amb el 3D obert (o toca 3D mentre navegues). El mapa et segueix i gira cap on camines, amb els mateixos avisos de cruïlla i de desviament. Si una paret et tapa, es mira més des de dalt.
+- **Amb ordinador**: el comandament rodó de baix a la dreta gira (◀ ▶) i inclina (▲ ▼) el mapa; mantén premut per fer-ho seguit. L'agulla del mig torna el nord a dalt. També pots arrossegar amb el botó dret del ratolí.
 - Amb **dos dits**: arrossega amunt o avall per inclinar-lo i gira'ls per girar-lo. La fletxa vermella i grisa (surt quan el mapa està girat) torna el nord a dalt; navegant, un segon toc fa que torni a girar amb tu.
 - **Noms**: els dels punts de la ruta es llegeixen encara que quedin darrere d'una muntanya (el punt surt més apagat). Els de cims, colls, refugis i pobles surten drets sobre el relleu; es treuen a **Mapes i capes → Noms en 3D**.
 - **2D** torna al mapa normal, al mateix lloc.
@@ -228,6 +230,8 @@ paraules: seguretat, perill, passos delicats, aeri, grimpada, cadenes, vies ferr
 porta: vista:vseg
 A **Més → Seguretat** surten els passos delicats de la ruta: segons el mapa (passos equipats, vies ferrades, camins mal marcats, guals…), segons el relleu (pendents molt forts o trams aeris) i els que hi afegeixis tu. Que no hi surti res no vol dir que no hi hagi dificultats.
 
+Al mapa són els **triangles** (de lluny, punts): **toca'n un** i surt allà mateix quin perill és, amb quina gravetat i on. **Veure'n més** l'obre a Seguretat.
+
 ## Emergències i 112
 paraules: 112, emergència, sos, socors, accident, rescat, telèfon, coordenades, emergencia, rescate, emergency, rescue
 porta: vista:v112
@@ -271,7 +275,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
-- **1.30**: a l'**editor**, només el pla que edites porta color; els altres surten en gris i amb el seu nom; també pots posar **punts de pas als plans B i A+**, amb la seva hora. **Mapes i capes**, sense llistes repetides. Logo nou. Nou: **Els teus mapes**, per obrir mapes teus en MBTiles o PMTiles, també d'OpenStreetMap.
+- **1.30**: a l'**editor**, només el pla que edites porta color; els altres surten en gris i amb el seu nom; també pots posar **punts de pas als plans B i A+**, amb la seva hora. **Mapes i capes**, sense llistes repetides. Logo nou. Nou: **Els teus mapes**, per obrir mapes teus en MBTiles o PMTiles, també d'OpenStreetMap. Les dues barres d'**opacitat** són a la vista a **Mapes i capes**; «Més opcions» ja no hi és. Toca un **triangle de pas delicat** al mapa i t'explica el perill allà mateix. **3D a l'ordinador**: fletxes per girar i inclinar el mapa. Capa **Zones d'allaus** de l'ICGC al mapa principal, a l'editor i en 3D.
 - **1.29**: en **3D**, noms de cims, colls, refugis i pobles drets sobre el relleu, i els dels punts de la ruta sempre llegibles. Navegant, la meteo dels punts es veu més gran i, si el punt següent no surt a la pantalla, a sota hi ha els tres propers. **Allaus**: si no hi ha butlletí per al dia de la sortida, es mostra el més proper, ben avisat.
 - **1.28**: **Editor nou**, amb la mateixa pantalla neta: una targeta amb les xifres, els plans i quatre eines (Dibuixar, Refer, Esborrar i Punt de pas), i la resta a **⋯**. **+** al mapa per dibuixar una ruta al lloc que mires. L'editor i el mapa compten igual el desnivell i el temps. **Pantalla neta**: amb la ruta oberta, una sola targeta a baix (perfil, plans i Navegar) que s'estira per veure horari, meteo, neu i fitxes, i només tres botons a la dreta. **Mapes i capes** nou, amb una mostra de cada mapa. **Pendents** per trams (30, 35, 40 i 45°) i **ruta pintada segons la inclinació**, també en 3D. **SOS** també navegant. Icones noves. La targeta es plega sola quan toques el mapa. Navegant, la **brúixola** a la dreta en lloc del botó «Seguir-me».
 - **1.28**: **mapa en 3D**: toca **3D** a la dreta del mapa i el mateix mapa es posa sobre el relleu, amb ruta o sense. Hi pots cercar, canviar de capes, tocar els plans A, B i A+ i **navegar**: el mapa et segueix i gira amb tu. També sense cobertura, amb els mapes descarregats.

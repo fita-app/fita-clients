@@ -134,9 +134,10 @@ porta: capes
 Touche le bouton des couches (à droite de la carte). Tu y trouves :
 - **La carte** : un aperçu de chaque carte de la zone regardée (ICGC en Catalogne, IGN, photo aérienne…) et de celles du monde entier. Touche-en une pour changer.
 - **Couches** : **pentes de plus de 30°** (touche 30–35°, 35–40°, 40–45° ou > 45° pour choisir lesquelles s'affichent), chemins et sentiers, carte de chaleur Strava et couverture du 112 (en Catalogne). La couche des pentes vient du modèle de terrain : elle oriente mais ne remplace pas le bulletin d'avalanches.
+- **Zones d'avalanches** (Catalogne) : où il en est descendu ou peut en descendre, d'après la carte de l'ICGC. Ce n'est pas le danger du jour : le bulletin est dans **Météo**.
 - **L'itinéraire** : **couleur selon la pente** (vert, moins de 10 % ; jaune, 10–20 % ; orange, 20–30 % ; rouge, plus de 30 %), plans B et A+, flèches de sens et passages délicats. En navigation, aussi les noms et la météo des points.
 - **Profil**, **Boussole** et **Télécharger les cartes** pour partir sans réseau.
-- **Plus d'options** : pays ou zone, opacité de la carte et de l'itinéraire, choix des plans B un par un et Strava en détail. Les cartes d'autres pays apparaissent d'elles-mêmes, parmi les aperçus du haut, quand la carte est dans ce pays.
+- **Opacité** : deux curseurs, un pour éclaircir la **carte** et un pour éclaircir le **plan A**. Les cartes d'autres pays apparaissent d'elles-mêmes, parmi les aperçus du haut, quand la carte est dans ce pays.
 
 ## Tes cartes
 paraules: importar mapa, mapa propi, mbtiles, pmtiles, osm, openstreetmap, sense cobertura, offline, alpina, cdem, importar mapas, import map, own map, importer carte, importare mappa
@@ -154,6 +155,7 @@ paraules: 3d, 3D, relief, vue 3d, carte 3d, incliner, tourner la carte, relleu, 
 porta: 3d
 Touche **3D** (à droite de la carte, sous Cartes) : elle s'ouvre sur la zone que tu regardais, avec ou sans itinéraire (p. ex. cherche « Aneto » et touche 3D). La carte choisie est posée sur le relief, avec l'itinéraire de tous les jours, les plans B, les points et ta position (GPS).
 - **Tout fonctionne comme en 2D** : chercher, changer de carte et de couches, chemins et sentiers, et toucher une ligne pour choisir le **plan A, B ou A+**.
+- **Sur ordinateur** : la commande ronde en bas à droite tourne (◀ ▶) et incline (▲ ▼) la carte ; garde le bouton enfoncé pour continuer. L'aiguille du milieu remet le nord en haut. Tu peux aussi faire glisser avec le bouton droit de la souris.
 - **Naviguer en 3D** : entre dans Naviguer avec la 3D ouverte (ou touche 3D pendant la navigation). La carte te suit et tourne dans le sens de ta marche, avec les mêmes alertes de croisement et de sortie d'itinéraire. Si une paroi te cache, la vue se prend de plus haut.
 - Avec **deux doigts** : glisse vers le haut ou le bas pour l'incliner et tourne-les pour la faire pivoter. La flèche rouge et grise (visible quand la carte est tournée) remet le nord en haut ; en navigation, un second appui la fait de nouveau tourner avec toi.
 - **Noms** : ceux des points de l'itinéraire se lisent même derrière une montagne (le point est plus pâle). Ceux des sommets, cols, refuges et villages se dressent sur le relief ; on les enlève dans **Cartes et couches → Noms en 3D**.
@@ -218,6 +220,8 @@ paraules: sécurité, danger, passages délicats, aérien, escalade, chaînes, v
 porta: vista:vseg
 Dans **Plus → Sécurité**, tu vois les passages délicats de l'itinéraire : d'après la carte (passages équipés, via ferratas, chemins mal balisés, gués…), d'après le relief (pentes très raides ou passages aériens) et ceux que tu ajoutes. Si rien n'apparaît, cela ne veut pas dire qu'il n'y a pas de difficultés.
 
+Sur la carte, ce sont les **triangles** (des points de loin) : **touche-en un** pour voir sur place de quel danger il s'agit, sa gravité et où il se trouve. **En savoir plus** l'ouvre dans Sécurité.
+
 ## Urgences et 112
 paraules: 112, urgence, sos, secours, accident, sauvetage, téléphone, coordonnées, emergencia, emergència, rescate, emergency, rescue
 porta: vista:v112
@@ -261,7 +265,7 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
-- **1.30** : dans l'**éditeur**, seul le plan que tu modifies est en couleur ; les autres sont en gris, avec leur nom ; tu peux aussi ajouter des **points de passage aux plans B et A+**, avec leur heure. **Cartes et couches**, sans listes répétées. Nouveau logo. Nouveau : **Tes cartes**, pour ouvrir tes cartes MBTiles ou PMTiles, y compris d'OpenStreetMap.
+- **1.30** : dans l'**éditeur**, seul le plan que tu modifies est en couleur ; les autres sont en gris, avec leur nom ; tu peux aussi ajouter des **points de passage aux plans B et A+**, avec leur heure. **Cartes et couches**, sans listes répétées. Nouveau logo. Nouveau : **Tes cartes**, pour ouvrir tes cartes MBTiles ou PMTiles, y compris d'OpenStreetMap. Les deux curseurs d'**opacité** sont visibles dans **Cartes et couches** ; « Plus d'options » a disparu. Touche un **triangle de passage délicat** sur la carte : le danger est expliqué sur place. **3D sur ordinateur** : flèches pour tourner et incliner la carte. Couche **Zones d'avalanches** de l'ICGC sur la carte principale, dans l'éditeur et en 3D.
 - **1.29** : en **3D**, les noms des sommets, cols, refuges et villages se dressent sur le relief et ceux des points de l'itinéraire sont toujours lisibles. En navigation, la météo des points est plus grande et, si le point suivant n'est pas à l'écran, les trois prochains sont en bas. **Avalanches** : sans bulletin pour le jour de la sortie, le plus proche est affiché, avec un avis clair.
 - **1.28** : **Nouvel éditeur**, avec le même écran épuré : une fiche avec les chiffres, les plans et quatre outils (Tracer, Refaire, Supprimer et Point de passage), et le reste dans **⋯**. **+** sur la carte pour tracer un itinéraire à l'endroit regardé. L'éditeur et la carte comptent le dénivelé et le temps de la même façon. **Écran épuré** : avec l'itinéraire ouvert, une seule fiche en bas (profil, plans et Naviguer) à tirer pour voir l'horaire, la météo, la neige et les fiches, et seulement trois boutons à droite. Nouveau **Cartes et couches**, avec un aperçu de chaque carte. **Pentes** par tranches (30, 35, 40 et 45°) et **itinéraire coloré selon la pente**, aussi en 3D. **SOS** aussi en navigation. Nouvelles icônes. La fiche se replie toute seule quand tu touches la carte. En navigation, la **boussole** à droite au lieu du bouton « Me suivre ».
 - **1.28** : **carte en 3D** : touche **3D** à droite de la carte et la même carte se pose sur le relief, avec ou sans itinéraire. Tu peux chercher, changer de couches, toucher les plans A, B et A+ et **naviguer** : la carte te suit et tourne avec toi. Aussi sans réseau, avec les cartes téléchargées.

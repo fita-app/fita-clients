@@ -201,9 +201,6 @@ details.det.act summary{color:var(--ter)}
 .bri .bri-s{font-size:13px;font-weight:700;margin:8px 0 4px}
 .bri .bri-t{width:100%;margin-top:6px;font:14px/1.4 inherit;font-family:inherit;border:1px solid #d9d1c2;border-radius:8px;padding:7px}
 .mapes summary{font-size:13px;font-weight:700;cursor:pointer;margin:4px 0}.mapes label{display:flex;gap:6px;align-items:center;font-size:14px;margin:4px 0}
-.pbchips{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 6px 22px}.pbchips[hidden]{display:none}
-.pbchip{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:800;color:#C55A11;border:1.5px solid #C55A11;border-radius:99px;padding:2px 9px}
-.pbchip input{margin:0}.pbchip.off{color:#9a948a;border-color:#cfc8bb}.pbtots{font:inherit;font-size:12px;border:0;background:#e7e1d4;border-radius:99px;padding:3px 10px}
 .acu{color:#8a8478;font-weight:600;font-size:11px}
 .fasel{width:100%;font:inherit;font-size:15px;font-weight:600;padding:8px;border:1px solid #cfc8bb;border-radius:10px;margin:2px 0 8px;background:#fff}
 #trams tr{cursor:pointer}
@@ -228,7 +225,7 @@ img,svg,iframe,video{max-width:100%}
 <script src="i18n.js"></script>
 <script src="icones.js"></script>
 <link rel="preconnect" href="https://api.open-meteo.com" crossorigin><link rel="preconnect" href="https://api.rainviewer.com" crossorigin><link rel="preconnect" href="https://tilecache.rainviewer.com" crossorigin><link rel="preconnect" href="https://server.arcgisonline.com" crossorigin><link rel="preconnect" href="https://embed.windy.com" crossorigin><link rel="preconnect" href="https://static-m.meteo.cat" crossorigin>
-<link rel="stylesheet" href="fita.css?v=1798279474030">
+<link rel="stylesheet" href="fita.css?v=1798281981735">
 </head>
 <body>
 <div id="ft-splash" aria-hidden="true"><style>
@@ -330,12 +327,11 @@ img,svg,iframe,video{max-width:100%}
     </div>
     <div class="capes">
       <label><input type="checkbox" id="c-pb" checked> Plans B <span class="lleg"><i style="border-color:#C55A11;border-top-style:dashed"></i>taronja discontinu</span></label>
-      <div class="pbchips" id="c-pbs"></div>
       <label><input type="checkbox" id="c-osm" checked> Camins OSM <span class="lleg"><i style="border-color:#d0342c"></i>corriol <i style="border-color:#8b5a2b"></i>pista</span></label>
       <label><input type="checkbox" id="c-snd" checked> Senders homologats <span class="lleg"><i class="snd" style="border-color:#d4201f"></i>GR <i class="snd" style="border-color:#f2c200"></i>PR <i class="snd" style="border-color:#1e9e3a"></i>SL</span></label>
       <span class="nota" id="snd-estat"></span>
       <label><input type="checkbox" id="c-perill" checked> Perills de seguretat <span class="lleg">⚠️ triangles al mapa</span></label>
- <details class="mapes"><summary>Mapes i capes (toca per triar)</summary><div id="c-mapes"></div><div id="c-strava"></div><p class="nota">La descàrrega sense cobertura baixa el mapa i les capes que tinguis activats.</p></details>
+ <details class="mapes"><summary>Mapes i capes (toca per triar)</summary><div id="c-mapes"></div></details>
       <label>Opacitat del mapa <input type="range" id="c-op" min="0" max="100" step="10" value="100"> <span id="c-opv">100 %</span></label>
       <label>Opacitat del pla A <input type="range" id="c-opa" min="10" max="100" step="10" value="100"> <span id="c-opav">100 %</span></label>
       <span class="nota" id="osm-estat"></span>
@@ -473,6 +469,7 @@ img,svg,iframe,video{max-width:100%}
       <button class="btn s" id="b-reset">Reiniciar aquest dia</button>
     </div>
     <label class="camp" style="margin-top:10px">Zoom del mapa en navegar<select id="c-navz" style="width:100%;padding:8px;border:1px solid #d9d3c6;border-radius:8px;font:inherit"><option value="14">14</option><option value="15">15</option><option value="16">16</option><option value="17">17</option><option value="18">18 (per defecte)</option><option value="19">19</option></select></label>
+    <label style="display:flex;gap:8px;align-items:center;margin-top:10px"><input type="checkbox" id="nv-auto"> <span>Mode navegació (mapa a tota la pantalla) en iniciar la ruta</span></label>
     <label class="camp" style="margin-top:10px;display:flex;gap:8px;align-items:center"><input type="checkbox" id="c-pbq" style="width:auto"> <span>Preguntar a les cruïlles dels plans B</span></label>
     <label class="camp" style="margin-top:6px">Avisar abans de la cruïlla<select id="c-pbd" style="width:100%;padding:8px;border:1px solid #d9d3c6;border-radius:8px;font:inherit"><option value="100">100 m</option><option value="150">150 m</option><option value="300">300 m</option></select></label>
     <p class="nota" style="margin:4px 0 0">Com més alt, més a prop. És el zoom caminant: si aneu més ràpid (bici, cotxe), el mapa s'allunya sol. Si fas zoom amb + i − mentre navegues, també queda desat aquí.</p>
@@ -619,6 +616,6 @@ img,svg,iframe,video{max-width:100%}
 </main>
 <script src="core.js"></script>
 <script>(()=>{const s=document.getElementById('sel-lang'); if(s&&window.LANGS){ s.innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}"${k===LANG?' selected':''}>${v}</option>`).join(''); s.onchange=()=>setLang(s.value); }})(); arrencaApp();</script>
-<script src="fita.js?v=1798279474030"></script>
+<script src="fita.js?v=1798281981735"></script>
 <div style="position:fixed;left:50%;transform:translateX(-50%);top:0;z-index:99999;background:#c0392b;color:#fff;font:700 11px system-ui;padding:2px 10px;border-radius:0 0 8px 8px;pointer-events:none">PROVA · editor-gris</div></body>
 </html>

@@ -134,9 +134,10 @@ porta: capes
 Tap the layers button (on the right of the map). You will find:
 - **The map**: a sample of each map for the area you are viewing (ICGC in Catalonia, IGN, aerial photo…) and of the worldwide ones. Tap one to switch.
 - **Layers**: **slopes over 30°** (tap 30–35°, 35–40°, 40–45° or > 45° to choose which are drawn), paths and trails, Strava heatmap and 112 coverage (in Catalonia). The slope layer comes from the terrain model: it is a guide and does not replace the avalanche bulletin.
+- **Avalanche zones** (Catalonia): where avalanches have run or could run, from the ICGC map. It isn't today's danger: the bulletin is in **Weather**.
 - **The route**: **colour by steepness** (green, under 10 %; yellow, 10–20 %; orange, 20–30 %; red, over 30 %), plans B and A+, direction arrows and tricky passages. When navigating, also the point names and weather.
 - **Profile**, **Compass** and **Download maps** for use without coverage.
-- **More options**: country or area, opacity of the map and the route, choosing plan Bs one by one, and Strava in full detail. Maps of other countries appear by themselves, among the samples at the top, when the map is in that country.
+- **Opacity**: two sliders, one to fade the **map** and one to fade **plan A**. Maps of other countries appear by themselves, among the samples at the top, when the map is in that country.
 
 ## Your maps
 paraules: importar mapa, mapa propi, mbtiles, pmtiles, osm, openstreetmap, sense cobertura, offline, alpina, cdem, importar mapas, import map, own map, importer carte, importare mappa
@@ -154,6 +155,7 @@ paraules: 3d, 3D, terrain, 3d view, 3d map, tilt, rotate map, relleu, relieve, r
 porta: 3d
 Tap **3D** (on the right of the map, below Maps): it opens on the same area you were viewing, with or without a route (e.g. search for “Aneto” and tap 3D). Your chosen map is draped over the terrain, with the route for every day, the plan Bs, the points and where you are (GPS).
 - **Everything works as in 2D**: searching, changing maps and layers, paths and trails, and tapping a line to pick **plan A, B or A+**.
+- **On a computer**: the round control at the bottom right rotates (◀ ▶) and tilts (▲ ▼) the map; hold it down to keep going. The needle in the middle puts north back at the top. You can also drag with the right mouse button.
 - **Navigating in 3D**: enter Navigate with 3D open (or tap 3D while navigating). The map follows you and turns the way you walk, with the same junction and off-route alerts. If a wall blocks the view, it looks from higher up.
 - With **two fingers**: drag up or down to tilt it and twist them to rotate it. The red and grey arrow (shown when the map is rotated) puts north back at the top; while navigating, a second tap makes it turn with you again.
 - **Names**: route point names stay readable even when they are behind a mountain (the point looks fainter). Peaks, passes, huts and villages stand upright on the terrain; turn them off in **Maps and layers → Names in 3D**.
@@ -218,6 +220,8 @@ paraules: safety, danger, tricky sections, exposed, scrambling, chains, via ferr
 porta: vista:vseg
 In **More → Safety** you see the route's tricky sections: from the map (equipped passages, via ferratas, poorly marked paths, fords…), from the terrain (very steep slopes or exposed sections) and the ones you add. Nothing showing does not mean there are no difficulties.
 
+On the map they are the **triangles** (dots from far away): **tap one** to see right there what the danger is, how serious and where. **See more** opens it in Safety.
+
 ## Emergencies and 112
 paraules: 112, emergency, sos, help, accident, rescue, phone, coordinates, emergencia, emergència, rescate, rescat
 porta: vista:v112
@@ -261,7 +265,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
-- **1.30**: in the **editor**, only the plan you are editing is coloured; the others are grey, with their name; you can also add **waypoints to plans B and A+**, each with its time. **Maps and layers**, without repeated lists. New logo. New: **Your maps**, to open your own MBTiles or PMTiles maps, including OpenStreetMap.
+- **1.30**: in the **editor**, only the plan you are editing is coloured; the others are grey, with their name; you can also add **waypoints to plans B and A+**, each with its time. **Maps and layers**, without repeated lists. New logo. New: **Your maps**, to open your own MBTiles or PMTiles maps, including OpenStreetMap. The two **opacity** sliders are now in plain view in **Maps and layers**; “More options” is gone. Tap a **hazard triangle** on the map to see right there what the danger is. **3D on a computer**: arrows to rotate and tilt the map. ICGC **Avalanche zones** layer on the main map, in the editor and in 3D.
 - **1.29**: in **3D**, names of peaks, passes, huts and villages stand upright on the terrain, and route point names are always readable. While navigating, the weather at each point is larger and, if the next point is off screen, the next three appear at the bottom. **Avalanches**: if there is no bulletin for the day of the outing, the closest one is shown with a clear notice.
 - **1.28**: **New editor**, with the same clean screen: a card with the figures, the plans and four tools (Draw, Redraw, Delete and Waypoint), and the rest under **⋯**. **+** on the map to draw a route at the place you are looking at. The editor and the map now count elevation and time the same way. **Cleaner screen**: with a route open, a single card at the bottom (profile, plans and Navigate) that you pull up for schedule, weather, snow and sheets, and only three buttons on the right. New **Maps and layers**, with a sample of each map. **Slopes** by bands (30, 35, 40 and 45°) and **route coloured by steepness**, also in 3D. **SOS** while navigating too. New icons. The card folds by itself when you touch the map. While navigating, the **compass** on the right instead of the “Follow me” button.
 - **1.28**: **3D map**: tap **3D** on the right of the map and the same map is laid over the terrain, with or without a route. You can search, change layers, tap plans A, B and A+ and **navigate**: the map follows you and turns with you. Also offline, with downloaded maps.

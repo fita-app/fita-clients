@@ -693,7 +693,9 @@ body.fita:not(.ft-gran) #ft-mais span{display:none}
 .cp-p button:not(.on){color:var(--gris);background:#f4f6f4}.cp-p button:not(.on) i{opacity:.2}
 #cp-eines{display:flex;gap:8px;margin-top:14px}#cp-eines:empty{display:none}
 #cp-eines button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;border:0;border-radius:14px;background:var(--sor);color:var(--pis);font:600 12px/1.2 Inter,system-ui,sans-serif;padding:10px 4px;min-height:58px;cursor:pointer}
-#cp-mes{margin-top:10px}#cp-mes>summary{padding:12px 2px;font:600 14px Inter,system-ui,sans-serif;color:var(--gris);cursor:pointer}
+#cp-opac label{display:flex;align-items:center;gap:10px;min-height:44px;font:600 15px/1.25 Inter,system-ui,sans-serif;color:var(--pis)}#cp-opac label[hidden]{display:none}
+#cp-opac input{flex:1;min-width:0;height:44px;margin:0;accent-color:var(--ac)}#cp-opac span{flex:0 0 48px;text-align:right;font-variant-numeric:tabular-nums;color:var(--gris);font-size:13px}
+#cp-desc{margin-top:10px}#cp-desc p{margin:6px 0 0}
 /* ruta oberta al mòbil */
 #ft-rx,#ft-rl,#ft-rr{display:none}
 body.ft-rutamapa:not(.ft-gran){--ft-top:58px;--ft-nav:0px}body.ft-rutamapa.ft-dies:not(.ft-gran){--ft-top:98px}
@@ -833,5 +835,15 @@ body.fita>main#vedit>#ed-mapa,body.fita>main#vedit>#fe-top{max-width:none!import
 body.fita.nav:has(#nv-sh[data-s="2"]) :is(#pla-act,#tmap .mbtn){display:none!important}
 /* allaus: el butlletí que es mostra no és del dia de la sortida */
 .hv-prox{background:#fff4d6;border:1.5px solid #e0a800;border-radius:12px;padding:10px 12px;margin:8px 0;font-size:14px;line-height:1.4}.hv-prox.vell{background:#fdecea;border-color:#c0392b}.hv-prox b{font-size:15px}.hv-prox p{margin:4px 0 0}.hv-prox p b{font-size:inherit}
-/* «Més opcions»: la llista de mapes i capes ja és a dalt, amb mostres i interruptors; aquí només queda el país */
-#cp-mes #c-mapes>:not(.camp){display:none}
+/* passos delicats: finestreta en tocar el triangle del mapa */
+#sg-pop{position:absolute;z-index:7;width:max-content;max-width:min(272px,calc(100% - 16px));box-sizing:border-box;background:#fff;color:var(--pis);border-radius:16px;box-shadow:0 6px 24px rgba(0,0,0,.28);padding:10px 12px 11px;font:14px/1.35 Inter,system-ui,sans-serif;cursor:default;touch-action:auto}
+#sg-pop .c{display:flex;align-items:center;gap:8px}#sg-pop .c span{color:var(--c);display:flex}#sg-pop .c b{flex:1;font-size:15px;line-height:1.2}
+#sg-pop button{border:0;background:var(--sor);color:var(--pis);font:600 13px/1 Inter,system-ui,sans-serif;border-radius:17px;cursor:pointer}#sg-pop .x{width:34px;height:34px;margin:-3px -5px -3px 2px;display:grid;place-items:center;flex:none}
+#sg-pop p{margin:5px 0 4px}#sg-pop .n{font-weight:600}#sg-pop small{display:block;font-size:12.5px;color:var(--gris)}#sg-pop small i{font-style:normal;font-weight:700;color:var(--c)}
+#sg-pop .p{display:flex;gap:8px;margin-top:9px}#sg-pop .p button{min-height:34px;padding:0 13px;display:flex;align-items:center;gap:4px}#sg-pop .s{margin-left:auto}
+#sg-pop u{position:absolute;left:var(--x,50%);bottom:-6px;width:13px;height:13px;margin-left:-6.5px;background:#fff;transform:rotate(45deg)}#sg-pop.sota u{bottom:auto;top:-6px}
+/* 3D amb ratolí: comandament rodó per girar i inclinar; al mig, el nord */
+#v3-gir{display:none}
+@media (pointer:fine){body.v3-on #v3-gir{display:grid;position:absolute;right:76px;top:200px;z-index:5;width:116px;height:116px;grid:repeat(3,1fr)/repeat(3,1fr);background:#fff;border-radius:50%;box-shadow:0 2px 10px rgba(0,0,0,.22);padding:4px;box-sizing:border-box}body.fita.v3-on #tmap .mbtn #m-nord.gir{display:none}}
+#v3-gir button{border:0;background:none;color:var(--pis);display:grid;place-items:center;padding:0;border-radius:50%;cursor:pointer;touch-action:none}#v3-gir button:hover{background:var(--sor)}#v3-gir button:active{background:#dfe7e2}#v3-gir button:focus-visible{outline:2px solid var(--verd,#1f7a4d)}
+#v3-gir .a{grid-area:1/2}#v3-gir .l{grid-area:2/1}#v3-gir .n{grid-area:2/2}#v3-gir .r{grid-area:2/3}#v3-gir .b{grid-area:3/2}

@@ -134,9 +134,10 @@ porta: capes
 Tocca il pulsante dei livelli (a destra della mappa). Trovi:
 - **La mappa**: un'anteprima di ogni mappa della zona che guardi (ICGC in Catalogna, IGN, ortofoto…) e di quelle mondiali. Toccane una per cambiare.
 - **Livelli**: **pendenze oltre 30°** (tocca 30–35°, 35–40°, 40–45° o > 45° per scegliere quali si vedono), sentieri, mappa di calore di Strava e copertura del 112 (in Catalogna). Il livello delle pendenze viene dal modello del terreno: orienta, ma non sostituisce il bollettino valanghe.
+- **Zone valanghive** (Catalogna): dove sono scese o possono scendere, secondo la mappa dell'ICGC. Non è il pericolo di oggi: il bollettino è in **Meteo**.
 - **Il percorso**: **colore in base alla pendenza** (verde, meno del 10 %; giallo, 10–20 %; arancione, 20–30 %; rosso, oltre il 30 %), piani B e A+, frecce di direzione e passaggi delicati. Navigando, anche i nomi e il meteo dei punti.
 - **Profilo**, **Bussola** e **Scarica mappe** per andare senza copertura.
-- **Altre opzioni**: paese o zona, opacità della mappa e del percorso, scegliere i piani B uno a uno e Strava con tutti i dettagli. Le mappe di altri paesi compaiono da sole, tra le anteprime in alto, quando la mappa è in quel paese.
+- **Opacità**: due barre, una per schiarire la **mappa** e una per schiarire il **piano A**. Le mappe di altri paesi compaiono da sole, tra le anteprime in alto, quando la mappa è in quel paese.
 
 ## Le tue mappe
 paraules: importar mapa, mapa propi, mbtiles, pmtiles, osm, openstreetmap, sense cobertura, offline, alpina, cdem, importar mapas, import map, own map, importer carte, importare mappa
@@ -154,6 +155,7 @@ paraules: 3d, 3D, rilievo, vista 3d, mappa 3d, inclinare, ruotare la mappa, rell
 porta: 3d
 Tocca **3D** (a destra della mappa, sotto Mappe): si apre sulla stessa zona che stavi guardando, con o senza percorso (es. cerca «Aneto» e tocca 3D). La mappa scelta viene stesa sul rilievo, con il percorso di tutti i giorni, i piani B, i punti e la tua posizione (GPS).
 - **Funziona tutto come in 2D**: cercare, cambiare mappa e livelli, sentieri, e toccare una linea per scegliere il **piano A, B o A+**.
+- **Al computer**: il comando rotondo in basso a destra ruota (◀ ▶) e inclina (▲ ▼) la mappa; tienilo premuto per continuare. L'ago al centro riporta il nord in alto. Puoi anche trascinare con il tasto destro del mouse.
 - **Navigare in 3D**: entra in Naviga con il 3D aperto (o tocca 3D mentre navighi). La mappa ti segue e gira nella direzione di marcia, con gli stessi avvisi di bivio e di deviazione. Se una parete ti copre, la vista si alza.
 - Con **due dita**: trascina su o giù per inclinarla e ruotale per girarla. La freccia rossa e grigia (appare quando la mappa è ruotata) riporta il nord in alto; navigando, un secondo tocco la fa di nuovo girare con te.
 - **Nomi**: quelli dei punti del percorso si leggono anche dietro una montagna (il punto è più tenue). Quelli di cime, colli, rifugi e paesi stanno dritti sul rilievo; si tolgono in **Mappe e livelli → Nomi in 3D**.
@@ -218,6 +220,8 @@ paraules: sicurezza, pericolo, passaggi delicati, esposto, arrampicata, catene, 
 porta: vista:vseg
 In **Altro → Sicurezza** vedi i passaggi delicati del percorso: secondo la mappa (passaggi attrezzati, vie ferrate, sentieri mal segnati, guadi…), secondo il rilievo (pendenze molto forti o tratti esposti) e quelli che aggiungi tu. Se non compare nulla, non vuol dire che non ci siano difficoltà.
 
+Sulla mappa sono i **triangoli** (da lontano, punti): **toccane uno** e vedi lì stesso che pericolo è, quanto è grave e dove. **Vedi altro** lo apre in Sicurezza.
+
 ## Emergenze e 112
 paraules: 112, emergenza, sos, soccorso, incidente, salvataggio, telefono, coordinate, emergencia, emergència, rescate, emergency, rescue
 porta: vista:v112
@@ -261,7 +265,7 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
-- **1.30**: nell'**editor**, solo il piano che modifichi è a colori; gli altri sono in grigio, con il loro nome; puoi anche mettere **punti di passaggio nei piani B e A+**, con la loro ora. **Mappe e livelli**, senza elenchi ripetuti. Nuovo logo. Nuovo: **Le tue mappe**, per aprire le tue mappe MBTiles o PMTiles, anche di OpenStreetMap.
+- **1.30**: nell'**editor**, solo il piano che modifichi è a colori; gli altri sono in grigio, con il loro nome; puoi anche mettere **punti di passaggio nei piani B e A+**, con la loro ora. **Mappe e livelli**, senza elenchi ripetuti. Nuovo logo. Nuovo: **Le tue mappe**, per aprire le tue mappe MBTiles o PMTiles, anche di OpenStreetMap. Le due barre di **opacità** sono in vista in **Mappe e livelli**; «Altre opzioni» non c'è più. Tocca un **triangolo di passaggio delicato** sulla mappa e ti spiega il pericolo lì stesso. **3D al computer**: frecce per ruotare e inclinare la mappa. Livello **Zone valanghive** dell'ICGC sulla mappa principale, nell'editor e in 3D.
 - **1.29**: in **3D**, i nomi di cime, colli, rifugi e paesi stanno dritti sul rilievo e quelli dei punti del percorso sono sempre leggibili. Navigando, il meteo dei punti è più grande e, se il punto successivo non è sullo schermo, in basso ci sono i tre prossimi. **Valanghe**: se non c'è un bollettino per il giorno dell'uscita, si mostra il più vicino, con un avviso chiaro.
 - **1.28**: **Editor nuovo**, con la stessa schermata pulita: una scheda con le cifre, i piani e quattro strumenti (Disegna, Rifai, Elimina e Punto di passaggio), e il resto in **⋯**. **+** sulla mappa per disegnare un percorso nel luogo che guardi. L'editor e la mappa contano il dislivello e il tempo allo stesso modo. **Schermata pulita**: con il percorso aperto, una sola scheda in basso (profilo, piani e Naviga) da tirare su per vedere orario, meteo, neve e schede, e solo tre pulsanti a destra. Nuovo **Mappe e livelli**, con un'anteprima di ogni mappa. **Pendenze** per fasce (30, 35, 40 e 45°) e **percorso colorato in base alla pendenza**, anche in 3D. **SOS** anche navigando. Icone nuove. La scheda si piega da sola quando tocchi la mappa. Navigando, la **bussola** a destra al posto del pulsante «Seguimi».
 - **1.28**: **mappa in 3D**: tocca **3D** a destra della mappa e la stessa mappa si stende sul rilievo, con o senza percorso. Puoi cercare, cambiare livelli, toccare i piani A, B e A+ e **navigare**: la mappa ti segue e gira con te. Anche senza copertura, con le mappe scaricate.

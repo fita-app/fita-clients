@@ -134,9 +134,10 @@ porta: capes
 Toca el botón de las capas (a la derecha del mapa). Hay:
 - **El mapa**: una muestra de cada mapa de la zona donde estás (ICGC en Cataluña, IGN, ortofoto…) y de los de todo el mundo. Toca uno para cambiarlo.
 - **Capas**: **pendientes de más de 30°** (toca 30–35°, 35–40°, 40–45° o > 45° para elegir cuáles se pintan), caminos y senderos, mapa de calor de Strava y cobertura del 112 (en Cataluña). La capa de pendientes sale del modelo del terreno: orienta, pero no sustituye al boletín de aludes.
+- **Zonas de aludes** (Cataluña): donde han bajado o pueden bajar, según el mapa del ICGC. No es el peligro de hoy: el boletín está en **Meteo**.
 - **La ruta**: **color según la inclinación** (verde, menos del 10 %; amarillo, 10–20 %; naranja, 20–30 %; rojo, más del 30 %), planes B y A+, flechas de sentido y pasos delicados. Navegando, también los nombres y la meteo de los puntos.
 - **Perfil**, **Brújula** y **Descargar mapas** para ir sin cobertura.
-- **Más opciones**: país o zona, opacidad del mapa y de la ruta, elegir los planes B uno a uno y Strava con todo el detalle. Los mapas de otros países salen solos, con las muestras de arriba, cuando el mapa está en ese país.
+- **Opacidad**: dos barras, una para aclarar el **mapa** y otra para aclarar el **plan A**. Los mapas de otros países salen solos, con las muestras de arriba, cuando el mapa está en ese país.
 
 ## Tus mapas
 paraules: importar mapa, mapa propi, mbtiles, pmtiles, osm, openstreetmap, sense cobertura, offline, alpina, cdem, importar mapas, import map, own map, importer carte, importare mappa
@@ -155,6 +156,7 @@ porta: 3d
 Toca **3D** (a la derecha del mapa, debajo de Mapas): se abre en la misma zona que mirabas, con ruta o sin ella (p. ej. busca «Aneto» y toca 3D). El mapa que tienes elegido se extiende sobre el relieve, con la ruta de todos los días, los planes B, los puntos y dónde estás (GPS).
 - Funciona **lo mismo que en 2D**: buscar, cambiar de mapa y de capas, caminos y senderos, y tocar una línea para elegir el **plan A, B o A+**.
 - **Navegar en 3D**: entra en Navegar con el 3D abierto (o toca 3D mientras navegas). El mapa te sigue y gira hacia donde caminas, con los mismos avisos de cruce y de desvío. Si una pared te tapa, se mira más desde arriba.
+- **Con ordenador**: el mando redondo de abajo a la derecha gira (◀ ▶) e inclina (▲ ▼) el mapa; mantén pulsado para hacerlo seguido. La aguja del centro vuelve a poner el norte arriba. También puedes arrastrar con el botón derecho del ratón.
 - Con **dos dedos**: arrastra arriba o abajo para inclinarlo y gíralos para girarlo. La flecha roja y gris (sale cuando el mapa está girado) vuelve a poner el norte arriba; navegando, un segundo toque hace que vuelva a girar contigo.
 - **Nombres**: los de los puntos de la ruta se leen aunque queden detrás de una montaña (el punto sale más apagado). Los de cimas, collados, refugios y pueblos salen de pie sobre el relieve; se quitan en **Mapas y capas → Nombres en 3D**.
 - **2D** vuelve al mapa normal, en el mismo sitio.
@@ -218,6 +220,8 @@ paraules: seguridad, peligro, pasos delicados, aéreo, trepada, cadenas, vías f
 porta: vista:vseg
 En **Más → Seguridad** salen los pasos delicados de la ruta: según el mapa (pasos equipados, vías ferratas, caminos mal marcados, vados…), según el relieve (pendientes muy fuertes o tramos aéreos) y los que añadas tú. Que no salga nada no quiere decir que no haya dificultades.
 
+En el mapa son los **triángulos** (de lejos, puntos): **toca uno** y sale ahí mismo qué peligro es, su gravedad y dónde está. **Ver más** lo abre en Seguridad.
+
 ## Emergencias y 112
 paraules: 112, emergencia, sos, socorro, accidente, rescate, teléfono, coordenadas, emergència, rescat, emergency, rescue
 porta: vista:v112
@@ -261,7 +265,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
-- **1.30**: en el **editor**, solo el plan que editas lleva color; los demás salen en gris y con su nombre; también puedes poner **puntos de paso en los planes B y A+**, con su hora. **Mapas y capas**, sin listas repetidas. Logo nuevo. Nuevo: **Tus mapas**, para abrir mapas tuyos en MBTiles o PMTiles, también de OpenStreetMap.
+- **1.30**: en el **editor**, solo el plan que editas lleva color; los demás salen en gris y con su nombre; también puedes poner **puntos de paso en los planes B y A+**, con su hora. **Mapas y capas**, sin listas repetidas. Logo nuevo. Nuevo: **Tus mapas**, para abrir mapas tuyos en MBTiles o PMTiles, también de OpenStreetMap. Las dos barras de **opacidad** están a la vista en **Mapas y capas**; «Más opciones» ya no está. Toca un **triángulo de paso delicado** en el mapa y te explica el peligro ahí mismo. **3D en el ordenador**: flechas para girar e inclinar el mapa. Capa **Zonas de aludes** del ICGC en el mapa principal, en el editor y en 3D.
 - **1.29**: en **3D**, nombres de cimas, collados, refugios y pueblos de pie sobre el relieve, y los de los puntos de la ruta siempre legibles. Navegando, la meteo de los puntos se ve más grande y, si el punto siguiente no sale en la pantalla, abajo están los tres próximos. **Aludes**: si no hay boletín para el día de la salida, se muestra el más cercano, bien avisado.
 - **1.28**: **Editor nuevo**, con la misma pantalla limpia: una tarjeta con las cifras, los planes y cuatro herramientas (Dibujar, Rehacer, Borrar y Punto de paso), y el resto en **⋯**. **+** en el mapa para dibujar una ruta en el lugar que miras. El editor y el mapa cuentan igual el desnivel y el tiempo. **Pantalla limpia**: con la ruta abierta, una sola tarjeta abajo (perfil, planes y Navegar) que se estira para ver horario, meteo, nieve y fichas, y solo tres botones a la derecha. **Mapas y capas** nuevo, con una muestra de cada mapa. **Pendientes** por tramos (30, 35, 40 y 45°) y **ruta pintada según la inclinación**, también en 3D. **SOS** también navegando. Iconos nuevos. La tarjeta se pliega sola al tocar el mapa. Navegando, la **brújula** a la derecha en lugar del botón «Seguirme».
 - **1.28**: **mapa en 3D**: toca **3D** a la derecha del mapa y el mismo mapa se pone sobre el relieve, con ruta o sin ella. Puedes buscar, cambiar de capas, tocar los planes A, B y A+ y **navegar**: el mapa te sigue y gira contigo. También sin cobertura, con los mapas descargados.
