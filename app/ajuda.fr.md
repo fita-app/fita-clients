@@ -145,6 +145,7 @@ Touche **3D** (à droite de la carte, sous Cartes) : elle s'ouvre sur la zone qu
 - **Tout fonctionne comme en 2D** : chercher, changer de carte et de couches, chemins et sentiers, et toucher une ligne pour choisir le **plan A, B ou A+**.
 - **Naviguer en 3D** : entre dans Naviguer avec la 3D ouverte (ou touche 3D pendant la navigation). La carte te suit et tourne dans le sens de ta marche, avec les mêmes alertes de croisement et de sortie d'itinéraire. Si une paroi te cache, la vue se prend de plus haut.
 - Avec **deux doigts** : glisse vers le haut ou le bas pour l'incliner et tourne-les pour la faire pivoter. La flèche rouge et grise (visible quand la carte est tournée) remet le nord en haut ; en navigation, un second appui la fait de nouveau tourner avec toi.
+- **Noms** : ceux des points de l'itinéraire se lisent même derrière une montagne (le point est plus pâle). Ceux des sommets, cols, refuges et villages se dressent sur le relief ; on les enlève dans **Cartes et couches → Noms en 3D**.
 - **2D** revient à la carte normale, au même endroit.
 - Sans réseau, elle fonctionne si tu as téléchargé les cartes de l'itinéraire (**Cartes et couches → Télécharger les cartes**) : le relief est inclus. Les itinéraires téléchargés avant la 1.28 doivent l'être à nouveau.
 - La 3D consomme plus de batterie que la 2D.
@@ -194,6 +195,7 @@ paraules: neige, avalanche, avalanches, hiver, bulletin, risque d'avalanche, ava
 porta: sec:vmet:hivern-card
 Dans **⛅ Météo** (en bas), il y a la section **❄️ Neige et avalanches** :
 - Le **bulletin officiel** de la zone (EAWS) sur une carte interactive, ou une estimation à partir de la météo là où il n'y en a pas.
+- S'il n'y a pas de **bulletin pour le jour de la sortie**, le plus proche est affiché (jusqu'à 10 jours) avec un avis indiquant sa date ; la carte retient le plus défavorable entre ce bulletin et l'estimation avec la météo. La fiche du guide l'indique aussi.
 - Les **problèmes d'avalanche** du bulletin (principal et secondaire), avec les orientations et l'altitude concernées, la **tendance** et le niveau des 7 derniers jours.
 - La **rose des orientations et des altitudes** (petite dans la carte, en bas à gauche ; touche-la pour l'agrandir) de l'itinéraire, les zones de départ et les trajectoires possibles.
 - L'**Avaluator**, avec les observations de terrain que tu coches. Il s'affiche replié avec le résultat ; touche-le pour l'ouvrir ou le fermer.
@@ -248,6 +250,7 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.29** : en **3D**, les noms des sommets, cols, refuges et villages se dressent sur le relief et ceux des points de l'itinéraire sont toujours lisibles. En navigation, la météo des points est plus grande et, si le point suivant n'est pas à l'écran, les trois prochains sont en bas. **Avalanches** : sans bulletin pour le jour de la sortie, le plus proche est affiché, avec un avis clair.
 - **1.28** : **Nouvel éditeur**, avec le même écran épuré : une fiche avec les chiffres, les plans et quatre outils (Tracer, Refaire, Supprimer et Point de passage), et le reste dans **⋯**. **+** sur la carte pour tracer un itinéraire à l'endroit regardé. L'éditeur et la carte comptent le dénivelé et le temps de la même façon. **Écran épuré** : avec l'itinéraire ouvert, une seule fiche en bas (profil, plans et Naviguer) à tirer pour voir l'horaire, la météo, la neige et les fiches, et seulement trois boutons à droite. Nouveau **Cartes et couches**, avec un aperçu de chaque carte. **Pentes** par tranches (30, 35, 40 et 45°) et **itinéraire coloré selon la pente**, aussi en 3D. **SOS** aussi en navigation. Nouvelles icônes. La fiche se replie toute seule quand tu touches la carte. En navigation, la **boussole** à droite au lieu du bouton « Me suivre ».
 - **1.28** : **carte en 3D** : touche **3D** à droite de la carte et la même carte se pose sur le relief, avec ou sans itinéraire. Tu peux chercher, changer de couches, toucher les plans A, B et A+ et **naviguer** : la carte te suit et tourne avec toi. Aussi sans réseau, avec les cartes téléchargées.
 - **1.27** : sur la carte des avalanches, dans une traversée, tu peux choisir le jour (Jour 1, Jour 2…) pour voir si l'itinéraire de chaque jour passe par du terrain avalancheux.
