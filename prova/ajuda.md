@@ -155,6 +155,7 @@ Toca **3D** (a la dreta del mapa, sota de Mapes): s'obre a la mateixa zona que m
 - Hi funciona **el mateix que al 2D**: cerca, canviar de mapa i de capes, camins i senders, i tocar una línia per triar el **pla A, B o A+**.
 - **Navegar en 3D**: entra a Navegar amb el 3D obert (o toca 3D mentre navegues). El mapa et segueix i gira cap on camines, amb els mateixos avisos de cruïlla i de desviament. Si una paret et tapa, es mira més des de dalt.
 - Amb **dos dits**: arrossega amunt o avall per inclinar-lo i gira'ls per girar-lo. La fletxa vermella i grisa (surt quan el mapa està girat) torna el nord a dalt; navegant, un segon toc fa que torni a girar amb tu.
+- **Noms**: els dels punts de la ruta es llegeixen encara que quedin darrere d'una muntanya (el punt surt més apagat). Els de cims, colls, refugis i pobles surten drets sobre el relleu; es treuen a **Mapes i capes → Noms en 3D**.
 - **2D** torna al mapa normal, al mateix lloc.
 - Sense cobertura funciona si has descarregat els mapes de la ruta (**Mapes i capes → Descarregar mapes**): inclou el relleu. Les rutes descarregades abans de la 1.28 s'han de tornar a descarregar.
 - El 3D gasta més bateria que el 2D.
@@ -204,6 +205,7 @@ paraules: neu, allaus, allau, hivern, butlletí, perill d'allaus, avaluator, raq
 porta: sec:vmet:hivern-card
 A **⛅ Meteo** (a baix) hi ha la secció **❄️ Neu i allaus**:
 - El **butlletí oficial** de la zona (EAWS) en un mapa interactiu, o una estimació a partir de la meteo on no n'hi ha.
+- Si no hi ha **butlletí per al dia de la sortida**, es mostra el més proper (fins a 10 dies) amb un avís que diu de quin dia és; al mapa es compta el més desfavorable entre aquest butlletí i l'estimació amb la meteo. La fitxa del guia també ho avisa.
 - Els **problemes d'allaus** del butlletí (principal i secundari), amb les orientacions i l'altitud on són, la **tendència** i el grau dels últims 7 dies.
 - La **rosa d'orientacions i altituds** (petita dins del mapa, a baix a l'esquerra; toca-la per ampliar-la) de la ruta, les zones de sortida i les trajectòries possibles.
 - L'**Avaluator**, amb les observacions de camp que marquis. Surt plegat amb el resultat; toca'l per obrir-lo o tancar-lo.
@@ -258,7 +260,8 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
-- **1.29**: **Editor nou**, amb la mateixa pantalla neta: una targeta amb les xifres, els plans i quatre eines (Dibuixar, Refer, Esborrar i Punt de pas), i la resta a **⋯**. **+** al mapa per dibuixar una ruta al lloc que mires. L'editor i el mapa compten igual el desnivell i el temps. **Pantalla neta**: amb la ruta oberta, una sola targeta a baix (perfil, plans i Navegar) que s'estira per veure horari, meteo, neu i fitxes, i només tres botons a la dreta. **Mapes i capes** nou, amb una mostra de cada mapa. **Pendents** per trams (30, 35, 40 i 45°) i **ruta pintada segons la inclinació**, també en 3D. **SOS** també navegant. Icones noves. La targeta es plega sola quan toques el mapa. Navegant, la **brúixola** a la dreta en lloc del botó «Seguir-me».
+- **1.29**: en **3D**, noms de cims, colls, refugis i pobles drets sobre el relleu, i els dels punts de la ruta sempre llegibles. Navegant, la meteo dels punts es veu més gran i, si el punt següent no surt a la pantalla, a sota hi ha els tres propers. **Allaus**: si no hi ha butlletí per al dia de la sortida, es mostra el més proper, ben avisat.
+- **1.28**: **Editor nou**, amb la mateixa pantalla neta: una targeta amb les xifres, els plans i quatre eines (Dibuixar, Refer, Esborrar i Punt de pas), i la resta a **⋯**. **+** al mapa per dibuixar una ruta al lloc que mires. L'editor i el mapa compten igual el desnivell i el temps. **Pantalla neta**: amb la ruta oberta, una sola targeta a baix (perfil, plans i Navegar) que s'estira per veure horari, meteo, neu i fitxes, i només tres botons a la dreta. **Mapes i capes** nou, amb una mostra de cada mapa. **Pendents** per trams (30, 35, 40 i 45°) i **ruta pintada segons la inclinació**, també en 3D. **SOS** també navegant. Icones noves. La targeta es plega sola quan toques el mapa. Navegant, la **brúixola** a la dreta en lloc del botó «Seguir-me».
 - **1.28**: **mapa en 3D**: toca **3D** a la dreta del mapa i el mateix mapa es posa sobre el relleu, amb ruta o sense. Hi pots cercar, canviar de capes, tocar els plans A, B i A+ i **navegar**: el mapa et segueix i gira amb tu. També sense cobertura, amb els mapes descarregats.
 - **1.27**: al mapa d'allaus, en una travessa, pots triar el dia (Dia 1, Dia 2…) per veure si la ruta de cada dia passa per terreny d'allaus.
 - **1.26**: **🥾 Camins i dificultat** a l'horari: grau SAC de cada tram, senders senyalitzats i avís dels corriols sense marcar (també a les fitxes); opció de temps segons la dificultat. A Meteo al vostre pas, la isozero i el gruix de neu a cada punt. A l'editor, si «el més suau» fa massa volta, s'agafa el camí més curt i t'ho diu.
