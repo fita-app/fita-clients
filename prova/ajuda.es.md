@@ -136,7 +136,7 @@ Toca el botón de las capas (a la derecha del mapa). Hay:
 - **Capas**: **pendientes de más de 30°** (toca 30–35°, 35–40°, 40–45° o > 45° para elegir cuáles se pintan), caminos y senderos, mapa de calor de Strava y cobertura del 112 (en Cataluña). La capa de pendientes sale del modelo del terreno: orienta, pero no sustituye al boletín de aludes.
 - **La ruta**: **color según la inclinación** (verde, menos del 10 %; amarillo, 10–20 %; naranja, 20–30 %; rojo, más del 30 %), planes B y A+, flechas de sentido y pasos delicados. Navegando, también los nombres y la meteo de los puntos.
 - **Perfil**, **Brújula** y **Descargar mapas** para ir sin cobertura.
-- **Más opciones**: mapas de otros países, poner más de uno encima de otro, opacidad y elegir los planes B uno a uno.
+- **Más opciones**: país o zona, opacidad del mapa y de la ruta, elegir los planes B uno a uno y Strava con todo el detalle. Los mapas de otros países salen solos, con las muestras de arriba, cuando el mapa está en ese país.
 
 ## Mapa en 3D
 paraules: 3d, 3D, relieve, vista 3d, mapa 3d, inclinar, girar el mapa, relleu, terrain, tilt, relief, rilievo
@@ -250,6 +250,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.30**: en el **editor**, solo el plan que editas lleva color; los demás salen en gris y con su nombre. **Mapas y capas**, sin listas repetidas.
 - **1.29**: en **3D**, nombres de cimas, collados, refugios y pueblos de pie sobre el relieve, y los de los puntos de la ruta siempre legibles. Navegando, la meteo de los puntos se ve más grande y, si el punto siguiente no sale en la pantalla, abajo están los tres próximos. **Aludes**: si no hay boletín para el día de la salida, se muestra el más cercano, bien avisado.
 - **1.28**: **Editor nuevo**, con la misma pantalla limpia: una tarjeta con las cifras, los planes y cuatro herramientas (Dibujar, Rehacer, Borrar y Punto de paso), y el resto en **⋯**. **+** en el mapa para dibujar una ruta en el lugar que miras. El editor y el mapa cuentan igual el desnivel y el tiempo. **Pantalla limpia**: con la ruta abierta, una sola tarjeta abajo (perfil, planes y Navegar) que se estira para ver horario, meteo, nieve y fichas, y solo tres botones a la derecha. **Mapas y capas** nuevo, con una muestra de cada mapa. **Pendientes** por tramos (30, 35, 40 y 45°) y **ruta pintada según la inclinación**, también en 3D. **SOS** también navegando. Iconos nuevos. La tarjeta se pliega sola al tocar el mapa. Navegando, la **brújula** a la derecha en lugar del botón «Seguirme».
 - **1.28**: **mapa en 3D**: toca **3D** a la derecha del mapa y el mismo mapa se pone sobre el relieve, con ruta o sin ella. Puedes buscar, cambiar de capas, tocar los planes A, B y A+ y **navegar**: el mapa te sigue y gira contigo. También sin cobertura, con los mapas descargados.

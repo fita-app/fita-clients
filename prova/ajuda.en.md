@@ -136,7 +136,7 @@ Tap the layers button (on the right of the map). You will find:
 - **Layers**: **slopes over 30°** (tap 30–35°, 35–40°, 40–45° or > 45° to choose which are drawn), paths and trails, Strava heatmap and 112 coverage (in Catalonia). The slope layer comes from the terrain model: it is a guide and does not replace the avalanche bulletin.
 - **The route**: **colour by steepness** (green, under 10 %; yellow, 10–20 %; orange, 20–30 %; red, over 30 %), plans B and A+, direction arrows and tricky passages. When navigating, also the point names and weather.
 - **Profile**, **Compass** and **Download maps** for use without coverage.
-- **More options**: maps of other countries, stacking several maps, opacity, and choosing plan Bs one by one.
+- **More options**: country or area, opacity of the map and the route, choosing plan Bs one by one, and Strava in full detail. Maps of other countries appear by themselves, among the samples at the top, when the map is in that country.
 
 ## 3D map
 paraules: 3d, 3D, terrain, 3d view, 3d map, tilt, rotate map, relleu, relieve, relief, rilievo
@@ -250,6 +250,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.30**: in the **editor**, only the plan you are editing is coloured; the others are grey, with their name. **Maps and layers**, without repeated lists.
 - **1.29**: in **3D**, names of peaks, passes, huts and villages stand upright on the terrain, and route point names are always readable. While navigating, the weather at each point is larger and, if the next point is off screen, the next three appear at the bottom. **Avalanches**: if there is no bulletin for the day of the outing, the closest one is shown with a clear notice.
 - **1.28**: **New editor**, with the same clean screen: a card with the figures, the plans and four tools (Draw, Redraw, Delete and Waypoint), and the rest under **⋯**. **+** on the map to draw a route at the place you are looking at. The editor and the map now count elevation and time the same way. **Cleaner screen**: with a route open, a single card at the bottom (profile, plans and Navigate) that you pull up for schedule, weather, snow and sheets, and only three buttons on the right. New **Maps and layers**, with a sample of each map. **Slopes** by bands (30, 35, 40 and 45°) and **route coloured by steepness**, also in 3D. **SOS** while navigating too. New icons. The card folds by itself when you touch the map. While navigating, the **compass** on the right instead of the “Follow me” button.
 - **1.28**: **3D map**: tap **3D** on the right of the map and the same map is laid over the terrain, with or without a route. You can search, change layers, tap plans A, B and A+ and **navigate**: the map follows you and turns with you. Also offline, with downloaded maps.

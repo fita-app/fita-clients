@@ -832,3 +832,5 @@ body.fita>main#vedit>#ed-mapa,body.fita>main#vedit>#fe-top{max-width:none!import
 body.fita.nav:has(#nv-sh[data-s="2"]) :is(#pla-act,#tmap .mbtn){display:none!important}
 /* allaus: el butlletí que es mostra no és del dia de la sortida */
 .hv-prox{background:#fff4d6;border:1.5px solid #e0a800;border-radius:12px;padding:10px 12px;margin:8px 0;font-size:14px;line-height:1.4}.hv-prox.vell{background:#fdecea;border-color:#c0392b}.hv-prox b{font-size:15px}.hv-prox p{margin:4px 0 0}.hv-prox p b{font-size:inherit}
+/* «Més opcions»: la llista de mapes i capes ja és a dalt, amb mostres i interruptors; aquí només queda el país */
+#cp-mes #c-mapes>:not(.camp){display:none}
