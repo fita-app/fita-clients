@@ -122,7 +122,7 @@ paraules: itinéraire ouvert, fiche, panneau, fermer l'itinéraire, où est, men
 porta: pestanya:final
 Avec un itinéraire ouvert, la carte occupe tout l'écran. En bas se trouve la fiche de l'itinéraire : nom, km, dénivelé, heures, profil et plans.
 - Touche **A**, **B1**, **B2**… ou la ligne sur la carte pour voir chaque plan. Touche à nouveau pour ne plus le mettre en évidence.
-- **Tire la fiche vers le haut** (ou touche le nom) : Résumé, Horaire, Plans B, Météo, Neige, Sécurité et Fiches.
+- **Tire la fiche vers le haut** (ou touche la poignée ou le nom). Un deuxième appui, ou toucher l'onglet déjà ouvert, l'ouvre en entier ; un troisième, ou toucher la carte, la ferme. Tu y trouves : Résumé, Horaire, Plans B, Météo, Neige, Sécurité et Fiches.
 - **⋯** : modifier, partager, briefing, inverser le sens, changer d'itinéraire et tous les menus.
 - En haut : **✕** ferme l'itinéraire (il reste enregistré dans Itinéraires), la **loupe** cherche un lieu et **SOS** ouvre les urgences.
 - À droite : ta position ou tout l'itinéraire, cartes et couches, et 3D.

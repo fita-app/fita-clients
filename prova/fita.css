@@ -827,3 +827,6 @@ body.fita.nav #tmap .mbtn:has(#m-seg:not(.on)) #ft-bruta{background:var(--ac);co
 body.fita.ft-ed:not(.ft-gran) #vedit{left:0!important;right:0!important;max-width:none!important;margin:0!important}
 @media (max-height:480px){body.fita:not(.ft-gran) #fe-sh{right:auto;width:min(62vw,440px);border-radius:0 22px 0 0}}
 body.fita>main#vedit>#ed-mapa,body.fita>main#vedit>#fe-top{max-width:none!important}
+/* navegant amb el panell sencer: queda a la vista la barra de dalt i un tros de mapa per tancar-lo tocant-hi */
+@media (orientation:portrait){body.fita.nav #nv-sh[data-s="2"]{height:calc(100dvh - var(--nvtop,120px) - 56px)}}
+body.fita.nav:has(#nv-sh[data-s="2"]) :is(#pla-act,#tmap .mbtn){display:none!important}

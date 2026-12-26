@@ -122,7 +122,7 @@ paraules: ruta abierta, tarjeta, panel, cerrar la ruta, dónde está, menú, bot
 porta: pestanya:final
 Con una ruta abierta, el mapa ocupa toda la pantalla. Abajo está la tarjeta de la ruta: nombre, km, desnivel, horas, perfil y los planes.
 - Toca **A**, **B1**, **B2**… o la línea en el mapa para ver cada plan. Vuelve a tocarlo para dejar de resaltarlo.
-- **Estira la tarjeta hacia arriba** (o toca el nombre): Resumen, Horario, Planes B, Meteo, Nieve, Seguridad y Fichas.
+- **Estira la tarjeta hacia arriba** (o toca el tirador o el nombre). Un segundo toque, o tocar la pestaña que ya está abierta, la abre del todo; un tercero, o tocar el mapa, la cierra. Ahí tienes: Resumen, Horario, Planes B, Meteo, Nieve, Seguridad y Fichas.
 - **⋯**: editar, compartir, briefing, invertir el sentido, cambiar de ruta y todos los menús.
 - Arriba: **✕** cierra la ruta (queda guardada en Rutas), la **lupa** busca un lugar y **SOS** abre las emergencias.
 - A la derecha: dónde estás o toda la ruta, mapas y capas, y 3D.

@@ -122,7 +122,7 @@ paraules: open route, card, panel, close the route, where is, menu, buttons, scr
 porta: pestanya:final
 With a route open, the map fills the screen. At the bottom is the route card: name, km, elevation gain, hours, profile and plans.
 - Tap **A**, **B1**, **B2**… or the line on the map to see each plan. Tap again to stop highlighting it.
-- **Pull the card up** (or tap its name): Summary, Schedule, Plan Bs, Weather, Snow, Safety and Sheets.
+- **Pull the card up** (or tap its handle or its name). A second tap, or tapping the tab that is already open, opens it fully; a third one, or touching the map, closes it. It has: Summary, Schedule, Plan Bs, Weather, Snow, Safety and Sheets.
 - **⋯**: edit, share, briefing, reverse direction, switch route and all menus.
 - At the top: **✕** closes the route (it stays saved in Routes), the **magnifier** searches for a place and **SOS** opens the emergency page.
 - On the right: where you are or the whole route, maps and layers, and 3D.

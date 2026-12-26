@@ -122,7 +122,7 @@ paraules: percorso aperto, scheda, pannello, chiudere il percorso, dov'è, menu,
 porta: pestanya:final
 Con un percorso aperto, la mappa occupa tutto lo schermo. In basso c'è la scheda del percorso: nome, km, dislivello, ore, profilo e piani.
 - Tocca **A**, **B1**, **B2**… o la linea sulla mappa per vedere ogni piano. Tocca di nuovo per non evidenziarlo più.
-- **Tira su la scheda** (o tocca il nome): Riepilogo, Orario, Piani B, Meteo, Neve, Sicurezza e Schede.
+- **Tira su la scheda** (o tocca la maniglia o il nome). Un secondo tocco, o toccare la scheda già aperta, la apre del tutto; un terzo, o toccare la mappa, la chiude. Ci trovi: Riepilogo, Orario, Piani B, Meteo, Neve, Sicurezza e Schede.
 - **⋯**: modificare, condividere, briefing, invertire il senso, cambiare percorso e tutti i menu.
 - In alto: **✕** chiude il percorso (resta salvato in Percorsi), la **lente** cerca un luogo e **SOS** apre le emergenze.
 - A destra: dove sei o tutto il percorso, mappe e livelli, e 3D.

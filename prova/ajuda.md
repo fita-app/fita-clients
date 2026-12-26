@@ -132,7 +132,7 @@ paraules: ruta oberta, targeta, panell, tancar la ruta, on és, menú, botons, p
 porta: pestanya:final
 Amb una ruta oberta, el mapa ocupa tota la pantalla. A baix hi ha la targeta de la ruta: nom, km, desnivell, hores, perfil i els plans.
 - Toca **A**, **B1**, **B2**… o la línia al mapa per veure cada pla. Torna-hi a tocar per deixar-lo de ressaltar.
-- **Estira la targeta amunt** (o toca'n el nom): Resum, Horari, Plans B, Meteo, Neu, Seguretat i Fitxes.
+- **Estira la targeta amunt** (o toca'n la nansa o el nom). Un segon toc, o tocar la pestanya que ja és oberta, l'obre del tot; un tercer, o tocar el mapa, la tanca. Hi trobes: Resum, Horari, Plans B, Meteo, Neu, Seguretat i Fitxes.
 - **⋯**: editar, compartir, briefing, invertir el sentit, canviar de ruta i tots els menús.
 - A dalt: **✕** tanca la ruta (queda desada a Rutes), la **lupa** cerca un lloc i **SOS** obre les emergències.
 - A la dreta: on ets o tota la ruta, mapes i capes, i 3D.
