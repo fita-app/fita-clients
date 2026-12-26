@@ -7,13 +7,12 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-m-192.png">
 <meta name="application-name" content="Fita">
 <meta name="apple-mobile-web-app-title" content="Fita">
 <title>Fita</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
-<link rel="apple-touch-icon" href="icon-192.png">
 <style>
 :root{--pis:#1E2A2E;--ter:#C8553D;--sor:#F3EFE6;--bla:#fff;--gris:#6b7478;--ok:#2f7d4f;--av:#b7791f}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -202,12 +201,9 @@ details.det.act summary{color:var(--ter)}
 .bri .bri-s{font-size:13px;font-weight:700;margin:8px 0 4px}
 .bri .bri-t{width:100%;margin-top:6px;font:14px/1.4 inherit;font-family:inherit;border:1px solid #d9d1c2;border-radius:8px;padding:7px}
 .mapes summary{font-size:13px;font-weight:700;cursor:pointer;margin:4px 0}.mapes label{display:flex;gap:6px;align-items:center;font-size:14px;margin:4px 0}
-.pbchips{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 6px 22px}.pbchips[hidden]{display:none}
-.pbchip{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:800;color:#C55A11;border:1.5px solid #C55A11;border-radius:99px;padding:2px 9px}
-.pbchip input{margin:0}.pbchip.off{color:#9a948a;border-color:#cfc8bb}.pbtots{font:inherit;font-size:12px;border:0;background:#e7e1d4;border-radius:99px;padding:3px 10px}
 .acu{color:#8a8478;font-weight:600;font-size:11px}
 .fasel{width:100%;font:inherit;font-size:15px;font-weight:600;padding:8px;border:1px solid #cfc8bb;border-radius:10px;margin:2px 0 8px;background:#fff}
-#trams tr{cursor:pointer}
+#trams tr[data-w]{cursor:pointer}#trams tr.tria>td{background:#fdeccb!important}#trams tr.tria>td:first-child{box-shadow:-5px 0 0 #f5a623}#trams tr[data-w]:focus-visible{outline:2px solid #1f7a4d;outline-offset:-2px}@media (hover:hover){#trams tr[data-w]:not(.tria):hover>td{background:#f1f5f2}}
 .tpas{width:100%;border-collapse:collapse;font-size:13px}.tpas th{font-size:11px;color:#5c6266;text-align:right;padding:3px 4px;border-bottom:1px solid #e2dccf;font-weight:700}.tpas th:first-child,.tpas td:first-child{text-align:left}.tpas td{text-align:right;padding:4px;border-bottom:1px solid #eee7da;white-space:nowrap}.tpas tr.fet td{opacity:.45}.tpas tr.ara td{background:#fbf3e3}.tpas .al{color:#c0392b;font-weight:800}.tpas .av{color:#b86e00;font-weight:800}.tpas small{color:#6b7478}
 
 .calc{margin-top:8px}.calc summary{font-size:13px;font-weight:700;cursor:pointer;color:var(--pis)}.calc p{margin-top:6px}
@@ -221,43 +217,36 @@ img,svg,iframe,video{max-width:100%}
 #tiles img{max-width:none}#av-map img{max-width:none!important}
 .fil{display:inline-block;color:#fff;font-size:11.5px;font-weight:700;border-radius:6px;padding:2px 7px;margin:2px 4px 4px 0}
 .filintro{font-size:13px;line-height:1.45;border-left:4px solid;padding:4px 0 4px 8px;margin:6px 0}
-#sec-zona:has(#guio-zona:empty){display:none}
-#sec-tots:has(#guio-tots:empty):has(#flora:empty){display:none}
+#sec-zona:has(#guio-zona:empty):has(#flora:empty){display:none}
 </style>
 <script src="espai.js"></script>
 <script src="natiu.js"></script>
 <script src="i18n.js"></script>
 <script src="icones.js"></script>
 <link rel="preconnect" href="https://api.open-meteo.com" crossorigin><link rel="preconnect" href="https://api.rainviewer.com" crossorigin><link rel="preconnect" href="https://tilecache.rainviewer.com" crossorigin><link rel="preconnect" href="https://server.arcgisonline.com" crossorigin><link rel="preconnect" href="https://embed.windy.com" crossorigin><link rel="preconnect" href="https://static-m.meteo.cat" crossorigin>
-<link rel="stylesheet" href="fita.css?v=1798249937148">
+<link rel="stylesheet" href="fita.css?v=1798297520068">
 </head>
 <body>
 <div id="ft-splash" aria-hidden="true"><style>
-#ft-splash{position:fixed;inset:0;z-index:9999;background:#1f7a4d;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .45s ease}
+#ft-splash{position:fixed;inset:0;z-index:9999;background:#0f2e23;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .45s ease}
 #ft-splash.fora{opacity:0;pointer-events:none}
-#ft-splash svg{width:min(52vw,240px);height:auto;overflow:visible}
-#ft-splash .pd,#ft-splash .pal,#ft-splash .bd{opacity:0;transform-box:fill-box;transform-origin:50% 100%}
-#ft-splash .pd{animation:ftPedra .42s cubic-bezier(.3,1.5,.5,1) forwards}
-#ft-splash .p1{animation-delay:.15s}#ft-splash .p2{animation-delay:.5s}#ft-splash .p3{animation-delay:.85s}#ft-splash .p4{animation-delay:1.2s}
-#ft-splash .pal{animation:ftPal .35s ease-out 1.55s forwards;transform-origin:50% 100%}
-#ft-splash .bd{animation:ftBand .45s cubic-bezier(.3,1.6,.5,1) 1.85s forwards;transform-origin:0% 50%}
-#ft-splash .mt{opacity:0;animation:ftFos .6s ease 0s forwards}
-#ft-splash h1{margin:18px 0 0;font:800 34px/1 Inter,system-ui,sans-serif;color:#fff;letter-spacing:.06em;opacity:0;animation:ftFos .5s ease 2.1s forwards}
-@keyframes ftPedra{0%{opacity:0;transform:translateY(-60px) scale(.9)}70%{opacity:1;transform:translateY(4px) scale(1.04,.94)}100%{opacity:1;transform:none}}
-@keyframes ftPal{0%{opacity:0;transform:scaleY(0)}100%{opacity:1;transform:scaleY(1)}}
-@keyframes ftBand{0%{opacity:0;transform:scaleX(0)}100%{opacity:1;transform:scaleX(1)}}
+#ft-splash svg{width:min(58vw,270px);height:auto;overflow:visible}
+#ft-splash .mt{opacity:0;animation:ftMunt .6s cubic-bezier(.2,.8,.3,1) forwards}
+#ft-splash .rt{clip-path:inset(100% 0 0 0);animation:ftRuta .75s ease-in-out .45s forwards}
+#ft-splash .pd{opacity:0;transform-box:fill-box;transform-origin:50% 100%;animation:ftPedra .5s cubic-bezier(.3,1.5,.5,1) forwards}
+#ft-splash .p1{animation-delay:1s}#ft-splash .p2{animation-delay:1.4s}#ft-splash .p3{animation-delay:1.8s}
+#ft-splash h1{margin:22px 0 0;font:800 36px/1 Inter,system-ui,sans-serif;color:#fff;letter-spacing:-.02em;opacity:0;animation:ftFos .5s ease 2.1s forwards}
+@keyframes ftMunt{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes ftRuta{to{clip-path:inset(0)}}
+@keyframes ftPedra{0%{opacity:0;transform:translateY(-150px) rotate(-8deg)}70%{opacity:1;transform:translateY(4px) scale(1.04,.94)}100%{opacity:1;transform:none}}
 @keyframes ftFos{to{opacity:1}}
 @media (prefers-reduced-motion:reduce){#ft-splash *{animation-duration:.01s!important;animation-delay:0s!important}}
 </style>
-<svg viewBox="180 260 664 520" xmlns="http://www.w3.org/2000/svg">
- <polygon class="mt" points="200,760 420,420 520,560 610,470 830,760" fill="#fff" fill-opacity=".18"/>
- <g class="pd p1"><ellipse cx="512" cy="705" rx="160" ry="60" fill="#1f7a4d"/><ellipse cx="512" cy="705" rx="150" ry="50" fill="#fff"/></g>
- <g class="pd p2"><ellipse cx="512" cy="618" rx="130" ry="52" fill="#1f7a4d"/><ellipse cx="512" cy="618" rx="120" ry="42" fill="#fff"/></g>
- <g class="pd p3"><ellipse cx="512" cy="543" rx="100" ry="46" fill="#1f7a4d"/><ellipse cx="512" cy="543" rx="90" ry="36" fill="#fff"/></g>
- <g class="pd p4"><ellipse cx="512" cy="478" rx="72" ry="40" fill="#1f7a4d"/><ellipse cx="512" cy="478" rx="62" ry="30" fill="#fff"/></g>
- <rect class="pal" x="504" y="300" width="16" height="152" fill="#fff"/>
- <polygon class="bd" points="520,302 640,342 520,382" fill="#ffc43d"/>
-</svg><h1>FITA</h1>
+<svg viewBox="28 66 456 358" xmlns="http://www.w3.org/2000/svg">
+ <g class="mt"><path d="M282 74 L352 192 L380 210 L472 416 L40 416 L115 290 L166 290 L193 262 Z" fill="#ffffff"/><path d="M282 74 L352 192 L380 210 L472 416 L300 416 L340 340 L220 300 L300 216 L262 178 Z" fill="#8fc7a9"/></g>
+ <g class="rt"><path d="M232 416 L298 350 L172 306 L266 214 L248 178 L282 74 L274 178 L314 216 L236 300 L366 328 L318 416 Z" fill="#ffc43d"/></g>
+ <g transform="translate(134 281) scale(.67)"><g class="pd p1"><path d="M-60 0 L-70 -26 L-46 -48 L46 -50 L70 -26 L60 0 Z" fill="#ffffff"/><path d="M60 0 L70 -26 L46 -50 L30 -24 L38 0 Z" fill="#8fc7a9"/></g><g class="pd p2"><path d="M-36 -58 L-46 -80 L-24 -100 L34 -98 L50 -78 L38 -58 Z" fill="#ffffff"/><path d="M38 -58 L50 -78 L34 -98 L18 -78 L24 -58 Z" fill="#8fc7a9"/></g><g class="pd p3"><path d="M-24 -108 L-32 -132 L-8 -152 L24 -146 L34 -124 L22 -108 Z" fill="#ffc43d"/></g></g>
+</svg><h1>Fita</h1>
 <script>(function(){ try{ if(sessionStorage.getItem('petjada-desat')||sessionStorage.getItem('fita-splash-vist')){ var s0=document.getElementById('ft-splash'); if(s0) s0.remove(); return; } }catch(e){} try{ sessionStorage.setItem('fita-splash-vist','1'); }catch(e){} var t0=Date.now(); function treu(){ var s=document.getElementById('ft-splash'); if(!s) return; var falta=Math.max(0,2700-(Date.now()-t0)); setTimeout(function(){ s.classList.add('fora'); setTimeout(function(){ s.remove(); },500); },falta); }
  if(document.readyState==='complete') treu(); else window.addEventListener('load',treu); setTimeout(treu,6000); })();</script>
 </div>
@@ -266,7 +255,7 @@ img,svg,iframe,video{max-width:100%}
   <div class="marca"><h1>Fita <span>·</span> <i id="nom-ruta" style="font-style:normal">Rutes de senderisme</i></h1><small id="rellotge">--:--</small></div>
   <nav class="vistes">
     <button data-v="vruta" class="on"><b>🧭</b>Ruta</button>
-    <button data-v="vguio"><b>📖</b>Què explicarem?</button>
+    <button data-v="vguio"><b>📖</b>Briefing i explicacions</button>
     <button data-v="vmet"><b>⛅</b>Meteo</button>
     <button data-v="v112" class="e112"><b>✚</b>112</button>
     <button data-v="vlib"><b>📚</b>Rutes</button>
@@ -337,12 +326,12 @@ img,svg,iframe,video{max-width:100%}
     </div>
     <div class="capes">
       <label><input type="checkbox" id="c-pb" checked> Plans B <span class="lleg"><i style="border-color:#C55A11;border-top-style:dashed"></i>taronja discontinu</span></label>
-      <div class="pbchips" id="c-pbs"></div>
       <label><input type="checkbox" id="c-osm" checked> Camins OSM <span class="lleg"><i style="border-color:#d0342c"></i>corriol <i style="border-color:#8b5a2b"></i>pista</span></label>
       <label><input type="checkbox" id="c-snd" checked> Senders homologats <span class="lleg"><i class="snd" style="border-color:#d4201f"></i>GR <i class="snd" style="border-color:#f2c200"></i>PR <i class="snd" style="border-color:#1e9e3a"></i>SL</span></label>
       <span class="nota" id="snd-estat"></span>
+      <label><input type="checkbox" id="c-explica" checked> Explicacions <span class="lleg">punts que has afegit</span></label>
       <label><input type="checkbox" id="c-perill" checked> Perills de seguretat <span class="lleg">⚠️ triangles al mapa</span></label>
- <details class="mapes"><summary>Mapes i capes (toca per triar)</summary><div id="c-mapes"></div><div id="c-strava"></div><p class="nota">Pots activar-ne més d'un: s'apilen (el de dalt de la llista, a sobre). La descàrrega sense cobertura baixa els mapes activats.</p></details>
+ <details class="mapes"><summary>Mapes i capes (toca per triar)</summary><div id="c-mapes"></div></details>
       <label>Opacitat del mapa <input type="range" id="c-op" min="0" max="100" step="10" value="100"> <span id="c-opv">100 %</span></label>
       <label>Opacitat del pla A <input type="range" id="c-opa" min="10" max="100" step="10" value="100"> <span id="c-opav">100 %</span></label>
       <span class="nota" id="osm-estat"></span>
@@ -398,40 +387,18 @@ img,svg,iframe,video{max-width:100%}
 </main>
 
 <main id="vguio" hidden>
-  <details class="card bri-cap" id="bri-cap"><summary><h2 style="display:inline">📣 Briefing <b>abans de començar a caminar · toca per obrir</b></h2></summary><div id="bri" class="bri" style="margin-top:8px"></div></details>
+  <div id="exp-seg" role="tablist"><button role="tab" data-tab="exp" aria-selected="true">Explicacions</button><button role="tab" data-tab="bri" aria-selected="false">Briefing</button></div>
+  <div id="exp"></div>
+  <div id="exp-bri" hidden>
+    <div id="bri" class="bri"></div>
+    <section class="card" id="sec-zona"><h2>La zona <b>informació d'interès</b></h2><div id="guio-zona" data-noi18n></div><div id="flora"></div></section>
+  </div>
   <section class="card guio" id="guio-ara">
     <h2><span id="guio-tag">Per explicar</span> <b id="guio-dist"></b></h2>
     <div class="nom2" id="guio-nom" data-noi18n></div>
-    <div id="guio-fil"></div>
-    <ul id="guio-punts" data-noi18n></ul>
-    <p class="preg" id="guio-preg"></p>
-  </section>
-
-  <section class="card" id="sec-notes">
-    <h2>Notes i info de cada punt <b>les teves anotacions</b></h2>
-    <div class="botons" style="margin-bottom:6px"><button class="btn s" id="np-tots">Buscar info al web de tots els punts</button><button class="btn s" id="np-xat">Fer-ho amb el xat de Claude (sense clau d'API)</button></div>
-    <div id="np-xat-box" hidden><p class="nota">1) <a href="https://claude.ai/new" target="_blank" rel="noopener">Obre el xat de Claude</a>, enganxa la petició i envia-la (cal tenir la cerca web activada). 2) Copia tota la resposta i enganxa-la aquí:</p>
-      <textarea id="np-xat-p" rows="4" hidden readonly style="width:100%;font:inherit;font-size:12px;border:1px solid #d9d3c6;border-radius:8px;padding:6px"></textarea>
-      <textarea id="np-xat-r" rows="5" placeholder="Enganxa aquí la resposta de Claude" style="width:100%;font:inherit;border:1px solid #d9d3c6;border-radius:8px;padding:8px"></textarea>
-      <div class="botons"><button class="btn t" id="np-xat-desa">Desar la info dels punts</button></div></div>
-    <pre class="log" id="np-log"></pre>
-    <div id="np-punts" data-noi18n></div>
-  </section>
-
-  <section class="card" id="sec-sense-guio" hidden>
-    <h2>Què hi ha a prop de cada punt <b>automàtic</b></h2>
-    <div id="wiki-punts" data-noi18n><p class="nota">Cal cobertura la primera vegada; després queda desat.</p></div>
-  </section>
-
-  <section class="card" id="sec-zona">
-    <h2>La zona <b>informació d'interès</b></h2>
-    <div id="guio-zona" data-noi18n></div>
-  </section>
-
-  <section class="card" id="sec-tots">
-    <h2>Guió de tots els punts <b>toca per obrir</b></h2>
-    <div id="guio-tots" data-noi18n></div>
-    <div id="flora"></div>
+    <div id="guio-fil" data-noi18n></div>
+    <p class="preg" id="guio-preg" data-noi18n></p>
+    <div id="guio-punts" data-noi18n></div>
   </section>
 </main>
 
@@ -480,6 +447,7 @@ img,svg,iframe,video{max-width:100%}
       <button class="btn s" id="b-reset">Reiniciar aquest dia</button>
     </div>
     <label class="camp" style="margin-top:10px">Zoom del mapa en navegar<select id="c-navz" style="width:100%;padding:8px;border:1px solid #d9d3c6;border-radius:8px;font:inherit"><option value="14">14</option><option value="15">15</option><option value="16">16</option><option value="17">17</option><option value="18">18 (per defecte)</option><option value="19">19</option></select></label>
+    <label style="display:flex;gap:8px;align-items:center;margin-top:10px"><input type="checkbox" id="nv-auto"> <span>Mode navegació (mapa a tota la pantalla) en iniciar la ruta</span></label>
     <label class="camp" style="margin-top:10px;display:flex;gap:8px;align-items:center"><input type="checkbox" id="c-pbq" style="width:auto"> <span>Preguntar a les cruïlles dels plans B</span></label>
     <label class="camp" style="margin-top:6px">Avisar abans de la cruïlla<select id="c-pbd" style="width:100%;padding:8px;border:1px solid #d9d3c6;border-radius:8px;font:inherit"><option value="100">100 m</option><option value="150">150 m</option><option value="300">300 m</option></select></label>
     <p class="nota" style="margin:4px 0 0">Com més alt, més a prop. És el zoom caminant: si aneu més ràpid (bici, cotxe), el mapa s'allunya sol. Si fas zoom amb + i − mentre navegues, també queda desat aquí.</p>
@@ -626,6 +594,6 @@ img,svg,iframe,video{max-width:100%}
 </main>
 <script src="core.js"></script>
 <script>(()=>{const s=document.getElementById('sel-lang'); if(s&&window.LANGS){ s.innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}"${k===LANG?' selected':''}>${v}</option>`).join(''); s.onchange=()=>setLang(s.value); }})(); arrencaApp();</script>
-<script src="fita.js?v=1798249937148"></script>
+<script src="fita.js?v=1798297520068"></script>
 </body>
 </html>

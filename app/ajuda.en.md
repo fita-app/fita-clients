@@ -61,7 +61,8 @@ At the bottom there is a card with the km, elevation and time of what you are ed
 - **Draw**: extends the route **at the end** or **at the start**. **On paths** follows the paths by itself; **By hand** draws straight lines.
 - **Redraw**: changes a section. Tap where it starts, where it ends and then, point by point, where it should go; when finished, **Done**.
 - **Delete**: one point, a section or the whole route.
-- **Waypoint**: tap the route where you want it and name it.
+- **Waypoint**: tap the route where you want it and name it. **Plans B and A+** can have waypoints too: choose the plan on the card, tap **Waypoint** and tap the trail. They show on the map (2D and 3D), in the **Plans B** tab with km, climb and time, as the next point when you follow the plan, in the GPX and in the guide's sheet.
+- **Hazard**: tap the exact spot (on plan A, on a plan B or off the path), choose type and severity and describe it in one sentence. It shows on the main map, while navigating, in the briefing and in the guide sheet. To change, move or delete it, tap it with the same tool.
 - **A, B1, B2…**: choose which plan you are editing; **+** adds one (plan B or A+). On a plan B, **Name and type** changes its details.
 - **⋯** (or pull the card up) opens the rest: name, date and times, days and nights, waypoints, colour, reverse direction, GPX, waypoint files and similar routes. Under **Path to look for** you choose the **shorter** one (default: the quickest, preferring waymarked GR, PR and SL trails, the ones everyone uses) or the **gentler** one (avoids steep slopes even if it is longer).
 - **↶** undoes the last change and **Save** saves it and recalculates everything. If you leave with **←** without saving, it asks whether to save or discard the changes.
@@ -94,7 +95,7 @@ porta: vista:vedit
 Waypoints (P1, P2…) mark important places: cols, springs, junctions, huts. The app can work out automatic ones when you save: peaks, cols, springs, «Before the climb» (to drink, take off a layer and regroup), rest stops and **complex junctions**, where it is easy to take the wrong path and the group must be regrouped.
 - To add one by hand: in the editor, **Waypoint** and tap the route.
 - To change its name, icon or code, or remove it: **⋯ → Waypoints** in the editor.
-- In **More → Briefing and points** you have the script for each point to explain to the group.
+- What you will explain along the way is prepared in **More → Briefing and talking points**.
 
 In the editor, under **Waypoints**, you can also change the point's **code** (P1, P4c…): it's what appears on the map, in the schedule and on the sheets; the point's notes follow it.
 ## Distance, time and elevation
@@ -112,6 +113,8 @@ Drag the panel up to see it all.
 paraules: planning, plan, schedule, timetable, passing time, turn-back time, turnaround, cut-off, pace, sections, what time, arrive, planificación, horario, planificació, horari, hora límit
 porta: pestanya:trams
 The **🕒 Schedule** tab, in the panel below the main map, is the timetable of the outing: for each section and waypoint, the time you will get there at your pace and start time, and the **cut-off time** at each point: the latest time you can pass it and still reach the end when you want.
+
+**Tap a point** in the sections table and the map (2D or 3D) goes there: it is marked in orange on the map, on the profile and in the table.
 - On the day, compare the real time with the planned one and you know at once whether you are on schedule.
 - Start time, pace and stops are changed in the editor, under **Name, date and times**.
 - The summary at the top of the panel tells you when you will arrive and, if you are running late, which plan B suits you and until what time you can decide. If the route doesn't fit in one day, it tells you that too. Tap it to open the planning.
@@ -134,15 +137,28 @@ porta: capes
 Tap the layers button (on the right of the map). You will find:
 - **The map**: a sample of each map for the area you are viewing (ICGC in Catalonia, IGN, aerial photo…) and of the worldwide ones. Tap one to switch.
 - **Layers**: **slopes over 30°** (tap 30–35°, 35–40°, 40–45° or > 45° to choose which are drawn), paths and trails, Strava heatmap and 112 coverage (in Catalonia). The slope layer comes from the terrain model: it is a guide and does not replace the avalanche bulletin.
+- **Avalanche zones** (Catalonia): where avalanches have run or could run, from the ICGC map. It isn't today's danger: the bulletin is in **Weather**.
 - **The route**: **colour by steepness** (green, under 10 %; yellow, 10–20 %; orange, 20–30 %; red, over 30 %), plans B and A+, direction arrows and tricky passages. When navigating, also the point names and weather.
 - **Profile**, **Compass** and **Download maps** for use without coverage.
-- **More options**: maps of other countries, stacking several maps, opacity, and choosing plan Bs one by one.
+- **Opacity**: two sliders, one to fade the **map** and one to fade **plan A**. Maps of other countries appear by themselves, among the samples at the top, when the map is in that country.
+
+## Your maps
+paraules: importar mapa, mapa propi, mbtiles, pmtiles, osm, openstreetmap, sense cobertura, offline, alpina, cdem, importar mapas, import map, own map, importer carte, importare mappa
+porta: capes
+In **Maps and layers**, tap **Your maps** (the box with the +) and **Choose a file**. Fita opens **MBTiles** and **PMTiles** maps, both image maps and **OpenStreetMap** ones.
+- The map is stored on this device: it works **offline**, also in the editor and in 3D. It is not included in the backup.
+- It appears in **Maps and layers** with the others. Outside your map's area, Fita shows the usual map.
+- To rename it, tap its name in the list. To remove it, tap the bin twice.
+- **Where to get an OpenStreetMap one**: on BBBike you pick the area; Geofabrik has whole regions and countries.
+- OpenStreetMap maps usually have no **contour lines**.
+- TwoNav maps (.rmap), its terrain (.cdem) and Garmin maps (.img) cannot be opened: they are those brands' own formats.
 
 ## 3D map
 paraules: 3d, 3D, terrain, 3d view, 3d map, tilt, rotate map, relleu, relieve, relief, rilievo
 porta: 3d
 Tap **3D** (on the right of the map, below Maps): it opens on the same area you were viewing, with or without a route (e.g. search for “Aneto” and tap 3D). Your chosen map is draped over the terrain, with the route for every day, the plan Bs, the points and where you are (GPS).
 - **Everything works as in 2D**: searching, changing maps and layers, paths and trails, and tapping a line to pick **plan A, B or A+**.
+- **On a computer**: the round control at the bottom right rotates (◀ ▶) and tilts (▲ ▼) the map; hold it down to keep going. The needle in the middle puts north back at the top. You can also drag with the right mouse button.
 - **Navigating in 3D**: enter Navigate with 3D open (or tap 3D while navigating). The map follows you and turns the way you walk, with the same junction and off-route alerts. If a wall blocks the view, it looks from higher up.
 - With **two fingers**: drag up or down to tilt it and twist them to rotate it. The red and grey arrow (shown when the map is rotated) puts north back at the top; while navigating, a second tap makes it turn with you again.
 - **Names**: route point names stay readable even when they are behind a mountain (the point looks fainter). Peaks, passes, huts and villages stand upright on the terrain; turn them off in **Maps and layers → Names in 3D**.
@@ -205,7 +221,32 @@ On a multi-day trek, pick the day with the **Day 1, Day 2…** buttons: the aval
 ## Safety and tricky sections
 paraules: safety, danger, tricky sections, exposed, scrambling, chains, via ferrata, difficulty, seguretat, seguridad, perill, peligro
 porta: vista:vseg
-In **More → Safety** you see the route's tricky sections: from the map (equipped passages, via ferratas, poorly marked paths, fords…), from the terrain (very steep slopes or exposed sections) and the ones you add. Nothing showing does not mean there are no difficulties.
+In **More → Safety** the app looks for tricky sections on its own: from the map (equipped passages, via ferratas, poorly marked paths, fords…) and from the terrain (very steep slopes or exposed sections). You see them **numbered on the map**, in 2D or 3D, and below it **one at a time**: swipe or tap a number.
+
+- **Put on the map**: you accept it. It shows on the main map, in navigation, in the briefing and in the **guide sheet**. Its number goes from hollow to filled.
+- **Discard**: it isn't there or you don't need it. You can get it back in **All hazards → Discarded**.
+- The **number** is the order in which you meet them along the route. If several are the same (e.g. three fords), you can accept or discard them all at once.
+- **Note**: what the section is like, gear, where to belay… It goes in the guide sheet.
+- The number next to **Safety** is how many are left to review. Until you accept them, they show nowhere else.
+
+Add your own in the **editor**, with the **Hazard** tool. If the app finds nothing, that does not mean there are no difficulties.
+
+On the map they are the **triangles** (dots from far away): **tap one** to see right there what the danger is, how serious and where. **See more** opens it in Safety.
+
+## Briefing and talking points
+paraules: briefing, talking points, explain, script, points of interest, geology, wildlife, fauna, flora, plants, heritage, landscape, history, find information, explicacions, explicaciones, patrimoni
+porta: vista:vguio
+In **More → Briefing and talking points** you prepare **what you will explain and where**. You see the route map with the talking points numbered, in 2D or 3D, and below it one at a time: swipe or tap a number.
+
+- **Add one**: tap the place on the map. Choose the topic (geology, wildlife, plants, heritage, landscape or other), add a title and what you will explain and, if you like, a question for the group. Tap the map again to move the point. **Suggest a text** fills in what the sources say about that place.
+- **Find points of interest**: choose the topics and the app searches along the trail, anywhere in the world. Suggestions have a hollow number: **Add**, **Edit** or **Discard**. Only the ones you add go on the route.
+- **Where it comes from**: Wikipedia (your language, the country's and English), Wikidata, OpenStreetMap, Macrostrat's geological maps and species observed in GBIF. The search uses the trail's coordinates, not the names of the points. Every text shows its source: check it before you explain it.
+- **Wildlife and plants**: the species most often observed in the area at the time of year of your trip. They have no fixed place; if you want, **Put it on the map**.
+- With a Claude key (Settings), **Search the web too** finds more places and **Write the text** words it for saying aloud, always with the source. It uses your key's credit.
+
+What you add appears on the **main map** (tap the icon to read it there), in **Explain** while you navigate and in the **guide sheet**, with a map and a list. You can hide it in **Maps and layers → Talking points**. The notes you had on waypoints are here too.
+
+The **Briefing** tab is the script for before you start walking: introductions, where we are, route details, gear and group rules.
 
 ## Emergencies and 112
 paraules: 112, emergency, sos, help, accident, rescue, phone, coordinates, emergencia, emergència, rescate, rescat
@@ -250,6 +291,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.30**: in the **editor**, only the plan you are editing is coloured; the others are grey, with their name; you can also add **waypoints to plans B and A+**, each with its time. **Maps and layers**, without repeated lists. New logo. New: **Your maps**, to open your own MBTiles or PMTiles maps, including OpenStreetMap. The two **opacity** sliders are now in plain view in **Maps and layers**; “More options” is gone. Tap a **hazard triangle** on the map to see right there what the danger is. **3D on a computer**: arrows to rotate and tilt the map. ICGC **Avalanche zones** layer on the main map, in the editor and in 3D. **Safety with a map**: the hazards the app finds are numbered on the map (2D and 3D) and you review them one at a time; only the ones you accept go to the main map, the briefing and the guide sheet. In the **editor**, a new **Hazard** tool to add your own. **Guide sheet**: the tricky sections annex is now a map with numbered hazards and, below it, the list in the same order; tracks download from a short link and there is no longer a nearly empty page. **Guided tour**: shows where the Summary and Schedule are even if the panel is hidden, and Safety too. The route card now folds away when you drag it down slowly too. **Sections table**: tap a point and the map goes there; it is marked on the map, on the profile and in the table. **Briefing and talking points**, a new screen: tap the map to place what you will explain (geology, wildlife, plants, heritage, landscape) and find points of interest along the route, worldwide and from several sources; what you add goes to the map, navigation and the guide sheet.
 - **1.29**: in **3D**, names of peaks, passes, huts and villages stand upright on the terrain, and route point names are always readable. While navigating, the weather at each point is larger and, if the next point is off screen, the next three appear at the bottom. **Avalanches**: if there is no bulletin for the day of the outing, the closest one is shown with a clear notice.
 - **1.28**: **New editor**, with the same clean screen: a card with the figures, the plans and four tools (Draw, Redraw, Delete and Waypoint), and the rest under **⋯**. **+** on the map to draw a route at the place you are looking at. The editor and the map now count elevation and time the same way. **Cleaner screen**: with a route open, a single card at the bottom (profile, plans and Navigate) that you pull up for schedule, weather, snow and sheets, and only three buttons on the right. New **Maps and layers**, with a sample of each map. **Slopes** by bands (30, 35, 40 and 45°) and **route coloured by steepness**, also in 3D. **SOS** while navigating too. New icons. The card folds by itself when you touch the map. While navigating, the **compass** on the right instead of the “Follow me” button.
 - **1.28**: **3D map**: tap **3D** on the right of the map and the same map is laid over the terrain, with or without a route. You can search, change layers, tap plans A, B and A+ and **navigate**: the map follows you and turns with you. Also offline, with downloaded maps.

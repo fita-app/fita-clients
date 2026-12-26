@@ -61,7 +61,8 @@ En bas, une fiche montre les km, le dénivelé et le temps de ce que tu modifies
 - **Tracer** : prolonge l'itinéraire **par la fin** ou **par le début**. **Par les sentiers** suit les sentiers tout seul ; **À la main** trace des lignes droites.
 - **Refaire** : change une portion. Touche le début, la fin puis, point par point, par où passer ; à la fin, **Terminé**.
 - **Supprimer** : un point, une portion ou tout l'itinéraire.
-- **Point de passage** : touche l'itinéraire là où tu le veux et donne-lui un nom.
+- **Point de passage** : touche l'itinéraire là où tu le veux et donne-lui un nom. Les **plans B et A+** peuvent aussi avoir des points de passage : choisis le plan sur la fiche, touche **Point de passage** puis le chemin. Ils apparaissent sur la carte (2D et 3D), dans l'onglet **Plans B** avec km, dénivelé et heure, comme point suivant quand tu suis le plan, dans le GPX et dans la fiche du guide.
+- **Danger** : touche l'endroit exact (sur le plan A, sur un plan B ou hors du chemin), choisis le type et la gravité et décris-le en une phrase. Il apparaît sur la carte principale, en navigation, dans le briefing et dans la fiche du guide. Pour le modifier, le déplacer ou le supprimer, touche-le avec le même outil.
 - **A, B1, B2…** : choisis le plan à modifier ; **+** en ajoute un (plan B ou A+). Sur un plan B, **Nom et type** change ses données.
 - **⋯** (ou tire la fiche vers le haut) ouvre le reste : nom, date et horaires, jours et nuits, points de passage, couleur, inverser le sens, GPX, waypoints et itinéraires similaires. Dans **Chemin recherché**, tu choisis le **plus court** (par défaut : le plus rapide, en préférant les sentiers balisés GR, PR et SL, ceux que tout le monde fait) ou le **plus doux** (évite les fortes pentes même s'il est plus long).
 - **↶** annule la dernière modification et **Enregistrer** enregistre et recalcule tout. Si tu sors avec **←** sans enregistrer, l'app demande s'il faut enregistrer ou abandonner les modifications.
@@ -94,7 +95,7 @@ porta: vista:vedit
 Les points de passage (P1, P2…) marquent les lieux importants : cols, sources, croisements, refuges. L'app peut en calculer d'automatiques à l'enregistrement : sommets, cols, sources, «Avant la montée» (pour boire, enlever une couche et regrouper), pauses et **carrefours complexes**, où il est facile de se tromper de chemin et où il faut regrouper le groupe.
 - Pour en ajouter un à la main : dans l'éditeur, **Point de passage** et touche l'itinéraire.
 - Pour changer son nom, son icône ou son code, ou l'enlever : **⋯ → Points de passage** dans l'éditeur.
-- Dans **Plus → Briefing et points**, tu as le texte de chaque point pour l'expliquer au groupe.
+- Ce que tu expliqueras en chemin se prépare dans **Plus → Briefing et explications**.
 
 Dans l'éditeur, dans **Points de passage**, tu peux aussi changer le **code** du point (P1, P4c…) : c'est celui de la carte, de l'horaire et des fiches ; les notes du point le suivent.
 ## Distance, temps et dénivelé
@@ -112,6 +113,8 @@ Tire le panneau vers le haut pour tout voir.
 paraules: planification, planifier, horaire, horaires, heure de passage, heure limite, heure de retour, faire demi-tour, rythme, tronçons, à quelle heure, arriverons, planificación, horario, planificació, planning, schedule, pace
 porta: pestanya:trams
 L'onglet **🕒 Horaire**, dans le panneau sous la carte principale, est l'horaire de la sortie : pour chaque tronçon et point de passage, l'heure à laquelle vous y arriverez selon votre rythme et l'heure de départ, et l'**heure limite** de chaque point : la dernière heure à laquelle vous pouvez y passer pour arriver à la fin à l'heure voulue.
+
+**Touche un point** du tableau des tronçons et la carte (2D ou 3D) s'y déplace : il est marqué en orange sur la carte, sur le profil et dans le tableau.
 - Le jour de la sortie, compare l'heure réelle avec l'heure prévue et tu sais tout de suite si vous êtes dans les temps.
 - L'heure de départ, le rythme et les pauses se modifient dans l'éditeur, dans **Nom, date et heures**.
 - Le résumé en haut du panneau indique à quelle heure vous arriverez et, si vous êtes en retard, quel plan B vous convient et jusqu'à quelle heure vous pouvez décider. Si l'itinéraire ne tient pas en une journée, il te le dit aussi. Touche-le pour ouvrir la planification.
@@ -134,15 +137,28 @@ porta: capes
 Touche le bouton des couches (à droite de la carte). Tu y trouves :
 - **La carte** : un aperçu de chaque carte de la zone regardée (ICGC en Catalogne, IGN, photo aérienne…) et de celles du monde entier. Touche-en une pour changer.
 - **Couches** : **pentes de plus de 30°** (touche 30–35°, 35–40°, 40–45° ou > 45° pour choisir lesquelles s'affichent), chemins et sentiers, carte de chaleur Strava et couverture du 112 (en Catalogne). La couche des pentes vient du modèle de terrain : elle oriente mais ne remplace pas le bulletin d'avalanches.
+- **Zones d'avalanches** (Catalogne) : où il en est descendu ou peut en descendre, d'après la carte de l'ICGC. Ce n'est pas le danger du jour : le bulletin est dans **Météo**.
 - **L'itinéraire** : **couleur selon la pente** (vert, moins de 10 % ; jaune, 10–20 % ; orange, 20–30 % ; rouge, plus de 30 %), plans B et A+, flèches de sens et passages délicats. En navigation, aussi les noms et la météo des points.
 - **Profil**, **Boussole** et **Télécharger les cartes** pour partir sans réseau.
-- **Plus d'options** : cartes d'autres pays, superposer plusieurs cartes, opacité et choix des plans B un par un.
+- **Opacité** : deux curseurs, un pour éclaircir la **carte** et un pour éclaircir le **plan A**. Les cartes d'autres pays apparaissent d'elles-mêmes, parmi les aperçus du haut, quand la carte est dans ce pays.
+
+## Tes cartes
+paraules: importar mapa, mapa propi, mbtiles, pmtiles, osm, openstreetmap, sense cobertura, offline, alpina, cdem, importar mapas, import map, own map, importer carte, importare mappa
+porta: capes
+Dans **Cartes et couches**, touche **Tes cartes** (le cadre avec le +) puis **Choisir un fichier**. Fita ouvre les cartes **MBTiles** et **PMTiles**, d'images ou d'**OpenStreetMap**.
+- La carte est enregistrée sur cet appareil : elle fonctionne **sans réseau**, aussi dans l'éditeur et en 3D. Elle n'est pas incluse dans la sauvegarde.
+- Elle apparaît dans **Cartes et couches** avec les autres. Hors de la zone de ta carte, Fita affiche la carte habituelle.
+- Pour la renommer, touche son nom dans la liste. Pour la retirer, touche deux fois la corbeille.
+- **Où en trouver une d'OpenStreetMap** : sur BBBike tu choisis la zone ; Geofabrik propose des régions et des pays entiers.
+- Les cartes OpenStreetMap n'ont généralement pas de **courbes de niveau**.
+- Les cartes TwoNav (.rmap), son relief (.cdem) et celles de Garmin (.img) ne s'ouvrent pas : ce sont les formats propres à ces marques.
 
 ## Carte en 3D
 paraules: 3d, 3D, relief, vue 3d, carte 3d, incliner, tourner la carte, relleu, relieve, terrain, tilt, rilievo
 porta: 3d
 Touche **3D** (à droite de la carte, sous Cartes) : elle s'ouvre sur la zone que tu regardais, avec ou sans itinéraire (p. ex. cherche « Aneto » et touche 3D). La carte choisie est posée sur le relief, avec l'itinéraire de tous les jours, les plans B, les points et ta position (GPS).
 - **Tout fonctionne comme en 2D** : chercher, changer de carte et de couches, chemins et sentiers, et toucher une ligne pour choisir le **plan A, B ou A+**.
+- **Sur ordinateur** : la commande ronde en bas à droite tourne (◀ ▶) et incline (▲ ▼) la carte ; garde le bouton enfoncé pour continuer. L'aiguille du milieu remet le nord en haut. Tu peux aussi faire glisser avec le bouton droit de la souris.
 - **Naviguer en 3D** : entre dans Naviguer avec la 3D ouverte (ou touche 3D pendant la navigation). La carte te suit et tourne dans le sens de ta marche, avec les mêmes alertes de croisement et de sortie d'itinéraire. Si une paroi te cache, la vue se prend de plus haut.
 - Avec **deux doigts** : glisse vers le haut ou le bas pour l'incliner et tourne-les pour la faire pivoter. La flèche rouge et grise (visible quand la carte est tournée) remet le nord en haut ; en navigation, un second appui la fait de nouveau tourner avec toi.
 - **Noms** : ceux des points de l'itinéraire se lisent même derrière une montagne (le point est plus pâle). Ceux des sommets, cols, refuges et villages se dressent sur le relief ; on les enlève dans **Cartes et couches → Noms en 3D**.
@@ -205,7 +221,32 @@ Dans une traversée, choisis le jour avec les boutons **Jour 1, Jour 2…** : la
 ## Sécurité et passages délicats
 paraules: sécurité, danger, passages délicats, aérien, escalade, chaînes, via ferrata, difficulté, seguretat, seguridad, safety, exposed
 porta: vista:vseg
-Dans **Plus → Sécurité**, tu vois les passages délicats de l'itinéraire : d'après la carte (passages équipés, via ferratas, chemins mal balisés, gués…), d'après le relief (pentes très raides ou passages aériens) et ceux que tu ajoutes. Si rien n'apparaît, cela ne veut pas dire qu'il n'y a pas de difficultés.
+Dans **Plus → Sécurité**, l'app cherche toute seule les passages délicats : d'après la carte (passages équipés, via ferratas, chemins mal balisés, gués…) et d'après le relief (pentes très raides ou passages aériens). Tu les vois **numérotés sur la carte**, en 2D ou 3D, et dessous **un à la fois** : fais glisser ou touche un numéro.
+
+- **Mettre sur la carte** : tu l'acceptes. Il apparaît sur la carte principale, en navigation, dans le briefing et dans la **fiche du guide**. Son numéro passe de vide à plein.
+- **Écarter** : il n'y est pas ou il ne sert pas. Tu peux le récupérer dans **Tous les dangers → Écartés**.
+- Le **numéro** est l'ordre dans lequel tu les rencontres sur l'itinéraire. S'il y en a plusieurs identiques (p. ex. trois gués), tu peux les accepter ou les écarter tous d'un coup.
+- **Note** : comment est le passage, matériel, où assurer… Elle va dans la fiche du guide.
+- Le numéro à côté de **Sécurité** indique combien il en reste à vérifier. Tant que tu ne les acceptes pas, ils n'apparaissent nulle part ailleurs.
+
+Les tiens s'ajoutent dans l'**éditeur**, avec l'outil **Danger**. Si l'app ne trouve rien, cela ne veut pas dire qu'il n'y a pas de difficultés.
+
+Sur la carte, ce sont les **triangles** (des points de loin) : **touche-en un** pour voir sur place de quel danger il s'agit, sa gravité et où il se trouve. **En savoir plus** l'ouvre dans Sécurité.
+
+## Briefing et explications
+paraules: briefing, explications, expliquer, script, lieux d'intérêt, points d'intérêt, géologie, faune, flore, patrimoine, paysage, histoire, chercher des informations, explicacions, explicaciones, talking points, heritage
+porta: vista:vguio
+Dans **Plus → Briefing et explications**, tu prépares **ce que tu expliqueras et où**. La carte de l'itinéraire montre les explications numérotées, en 2D ou 3D, et en dessous une à la fois : glisse ou touche un numéro.
+
+- **En ajouter une** : touche le lieu sur la carte. Choisis le thème (géologie, faune, flore, patrimoine, paysage ou autres), mets un titre et ce que tu expliqueras et, si tu veux, une question pour le groupe. Touche de nouveau la carte pour déplacer le point. **Propose-moi un texte** remplit ce que disent les sources sur ce lieu.
+- **Chercher des lieux d'intérêt** : choisis les thèmes et l'app cherche le long du chemin, partout dans le monde. Les propositions ont un numéro vide : **Ajouter**, **Modifier** ou **Écarter**. Seules celles que tu ajoutes vont sur l'itinéraire.
+- **D'où ça vient** : Wikipédia (ta langue, celle du pays et l'anglais), Wikidata, OpenStreetMap, les cartes géologiques de Macrostrat et les espèces observées de GBIF. La recherche se fait par les coordonnées du chemin, pas par le nom des points. Chaque texte porte sa source : vérifie-le avant de l'expliquer.
+- **Faune et flore** : les espèces les plus observées dans la zone à l'époque de la sortie. Elles n'ont pas de lieu fixe ; si tu veux, **La placer sur la carte**.
+- Avec la clé Claude (Réglages), **Chercher aussi sur le web** trouve d'autres lieux et **Rédiger le texte** l'écrit pour le dire à voix haute, toujours avec la source. Cela utilise le crédit de ta clé.
+
+Ce que tu ajoutes apparaît sur la **carte principale** (touche l'icône pour le lire sur place), dans **Expliquer** pendant la navigation et dans la **fiche du guide**, avec carte et liste. On peut le masquer dans **Cartes et couches → Explications**. Les notes que tu avais aux points de passage y sont aussi.
+
+L'onglet **Briefing** est le script d'avant le départ : présentations, où nous sommes, détails de l'itinéraire, matériel et règles du groupe.
 
 ## Urgences et 112
 paraules: 112, urgence, sos, secours, accident, sauvetage, téléphone, coordonnées, emergencia, emergència, rescate, emergency, rescue
@@ -250,6 +291,7 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.30** : dans l'**éditeur**, seul le plan que tu modifies est en couleur ; les autres sont en gris, avec leur nom ; tu peux aussi ajouter des **points de passage aux plans B et A+**, avec leur heure. **Cartes et couches**, sans listes répétées. Nouveau logo. Nouveau : **Tes cartes**, pour ouvrir tes cartes MBTiles ou PMTiles, y compris d'OpenStreetMap. Les deux curseurs d'**opacité** sont visibles dans **Cartes et couches** ; « Plus d'options » a disparu. Touche un **triangle de passage délicat** sur la carte : le danger est expliqué sur place. **3D sur ordinateur** : flèches pour tourner et incliner la carte. Couche **Zones d'avalanches** de l'ICGC sur la carte principale, dans l'éditeur et en 3D. **Sécurité avec carte** : les dangers trouvés par l'app sont numérotés sur la carte (2D et 3D) et tu les vérifies un à un ; seuls ceux que tu acceptes vont sur la carte principale, dans le briefing et dans la fiche du guide. Dans l'**éditeur**, nouvel outil **Danger** pour ajouter les tiens. **Fiche du guide** : l'annexe des passages délicats est maintenant une carte avec les dangers numérotés et, dessous, la liste dans le même ordre ; les tracks se téléchargent avec un lien court et il ne reste plus de page presque vide. **Visite guidée** : montre où sont le Résumé et l'Horaire même si le panneau est masqué, et aussi Sécurité. La carte de l'itinéraire se replie aussi si tu la baisses lentement. **Tableau des tronçons** : touche un point et la carte s'y déplace ; il est marqué sur la carte, sur le profil et dans le tableau. **Briefing et explications**, nouvel écran : touche la carte pour placer ce que tu expliqueras (géologie, faune, flore, patrimoine, paysage) et cherche des lieux d'intérêt le long de l'itinéraire, partout dans le monde et dans plusieurs sources ; ce que tu ajoutes va sur la carte, dans la navigation et dans la fiche du guide.
 - **1.29** : en **3D**, les noms des sommets, cols, refuges et villages se dressent sur le relief et ceux des points de l'itinéraire sont toujours lisibles. En navigation, la météo des points est plus grande et, si le point suivant n'est pas à l'écran, les trois prochains sont en bas. **Avalanches** : sans bulletin pour le jour de la sortie, le plus proche est affiché, avec un avis clair.
 - **1.28** : **Nouvel éditeur**, avec le même écran épuré : une fiche avec les chiffres, les plans et quatre outils (Tracer, Refaire, Supprimer et Point de passage), et le reste dans **⋯**. **+** sur la carte pour tracer un itinéraire à l'endroit regardé. L'éditeur et la carte comptent le dénivelé et le temps de la même façon. **Écran épuré** : avec l'itinéraire ouvert, une seule fiche en bas (profil, plans et Naviguer) à tirer pour voir l'horaire, la météo, la neige et les fiches, et seulement trois boutons à droite. Nouveau **Cartes et couches**, avec un aperçu de chaque carte. **Pentes** par tranches (30, 35, 40 et 45°) et **itinéraire coloré selon la pente**, aussi en 3D. **SOS** aussi en navigation. Nouvelles icônes. La fiche se replie toute seule quand tu touches la carte. En navigation, la **boussole** à droite au lieu du bouton « Me suivre ».
 - **1.28** : **carte en 3D** : touche **3D** à droite de la carte et la même carte se pose sur le relief, avec ou sans itinéraire. Tu peux chercher, changer de couches, toucher les plans A, B et A+ et **naviguer** : la carte te suit et tourne avec toi. Aussi sans réseau, avec les cartes téléchargées.

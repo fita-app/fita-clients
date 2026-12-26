@@ -61,7 +61,8 @@ Abajo hay una tarjeta con los km, el desnivel y el tiempo de lo que editas, los 
 - **Dibujar**: alarga la ruta **por el final** o **por el principio**. **Por caminos** sigue los caminos sola; **A mano** hace líneas rectas.
 - **Rehacer**: cambia un trozo. Toca dónde empieza, dónde acaba y, punto por punto, por dónde debe pasar; cuando acabes, **Hecho**.
 - **Borrar**: un punto, un trozo o toda la ruta.
-- **Punto de paso**: toca la ruta donde lo quieres y ponle nombre.
+- **Punto de paso**: toca la ruta donde lo quieres y ponle nombre. Los **planes B y A+** también pueden tener puntos de paso: elige el plan en la tarjeta, toca **Punto de paso** y toca el camino. Salen en el mapa (2D y 3D), en la pestaña **Planes B** con km, desnivel y hora, como punto siguiente cuando sigues el plan, en el GPX y en la ficha del guía.
+- **Peligro**: toca el lugar exacto (sobre el plan A, un plan B o fuera del camino), elige tipo y gravedad y descríbelo en una frase. Sale en el mapa principal, navegando, en el briefing y en la ficha del guía. Para cambiarlo, moverlo o borrarlo, tócalo con la misma herramienta.
 - **A, B1, B2…**: elige qué plan editas; **+** añade uno (plan B o A+). En un plan B, **Nombre y tipo** cambia sus datos.
 - **⋯** (o estira la tarjeta hacia arriba) abre el resto: nombre, fecha y horas, días y noches, puntos de paso, color, invertir el sentido, GPX, waypoints y rutas similares. En **Camino que busca** eliges el **más corto** (por defecto: el más rápido, prefiriendo los senderos señalizados GR, PR y SL, que son los que hace todo el mundo) o el **más suave** (evita las pendientes fuertes aunque sea más largo).
 - **↶** deshace el último cambio y **Guardar** lo guarda y lo vuelve a calcular todo. Si sales con **←** sin guardar, te pregunta si quieres guardar o descartar los cambios.
@@ -94,7 +95,7 @@ porta: vista:vedit
 Los puntos de paso (P1, P2…) marcan lugares importantes: collados, fuentes, cruces, refugios. La app puede calcular automáticos al guardar: cimas, collados, fuentes, «Antes de la subida» (para beber, quitarse una capa y agruparse), puntos de descanso y los **cruces complejos**, donde es fácil equivocarse de camino y hay que reagrupar al grupo.
 - Para añadir uno a mano: en el editor, **Punto de paso** y toca la ruta.
 - Para cambiar su nombre, icono o código, o quitarlo: **⋯ → Puntos de paso** en el editor.
-- En **Más → Briefing y puntos** tienes el guion de cada punto para explicar al grupo.
+- Lo que explicarás por el camino se prepara en **Más → Briefing y explicaciones**.
 
 En el editor, en **Puntos de paso**, también puedes cambiar el **código** del punto (P1, P4c…): es el que sale en el mapa, en el horario y en las fichas; las notas del punto lo siguen.
 ## Distancia, tiempo y desnivel
@@ -112,6 +113,8 @@ Estira el panel hacia arriba para verlo entero.
 paraules: planificación, planificar, horario, horarios, hora de paso, hora límite, hora de vuelta, darse la vuelta, ritmo, tramos, a qué hora, llegaremos, planificació, horari, hora límit, planning, schedule, turn back time, pace
 porta: pestanya:trams
 La pestaña **🕒 Horario**, en el panel de debajo del mapa principal, es el horario de la salida: para cada tramo y punto de paso, a qué hora llegaréis según vuestro ritmo y la hora de salida, y la **hora límite** de cada punto: la última hora a la que podéis pasar para llegar al final a la hora que queréis.
+
+**Toca un punto** de la tabla de tramos y el mapa (2D o 3D) va hasta él: queda marcado en naranja en el mapa, en el perfil y en la tabla.
 - El día de la salida, compara la hora real con la prevista y sabes al momento si vais bien de tiempo.
 - La hora de salida, el ritmo y las paradas se cambian en el editor, en **Nombre, fecha y horas**.
 - El resumen de arriba del panel te dice a qué hora llegaréis y, si vais tarde, qué plan B os conviene y hasta qué hora lo podéis decidir. Si la ruta no cabe en un día, también te lo dice. Tócalo para abrir la planificación.
@@ -134,9 +137,21 @@ porta: capes
 Toca el botón de las capas (a la derecha del mapa). Hay:
 - **El mapa**: una muestra de cada mapa de la zona donde estás (ICGC en Cataluña, IGN, ortofoto…) y de los de todo el mundo. Toca uno para cambiarlo.
 - **Capas**: **pendientes de más de 30°** (toca 30–35°, 35–40°, 40–45° o > 45° para elegir cuáles se pintan), caminos y senderos, mapa de calor de Strava y cobertura del 112 (en Cataluña). La capa de pendientes sale del modelo del terreno: orienta, pero no sustituye al boletín de aludes.
+- **Zonas de aludes** (Cataluña): donde han bajado o pueden bajar, según el mapa del ICGC. No es el peligro de hoy: el boletín está en **Meteo**.
 - **La ruta**: **color según la inclinación** (verde, menos del 10 %; amarillo, 10–20 %; naranja, 20–30 %; rojo, más del 30 %), planes B y A+, flechas de sentido y pasos delicados. Navegando, también los nombres y la meteo de los puntos.
 - **Perfil**, **Brújula** y **Descargar mapas** para ir sin cobertura.
-- **Más opciones**: mapas de otros países, poner más de uno encima de otro, opacidad y elegir los planes B uno a uno.
+- **Opacidad**: dos barras, una para aclarar el **mapa** y otra para aclarar el **plan A**. Los mapas de otros países salen solos, con las muestras de arriba, cuando el mapa está en ese país.
+
+## Tus mapas
+paraules: importar mapa, mapa propi, mbtiles, pmtiles, osm, openstreetmap, sense cobertura, offline, alpina, cdem, importar mapas, import map, own map, importer carte, importare mappa
+porta: capes
+En **Mapas y capas**, toca **Tus mapas** (el recuadro con el +) y **Elegir un archivo**. Fita abre mapas en **MBTiles** y **PMTiles**, tanto de imágenes como de **OpenStreetMap**.
+- El mapa se guarda en este dispositivo: funciona **sin cobertura**, también en el editor y en 3D. No entra en la copia de seguridad.
+- Sale en **Mapas y capas** con los demás. Fuera de la zona de tu mapa, Fita pone el mapa de siempre.
+- Para cambiarle el nombre, tócalo en la lista. Para quitarlo, toca dos veces la papelera.
+- **De dónde sacar uno de OpenStreetMap**: en BBBike eliges la zona; en Geofabrik hay regiones y países enteros.
+- Los mapas de OpenStreetMap no suelen llevar **curvas de nivel**.
+- No se pueden abrir los mapas de TwoNav (.rmap), su relieve (.cdem) ni los de Garmin (.img): son formatos propios de esas marcas.
 
 ## Mapa en 3D
 paraules: 3d, 3D, relieve, vista 3d, mapa 3d, inclinar, girar el mapa, relleu, terrain, tilt, relief, rilievo
@@ -144,6 +159,7 @@ porta: 3d
 Toca **3D** (a la derecha del mapa, debajo de Mapas): se abre en la misma zona que mirabas, con ruta o sin ella (p. ej. busca «Aneto» y toca 3D). El mapa que tienes elegido se extiende sobre el relieve, con la ruta de todos los días, los planes B, los puntos y dónde estás (GPS).
 - Funciona **lo mismo que en 2D**: buscar, cambiar de mapa y de capas, caminos y senderos, y tocar una línea para elegir el **plan A, B o A+**.
 - **Navegar en 3D**: entra en Navegar con el 3D abierto (o toca 3D mientras navegas). El mapa te sigue y gira hacia donde caminas, con los mismos avisos de cruce y de desvío. Si una pared te tapa, se mira más desde arriba.
+- **Con ordenador**: el mando redondo de abajo a la derecha gira (◀ ▶) e inclina (▲ ▼) el mapa; mantén pulsado para hacerlo seguido. La aguja del centro vuelve a poner el norte arriba. También puedes arrastrar con el botón derecho del ratón.
 - Con **dos dedos**: arrastra arriba o abajo para inclinarlo y gíralos para girarlo. La flecha roja y gris (sale cuando el mapa está girado) vuelve a poner el norte arriba; navegando, un segundo toque hace que vuelva a girar contigo.
 - **Nombres**: los de los puntos de la ruta se leen aunque queden detrás de una montaña (el punto sale más apagado). Los de cimas, collados, refugios y pueblos salen de pie sobre el relieve; se quitan en **Mapas y capas → Nombres en 3D**.
 - **2D** vuelve al mapa normal, en el mismo sitio.
@@ -205,7 +221,32 @@ En una travesía, elige el día con los botones **Día 1, Día 2…**: el mapa d
 ## Seguridad y pasos delicados
 paraules: seguridad, peligro, pasos delicados, aéreo, trepada, cadenas, vías ferratas, dificultad, seguretat, perill, safety, danger, exposed
 porta: vista:vseg
-En **Más → Seguridad** salen los pasos delicados de la ruta: según el mapa (pasos equipados, vías ferratas, caminos mal marcados, vados…), según el relieve (pendientes muy fuertes o tramos aéreos) y los que añadas tú. Que no salga nada no quiere decir que no haya dificultades.
+En **Más → Seguridad** la app busca sola los pasos delicados: según el mapa (pasos equipados, vías ferratas, caminos mal marcados, vados…) y según el relieve (pendientes muy fuertes o tramos aéreos). Los ves **numerados en el mapa**, en 2D o 3D, y debajo **uno cada vez**: desliza o toca un número.
+
+- **Poner en el mapa**: lo aceptas. Sale en el mapa principal, en la navegación, en el briefing y en la **ficha del guía**. El número pasa de vacío a lleno.
+- **Descartar**: no está o no hace falta. Se puede recuperar en **Todos los peligros → Descartados**.
+- El **número** es el orden en que los encuentras haciendo la ruta. Si hay varios iguales (p. ej. tres vados), puedes aceptarlos o descartarlos todos a la vez.
+- **Nota**: cómo es el paso, material, dónde asegurar… Va a la ficha del guía.
+- El número junto a **Seguridad** dice cuántos quedan por revisar. Hasta que no los aceptes, no salen en ningún otro sitio.
+
+Los tuyos se añaden en el **editor**, con la herramienta **Peligro**. Que la app no encuentre nada no quiere decir que no haya dificultades.
+
+En el mapa son los **triángulos** (de lejos, puntos): **toca uno** y sale ahí mismo qué peligro es, su gravedad y dónde está. **Ver más** lo abre en Seguridad.
+
+## Briefing y explicaciones
+paraules: briefing, explicaciones, explicar, guion, puntos de interés, lugares de interés, geología, fauna, flora, patrimonio, paisaje, historia, buscar información, explicacions, patrimoni, talking points, heritage, wildlife
+porta: vista:vguio
+En **Más → Briefing y explicaciones** preparas **qué explicarás y dónde**. Sale el mapa de la ruta con las explicaciones numeradas, en 2D o 3D, y debajo una cada vez: desliza o toca un número.
+
+- **Añadir una**: toca el lugar en el mapa. Elige el tema (geología, fauna, flora, patrimonio, paisaje u otros), pon un título y lo que explicarás y, si quieres, una pregunta para el grupo. Vuelve a tocar el mapa para mover el punto. **Proponme un texto** te rellena lo que dicen las fuentes de ese lugar.
+- **Buscar lugares de interés**: elige los temas y la app busca a lo largo del camino, en cualquier lugar del mundo. Las propuestas salen con el número vacío: **Añadir**, **Editar** o **Descartar**. Solo las que añades van a la ruta.
+- **De dónde sale**: Wikipedia (tu idioma, el del país e inglés), Wikidata, OpenStreetMap, mapas geológicos de Macrostrat y especies observadas de GBIF. Se busca por las coordenadas del camino, no por el nombre de los puntos. Cada texto lleva la fuente: contrástalo antes de explicarlo.
+- **Fauna y flora**: son las especies más observadas en la zona en la época de la salida. No tienen lugar fijo; si quieres, **Ponerla en el mapa**.
+- Con la clave de Claude (Configuración), **Buscar también en la web** encuentra más lugares y **Redactar el texto** lo escribe para decirlo en voz alta, siempre con la fuente. Gasta saldo de tu clave.
+
+Lo que añades sale en el **mapa principal** (toca el icono y se lee allí mismo), en **Explicar** mientras navegas y en la **ficha del guía**, con mapa y lista. Se puede ocultar en **Mapas y capas → Explicaciones**. Las notas que tenías en los puntos de paso también están.
+
+La pestaña **Briefing** es el guion de antes de empezar a caminar: presentación, dónde estamos, detalles de la ruta, material y normas del grupo.
 
 ## Emergencias y 112
 paraules: 112, emergencia, sos, socorro, accidente, rescate, teléfono, coordenadas, emergència, rescat, emergency, rescue
@@ -250,6 +291,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.30**: en el **editor**, solo el plan que editas lleva color; los demás salen en gris y con su nombre; también puedes poner **puntos de paso en los planes B y A+**, con su hora. **Mapas y capas**, sin listas repetidas. Logo nuevo. Nuevo: **Tus mapas**, para abrir mapas tuyos en MBTiles o PMTiles, también de OpenStreetMap. Las dos barras de **opacidad** están a la vista en **Mapas y capas**; «Más opciones» ya no está. Toca un **triángulo de paso delicado** en el mapa y te explica el peligro ahí mismo. **3D en el ordenador**: flechas para girar e inclinar el mapa. Capa **Zonas de aludes** del ICGC en el mapa principal, en el editor y en 3D. **Seguridad con mapa**: los peligros que encuentra la app salen numerados en el mapa (2D y 3D) y los revisas de uno en uno; solo los que aceptas van al mapa principal, al briefing y a la ficha del guía. En el **editor**, herramienta nueva **Peligro** para poner los tuyos. **Ficha del guía**: el anexo de pasos delicados es ahora un mapa con los peligros numerados y, debajo, la lista en el mismo orden; los tracks se descargan con un enlace corto y ya no queda una página casi vacía. **Visita guiada**: enseña dónde están el Resumen y el Horario aunque el panel esté escondido, y también Seguridad. La tarjeta de la ruta también se pliega si la bajas despacio. **Tabla de tramos**: toca un punto y el mapa va hasta él; queda marcado en el mapa, en el perfil y en la tabla. **Briefing y explicaciones**, pantalla nueva: toca el mapa para poner lo que explicarás (geología, fauna, flora, patrimonio, paisaje) y busca lugares de interés a lo largo de la ruta, en todo el mundo y en varias fuentes; lo que añades va al mapa, a la navegación y a la ficha del guía.
 - **1.29**: en **3D**, nombres de cimas, collados, refugios y pueblos de pie sobre el relieve, y los de los puntos de la ruta siempre legibles. Navegando, la meteo de los puntos se ve más grande y, si el punto siguiente no sale en la pantalla, abajo están los tres próximos. **Aludes**: si no hay boletín para el día de la salida, se muestra el más cercano, bien avisado.
 - **1.28**: **Editor nuevo**, con la misma pantalla limpia: una tarjeta con las cifras, los planes y cuatro herramientas (Dibujar, Rehacer, Borrar y Punto de paso), y el resto en **⋯**. **+** en el mapa para dibujar una ruta en el lugar que miras. El editor y el mapa cuentan igual el desnivel y el tiempo. **Pantalla limpia**: con la ruta abierta, una sola tarjeta abajo (perfil, planes y Navegar) que se estira para ver horario, meteo, nieve y fichas, y solo tres botones a la derecha. **Mapas y capas** nuevo, con una muestra de cada mapa. **Pendientes** por tramos (30, 35, 40 y 45°) y **ruta pintada según la inclinación**, también en 3D. **SOS** también navegando. Iconos nuevos. La tarjeta se pliega sola al tocar el mapa. Navegando, la **brújula** a la derecha en lugar del botón «Seguirme».
 - **1.28**: **mapa en 3D**: toca **3D** a la derecha del mapa y el mismo mapa se pone sobre el relieve, con ruta o sin ella. Puedes buscar, cambiar de capas, tocar los planes A, B y A+ y **navegar**: el mapa te sigue y gira contigo. También sin cobertura, con los mapas descargados.
