@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="ca">
 <head>
-<script>window.FITA_PROVA=1;</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1f7a4d">
@@ -225,7 +224,7 @@ img,svg,iframe,video{max-width:100%}
 <script src="i18n.js"></script>
 <script src="icones.js"></script>
 <link rel="preconnect" href="https://api.open-meteo.com" crossorigin><link rel="preconnect" href="https://api.rainviewer.com" crossorigin><link rel="preconnect" href="https://tilecache.rainviewer.com" crossorigin><link rel="preconnect" href="https://server.arcgisonline.com" crossorigin><link rel="preconnect" href="https://embed.windy.com" crossorigin><link rel="preconnect" href="https://static-m.meteo.cat" crossorigin>
-<link rel="stylesheet" href="fita.css?v=1798312723721">
+<link rel="stylesheet" href="fita.css?v=1798326402625">
 </head>
 <body>
 <div id="ft-splash" aria-hidden="true"><style>
@@ -467,7 +466,7 @@ img,svg,iframe,video{max-width:100%}
     <label class="camp">Empresa<input id="c-gemp" placeholder="Fita"></label>
     <label class="camp">Titulació<input id="c-gtit" placeholder="Guia de muntanya"></label>
   </section>
-  <section class="card" id="ia-sec">
+  <section class="card">
     <h2>Claude (opcional)</h2>
     <p class="nota"><b>Sense clau:</b> a cada ruta, «Guió amb Claude (xat)» copia una petició que enganxes en un xat de Claude.ai amb la teva subscripció; després enganxes la resposta a l'app.</p>
     <p class="nota" style="margin-top:6px"><b>Amb clau d'API</b> (es fa tot sol): Claude redacta el guió interpretatiu de cada punt, busca els telèfons d'emergència de la zona i revisa els plans B. Cada usuari fa servir la seva clau i paga el seu ús. La clau es desa només en aquest mòbil i s'envia directament a Anthropic.</p>
@@ -479,8 +478,7 @@ img,svg,iframe,video{max-width:100%}
     <p class="nota">Com fer-ho: entra amb el teu compte (o crea'n un) → <b>Create key</b> → posa-li un nom (p. ex. «Fita») → <b>copia la clau sencera</b> (comença per «sk-ant-» i només es veu un cop) → enganxa-la aquí a dalt → «Comprovar la clau». Cal tenir saldo al compte de l'API (apartat Billing): la subscripció de Claude.ai (Pro o Max) no serveix per a l'API, es paga a part.</p>
   </section>
   <section class="card" id="g-sec">
-    <h2>Núvol <b>compte, pla i rutes a tots els aparells</b></h2>
-    <div id="fcc-compte"></div>
+    <h2>Núvol <b>les teves rutes, a qualsevol mòbil o ordinador</b></h2>
     <div id="nv-box"></div>
     <details id="nv-gh" style="margin-top:10px"><summary class="nota">Avançat · GitHub (equip de Fita)</summary>
     <p class="nota">Per pujar al repositori des del mòbil cal un token de GitHub. Es crea un sol cop: a github.com, Settings → Developer settings → Personal access tokens → <b>Fine-grained tokens</b> → Generate new token. A «Repository access» tria <b>Only select repositories</b> i el repositori de les rutes (i el dels clients, si en tens); a «Permissions → Repository permissions → Contents» tria <b>Read and write</b>. Copia el token i enganxa'l aquí.</p>
@@ -597,8 +595,7 @@ img,svg,iframe,video{max-width:100%}
   </section>
 </main>
 <script src="core.js"></script>
-<script src="acces.js"></script>
 <script>(()=>{const s=document.getElementById('sel-lang'); if(s&&window.LANGS){ s.innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}"${k===LANG?' selected':''}>${v}</option>`).join(''); s.onchange=()=>setLang(s.value); }})(); arrencaApp();</script>
-<script src="fita.js?v=1798312723721"></script>
-<div style="position:fixed;left:50%;transform:translateX(-50%);top:0;z-index:99999;background:#c0392b;color:#fff;font:700 11px system-ui;padding:2px 10px;border-radius:0 0 8px 8px;pointer-events:none">PROVA · comptes-i-demo</div></body>
+<script src="fita.js?v=1798326402625"></script>
+<div style="position:fixed;left:50%;transform:translateX(-50%);top:0;z-index:99999;background:#c0392b;color:#fff;font:700 11px system-ui;padding:2px 10px;border-radius:0 0 8px 8px;pointer-events:none">PROVA · explicacions-riques</div></body>
 </html>

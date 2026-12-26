@@ -1,0 +1,20 @@
+<!doctype html><html lang="ca"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Fita · comprovar les fonts</title>
+<!-- Només a la versió de proves: demana una mostra a cada font d'Explicacions i ensenya què respon. ?lat=..&lon=..&l=ca -->
+<style>body{font:15px/1.45 system-ui,sans-serif;max-width:900px;margin:24px auto;padding:0 16px;color:#17241e}h2{font-size:18px;margin:26px 0 6px}article{border-top:1px solid #cfd8d1;padding:10px 0;overflow:hidden}article img{float:right;width:110px;height:110px;object-fit:cover;border-radius:12px;margin-left:12px}small{color:#5b6660;display:block}p{margin:4px 0;white-space:pre-line}.ko{color:#b3341f}</style>
+<h1>Fonts d'Explicacions</h1><p id="on"></p><div id="r"></div>
+<script>
+const q=new URLSearchParams(location.search), LAT=+q.get('lat')||42.2437, LON=+q.get('lon')||1.9965; window.LANG=q.get('l')||'ca'; document.getElementById('on').textContent=`${LAT}, ${LON} · ${LANG}`;
+window.hav=(a,b)=>{ const r=Math.PI/180, h=Math.sin((b[0]-a[0])*r/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin((b[1]-a[1])*r/2)**2; return 12742000*Math.asin(Math.sqrt(h)); };
+window.fT=async(u,ms,o)=>{ const c=new AbortController(), t=setTimeout(()=>c.abort(),ms||12000); try{ return await fetch(u,{...o,signal:c.signal}); }finally{ clearTimeout(t); } };
+</script><script src="saber.js"></script><script>
+const R=document.getElementById('r'), S=SABER, e=s=>String(s??'').replace(/[&<>]/g,c=>'&#'+c.charCodeAt(0)+';'), fitxa=x=>`<article>${x.foto?`<img src="${e(x.foto.u)}">`:''}<b>${e(x.tit)}</b><small>${e(x.dades||'')}</small><p>${e(x.txt)}</p><small>${e(x.src||'')}${x.foto?' · '+e(x.foto.a):''}</small></article>`;
+async function sec(nom,f){ const d=document.createElement('section'); d.innerHTML=`<h2>${nom}</h2><p>…</p>`; R.appendChild(d); const t=Date.now(); try{ const L=await f(); d.innerHTML=`<h2>${nom} · ${L.length} · ${Date.now()-t} ms</h2>`+L.map(fitxa).join(''); }catch(x){ d.innerHTML=`<h2>${nom}</h2><p class="ko">Error: ${e(x.name+' '+x.message)}</p>`; } }
+const k=.02, bb=[LAT-k,LON-k,LAT+k,LON+k];
+(async()=>{
+  await sec('Diputació de Barcelona',async()=>{ const o=[]; await S.diba([{lat:LAT,lon:LON}],x=>o.push(x)); return o.slice(0,6).map(x=>({tit:x.nom,dades:x.db.dades+' · '+Math.round(hav([LAT,LON],x.ll))+' m',txt:S.textDiba(x.db),src:x.src.u})); });
+  await sec('IGME',async()=>{ const o=[]; await S.igme(bb,[[LAT,LON]],x=>o.push(x)); return o.map(x=>({tit:x.nom,txt:x.x,src:x.src.u})); });
+  await sec('Viquipèdia i Wikidata',async()=>{ const j=await S.jget(`https://${LANG}.wikipedia.org/w/api.php?action=query&list=geosearch&gscoord=${LAT}|${LON}&gsradius=4000&gslimit=6&format=json&origin=*`), T=j.query.geosearch.map(x=>x.title); if(LANG==='ca'&&!q.get('lat')) T.unshift('Santa Maria de Lillet'); const A=(await Promise.all(T.map(t=>S.article(LANG,t)))).filter(Boolean); await S.entitats(A.map(a=>a.q)); const f=await S.commons(A.flatMap(a=>[(S.QE.get(a.q)||{}).img,a.img]));
+    return Promise.all(A.map(async a=>({tit:a.t,dades:await S.dadesLloc(a.q),txt:S.textLloc(a,'patrimoni'),foto:f((S.QE.get(a.q)||{}).img)||f(a.img),src:a.u}))); });
+  for(const g of ['Aves','Mammalia','Plantae','Insecta','Fungi']) await sec('iNaturalist · '+g,async()=>{ const L=(await S.vistes(g,[LAT-.07,LON-.09,LAT+.07,LON+.09],'',60)).slice(0,5); L.forEach(x=>x.inat=x.id); await S.fotosInat(L); return Promise.all(L.map(async x=>{ const a=await S.article(LANG,x.c).catch(()=>null); return {tit:(x.nom||x.c)+' ('+x.c+')',dades:'×'+x.n,txt:a?S.textViu(a):'(sense article)',foto:x.foto,src:a&&a.u}; })); });
+  const h=document.createElement('h2'); h.textContent='Fet'; R.appendChild(h); })();
+</script></html>

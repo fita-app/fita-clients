@@ -262,33 +262,26 @@ El nombre, el teléfono, la empresa y la titulación del guía se ponen una sola
 La **ficha técnica del guía** sale en PDF A4 de varias páginas, como una ficha hecha a mano: portada con logística, material y seguridad; para cada día, el plan A con horas límite y una columna para la hora real, el perfil, el mapa de los planes B con los puntos clave en UTM y las fichas de cada plan B; los planes A+; el plan C; la previsión del día (como en la pestaña Meteo), el hora a hora, la meteo sobre la ruta, los avisos meteorológicos de la zona, el mapa de frentes y los umbrales de decisión; la cobertura del 112; el boletín de aludes con el peligro principal y el secundario bien destacados (siempre que haya en la zona), y los anexos de reconocimiento y pasos delicados. Los tracks GPX van adjuntos dentro del PDF. Al final del formulario hay campos para la pernocta, los vehículos, cuándo se activan los B, los umbrales y el reconocimiento.
 
 ## Compartir una ruta (WhatsApp o GPX)
-paraules: compartir, enviar, exportar, gpx, descargar, pasar la ruta, whatsapp, compartir ruta, share, export, send
+paraules: compartir, enviar, exportar, gpx, descargar, pasar la ruta, whatsapp, compartir ruta, share, export, send, archivo de fita, json, pasar al móvil, pasar al ordenador, otro móvil
 porta: marca:m-comp
 Con la ruta abierta, toca **⋯** en la tarjeta de abajo → **Compartir** (en el ordenador, la tarjeta de arriba), y elige:
-- **💬 Mensaje para los clientes (WhatsApp)**: un mensaje con el día, la hora de encuentro y de empezar a caminar, el punto de encuentro, el aviso de llegar pronto porque el aparcamiento se llena, una meteo sencilla, el calzado y la ropa, el agua, la comida y los enlaces de la ficha y del track (si ya los has subido desde **Fichas**).
-- **🗺️ Track GPX**: elige qué compartes. **Plan A** (para el reloj GPS: Garmin, COROS, Suunto, Polar…), con los cruces de los planes B como puntos de paso; **un plan B o A+** solo; o **todos los planes juntos**, un track por plan, para Land, Wikiloc u OsmAnd. Los relojes y COROS juntan todos los tracks de un archivo en uno solo (y dibujan líneas rectas entre ellos): para seguirlo, comparte un solo plan.
+- **Mensaje para los clientes (WhatsApp)**: un mensaje con el día, la hora de encuentro y de empezar a caminar, el punto de encuentro, el aviso de llegar pronto porque el aparcamiento se llena, una meteo sencilla, el calzado y la ropa, el agua, la comida y los enlaces de la ficha y del track (si ya los has subido desde **Fichas**).
+- **Track GPX**: elige qué compartes. **Plan A** (para el reloj GPS: Garmin, COROS, Suunto, Polar…), con los cruces de los planes B como puntos de paso; **un plan B o A+** solo; o **todos los planes juntos**, un track por plan, para Land, Wikiloc u OsmAnd. Los relojes y COROS juntan todos los tracks de un archivo en uno solo (y dibujan líneas rectas entre ellos): para seguirlo, comparte un solo plan.
+- **Ruta entera, para abrirla con Fita**: un archivo `.fita.json` para pasar la ruta del móvil al ordenador o al revés, sin cuenta ni nube. Va todo: horarios, paradas, planes B, pasos delicados, explicaciones, notas y ficha.
+
+**Abrirla en el otro dispositivo**: envíate el archivo (WhatsApp, Drive, correo…). En Android, tócalo y elige **Fita**. En iPhone y en la web, **Rutas → + Nueva ruta → Abrir un archivo de Fita**. En el programa de Windows, **Fitxer → Obre una ruta o un GPX…** o arrástralo a la ventana; el archivo que crea **Fitxer → Desar** también se abre en el móvil. Si ya tienes esa ruta, Fita te pregunta si quieres sustituirla.
 
 ## Funcionar sin cobertura
 paraules: sin cobertura, offline, sin internet, sin conexión, descargar mapas, guardar mapas, sense cobertura, offline maps
 porta: conf:mem-sec
 Las rutas quedan guardadas en el móvil. Los mapas y caminos que has mirado también se guardan, y en **Configuración → Memoria del móvil** puedes ver qué ocupa cada cosa. Antes de salir, mira la ruta entera en los mapas que usarás para que queden guardados.
 
-## Tu cuenta, los 30 días gratis y el plan
-paraules: cuenta, prueba, gratis, 30 días, demo, 10 minutos, pagar, precio, tarifa, suscripción, código, activar, caducado, sin conexión, sin cobertura, compte, preu, trial, price, account, subscription
-porta: conf:g-sec
-Para usar Fita entras con tu correo: te llega un código de 6 cifras, sin contraseñas ni tarjeta. La misma cuenta sirve en Android, en Windows y en iPhone.
-- **30 días gratis**: empiezan la primera vez que entras y lo tienes todo abierto. Cuentan por correo, aunque vuelvas a instalar la app.
-- **Después**: 20 € al mes, 50 € cada 3 meses o 200 € al año. El plan se activa con un código (`FITA-XXXX-XXXX`) en **Configuración → Nube → Activar el plan**. Los días de prueba que te queden se suman.
-- **Si el plan se acaba**, las rutas no se pierden: puedes verlas y descargarlas. Lo que queda parado es crear, navegar y hacer fichas.
-- **Sin cobertura** Fita funciona hasta 14 días seguidos. Después hay que abrirla un momento con conexión. A media ruta no se bloquea nunca, y el 112 está siempre.
-La **demo** de la web dura 10 minutos, con una ruta de muestra y la navegación simulada. No se puede guardar nada.
-
 ## Guardar las rutas en la nube
 paraules: github, nube, sincronizar, copia, backup, subir rutas, token, compartir con el compañero, repositorio, núvol, sincronitzar, sync, cloud, correu, codi, pla de pagament, gratuït, email, code, plan
 porta: conf:g-sec
 En **Configuración → ☁️ Nube** entras con tu correo: te llega un código de 6 cifras y ya estás dentro, sin contraseñas. Después, en **Mis rutas**, el botón **☁️ Subir a la nube** guarda la ruta y la tienes en cualquier móvil u ordenador donde entres con el mismo correo.
-- **Durante los 30 días de prueba y con el plan activo**: rutas ilimitadas y los tracks (GPX) subidos a la nube, enlazados a las fichas para los clientes.
-- **Sin plan**: las rutas que tienes se quedan en la nube y puedes descargarlas, y puedes tener hasta 2 nuevas.
+- **Plan gratuito**: hasta 2 rutas en la nube.
+- **Plan de pago**: rutas ilimitadas y los tracks (GPX) subidos a la nube, enlazados a las fichas para los clientes. Se activa con un código en **Configuración → ☁️ Nube → Pasar al plan de pago**.
 - **Salir de la nube** cierra la sesión en ese aparato; las rutas se quedan en el móvil y en la nube.
 El equipo de Fita puede usar GitHub en **Avanzado · GitHub** (token solo dentro de la app; no lo pases por chat ni por correo).
 
@@ -302,7 +295,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
-- **1.35**: **cuenta y 30 días gratis**: se entra con el correo y un código, y la misma cuenta sirve en todos los dispositivos. Cuando se acaba el plan, las rutas se siguen viendo y descargando. En la web hay una **demo** de 10 minutos para probar Fita sin registrarse.
+- **1.35**: **pasar rutas entre el móvil y el ordenador** con un archivo: **Compartir → Ruta entera, para abrirla con Fita**. En el archivo y en la **nube** ahora van también la hora de salida, el ritmo, las paradas y los pasos delicados revisados.
 - **1.34**: **puntos de paso**: el código y el nombre que pones en el editor son los mismos que se ven en el mapa y en todas partes, y el **código ya no desaparece** al cambiar el nombre. Si pones un código que ya está más adelante, los siguientes corren un número. Nuevo: **Numerar en orden**.
 - **1.33**: en el mapa principal, si mueves el mapa para mirar la ruta, **ya no vuelve solo a donde estás**. En **Configuración → Control** eliges si quieres que vuelva solo navegando, siempre o nunca.
 - **1.32**: **Buscar lugares de interés** otra vez ya no encuentra menos: vuelven a salir las que habías descartado o borrado, y se conserva lo que ya se había encontrado. **Idiomas**: los avisos de los planes B salen enteros en castellano, inglés, francés e italiano, y los nombres de los lugares ya no se traducen.

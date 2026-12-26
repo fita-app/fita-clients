@@ -272,33 +272,26 @@ El nom, el telèfon, l'empresa i la titulació del guia es posen un sol cop a **
 La **fitxa tècnica del guia** surt en PDF A4 de diverses pàgines, com una fitxa feta a mà: portada amb logística, material i seguretat; per a cada dia, el pla A amb hores límit i una columna per a l'hora real, el perfil, el mapa dels plans B amb els punts clau en UTM i les fitxes de cada pla B; els plans A+; el pla C; la previsió del dia (com a la pestanya Meteo), l'hora a hora, la meteo sobre la ruta, els avisos meteorològics de la zona, el mapa de fronts i els llindars de decisió; la cobertura del 112; el butlletí d'allaus amb el perill principal i el secundari ben destacats (sempre que n'hi hagi a la zona), i els annexos de reconeixement i passos delicats. Els tracks GPX van adjunts dins del PDF. Al final del formulari hi ha camps per a la pernocta, els vehicles, quan s'activen els B, els llindars i el reconeixement.
 
 ## Compartir una ruta (WhatsApp o GPX)
-paraules: compartir, enviar, exportar, gpx, descarregar, passar la ruta, whatsapp, compartir ruta, exportar, share, export, send
+paraules: compartir, enviar, exportar, gpx, descarregar, passar la ruta, whatsapp, compartir ruta, exportar, share, export, send, fitxer de fita, json, passar al mòbil, passar a l'ordinador, un altre mòbil
 porta: marca:m-comp
 Amb la ruta oberta, toca **⋯** a la targeta de baix → **Compartir** (a l'ordinador, la targeta de dalt), i tria:
-- **💬 Missatge per als clients (WhatsApp)**: un missatge amb el dia, l'hora de trobada i de començar a caminar, el punt de trobada, l'avís d'arribar d'hora perquè l'aparcament s'omple, una meteo senzilla, el calçat i la roba, l'aigua, el menjar i els enllaços de la fitxa i del track (si ja els has pujat des de **Fitxes**).
-- **🗺️ Track GPX**: tria què comparteixes. **Pla A** (per al rellotge GPS: Garmin, COROS, Suunto, Polar…), amb les cruïlles dels plans B com a punts de pas; **un pla B o A+** sol; o **tots els plans junts**, un track per pla, per a Land, Wikiloc o OsmAnd. Els rellotges i COROS ajunten tots els tracks d'un fitxer en un de sol (i hi dibuixen línies rectes entre l'un i l'altre): per seguir-lo, comparteix un sol pla.
+- **Missatge per als clients (WhatsApp)**: un missatge amb el dia, l'hora de trobada i de començar a caminar, el punt de trobada, l'avís d'arribar d'hora perquè l'aparcament s'omple, una meteo senzilla, el calçat i la roba, l'aigua, el menjar i els enllaços de la fitxa i del track (si ja els has pujat des de **Fitxes**).
+- **Track GPX**: tria què comparteixes. **Pla A** (per al rellotge GPS: Garmin, COROS, Suunto, Polar…), amb les cruïlles dels plans B com a punts de pas; **un pla B o A+** sol; o **tots els plans junts**, un track per pla, per a Land, Wikiloc o OsmAnd. Els rellotges i COROS ajunten tots els tracks d'un fitxer en un de sol (i hi dibuixen línies rectes entre l'un i l'altre): per seguir-lo, comparteix un sol pla.
+- **Ruta sencera, per obrir-la amb Fita**: un fitxer `.fita.json` per passar la ruta del mòbil a l'ordinador o a l'inrevés, sense compte ni núvol. Hi va tot: horaris, parades, plans B, passos delicats, explicacions, notes i fitxa.
+
+**Obrir-la a l'altre aparell**: envia't el fitxer (WhatsApp, Drive, correu…). A l'Android, toca'l i tria **Fita**. A l'iPhone i a la web, **Rutes → + Nova ruta → Obrir un fitxer de Fita**. Al programa de Windows, **Fitxer → Obre una ruta o un GPX…** o arrossega'l a la finestra; el fitxer que crea **Fitxer → Desar** també s'obre al mòbil. Si ja tens aquella ruta, Fita et pregunta si la vols substituir.
 
 ## Funcionar sense cobertura
 paraules: sense cobertura, offline, sense internet, sense connexió, descarregar mapes, desar mapes, sin cobertura, sin conexión, offline maps
 porta: conf:mem-sec
 Les rutes queden desades al mòbil. Els mapes i camins que has mirat també es guarden, i a **Configuració → Memòria del mòbil** pots veure què ocupa cada cosa. Abans de sortir, mira la ruta sencera als mapes que faràs servir perquè quedin desats.
 
-## El teu compte, els 30 dies gratis i el pla
-paraules: compte, prova, gratis, 30 dies, demo, 10 minuts, pagar, preu, tarifa, subscripció, codi, activar, caducat, sense connexió, sense cobertura, cuenta, precio, trial, price, account, subscription
-porta: conf:g-sec
-Per fer servir Fita entres amb el teu correu: t'arriba un codi de 6 xifres, sense contrasenyes ni targeta. El mateix compte serveix a l'Android, al Windows i a l'iPhone.
-- **30 dies gratis**: comencen el primer cop que entres i ho tens tot obert. Compten per correu, encara que tornis a instal·lar l'app.
-- **Després**: 20 € al mes, 50 € cada 3 mesos o 200 € l'any. El pla s'activa amb un codi (`FITA-XXXX-XXXX`) a **Configuració → Núvol → Activar el pla**. Els dies de prova que et quedin se sumen.
-- **Si el pla s'acaba**, les rutes no es perden: les pots veure i descarregar. El que queda aturat és crear-ne, navegar i fer fitxes.
-- **Sense cobertura** Fita funciona fins a 14 dies seguits. Després cal obrir-la un moment amb connexió. A mitja ruta no es bloqueja mai, i el 112 hi és sempre.
-La **demo** de la web dura 10 minuts, amb una ruta de mostra i la navegació simulada. No s'hi pot desar res.
-
 ## Guardar les rutes al núvol
 paraules: github, núvol, sincronitzar, còpia, backup, pujar rutes, token, compartir amb el company, repositori, nube, sincronizar, sync, cloud, correu, codi, pla de pagament, gratuït, email, code, plan
 porta: conf:g-sec
 A **Configuració → ☁️ Núvol** entres amb el teu correu: t'arriba un codi de 6 xifres i ja hi ets, sense contrasenyes. Després, a **Les meves rutes**, el botó **☁️ Penjar al núvol** desa la ruta i la tens a qualsevol mòbil o ordinador on entris amb el mateix correu.
-- **Durant els 30 dies de prova i amb el pla actiu**: rutes il·limitades i els tracks (GPX) penjats al núvol, enllaçats a les fitxes per als clients.
-- **Sense pla**: les rutes que hi tens es queden al núvol i les pots descarregar, i n'hi pots tenir fins a 2 de noves.
+- **Pla gratuït**: fins a 2 rutes al núvol.
+- **Pla de pagament**: rutes il·limitades i els tracks (GPX) penjats al núvol, enllaçats a les fitxes per als clients. S'activa amb un codi a **Configuració → ☁️ Núvol → Passar al pla de pagament**.
 - **Sortir del núvol** tanca la sessió en aquell aparell; les rutes es queden al mòbil i al núvol.
 L'equip de Fita pot fer servir GitHub a **Avançat · GitHub** (token només dins de l'app; no el passis per xat ni per correu).
 
@@ -312,7 +305,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
-- **1.35**: **compte i 30 dies gratis**: s'entra amb el correu i un codi, i el mateix compte serveix a tots els aparells. Quan s'acaba el pla, les rutes es continuen veient i descarregant. A la web hi ha una **demo** de 10 minuts per provar Fita sense registrar-se.
+- **1.35**: **passar rutes entre el mòbil i l'ordinador** amb un fitxer: **Compartir → Ruta sencera, per obrir-la amb Fita**. Al fitxer i al **núvol** ara hi van també l'hora de sortida, el ritme, les parades i els passos delicats revisats.
 - **1.34**: **punts de pas**: el codi i el nom que hi poses a l'editor són els mateixos que es veuen al mapa i a tot arreu, i el **codi ja no desapareix** quan canvies el nom. Si poses un codi que ja hi és més endavant, els següents corren un número. Nou: **Numerar en ordre**.
 - **1.33**: al mapa principal, si mous el mapa per mirar la ruta, **ja no torna sol on ets**. A **Configuració → Control** tries si vols que hi torni només navegant, sempre o mai.
 - **1.32**: **Buscar llocs d'interès** una altra vegada ja no en troba menys: tornen a sortir les que havies descartat o esborrat, i es conserva el que ja s'havia trobat. **Idiomes**: els avisos dels plans B surten sencers en castellà, anglès, francès i italià, i els noms dels llocs ja no es tradueixen.

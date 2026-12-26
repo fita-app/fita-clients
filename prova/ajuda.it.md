@@ -262,33 +262,26 @@ Il nome, il telefono, l'azienda e la qualifica della guida si inseriscono una so
 La **scheda tecnica della guida** esce in PDF A4 di più pagine, come una scheda fatta a mano: copertina con logistica, materiale e sicurezza; per ogni giorno, il piano A con ore limite e una colonna per l'ora reale, il profilo, la mappa dei piani B con i punti chiave in UTM e una scheda per ogni piano B; i piani A+; il piano C; la previsione del giorno (come nella scheda Meteo), l'ora per ora, il meteo sul percorso, le allerte meteo della zona, la mappa dei fronti e le soglie di decisione; la copertura del 112; il bollettino valanghe con il problema principale e quello secondario ben evidenziati (quando la zona ne ha uno) e gli allegati di ricognizione e passaggi delicati. Le tracce GPX sono allegate dentro il PDF. In fondo al modulo ci sono campi per il pernottamento, i veicoli, quando si attivano i B, le soglie e la ricognizione.
 
 ## Condividere un percorso (WhatsApp o GPX)
-paraules: condividere, inviare, esportare, gpx, scaricare, passare il percorso, whatsapp, compartir, exportar, share, export
+paraules: condividere, inviare, esportare, gpx, scaricare, passare il percorso, whatsapp, compartir, exportar, share, export, file di fita, json, passare al telefono, passare al computer, altro telefono
 porta: marca:m-comp
 Con il percorso aperto, tocca **⋯** sulla scheda in basso → **Condividi** (al computer, la scheda in alto), e scegli:
-- **💬 Messaggio per i clienti (WhatsApp)**: un messaggio con il giorno, l'ora di ritrovo e di partenza a piedi, il punto di ritrovo, l'avviso di arrivare presto perché il parcheggio si riempie, un meteo semplice, calzature e abbigliamento, acqua, cibo e i link della scheda e della traccia (se li hai già caricati da **Schede**).
-- **🗺️ Traccia GPX**: scegli cosa condividere. **Piano A** (per l'orologio GPS: Garmin, COROS, Suunto, Polar…), con i bivi dei piani B come punti di passaggio; **un solo piano B o A+**; oppure **tutti i piani insieme**, una traccia per piano, per Land, Wikiloc o OsmAnd. Gli orologi e COROS uniscono tutte le tracce di un file in una sola (e tracciano linee rette tra loro): per seguirla, condividi un solo piano.
+- **Messaggio per i clienti (WhatsApp)**: un messaggio con il giorno, l'ora di ritrovo e di partenza a piedi, il punto di ritrovo, l'avviso di arrivare presto perché il parcheggio si riempie, un meteo semplice, calzature e abbigliamento, acqua, cibo e i link della scheda e della traccia (se li hai già caricati da **Schede**).
+- **Traccia GPX**: scegli cosa condividere. **Piano A** (per l'orologio GPS: Garmin, COROS, Suunto, Polar…), con i bivi dei piani B come punti di passaggio; **un solo piano B o A+**; oppure **tutti i piani insieme**, una traccia per piano, per Land, Wikiloc o OsmAnd. Gli orologi e COROS uniscono tutte le tracce di un file in una sola (e tracciano linee rette tra loro): per seguirla, condividi un solo piano.
+- **Percorso completo, da aprire con Fita**: un file `.fita.json` per passare il percorso dal telefono al computer o viceversa, senza account né cloud. C'è tutto: orari, soste, piani B, passaggi delicati, spiegazioni, note e scheda.
+
+**Aprirlo sull'altro dispositivo**: inviati il file (WhatsApp, Drive, email…). Su Android, toccalo e scegli **Fita**. Su iPhone e sul web, **Percorsi → + Nuovo percorso → Aprire un file di Fita**. Nel programma Windows, **Fitxer → Obre una ruta o un GPX…** o trascinalo sulla finestra; il file creato da **Fitxer → Desar** si apre anche sul telefono. Se hai già quel percorso, Fita ti chiede se vuoi sostituirlo.
 
 ## Funzionare senza copertura
 paraules: senza copertura, offline, senza internet, senza connessione, scaricare mappe, salvare mappe, sin cobertura, sense cobertura, offline maps
 porta: conf:mem-sec
 I percorsi restano salvati sul telefono. Anche le mappe e i sentieri che hai guardato vengono conservati, e in **Impostazioni → Memoria del telefono** puoi vedere quanto occupa ogni cosa. Prima di partire, guarda tutto il percorso sulle mappe che userai perché restino salvate.
 
-## Il tuo account, i 30 giorni gratis e il piano
-paraules: account, prova, gratis, 30 giorni, demo, 10 minuti, pagare, prezzo, tariffa, abbonamento, codice, attivare, scaduto, senza connessione, senza campo, compte, cuenta, prueba, trial, price
-porta: conf:g-sec
-Per usare Fita entri con la tua e-mail: ricevi un codice di 6 cifre, senza password né carta. Lo stesso account vale su Android, Windows e iPhone.
-- **30 giorni gratis**: iniziano la prima volta che entri, con tutto incluso. Contano per e-mail, anche se reinstalli l'app.
-- **Dopo**: 20 € al mese, 50 € ogni 3 mesi o 200 € all'anno. Il piano si attiva con un codice (`FITA-XXXX-XXXX`) in **Impostazioni → Cloud → Attiva il piano**. I giorni di prova rimasti si sommano.
-- **Se il piano finisce**, i percorsi non si perdono: puoi vederli e scaricarli. Si fermano la creazione, la navigazione e le schede.
-- **Senza campo** Fita funziona fino a 14 giorni di fila. Poi bisogna aprirla un momento con la connessione. A metà percorso non si blocca mai, e il 112 c'è sempre.
-La **demo** del sito dura 10 minuti, con un percorso di esempio e la navigazione simulata. Non si può salvare nulla.
-
 ## Salvare i percorsi nel cloud
 paraules: github, cloud, nuvola, sincronizzare, copia, backup, caricare percorsi, token, condividere con il compagno, repository, nube, núvol, sync, correu, codi, pla de pagament, gratuït, email, code, plan
 porta: conf:g-sec
 In **Impostazioni → ☁️ Cloud** entri con la tua email: ricevi un codice di 6 cifre e sei dentro, senza password. Poi, in **I miei percorsi**, il pulsante **☁️ Carica nel cloud** salva il percorso e lo ritrovi su qualsiasi telefono o computer dove entri con la stessa email.
-- **Durante i 30 giorni di prova e con il piano attivo**: percorsi illimitati e tracce (GPX) nel cloud, collegate alle schede per i clienti.
-- **Senza piano**: i percorsi che hai restano nel cloud e puoi scaricarli, e puoi averne fino a 2 nuovi.
+- **Piano gratuito**: fino a 2 percorsi nel cloud.
+- **Piano a pagamento**: percorsi illimitati e tracce (GPX) caricate nel cloud, collegate alle schede per i clienti. Si attiva con un codice in **Impostazioni → ☁️ Cloud → Passa al piano a pagamento**.
 - **Esci dal cloud** chiude la sessione su quel dispositivo; i percorsi restano sul telefono e nel cloud.
 Il team di Fita può usare GitHub in **Avanzate · GitHub** (token solo dentro l'app; non inviarlo per chat o email).
 
@@ -302,7 +295,7 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
-- **1.35**: **account e 30 giorni gratis**: si entra con l'e-mail e un codice, e lo stesso account vale su tutti i dispositivi. Quando il piano finisce, i percorsi si possono ancora vedere e scaricare. Sul sito c'è una **demo** di 10 minuti per provare Fita senza registrarsi.
+- **1.35**: **passare percorsi tra telefono e computer** con un file: **Condividi → Percorso completo, da aprire con Fita**. Nel file e nel **cloud** ora ci sono anche l'ora di partenza, il ritmo, le soste e i passaggi delicati rivisti.
 - **1.34**: **punti di passaggio**: il codice e il nome che metti nell'editor sono gli stessi che si vedono sulla mappa e ovunque, e il **codice non sparisce più** quando cambi il nome. Se metti un codice che c'è già più avanti, i successivi avanzano di un numero. Nuovo: **Numerare in ordine**.
 - **1.33**: sulla mappa principale, se sposti la mappa per guardare il percorso, **non torna più da sola dove sei**. In **Impostazioni → Controllo** scegli se deve tornarci solo durante la navigazione, sempre o mai.
 - **1.32**: **Cerca luoghi d'interesse** una seconda volta non ne trova più di meno: tornano quelle che avevi scartato o eliminato, e si conserva ciò che era già stato trovato. **Lingue**: gli avvisi dei piani B sono completi in spagnolo, inglese, francese e italiano, e i nomi dei luoghi non si traducono più.
