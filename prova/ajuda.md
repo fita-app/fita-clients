@@ -148,6 +148,17 @@ Toca el botó de les capes (a la dreta del mapa). Hi ha:
 - **Perfil**, **Brúixola** i **Descarregar mapes** per anar sense cobertura.
 - **Més opcions**: país o zona, opacitat del mapa i de la ruta, triar els plans B un a un i Strava amb tot el detall. Els mapes d'altres països surten sols, amb les mostres de dalt, quan el mapa és en aquell país.
 
+## Els teus mapes
+paraules: importar mapa, mapa propi, mbtiles, pmtiles, osm, openstreetmap, sense cobertura, offline, alpina, cdem, importar mapas, import map, own map, importer carte, importare mappa
+porta: capes
+A **Mapes i capes**, toca **Els teus mapes** (el requadre amb el +) i **Triar un fitxer**. Fita obre mapes en **MBTiles** i **PMTiles**, tant d'imatges com d'**OpenStreetMap**.
+- El mapa es desa en aquest aparell: funciona **sense cobertura**, també a l'editor i en 3D. No entra a la còpia de seguretat.
+- Surt a **Mapes i capes** amb els altres. Fora de la zona del teu mapa, Fita posa el mapa de sempre.
+- Per canviar-li el nom, toca'l a la llista. Per treure'l, toca dos cops la paperera.
+- **D'on treure'n un d'OpenStreetMap**: a BBBike tries la zona; a Geofabrik hi ha regions i països sencers.
+- Els mapes d'OpenStreetMap no solen portar **corbes de nivell**.
+- No es poden obrir els mapes de TwoNav (.rmap), el seu relleu (.cdem) ni els de Garmin (.img): són formats propis d'aquelles marques.
+
 ## Mapa en 3D
 paraules: 3d, 3D, relleu, vista 3d, mapa 3d, inclinar, girar el mapa, relieve, terrain, tilt, relief, rilievo
 porta: 3d
@@ -260,7 +271,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
-- **1.30**: a l'**editor**, només el pla que edites porta color; els altres surten en gris i amb el seu nom; també pots posar **punts de pas als plans B i A+**, amb la seva hora. **Mapes i capes**, sense llistes repetides. Logo nou.
+- **1.30**: a l'**editor**, només el pla que edites porta color; els altres surten en gris i amb el seu nom; també pots posar **punts de pas als plans B i A+**, amb la seva hora. **Mapes i capes**, sense llistes repetides. Logo nou. Nou: **Els teus mapes**, per obrir mapes teus en MBTiles o PMTiles, també d'OpenStreetMap.
 - **1.29**: en **3D**, noms de cims, colls, refugis i pobles drets sobre el relleu, i els dels punts de la ruta sempre llegibles. Navegant, la meteo dels punts es veu més gran i, si el punt següent no surt a la pantalla, a sota hi ha els tres propers. **Allaus**: si no hi ha butlletí per al dia de la sortida, es mostra el més proper, ben avisat.
 - **1.28**: **Editor nou**, amb la mateixa pantalla neta: una targeta amb les xifres, els plans i quatre eines (Dibuixar, Refer, Esborrar i Punt de pas), i la resta a **⋯**. **+** al mapa per dibuixar una ruta al lloc que mires. L'editor i el mapa compten igual el desnivell i el temps. **Pantalla neta**: amb la ruta oberta, una sola targeta a baix (perfil, plans i Navegar) que s'estira per veure horari, meteo, neu i fitxes, i només tres botons a la dreta. **Mapes i capes** nou, amb una mostra de cada mapa. **Pendents** per trams (30, 35, 40 i 45°) i **ruta pintada segons la inclinació**, també en 3D. **SOS** també navegant. Icones noves. La targeta es plega sola quan toques el mapa. Navegant, la **brúixola** a la dreta en lloc del botó «Seguir-me».
 - **1.28**: **mapa en 3D**: toca **3D** a la dreta del mapa i el mateix mapa es posa sobre el relleu, amb ruta o sense. Hi pots cercar, canviar de capes, tocar els plans A, B i A+ i **navegar**: el mapa et segueix i gira amb tu. També sense cobertura, amb els mapes descarregats.

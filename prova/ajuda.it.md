@@ -138,6 +138,17 @@ Tocca il pulsante dei livelli (a destra della mappa). Trovi:
 - **Profilo**, **Bussola** e **Scarica mappe** per andare senza copertura.
 - **Altre opzioni**: paese o zona, opacità della mappa e del percorso, scegliere i piani B uno a uno e Strava con tutti i dettagli. Le mappe di altri paesi compaiono da sole, tra le anteprime in alto, quando la mappa è in quel paese.
 
+## Le tue mappe
+paraules: importar mapa, mapa propi, mbtiles, pmtiles, osm, openstreetmap, sense cobertura, offline, alpina, cdem, importar mapas, import map, own map, importer carte, importare mappa
+porta: capes
+In **Mappe e livelli**, tocca **Le tue mappe** (il riquadro con il +) e **Scegli un file**. Fita apre mappe **MBTiles** e **PMTiles**, sia di immagini sia di **OpenStreetMap**.
+- La mappa si salva su questo dispositivo: funziona **senza rete**, anche nell'editor e in 3D. Non entra nella copia di sicurezza.
+- Compare in **Mappe e livelli** con le altre. Fuori dalla zona della tua mappa, Fita mostra la mappa di sempre.
+- Per rinominarla, tocca il nome nell'elenco. Per toglierla, tocca due volte il cestino.
+- **Dove trovarne una di OpenStreetMap**: su BBBike scegli la zona; su Geofabrik ci sono regioni e paesi interi.
+- Le mappe di OpenStreetMap di solito non hanno **curve di livello**.
+- Non si possono aprire le mappe di TwoNav (.rmap), il suo rilievo (.cdem) né quelle di Garmin (.img): sono formati propri di quelle marche.
+
 ## Mappa in 3D
 paraules: 3d, 3D, rilievo, vista 3d, mappa 3d, inclinare, ruotare la mappa, relleu, relieve, terrain, tilt, relief
 porta: 3d
@@ -250,7 +261,7 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
-- **1.30**: nell'**editor**, solo il piano che modifichi è a colori; gli altri sono in grigio, con il loro nome; puoi anche mettere **punti di passaggio nei piani B e A+**, con la loro ora. **Mappe e livelli**, senza elenchi ripetuti. Nuovo logo.
+- **1.30**: nell'**editor**, solo il piano che modifichi è a colori; gli altri sono in grigio, con il loro nome; puoi anche mettere **punti di passaggio nei piani B e A+**, con la loro ora. **Mappe e livelli**, senza elenchi ripetuti. Nuovo logo. Nuovo: **Le tue mappe**, per aprire le tue mappe MBTiles o PMTiles, anche di OpenStreetMap.
 - **1.29**: in **3D**, i nomi di cime, colli, rifugi e paesi stanno dritti sul rilievo e quelli dei punti del percorso sono sempre leggibili. Navigando, il meteo dei punti è più grande e, se il punto successivo non è sullo schermo, in basso ci sono i tre prossimi. **Valanghe**: se non c'è un bollettino per il giorno dell'uscita, si mostra il più vicino, con un avviso chiaro.
 - **1.28**: **Editor nuovo**, con la stessa schermata pulita: una scheda con le cifre, i piani e quattro strumenti (Disegna, Rifai, Elimina e Punto di passaggio), e il resto in **⋯**. **+** sulla mappa per disegnare un percorso nel luogo che guardi. L'editor e la mappa contano il dislivello e il tempo allo stesso modo. **Schermata pulita**: con il percorso aperto, una sola scheda in basso (profilo, piani e Naviga) da tirare su per vedere orario, meteo, neve e schede, e solo tre pulsanti a destra. Nuovo **Mappe e livelli**, con un'anteprima di ogni mappa. **Pendenze** per fasce (30, 35, 40 e 45°) e **percorso colorato in base alla pendenza**, anche in 3D. **SOS** anche navigando. Icone nuove. La scheda si piega da sola quando tocchi la mappa. Navigando, la **bussola** a destra al posto del pulsante «Seguimi».
 - **1.28**: **mappa in 3D**: tocca **3D** a destra della mappa e la stessa mappa si stende sul rilievo, con o senza percorso. Puoi cercare, cambiare livelli, toccare i piani A, B e A+ e **navigare**: la mappa ti segue e gira con te. Anche senza copertura, con le mappe scaricate.

@@ -138,6 +138,17 @@ Tap the layers button (on the right of the map). You will find:
 - **Profile**, **Compass** and **Download maps** for use without coverage.
 - **More options**: country or area, opacity of the map and the route, choosing plan Bs one by one, and Strava in full detail. Maps of other countries appear by themselves, among the samples at the top, when the map is in that country.
 
+## Your maps
+paraules: importar mapa, mapa propi, mbtiles, pmtiles, osm, openstreetmap, sense cobertura, offline, alpina, cdem, importar mapas, import map, own map, importer carte, importare mappa
+porta: capes
+In **Maps and layers**, tap **Your maps** (the box with the +) and **Choose a file**. Fita opens **MBTiles** and **PMTiles** maps, both image maps and **OpenStreetMap** ones.
+- The map is stored on this device: it works **offline**, also in the editor and in 3D. It is not included in the backup.
+- It appears in **Maps and layers** with the others. Outside your map's area, Fita shows the usual map.
+- To rename it, tap its name in the list. To remove it, tap the bin twice.
+- **Where to get an OpenStreetMap one**: on BBBike you pick the area; Geofabrik has whole regions and countries.
+- OpenStreetMap maps usually have no **contour lines**.
+- TwoNav maps (.rmap), its terrain (.cdem) and Garmin maps (.img) cannot be opened: they are those brands' own formats.
+
 ## 3D map
 paraules: 3d, 3D, terrain, 3d view, 3d map, tilt, rotate map, relleu, relieve, relief, rilievo
 porta: 3d
@@ -250,7 +261,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
-- **1.30**: in the **editor**, only the plan you are editing is coloured; the others are grey, with their name; you can also add **waypoints to plans B and A+**, each with its time. **Maps and layers**, without repeated lists. New logo.
+- **1.30**: in the **editor**, only the plan you are editing is coloured; the others are grey, with their name; you can also add **waypoints to plans B and A+**, each with its time. **Maps and layers**, without repeated lists. New logo. New: **Your maps**, to open your own MBTiles or PMTiles maps, including OpenStreetMap.
 - **1.29**: in **3D**, names of peaks, passes, huts and villages stand upright on the terrain, and route point names are always readable. While navigating, the weather at each point is larger and, if the next point is off screen, the next three appear at the bottom. **Avalanches**: if there is no bulletin for the day of the outing, the closest one is shown with a clear notice.
 - **1.28**: **New editor**, with the same clean screen: a card with the figures, the plans and four tools (Draw, Redraw, Delete and Waypoint), and the rest under **⋯**. **+** on the map to draw a route at the place you are looking at. The editor and the map now count elevation and time the same way. **Cleaner screen**: with a route open, a single card at the bottom (profile, plans and Navigate) that you pull up for schedule, weather, snow and sheets, and only three buttons on the right. New **Maps and layers**, with a sample of each map. **Slopes** by bands (30, 35, 40 and 45°) and **route coloured by steepness**, also in 3D. **SOS** while navigating too. New icons. The card folds by itself when you touch the map. While navigating, the **compass** on the right instead of the “Follow me” button.
 - **1.28**: **3D map**: tap **3D** on the right of the map and the same map is laid over the terrain, with or without a route. You can search, change layers, tap plans A, B and A+ and **navigate**: the map follows you and turns with you. Also offline, with downloaded maps.

@@ -138,6 +138,17 @@ Toca el botón de las capas (a la derecha del mapa). Hay:
 - **Perfil**, **Brújula** y **Descargar mapas** para ir sin cobertura.
 - **Más opciones**: país o zona, opacidad del mapa y de la ruta, elegir los planes B uno a uno y Strava con todo el detalle. Los mapas de otros países salen solos, con las muestras de arriba, cuando el mapa está en ese país.
 
+## Tus mapas
+paraules: importar mapa, mapa propi, mbtiles, pmtiles, osm, openstreetmap, sense cobertura, offline, alpina, cdem, importar mapas, import map, own map, importer carte, importare mappa
+porta: capes
+En **Mapas y capas**, toca **Tus mapas** (el recuadro con el +) y **Elegir un archivo**. Fita abre mapas en **MBTiles** y **PMTiles**, tanto de imágenes como de **OpenStreetMap**.
+- El mapa se guarda en este dispositivo: funciona **sin cobertura**, también en el editor y en 3D. No entra en la copia de seguridad.
+- Sale en **Mapas y capas** con los demás. Fuera de la zona de tu mapa, Fita pone el mapa de siempre.
+- Para cambiarle el nombre, tócalo en la lista. Para quitarlo, toca dos veces la papelera.
+- **De dónde sacar uno de OpenStreetMap**: en BBBike eliges la zona; en Geofabrik hay regiones y países enteros.
+- Los mapas de OpenStreetMap no suelen llevar **curvas de nivel**.
+- No se pueden abrir los mapas de TwoNav (.rmap), su relieve (.cdem) ni los de Garmin (.img): son formatos propios de esas marcas.
+
 ## Mapa en 3D
 paraules: 3d, 3D, relieve, vista 3d, mapa 3d, inclinar, girar el mapa, relleu, terrain, tilt, relief, rilievo
 porta: 3d
@@ -250,7 +261,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
-- **1.30**: en el **editor**, solo el plan que editas lleva color; los demás salen en gris y con su nombre; también puedes poner **puntos de paso en los planes B y A+**, con su hora. **Mapas y capas**, sin listas repetidas. Logo nuevo.
+- **1.30**: en el **editor**, solo el plan que editas lleva color; los demás salen en gris y con su nombre; también puedes poner **puntos de paso en los planes B y A+**, con su hora. **Mapas y capas**, sin listas repetidas. Logo nuevo. Nuevo: **Tus mapas**, para abrir mapas tuyos en MBTiles o PMTiles, también de OpenStreetMap.
 - **1.29**: en **3D**, nombres de cimas, collados, refugios y pueblos de pie sobre el relieve, y los de los puntos de la ruta siempre legibles. Navegando, la meteo de los puntos se ve más grande y, si el punto siguiente no sale en la pantalla, abajo están los tres próximos. **Aludes**: si no hay boletín para el día de la salida, se muestra el más cercano, bien avisado.
 - **1.28**: **Editor nuevo**, con la misma pantalla limpia: una tarjeta con las cifras, los planes y cuatro herramientas (Dibujar, Rehacer, Borrar y Punto de paso), y el resto en **⋯**. **+** en el mapa para dibujar una ruta en el lugar que miras. El editor y el mapa cuentan igual el desnivel y el tiempo. **Pantalla limpia**: con la ruta abierta, una sola tarjeta abajo (perfil, planes y Navegar) que se estira para ver horario, meteo, nieve y fichas, y solo tres botones a la derecha. **Mapas y capas** nuevo, con una muestra de cada mapa. **Pendientes** por tramos (30, 35, 40 y 45°) y **ruta pintada según la inclinación**, también en 3D. **SOS** también navegando. Iconos nuevos. La tarjeta se pliega sola al tocar el mapa. Navegando, la **brújula** a la derecha en lugar del botón «Seguirme».
 - **1.28**: **mapa en 3D**: toca **3D** a la derecha del mapa y el mismo mapa se pone sobre el relieve, con ruta o sin ella. Puedes buscar, cambiar de capas, tocar los planes A, B y A+ y **navegar**: el mapa te sigue y gira contigo. También sin cobertura, con los mapas descargados.

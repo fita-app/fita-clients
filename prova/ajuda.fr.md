@@ -138,6 +138,17 @@ Touche le bouton des couches (à droite de la carte). Tu y trouves :
 - **Profil**, **Boussole** et **Télécharger les cartes** pour partir sans réseau.
 - **Plus d'options** : pays ou zone, opacité de la carte et de l'itinéraire, choix des plans B un par un et Strava en détail. Les cartes d'autres pays apparaissent d'elles-mêmes, parmi les aperçus du haut, quand la carte est dans ce pays.
 
+## Tes cartes
+paraules: importar mapa, mapa propi, mbtiles, pmtiles, osm, openstreetmap, sense cobertura, offline, alpina, cdem, importar mapas, import map, own map, importer carte, importare mappa
+porta: capes
+Dans **Cartes et couches**, touche **Tes cartes** (le cadre avec le +) puis **Choisir un fichier**. Fita ouvre les cartes **MBTiles** et **PMTiles**, d'images ou d'**OpenStreetMap**.
+- La carte est enregistrée sur cet appareil : elle fonctionne **sans réseau**, aussi dans l'éditeur et en 3D. Elle n'est pas incluse dans la sauvegarde.
+- Elle apparaît dans **Cartes et couches** avec les autres. Hors de la zone de ta carte, Fita affiche la carte habituelle.
+- Pour la renommer, touche son nom dans la liste. Pour la retirer, touche deux fois la corbeille.
+- **Où en trouver une d'OpenStreetMap** : sur BBBike tu choisis la zone ; Geofabrik propose des régions et des pays entiers.
+- Les cartes OpenStreetMap n'ont généralement pas de **courbes de niveau**.
+- Les cartes TwoNav (.rmap), son relief (.cdem) et celles de Garmin (.img) ne s'ouvrent pas : ce sont les formats propres à ces marques.
+
 ## Carte en 3D
 paraules: 3d, 3D, relief, vue 3d, carte 3d, incliner, tourner la carte, relleu, relieve, terrain, tilt, rilievo
 porta: 3d
@@ -250,7 +261,7 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
-- **1.30** : dans l'**éditeur**, seul le plan que tu modifies est en couleur ; les autres sont en gris, avec leur nom ; tu peux aussi ajouter des **points de passage aux plans B et A+**, avec leur heure. **Cartes et couches**, sans listes répétées. Nouveau logo.
+- **1.30** : dans l'**éditeur**, seul le plan que tu modifies est en couleur ; les autres sont en gris, avec leur nom ; tu peux aussi ajouter des **points de passage aux plans B et A+**, avec leur heure. **Cartes et couches**, sans listes répétées. Nouveau logo. Nouveau : **Tes cartes**, pour ouvrir tes cartes MBTiles ou PMTiles, y compris d'OpenStreetMap.
 - **1.29** : en **3D**, les noms des sommets, cols, refuges et villages se dressent sur le relief et ceux des points de l'itinéraire sont toujours lisibles. En navigation, la météo des points est plus grande et, si le point suivant n'est pas à l'écran, les trois prochains sont en bas. **Avalanches** : sans bulletin pour le jour de la sortie, le plus proche est affiché, avec un avis clair.
 - **1.28** : **Nouvel éditeur**, avec le même écran épuré : une fiche avec les chiffres, les plans et quatre outils (Tracer, Refaire, Supprimer et Point de passage), et le reste dans **⋯**. **+** sur la carte pour tracer un itinéraire à l'endroit regardé. L'éditeur et la carte comptent le dénivelé et le temps de la même façon. **Écran épuré** : avec l'itinéraire ouvert, une seule fiche en bas (profil, plans et Naviguer) à tirer pour voir l'horaire, la météo, la neige et les fiches, et seulement trois boutons à droite. Nouveau **Cartes et couches**, avec un aperçu de chaque carte. **Pentes** par tranches (30, 35, 40 et 45°) et **itinéraire coloré selon la pente**, aussi en 3D. **SOS** aussi en navigation. Nouvelles icônes. La fiche se replie toute seule quand tu touches la carte. En navigation, la **boussole** à droite au lieu du bouton « Me suivre ».
 - **1.28** : **carte en 3D** : touche **3D** à droite de la carte et la même carte se pose sur le relief, avec ou sans itinéraire. Tu peux chercher, changer de couches, toucher les plans A, B et A+ et **naviguer** : la carte te suit et tourne avec toi. Aussi sans réseau, avec les cartes téléchargées.
