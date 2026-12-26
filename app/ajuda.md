@@ -107,7 +107,7 @@ Els punts de pas (P1, P2…) marquen llocs importants: colls, fonts, cruïlles, 
 - Per canviar-ne el nom, la icona o el codi, o treure'l: **⋯ → Punts de pas** a l'editor.
 - El que explicaràs pel camí es prepara a **Més → Briefing i explicacions**.
 
-A l'editor, a **Punts de pas**, també pots canviar el **codi** del punt (P1, P4c…): és el que surt al mapa, a l'horari i a les fitxes; les notes del punt el segueixen.
+A l'editor, a **Punts de pas**, també pots canviar el **codi** del punt (P1, P4c…): és el que surt al mapa, a l'horari i a les fitxes; les notes del punt el segueixen. El codi i el nom també es poden canviar tocant la icona del punt. Si el codi nou ja és d'un punt de més endavant, aquell i els següents **corren un número**. **Numerar en ordre** els torna a posar P1, P2, P3… de dalt a baix.
 ## Distància, temps i desnivell
 paraules: distància, temps, hores, durada, desnivell, pujada, baixada, quilòmetres, km, quant falta, fet fins ara, perfil, distancia, tiempo, desnivel, time, elevation, distance, profile
 porta: pestanya:final
@@ -302,6 +302,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.34**: **punts de pas**: el codi i el nom que hi poses a l'editor són els mateixos que es veuen al mapa i a tot arreu, i el **codi ja no desapareix** quan canvies el nom. Si poses un codi que ja hi és més endavant, els següents corren un número. Nou: **Numerar en ordre**.
 - **1.33**: al mapa principal, si mous el mapa per mirar la ruta, **ja no torna sol on ets**. A **Configuració → Control** tries si vols que hi torni només navegant, sempre o mai.
 - **1.32**: **Buscar llocs d'interès** una altra vegada ja no en troba menys: tornen a sortir les que havies descartat o esborrat, i es conserva el que ja s'havia trobat. **Idiomes**: els avisos dels plans B surten sencers en castellà, anglès, francès i italià, i els noms dels llocs ja no es tradueixen.
 - **1.31**: **Flora** a «Buscar llocs d'interès»: ara troba arbres, arbustos i flors de la ruta a tot el món, també a l'alta muntanya. Els arbres i arbustos vistos a tocar del camí surten al mapa, i es marca on passes del solell a l'obaga.

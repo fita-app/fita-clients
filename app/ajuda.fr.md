@@ -97,7 +97,7 @@ Les points de passage (P1, P2…) marquent les lieux importants : cols, sources,
 - Pour changer son nom, son icône ou son code, ou l'enlever : **⋯ → Points de passage** dans l'éditeur.
 - Ce que tu expliqueras en chemin se prépare dans **Plus → Briefing et explications**.
 
-Dans l'éditeur, dans **Points de passage**, tu peux aussi changer le **code** du point (P1, P4c…) : c'est celui de la carte, de l'horaire et des fiches ; les notes du point le suivent.
+Dans l'éditeur, dans **Points de passage**, tu peux aussi changer le **code** du point (P1, P4c…) : c'est celui de la carte, de l'horaire et des fiches ; les notes du point le suivent. Tu peux aussi changer le code et le nom en touchant l'icône du point. Si le nouveau code est déjà celui d'un point plus loin, celui-ci et les suivants **avancent d'un numéro**. **Numéroter dans l'ordre** les remet en P1, P2, P3… de haut en bas.
 ## Distance, temps et dénivelé
 paraules: distance, temps, heures, durée, dénivelé, montée, descente, kilomètres, km, combien il reste, fait jusqu'ici, profil, distancia, tiempo, desnivel, time, elevation
 porta: pestanya:final
@@ -292,6 +292,7 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.34** : **points de passage** : le code et le nom que tu mets dans l'éditeur sont les mêmes que sur la carte et partout ailleurs, et le **code ne disparaît plus** quand tu changes le nom. Si tu mets un code déjà utilisé plus loin, les suivants avancent d'un numéro. Nouveau : **Numéroter dans l'ordre**.
 - **1.33** : sur la carte principale, si tu déplaces la carte pour regarder l'itinéraire, **elle ne revient plus toute seule là où tu es**. Dans **Réglages → Contrôle**, tu choisis si elle y revient seulement en navigation, toujours ou jamais.
 - **1.32** : **Chercher des lieux d'intérêt** une deuxième fois n'en trouve plus moins : celles que tu avais écartées ou supprimées réapparaissent, et ce qui avait déjà été trouvé est conservé. **Langues** : les alertes des plans B sont complètes en espagnol, anglais, français et italien, et les noms de lieux ne sont plus traduits.
 - **1.31** : **Flore** dans « Chercher des lieux d'intérêt » : l'app trouve maintenant les arbres, arbustes et fleurs de l'itinéraire partout dans le monde, haute montagne comprise. Les arbres et arbustes vus au bord du chemin apparaissent sur la carte, et elle marque où tu passes du versant ensoleillé au versant ombragé.
