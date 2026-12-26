@@ -71,7 +71,7 @@ A baix hi ha una targeta amb els km, el desnivell i el temps del que edites, els
 - **Dibuixar**: allarga la ruta **pel final** o **pel principi**. **Pels camins** segueix els camins sola; **A mà** fa línies rectes.
 - **Refer**: canvia un tros. Toca on comença, on acaba i, punt per punt, per on ha de passar; quan acabis, **Fet**.
 - **Esborrar**: un punt, un tros o tota la ruta.
-- **Punt de pas**: toca la ruta on el vols i posa-li nom.
+- **Punt de pas**: toca la ruta on el vols i posa-li nom. Els **plans B i A+** també en poden tenir: tria el pla a la targeta, toca **Punt de pas** i toca el camí. Surten al mapa (2D i 3D), a la pestanya **Plans B** amb km, desnivell i hora, com a punt següent quan segueixes el pla, al GPX i a la fitxa del guia.
 - **A, B1, B2…**: tria quin pla edites; **+** n'afegeix un (pla B o A+). En un pla B, **Nom i tipus** en canvia les dades.
 - **⋯** (o estira la targeta amunt) obre la resta: nom, data i hores, dies i nits, punts de pas, color, invertir el sentit, GPX, waypoints i rutes semblants. A **Camí que busca** tries el **més curt** (per defecte: el més ràpid, preferint els senders senyalitzats GR, PR i SL, que són els que fa tothom) o el **més suau** (evita els pendents forts encara que sigui més llarg).
 - **↶** desfà l'últim canvi i **Desar** ho guarda i ho torna a calcular tot. Si surts amb **←** sense desar, et pregunta si vols desar o descartar els canvis.
@@ -260,7 +260,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
-- **1.30**: a l'**editor**, només el pla que edites porta color; els altres surten en gris i amb el seu nom. **Mapes i capes**, sense llistes repetides.
+- **1.30**: a l'**editor**, només el pla que edites porta color; els altres surten en gris i amb el seu nom; també pots posar **punts de pas als plans B i A+**, amb la seva hora. **Mapes i capes**, sense llistes repetides.
 - **1.29**: en **3D**, noms de cims, colls, refugis i pobles drets sobre el relleu, i els dels punts de la ruta sempre llegibles. Navegant, la meteo dels punts es veu més gran i, si el punt següent no surt a la pantalla, a sota hi ha els tres propers. **Allaus**: si no hi ha butlletí per al dia de la sortida, es mostra el més proper, ben avisat.
 - **1.28**: **Editor nou**, amb la mateixa pantalla neta: una targeta amb les xifres, els plans i quatre eines (Dibuixar, Refer, Esborrar i Punt de pas), i la resta a **⋯**. **+** al mapa per dibuixar una ruta al lloc que mires. L'editor i el mapa compten igual el desnivell i el temps. **Pantalla neta**: amb la ruta oberta, una sola targeta a baix (perfil, plans i Navegar) que s'estira per veure horari, meteo, neu i fitxes, i només tres botons a la dreta. **Mapes i capes** nou, amb una mostra de cada mapa. **Pendents** per trams (30, 35, 40 i 45°) i **ruta pintada segons la inclinació**, també en 3D. **SOS** també navegant. Icones noves. La targeta es plega sola quan toques el mapa. Navegant, la **brúixola** a la dreta en lloc del botó «Seguir-me».
 - **1.28**: **mapa en 3D**: toca **3D** a la dreta del mapa i el mateix mapa es posa sobre el relleu, amb ruta o sense. Hi pots cercar, canviar de capes, tocar els plans A, B i A+ i **navegar**: el mapa et segueix i gira amb tu. També sense cobertura, amb els mapes descarregats.

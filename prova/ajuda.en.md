@@ -61,7 +61,7 @@ At the bottom there is a card with the km, elevation and time of what you are ed
 - **Draw**: extends the route **at the end** or **at the start**. **On paths** follows the paths by itself; **By hand** draws straight lines.
 - **Redraw**: changes a section. Tap where it starts, where it ends and then, point by point, where it should go; when finished, **Done**.
 - **Delete**: one point, a section or the whole route.
-- **Waypoint**: tap the route where you want it and name it.
+- **Waypoint**: tap the route where you want it and name it. **Plans B and A+** can have waypoints too: choose the plan on the card, tap **Waypoint** and tap the trail. They show on the map (2D and 3D), in the **Plans B** tab with km, climb and time, as the next point when you follow the plan, in the GPX and in the guide's sheet.
 - **A, B1, B2…**: choose which plan you are editing; **+** adds one (plan B or A+). On a plan B, **Name and type** changes its details.
 - **⋯** (or pull the card up) opens the rest: name, date and times, days and nights, waypoints, colour, reverse direction, GPX, waypoint files and similar routes. Under **Path to look for** you choose the **shorter** one (default: the quickest, preferring waymarked GR, PR and SL trails, the ones everyone uses) or the **gentler** one (avoids steep slopes even if it is longer).
 - **↶** undoes the last change and **Save** saves it and recalculates everything. If you leave with **←** without saving, it asks whether to save or discard the changes.
@@ -250,7 +250,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
-- **1.30**: in the **editor**, only the plan you are editing is coloured; the others are grey, with their name. **Maps and layers**, without repeated lists.
+- **1.30**: in the **editor**, only the plan you are editing is coloured; the others are grey, with their name; you can also add **waypoints to plans B and A+**, each with its time. **Maps and layers**, without repeated lists.
 - **1.29**: in **3D**, names of peaks, passes, huts and villages stand upright on the terrain, and route point names are always readable. While navigating, the weather at each point is larger and, if the next point is off screen, the next three appear at the bottom. **Avalanches**: if there is no bulletin for the day of the outing, the closest one is shown with a clear notice.
 - **1.28**: **New editor**, with the same clean screen: a card with the figures, the plans and four tools (Draw, Redraw, Delete and Waypoint), and the rest under **⋯**. **+** on the map to draw a route at the place you are looking at. The editor and the map now count elevation and time the same way. **Cleaner screen**: with a route open, a single card at the bottom (profile, plans and Navigate) that you pull up for schedule, weather, snow and sheets, and only three buttons on the right. New **Maps and layers**, with a sample of each map. **Slopes** by bands (30, 35, 40 and 45°) and **route coloured by steepness**, also in 3D. **SOS** while navigating too. New icons. The card folds by itself when you touch the map. While navigating, the **compass** on the right instead of the “Follow me” button.
 - **1.28**: **3D map**: tap **3D** on the right of the map and the same map is laid over the terrain, with or without a route. You can search, change layers, tap plans A, B and A+ and **navigate**: the map follows you and turns with you. Also offline, with downloaded maps.
