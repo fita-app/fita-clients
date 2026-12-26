@@ -659,7 +659,7 @@ section.card.ft-pl>h2 .ft-ic{color:var(--ac)}
 body.fita #tmap .mbtn{gap:10px}
 body.fita #tmap .mbtn button,body.fita #tmap .mbtn #ft-bruta,body.fita #tmap .mbtn #ft-bcapes{width:48px;height:48px;border-radius:50%;color:var(--pis);display:flex;align-items:center;justify-content:center;padding:0}
 body.fita #tmap .mbtn #m-seg.on{color:#fff}
-body.fita #tmap .mbtn #m-bru,body.fita #tmap .mbtn #m-nav,body.fita #tmap .mbtn #ft-mbmes,body.fita #ft-mbmenu{display:none!important}
+body.fita #tmap .mbtn #m-nav,body.fita #tmap .mbtn #ft-mbmes,body.fita #ft-mbmenu{display:none!important}
 body.fita #tmap .mbtn #m-nord{display:none}body.fita.v3-on #tmap .mbtn #m-nord.gir{display:flex}
 .ft-papir{color:inherit}
 /* «+» rodó al mapa quan no hi ha cap ruta oberta (mòbil); amb una ruta oberta, «Nova ruta» és a «Les meves rutes» */
@@ -762,7 +762,7 @@ body.fita #vedit .ed-zoom :is(#fe-blloc,#fe-bcapes,#fe-bcen),body.fita.ft-gran #
 .fe-x{display:flex;align-items:center;gap:8px;touch-action:none}
 #fe-xif{flex:1;min-width:0;display:flex;align-items:baseline;gap:12px;white-space:nowrap;overflow:hidden;font:600 15px/1.2 Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums}
 #fe-xif b{font:700 22px/1.2 Inter,system-ui,sans-serif;overflow:hidden;text-overflow:ellipsis}#fe-xif span{color:var(--gris)}
-#fe-mes{flex:none;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:22px;background:var(--sor);color:var(--pis);cursor:pointer}
+#fe-mes,#fe-plega{flex:none;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:22px;background:var(--sor);color:var(--pis);cursor:pointer}
 #fe-dp,#fe-pl{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:8px 2px 2px}#fe-dp:empty{display:none}
 #fe-dp::-webkit-scrollbar,#fe-pl::-webkit-scrollbar,#fe-op::-webkit-scrollbar{display:none}
 #fe-pl button,#fe-dp button{flex:none;display:flex;align-items:center;justify-content:center;gap:6px;min-width:44px;height:40px;border:1.5px solid var(--vora);border-radius:20px;background:#fff;color:var(--pis);font:700 14px/1 Inter,system-ui,sans-serif;padding:0 12px;cursor:pointer}
@@ -770,7 +770,7 @@ body.fita #vedit .ed-zoom :is(#fe-blloc,#fe-bcapes,#fe-bcen),body.fita.ft-gran #
 #fe-pl .on{background:var(--c);border-color:var(--c);color:#fff}#fe-pl .on i{background:#fff}
 #fe-dp button{border-radius:10px;height:36px}#fe-dp .on{border-color:var(--c);box-shadow:inset 0 -3px 0 var(--c)}
 #fe-ein{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px}
-#fe-ein button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:62px;border:0;border-radius:14px;background:var(--sor);color:var(--pis);font:600 12.5px/1.15 Inter,system-ui,sans-serif;padding:6px 2px;cursor:pointer}
+#fe-ein button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:54px;border:0;border-radius:14px;background:var(--sor);color:var(--pis);font:600 12.5px/1.15 Inter,system-ui,sans-serif;padding:6px 2px;cursor:pointer}
 #fe-ein .on{background:var(--ac);color:#fff}#fe-ein :disabled{color:#a9b2ac;cursor:default}
 #fe-op{display:flex;gap:6px;margin-top:10px;overflow-x:auto;scrollbar-width:none}#fe-op:empty{display:none}
 #fe-op button{flex:1 0 auto;height:44px;border:1.5px solid var(--vora);border-radius:12px;background:#fff;color:var(--pis);font:600 14px/1 Inter,system-ui,sans-serif;padding:0 12px;white-space:nowrap;cursor:pointer}
@@ -807,8 +807,23 @@ body.fita #vedit .ed-zoom :is(#fe-blloc,#fe-bcapes,#fe-bcen),body.fita.ft-gran #
 #fe-dl button{min-height:50px;border:0;border-radius:14px;background:var(--sor);color:var(--pis);font:600 15px/1.25 Inter,system-ui,sans-serif;padding:8px 14px;cursor:pointer}#fe-dl .t{background:var(--ac);color:#fff}#fe-dl .v{color:#b3261e}#fe-dl .c{background:none;color:var(--gris)}
 /* ordinador: la targeta i la llista, al panell de l'esquerra */
 body.ft-gran #fe-sh{right:auto;top:0;width:var(--pan);max-height:none;border-radius:0;box-shadow:1px 0 0 var(--vora);padding-top:calc(var(--st) + 14px)}
-body.ft-gran #fe-h,body.ft-gran #fe-mes{display:none}body.ft-gran #fe-sh:not(.pag) #fe-c{display:block;flex:1}
+body.ft-gran #fe-h,body.ft-gran :is(#fe-mes,#fe-plega){display:none}body.ft-gran #fe-sh:not(.pag) #fe-c{display:block;flex:1}
 body.ft-gran #fe-dl{align-items:center}body.ft-gran #fe-dl>div{border-radius:22px;padding-bottom:16px}
 #fe-subc .btn,#fe-form .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none}#fe-subc .fi,#fe-form .fi{flex:none}#fe-subc .ed-dies{background:none;border:0;padding:0}
 #fe-form [data-ins=fet]:not(:disabled){background:var(--ac)!important;color:#fff!important}#fe-subc .ed-dh>b{display:none}
 #fe-pl [data-v="+"]{position:sticky;right:0;box-shadow:-8px 0 8px #fff}
+/* editor plegat (mentre es dibuixa): una franja baixa */
+#fe-sh[data-s="-1"]:not(.pag) :is(#fe-dp,#fe-pl,#fe-ein,#fe-op,#fe-mode,#fe-mes){display:none}
+#fe-sh[data-s="-1"] #fe-h{padding:7px 0 0}#fe-sh[data-s="-1"] #fe-card{padding-bottom:8px;position:relative}
+#fe-sh[data-s="-1"] #fe-plega{position:absolute;right:14px;top:4px}#fe-sh[data-s="-1"] #fe-plega .fi{transform:rotate(180deg)}
+#fe-sh[data-s="-1"] #fe-xif{padding-right:52px;gap:10px;font-size:14px}#fe-sh[data-s="-1"] #fe-xif b{font-size:17px}
+#fe-sh[data-s="-1"] #fe-pasos{min-height:0;margin-top:2px;padding-right:52px}#fe-sh[data-s="-1"] #fe-pasos :is(#fe-ins,#ed-avis){font-size:13.5px;color:var(--gris)}
+#fe-sh[data-s="-1"] #fe-form .nota{display:none}#fe-sh[data-s="-1"] #fe-form .botons{display:flex;flex-wrap:nowrap;gap:6px;margin-top:6px}#fe-sh[data-s="-1"] #fe-form .btn{flex:1 1 0;min-width:0;padding:6px 8px;font-size:13px}
+/* navegant: brúixola a la dreta, i «On sóc» ressaltat quan el mapa no us segueix */
+body.fita:not(.nav) #tmap .mbtn #m-bru{display:none}body.fita.nav #tmap .mbtn #m-bru{display:flex;align-items:center;justify-content:center;background:#fff;color:var(--pis)}
+body.fita.nav #tmap .mbtn:has(#m-seg:not(.on)) #ft-bruta{background:var(--ac);color:#fff}
+#fe-sh[data-s="-1"] #fe-pasos{touch-action:none;cursor:pointer}
+@media (max-height:480px){body.fita.nav #tmap .mbtn :is(#m-in,#m-out){display:none}}
+body.fita.ft-ed:not(.ft-gran) #vedit{left:0!important;right:0!important;max-width:none!important;margin:0!important}
+@media (max-height:480px){body.fita:not(.ft-gran) #fe-sh{right:auto;width:min(62vw,440px);border-radius:0 22px 0 0}}
+body.fita>main#vedit>#ed-mapa,body.fita>main#vedit>#fe-top{max-width:none!important}

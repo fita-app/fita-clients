@@ -57,7 +57,7 @@ Dans **📚 Itinéraires** (en bas), il y a tous tes itinéraires.
 paraules: modifier, éditer, changer, corriger, réparer, déplacer des points, editar, edit
 porta: vista:vedit
 Avec l'itinéraire ouvert, touche **⋯** sur la fiche du bas → **Modifier l'itinéraire**. Sur ordinateur, touche la fiche du haut.
-En bas, une fiche montre les km, le dénivelé et le temps de ce que tu modifies, les plans et quatre outils. Dessous, elle indique toujours ce qu'il faut toucher :
+En bas, une fiche montre les km, le dénivelé et le temps de ce que tu modifies, les plans et quatre outils. Dessous, elle indique toujours ce qu'il faut toucher. Quand tu touches la carte, la fiche se replie en une petite bande pour laisser voir la carte ; touche-la, ou la flèche, pour ressortir les outils :
 - **Tracer** : prolonge l'itinéraire **par la fin** ou **par le début**. **Par les sentiers** suit les sentiers tout seul ; **À la main** trace des lignes droites.
 - **Refaire** : change une portion. Touche le début, la fin et par où passer ; à la fin, **Terminé**.
 - **Supprimer** : un point, une portion ou tout l'itinéraire.
@@ -162,7 +162,7 @@ paraules: naviguer, navigation, suivre l'itinéraire, gps, où suis-je, guider, 
 porta: nav
 1. Touche **➤ Naviguer** (en bas).
 2. La carte passe en plein écran, nord en haut, et te suit.
-3. Si tu déplaces la carte avec le doigt, elle arrête de te suivre ; touche **⦿ Me suivre** pour revenir.
+3. Si tu déplaces la carte avec le doigt, elle arrête de te suivre ; touche le bouton vert en haut à droite (**Où je suis**) pour revenir. Dans la même colonne, la **boussole**.
 4. Dans **Cartes et couches**, tu peux afficher ou masquer les **noms des points** et la **météo des points restants**.
 5. **SOS** ouvre les urgences ; la flèche retour te ramène à la navigation.
 L'app t'avertit si tu t'écartes de l'itinéraire ou si tu arrives à un point de passage. Sur Android, elle continue de fonctionner écran éteint.
@@ -248,7 +248,7 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
-- **1.29** : **Nouvel éditeur**, avec le même écran épuré : une fiche avec les chiffres, les plans et quatre outils (Tracer, Refaire, Supprimer et Point de passage), et le reste dans **⋯**. **Refaire** suit aussi les sentiers. **+** sur la carte pour tracer un itinéraire à l'endroit regardé. L'éditeur et la carte comptent le dénivelé et le temps de la même façon. **Écran épuré** : avec l'itinéraire ouvert, une seule fiche en bas (profil, plans et Naviguer) à tirer pour voir l'horaire, la météo, la neige et les fiches, et seulement trois boutons à droite. Nouveau **Cartes et couches**, avec un aperçu de chaque carte. **Pentes** par tranches (30, 35, 40 et 45°) et **itinéraire coloré selon la pente**, aussi en 3D. **SOS** aussi en navigation. Nouvelles icônes.
+- **1.29** : **Nouvel éditeur**, avec le même écran épuré : une fiche avec les chiffres, les plans et quatre outils (Tracer, Refaire, Supprimer et Point de passage), et le reste dans **⋯**. **Refaire** suit aussi les sentiers. **+** sur la carte pour tracer un itinéraire à l'endroit regardé. L'éditeur et la carte comptent le dénivelé et le temps de la même façon. **Écran épuré** : avec l'itinéraire ouvert, une seule fiche en bas (profil, plans et Naviguer) à tirer pour voir l'horaire, la météo, la neige et les fiches, et seulement trois boutons à droite. Nouveau **Cartes et couches**, avec un aperçu de chaque carte. **Pentes** par tranches (30, 35, 40 et 45°) et **itinéraire coloré selon la pente**, aussi en 3D. **SOS** aussi en navigation. Nouvelles icônes. La fiche se replie toute seule quand tu touches la carte. En navigation, la **boussole** à droite au lieu du bouton « Me suivre ».
 - **1.28** : **carte en 3D** : touche **3D** à droite de la carte et la même carte se pose sur le relief, avec ou sans itinéraire. Tu peux chercher, changer de couches, toucher les plans A, B et A+ et **naviguer** : la carte te suit et tourne avec toi. Aussi sans réseau, avec les cartes téléchargées.
 - **1.27** : sur la carte des avalanches, dans une traversée, tu peux choisir le jour (Jour 1, Jour 2…) pour voir si l'itinéraire de chaque jour passe par du terrain avalancheux.
 - **1.26** : **🥾 Chemins et difficulté** dans l'horaire : degré SAC de chaque tronçon, sentiers balisés et avertissement des sentiers non balisés (aussi dans les fiches) ; option de temps selon la difficulté. Dans Météo à votre passage, l'isotherme zéro et l'épaisseur de neige à chaque point. Dans l'éditeur, si « le plus doux » fait un trop grand détour, le chemin le plus court est pris et on te le dit.

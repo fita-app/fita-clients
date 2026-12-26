@@ -57,7 +57,7 @@ En **📚 Rutas** (abajo) están todas tus rutas.
 paraules: editar, modificar, cambiar, corregir, arreglar, mover puntos, canviar, edit, modify
 porta: vista:vedit
 Con la ruta abierta, toca **⋯** en la tarjeta de abajo → **Editar la ruta**. En el ordenador, toca la tarjeta de arriba.
-Abajo hay una tarjeta con los km, el desnivel y el tiempo de lo que editas, los planes y cuatro herramientas. Debajo siempre dice qué tienes que tocar:
+Abajo hay una tarjeta con los km, el desnivel y el tiempo de lo que editas, los planes y cuatro herramientas. Debajo siempre dice qué tienes que tocar. Cuando tocas el mapa, la tarjeta se pliega en una franja pequeña para que veas el mapa; tócala, o la flecha, para volver a sacar las herramientas:
 - **Dibujar**: alarga la ruta **por el final** o **por el principio**. **Por caminos** sigue los caminos sola; **A mano** hace líneas rectas.
 - **Rehacer**: cambia un trozo. Toca dónde empieza, dónde acaba y por dónde debe pasar; cuando acabes, **Hecho**.
 - **Borrar**: un punto, un trozo o toda la ruta.
@@ -162,7 +162,7 @@ paraules: navegar, seguir la ruta, gps, dónde estoy, guiar, avisos, desviarse, 
 porta: nav
 1. Toca **➤ Navegar** (abajo).
 2. El mapa se pone a pantalla completa, con el norte arriba, y te sigue.
-3. Si mueves el mapa con el dedo, deja de seguirte; toca **⦿ Seguirme** para volver.
+3. Si mueves el mapa con el dedo, deja de seguirte; toca el botón verde de arriba a la derecha (**Dónde estoy**) para volver. En la misma columna, la **brújula**.
 4. En **Mapas y capas** puedes mostrar u ocultar los **nombres de los puntos** y la **meteo de los puntos que quedan**.
 5. **SOS** abre las emergencias; con la flecha atrás vuelves a navegar.
 La app te avisa si te desvías de la ruta o si llegas a un punto de paso. En Android sigue funcionando con la pantalla apagada.
@@ -248,7 +248,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
-- **1.29**: **Editor nuevo**, con la misma pantalla limpia: una tarjeta con las cifras, los planes y cuatro herramientas (Dibujar, Rehacer, Borrar y Punto de paso), y el resto en **⋯**. **Rehacer** también sigue los caminos. **+** en el mapa para dibujar una ruta en el lugar que miras. El editor y el mapa cuentan igual el desnivel y el tiempo. **Pantalla limpia**: con la ruta abierta, una sola tarjeta abajo (perfil, planes y Navegar) que se estira para ver horario, meteo, nieve y fichas, y solo tres botones a la derecha. **Mapas y capas** nuevo, con una muestra de cada mapa. **Pendientes** por tramos (30, 35, 40 y 45°) y **ruta pintada según la inclinación**, también en 3D. **SOS** también navegando. Iconos nuevos.
+- **1.29**: **Editor nuevo**, con la misma pantalla limpia: una tarjeta con las cifras, los planes y cuatro herramientas (Dibujar, Rehacer, Borrar y Punto de paso), y el resto en **⋯**. **Rehacer** también sigue los caminos. **+** en el mapa para dibujar una ruta en el lugar que miras. El editor y el mapa cuentan igual el desnivel y el tiempo. **Pantalla limpia**: con la ruta abierta, una sola tarjeta abajo (perfil, planes y Navegar) que se estira para ver horario, meteo, nieve y fichas, y solo tres botones a la derecha. **Mapas y capas** nuevo, con una muestra de cada mapa. **Pendientes** por tramos (30, 35, 40 y 45°) y **ruta pintada según la inclinación**, también en 3D. **SOS** también navegando. Iconos nuevos. La tarjeta se pliega sola al tocar el mapa. Navegando, la **brújula** a la derecha en lugar del botón «Seguirme».
 - **1.28**: **mapa en 3D**: toca **3D** a la derecha del mapa y el mismo mapa se pone sobre el relieve, con ruta o sin ella. Puedes buscar, cambiar de capas, tocar los planes A, B y A+ y **navegar**: el mapa te sigue y gira contigo. También sin cobertura, con los mapas descargados.
 - **1.27**: en el mapa de aludes, en una travesía, puedes elegir el día (Día 1, Día 2…) para ver si la ruta de cada día pasa por terreno de aludes.
 - **1.26**: **🥾 Caminos y dificultad** en el horario: grado SAC de cada tramo, senderos señalizados y aviso de las sendas sin marcar (también en las fichas); opción de tiempo según la dificultad. En Meteo a vuestro paso, la isoterma cero y el espesor de nieve en cada punto. En el editor, si «el más suave» da demasiada vuelta, se coge el camino más corto y te lo dice.

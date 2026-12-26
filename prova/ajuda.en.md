@@ -57,7 +57,7 @@ In **📚 Routes** (at the bottom) are all your routes.
 paraules: edit, modify, change, correct, fix, move points, editar, modificar
 porta: vista:vedit
 With the route open, tap **⋯** on the card at the bottom → **Edit the route**. On a computer, tap the card at the top.
-At the bottom there is a card with the km, elevation and time of what you are editing, the plans and four tools. Below them it always says what to tap:
+At the bottom there is a card with the km, elevation and time of what you are editing, the plans and four tools. Below them it always says what to tap. When you touch the map, the card folds into a small strip so you can see the map; tap it, or the arrow, to bring the tools back:
 - **Draw**: extends the route **at the end** or **at the start**. **On paths** follows the paths by itself; **By hand** draws straight lines.
 - **Redraw**: changes a section. Tap where it starts, where it ends and where it should go; when finished, **Done**.
 - **Delete**: one point, a section or the whole route.
@@ -162,7 +162,7 @@ paraules: navigate, follow the route, gps, where am i, guide, alerts, off route,
 porta: nav
 1. Tap **➤ Navigate** (at the bottom).
 2. The map goes full screen, north up, and follows you.
-3. If you move the map with your finger, it stops following you; tap **⦿ Follow me** to go back.
+3. If you move the map with your finger, it stops following you; tap the green button at the top right (**Where I am**) to go back. The **compass** is in the same column.
 4. In **Maps and layers** you can show or hide the **point names** and the **weather at the remaining points**.
 5. **SOS** opens the emergency page; the back arrow returns you to navigation.
 The app warns you if you go off route or reach a waypoint. On Android it keeps working with the screen off.
@@ -248,7 +248,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
-- **1.29**: **New editor**, with the same clean screen: a card with the figures, the plans and four tools (Draw, Redraw, Delete and Waypoint), and the rest under **⋯**. **Redraw** also follows the paths. **+** on the map to draw a route at the place you are looking at. The editor and the map now count elevation and time the same way. **Cleaner screen**: with a route open, a single card at the bottom (profile, plans and Navigate) that you pull up for schedule, weather, snow and sheets, and only three buttons on the right. New **Maps and layers**, with a sample of each map. **Slopes** by bands (30, 35, 40 and 45°) and **route coloured by steepness**, also in 3D. **SOS** while navigating too. New icons.
+- **1.29**: **New editor**, with the same clean screen: a card with the figures, the plans and four tools (Draw, Redraw, Delete and Waypoint), and the rest under **⋯**. **Redraw** also follows the paths. **+** on the map to draw a route at the place you are looking at. The editor and the map now count elevation and time the same way. **Cleaner screen**: with a route open, a single card at the bottom (profile, plans and Navigate) that you pull up for schedule, weather, snow and sheets, and only three buttons on the right. New **Maps and layers**, with a sample of each map. **Slopes** by bands (30, 35, 40 and 45°) and **route coloured by steepness**, also in 3D. **SOS** while navigating too. New icons. The card folds by itself when you touch the map. While navigating, the **compass** on the right instead of the “Follow me” button.
 - **1.28**: **3D map**: tap **3D** on the right of the map and the same map is laid over the terrain, with or without a route. You can search, change layers, tap plans A, B and A+ and **navigate**: the map follows you and turns with you. Also offline, with downloaded maps.
 - **1.27**: on the avalanche map, on a multi-day trek, you can pick the day (Day 1, Day 2…) to see whether each day's route crosses avalanche terrain.
 - **1.26**: **🥾 Paths and difficulty** in the schedule: SAC grade of each section, waymarked trails and a warning about unmarked paths (also in the route sheets); option to adjust time by difficulty. In Weather along your way, the freezing level and snow depth at each point. In the editor, if «the gentlest» takes too long a detour, the shortest path is used and you are told.
