@@ -25,34 +25,34 @@ Per fer un tomb pels botons principals, toca «Porta-m'hi» i començarà la vis
 paraules: cercar, buscar, cercador, cim, pic, poble, muntanya, lloc, zona, anar a, buscador, lugar, pueblo, cima, search, place, peak
 porta: cerca
 Al mapa principal, escriu el nom al cercador de dalt (per exemple «Pedraforca» o «Montserrat»). Surten primer els cims i els massissos, i després els pobles.
-Toca un resultat i el mapa hi va. A l'editor de rutes també hi ha el botó **🔍 Buscar lloc**, a la columna de la dreta.
+Toca un resultat i el mapa hi va. A l'editor de rutes també hi ha la lupa, a la dreta.
 
 ## Crear una ruta nova
 paraules: waypoints, wpt, kml, punts, crear, nova, nou, fer una ruta, dibuixar, traçar, planificar, ruta nueva, crear ruta, new route, draw, plan
 porta: nova
-1. Toca el botó **+ Nova ruta** del mapa → **Dibuixar una ruta nova**.
-2. Busca el lloc amb **🔍 Buscar lloc** o mou el mapa fins a la zona.
-3. Obre **Eines** (a l'esquerra) i tria **Sortida 🟢** o **Objectiu 🏁**.
-4. Toca el mapa per anar afegint punts. Amb **Fast-track ⚡** la ruta segueix els camins sola; amb **A mà ✍️** fa línies rectes entre els punts.
-5. Quan acabis, toca **Desar**. L'app calcula temps, desnivell, punts de pas i, si ho has marcat, plans B.
+1. Al mapa, sense cap ruta oberta, cerca el lloc (p. ex. «Aneto») i toca **+** → **Dibuixar una ruta aquí**: l'editor s'obre allà mateix. També ho tens a **Rutes → + Nova ruta**.
+2. A l'editor, la lupa de la dreta busca un altre lloc; també pots moure el mapa.
+3. Amb **Dibuixar**, tria si comences **Des de la sortida** o **Des del cim** (primer toques on vols arribar i després on surts).
+4. Toca el mapa per anar afegint punts. Amb **Pels camins** la ruta segueix els camins sola; toca aquest botó per passar a **A mà**, que fa línies rectes entre els punts.
+5. Quan acabis, toca **Desar** i posa-li nom. L'app calcula temps, desnivell, punts de pas i plans B (si no els vols, desmarca-ho a **⋯ → Nom, data i hores**).
 També pots començar carregant un GPX amb **+ Nova ruta → Carregar un GPX**.
 
-**Carregar waypoints** (GPX, KML o WPT de TwoNav/CompeGPS i OziExplorer, per exemple els punts que et passa un client): **+ Nova ruta → 📍 Carregar waypoints**, o a l'editor **Eines → 📍 Carregar waypoints**. A l'ordinador, també pots arrossegar el fitxer a sobre del mapa (si només té waypoints). Surten com a marques amb el nom: toca **🔗 Connectar-los automàticament** (la ruta hi passa en l'ordre del fitxer, pels camins) o ves-los tocant tu (la ruta hi va exacta). En desar, els waypoints per on passa la ruta són punts de pas amb el seu nom; els altres es queden com a punts d'interès al mapa. Els pots canviar de nom o treure a **Punts de pas → Waypoints carregats**.
+**Carregar waypoints** (GPX, KML o WPT de TwoNav/CompeGPS i OziExplorer, per exemple els punts que et passa un client): **+ Nova ruta → 📍 Carregar waypoints**, o a l'editor **⋯ → Carregar waypoints**. A l'ordinador, també pots arrossegar el fitxer a sobre del mapa (si només té waypoints). Surten com a marques amb el nom: toca **Connectar-los automàticament** (la ruta hi passa en l'ordre del fitxer, pels camins) o ves-los tocant tu (la ruta hi va exacta). En desar, els waypoints per on passa la ruta són punts de pas amb el seu nom; els altres es queden com a punts d'interès al mapa. Els pots canviar de nom o treure a **Punts de pas → Waypoints carregats**.
 
 **Des d'una altra app del mòbil**: en un fitxer GPX, WPT o KML (descàrregues, WhatsApp, correu…), toca **Obrir amb…** o **Compartir** i tria **Fita**: si és un track, s'obre com a ruta; si només té waypoints, es carreguen a l'editor per connectar-los.
 ## Carregar un GPX (per exemple de Wikiloc)
 paraules: gpx, importar, carregar, track, fitxer, arxiu, wikiloc, kml, descarregar ruta, cargar, importar gpx, load, import, file
 porta: gpx
-1. Toca **+ Nova ruta** → **Carregar un GPX** al mapa principal (o **📂 Carregar GPX** a l'editor).
+1. A **Rutes**, toca **+ Nova ruta** → **Carregar un GPX** (o **⋯ → Carregar un GPX** a l'editor).
 2. Tria el fitxer GPX del mòbil o de l'ordinador.
 3. Surt un menú per triar què vols que faci l'app: importar els punts que porta el GPX, calcular punts de pas automàtics, calcular plans B i calcular el desnivell amb el model del terreny.
 4. Toca **Crear** i la ruta queda desada a **Rutes**.
-A l'editor, **📂 Carregar GPX** afegeix el track a la ruta que estàs editant (en un dia buit o com a dia nou).
+A l'editor, **⋯ → Carregar un GPX** afegeix el track a la ruta que estàs editant (en un dia buit o com a dia nou).
 
 ## Buscar rutes fetes per altres (Wikiloc)
 paraules: wikiloc, buscar rutes, rutes semblants, idees, altres rutes, trobar rutas, buscar rutas, find routes, other routes
 porta: vista:vedit
-A l'editor, el botó **🔎 Buscar rutes** obre Wikiloc a la zona que veus al mapa (abans et confirma quina zona és). També cada resultat del cercador de l'editor té **🔎 Rutes aquí**.
+A l'editor, **⋯ → Buscar rutes a Wikiloc** obre Wikiloc a la zona que veus al mapa (abans et confirma quina zona és). També cada resultat del cercador de l'editor té **🔎 Rutes aquí**.
 Quan trobis una ruta, descarrega'n el GPX i torna a Fita amb **+ Nova ruta → Carregar un GPX**.
 
 ## Obrir, canviar o esborrar les meves rutes
@@ -66,40 +66,44 @@ A **📚 Rutes** (a baix) hi ha totes les teves rutes.
 ## Editar una ruta
 paraules: editar, modificar, canviar, corregir, arreglar, moure punts, editar ruta, edit, modify
 porta: vista:vedit
-Toca la targeta de la ruta (a dalt) → **✏️ Editar la ruta**, o **Més → Editar**.
-- **Eines**: afegir tram, sortida, objectiu, refer tram, punt de pas, esborrar punt o tram, començar de nou.
-- **Pla A / plans B**: tria què edites amb el botó del pla (a l'esquerra).
-- **Fast-track ⚡ / A mà ✍️**: seguir els camins o fer línies rectes. A «Quin camí busca» tries si el Fast-track va pel camí **més curt** (per defecte: el més ràpid, preferint els senders senyalitzats GR, PR i SL, que són els que fa tothom) o pel **més suau** (evita els pendents forts encara que sigui més llarg).
-- **↶** desfà l'últim canvi; **Descartar** ho deixa com estava; **Desar** ho guarda i ho torna a calcular tot.
+Amb la ruta oberta, toca **⋯** a la targeta de baix → **Editar la ruta**. A l'ordinador, toca la targeta de dalt.
+A baix hi ha una targeta amb els km, el desnivell i el temps del que edites, els plans i quatre eines. A sota sempre hi diu què has de tocar. Quan toques el mapa, la targeta es plega en una franja petita perquè vegis el mapa; toca-la, o la fletxa, per tornar a treure les eines:
+- **Dibuixar**: allarga la ruta **pel final** o **pel principi**. **Pels camins** segueix els camins sola; **A mà** fa línies rectes.
+- **Refer**: canvia un tros. Toca on comença, on acaba i, punt per punt, per on ha de passar; quan acabis, **Fet**.
+- **Esborrar**: un punt, un tros o tota la ruta.
+- **Punt de pas**: toca la ruta on el vols i posa-li nom.
+- **A, B1, B2…**: tria quin pla edites; **+** n'afegeix un (pla B o A+). En un pla B, **Nom i tipus** en canvia les dades.
+- **⋯** (o estira la targeta amunt) obre la resta: nom, data i hores, dies i nits, punts de pas, color, invertir el sentit, GPX, waypoints i rutes semblants. A **Camí que busca** tries el **més curt** (per defecte: el més ràpid, preferint els senders senyalitzats GR, PR i SL, que són els que fa tothom) o el **més suau** (evita els pendents forts encara que sigui més llarg).
+- **↶** desfà l'últim canvi i **Desar** ho guarda i ho torna a calcular tot. Si surts amb **←** sense desar, et pregunta si vols desar o descartar els canvis.
 
 ## Dividir una ruta en diversos dies
 paraules: dies, dividir, partir, etapes, travessa, dos dies, varios dias, dividir en días, stages, split, multi day
 porta: vista:vedit
-1. A l'editor, sota la data, hi ha el requadre **Dies** amb una targeta per dia (km, desnivell i hores).
-2. **✨ Proposar**: tria quants dies i Fita reparteix la ruta amb hores semblants; si hi ha un refugi a prop del final d'un dia, hi posa la nit.
+1. A l'editor, toca **⋯ → Dies i nits**: hi ha una targeta per dia (km, desnivell i hores).
+2. **Proposar**: tria quants dies i Fita reparteix la ruta amb hores semblants; si hi ha un refugi a prop del final d'un dia, hi posa la nit.
 3. O bé **Afegir una nit** i toca el lloc del recorregut on dormiu: s'hi posa una tenda.
 4. **Arrossega una tenda** pel recorregut per moure-la (mentre l'arrossegues veus els km i les hores de cada dia). **Toca-la** per posar-hi el nom (refugi, càmping…) o treure-la.
 5. Toca una targeta per editar aquell dia i desa. Funciona igual amb una ruta nova que amb una de feta.
-   Per escurçar una travessa, toca el dia i **🗑️ Treure el dia**: s'esborra aquell dia amb el seu recorregut. Per unir dies, **🔗 Ajuntar amb el dia…** (o **🔗 Tot en un dia**); treure una tenda fa el mateix.
+   Per escurçar una travessa, toca el dia i **Treure el dia**: s'esborra aquell dia amb el seu recorregut. Per unir dies, **Ajuntar amb el dia…** (o **Tot en un dia**); treure una tenda fa el mateix.
 6. Al mapa, toca la línia d'un altre dia per triar-lo. Fora de l'editor, sota la targeta de la ruta surten els botons dels dies (Dia 1, Dia 2…). Al mapa es veuen tots els dies (els altres, de punts) i les tendes. A **Horari**, el **Resum de la travessa** dona per a cada dia la sortida, l'arribada prevista, els km i on dormiu, amb un avís si arribeu tard o de nit; toca'n un per planificar aquell dia (cada dia té la seva sortida i hora objectiu). El dia que toca segons la data es tria sol.
 
 ## Colors de les línies
 paraules: colors, color, paleta, canviar color, pla A, pla B, A+, colores, colour, color palette, couleur, colore
 porta: vista:vedit
-A l'editor, el botó **Color** de la barra de l'esquerra (el rodonet de color) obre un menú amb el color del pla que estàs editant: el **pla A** (en una travessa, el del dia), els **plans B** o els **plans A+**. Toca un color o **＋** per triar-ne qualsevol altre; **↺ Color de sempre** el torna com era.
+A l'editor, **⋯ → Color** obre un menú amb el color del pla que estàs editant: el **pla A** (en una travessa, el del dia), els **plans B** o els **plans A+**. Toca un color o **＋** per triar-ne qualsevol altre; **Color de sempre** el torna com era.
 Els colors valen per a totes les rutes: el mapa, l'editor, la navegació i el mapa de les fitxes.
 
 ## Invertir el sentit de la ruta
 paraules: invertir, al revés, sentit contrari, girar, del revés, invertir sentido, reverse
 porta: vista:vedit
-A l'editor, amb el **Pla A** triat, obre **Eines** i toca **⇄ Invertir el sentit de la ruta**. Després desa perquè es tornin a calcular els temps i els desnivells.
+A l'editor, amb el **pla A** triat, toca **⋯ → Invertir el sentit**. Després desa perquè es tornin a calcular els temps i els desnivells.
 
 ## Punts de pas
 paraules: punts de pas, waypoints, punts, fonts, colls, cims, noms dels punts, afegir punt, puntos de paso, waypoint
 porta: vista:vedit
 Els punts de pas (P1, P2…) marquen llocs importants: colls, fonts, cruïlles, refugis. L'app en pot calcular d'automàtics en desar: cims, colls, fonts, «Abans de la pujada» (per beure, treure capa i agrupar), punts de descans i les **cruïlles complexes**, on és fàcil equivocar-se de camí i cal reagrupar el grup.
-- Per afegir-ne un a mà: **Eines → 📌 Punt de pas** i toca el mapa.
-- Per canviar-ne el nom o les notes: botó **🚩 Punts de pas** de l'editor.
+- Per afegir-ne un a mà: a l'editor, **Punt de pas** i toca la ruta.
+- Per canviar-ne el nom, la icona o el codi, o treure'l: **⋯ → Punts de pas** a l'editor.
 - A **Més → Briefing i punts** tens el guió de cada punt per explicar al grup.
 
 A l'editor, a **Punts de pas**, també pots canviar el **codi** del punt (P1, P4c…): és el que surt al mapa, a l'horari i a les fitxes; les notes del punt el segueixen.
@@ -108,7 +112,7 @@ paraules: distància, temps, hores, durada, desnivell, pujada, baixada, quilòme
 porta: pestanya:final
 Al panell de sota del mapa principal, la pestanya **📏 Resum** et diu els quilòmetres, les hores i el desnivell de la ruta: el total, el que ja heu fet i el que us falta fins al final (o fins al punt que triïs). Mentre camineu s'actualitza sol amb el GPS.
 Estira el panell cap amunt per veure-ho sencer.
-**Perfil al mapa** (també en navegació): al menú **⋯** del mapa, **⛰️ Perfil** mostra o amaga el perfil altimètric a sota del mapa, semitransparent. Es pot pintar per **Obaga / solell**, **% de pendent** o **Un sol color**. Passant el ratolí o el dit pel perfil veus al mapa on és aquell punt, amb l'alçada, els km i el pendent; tocant-lo, el mapa s'hi centra.
+**Perfil al mapa** (també en navegació): toca el perfil petit de la targeta de la ruta, o **Mapes i capes → Perfil**: mostra o amaga el perfil altimètric a sota del mapa, semitransparent. Es pot pintar per **Obaga / solell**, **% de pendent** o **Un sol color**. Passant el ratolí o el dit pel perfil veus al mapa on és aquell punt, amb l'alçada, els km i el pendent; tocant-lo, el mapa s'hi centra.
 
 **Tocar un pla al mapa**: toca la línia del pla A o d'un pla B (o A+) i surt el seu resum: km, desnivell, temps en marxa, d'on surt i on torna, i quant guanyes o perds respecte al pla A. El pla tocat queda ressaltat i la resta, més apagada. Torna-hi a tocar (o ✕) per treure-ho. On dos plans comparteixen camí (p. ex. un pla B que torna pel mateix camí del pla A), el primer toc tria el pla A, el segon el pla B i el següent ho treu.
 
@@ -123,14 +127,26 @@ La pestanya **🕒 Horari**, al panell de sota del mapa principal, és l'horari 
 - El resum de dalt del panell et diu a quina hora arribareu i, si aneu tard, quin pla B us convé i fins a quina hora ho podeu decidir. Si la ruta no cap en un dia, també t'ho diu. Toca'l per obrir la planificació.
 - **🥾 Camins i dificultat** (a sota de l'horari): el grau de dificultat SAC de la ruta (de T1 a T6, i les vies ferrades), amb una marca a cada tram T3 o més difícil, i els senders senyalitzats per on passeu (GR, PR…), en ordre. T'avisa dels trams per corriols sense senyalitzar. Les dades són d'OpenStreetMap. Si marques **Temps segons la dificultat del camí**, els trams difícils compten més temps a l'horari (T3 +20 %, T4 +35 %, T5 +55 %, T6 +75 %, via ferrata +50 %, només en la part difícil); amb «faig tota la ruta i arribo a l'hora» l'arribada no canvia i s'ajusta el ritme que cal portar.
 
+## La pantalla de la ruta
+paraules: ruta oberta, targeta, panell, tancar la ruta, on és, menú, botons, pantalla, perfil petit, plans, ruta abierta, tarjeta, panel, open route, card, itinéraire ouvert, percorso aperto
+porta: pestanya:final
+Amb una ruta oberta, el mapa ocupa tota la pantalla. A baix hi ha la targeta de la ruta: nom, km, desnivell, hores, perfil i els plans.
+- Toca **A**, **B1**, **B2**… o la línia al mapa per veure cada pla. Torna-hi a tocar per deixar-lo de ressaltar.
+- **Estira la targeta amunt** (o toca'n la nansa o el nom). Un segon toc, o tocar la pestanya que ja és oberta, l'obre del tot; un tercer, o tocar el mapa, la tanca. Hi trobes: Resum, Horari, Plans B, Meteo, Neu, Seguretat i Fitxes.
+- **⋯**: editar, compartir, briefing, invertir el sentit, canviar de ruta i tots els menús.
+- A dalt: **✕** tanca la ruta (queda desada a Rutes), la **lupa** cerca un lloc i **SOS** obre les emergències.
+- A la dreta: on ets o tota la ruta, mapes i capes, i 3D.
+- **Baixa la targeta** (o toca el mapa) per veure més mapa: en queda el nom. Toca'l, estira'l amunt o torna a tocar el mapa perquè torni a sortir amb el perfil. A l'ordinador, si tanques el perfil, el botó **Perfil** de sota del mapa el torna a obrir.
+
 ## Mapes i capes
 paraules: mapa, mapes, capes, topogràfic, satèl·lit, foto aèria, icgc, ign, opentopomap, canviar mapa, mapas, capas, satélite, layers, satellite, base map
 porta: capes
-Toca **Mapes** (a la dreta del mapa). Surten:
-- **Capes** a sobre: mapa de calor de Strava, pendents de més de 30° i cobertura teòrica del 112 (a Catalunya).
-- **Mapes recomanats** per al país de la ruta (per exemple ICGC a Catalunya).
-- **Tot el món** i, plegats, **mapes d'altres països**.
-Pots activar-ne més d'un: s'apilen.
+Toca el botó de les capes (a la dreta del mapa). Hi ha:
+- **El mapa**: una mostra de cada mapa de la zona on ets (ICGC a Catalunya, IGN, ortofoto…) i dels de tot el món. Toca'n un per canviar-lo.
+- **Capes**: **pendents de més de 30°** (toca 30–35°, 35–40°, 40–45° o > 45° per triar quines es pinten), camins i senders, mapa de calor de Strava i cobertura del 112 (a Catalunya). La capa de pendents surt del model del terreny: orienta, però no substitueix el butlletí d'allaus.
+- **La ruta**: **color segons la inclinació** (verd, menys del 10 %; groc, 10–20 %; taronja, 20–30 %; vermell, més del 30 %), plans B i A+, fletxes de sentit i passos delicats. Navegant, també els noms i la meteo dels punts.
+- **Perfil**, **Brúixola** i **Descarregar mapes** per anar sense cobertura.
+- **Més opcions**: mapes d'altres països, posar-ne més d'un a sobre de l'altre, opacitat i triar els plans B un a un.
 
 ## Mapa en 3D
 paraules: 3d, 3D, relleu, vista 3d, mapa 3d, inclinar, girar el mapa, relieve, terrain, tilt, relief, rilievo
@@ -140,24 +156,25 @@ Toca **3D** (a la dreta del mapa, sota de Mapes): s'obre a la mateixa zona que m
 - **Navegar en 3D**: entra a Navegar amb el 3D obert (o toca 3D mentre navegues). El mapa et segueix i gira cap on camines, amb els mateixos avisos de cruïlla i de desviament. Si una paret et tapa, es mira més des de dalt.
 - Amb **dos dits**: arrossega amunt o avall per inclinar-lo i gira'ls per girar-lo. La fletxa vermella i grisa (surt quan el mapa està girat) torna el nord a dalt; navegant, un segon toc fa que torni a girar amb tu.
 - **2D** torna al mapa normal, al mateix lloc.
-- Sense cobertura funciona si has descarregat els mapes de la ruta (botó «Descarregar mapes per anar sense cobertura», a **Capes**): inclou el relleu. Les rutes descarregades abans de la 1.28 s'han de tornar a descarregar.
+- Sense cobertura funciona si has descarregat els mapes de la ruta (**Mapes i capes → Descarregar mapes**): inclou el relleu. Les rutes descarregades abans de la 1.28 s'han de tornar a descarregar.
 - El 3D gasta més bateria que el 2D.
 
 ## Mostrar camins i senders
 paraules: camins, senders, gr, pr, sl, corriols, pistes, mostrar camins, marques, osm, caminos, senderos, trails, paths
 porta: marca:m-cam
-El botó **Mostrar camins**, dins del menú **⋯ Més** del mapa (la marca blanca i vermella dels GR) mostra o amaga els camins d'OpenStreetMap i els senders homologats GR, PR i SL.
-- Amb el botó encès, quan deixes el mapa quiet en una zona nova, els camins es baixen sols.
+A **Mapes i capes** (botó de les capes, a la dreta del mapa), **Camins i senders** mostra o amaga els camins d'OpenStreetMap i els senders homologats GR, PR i SL.
+- Amb la capa encesa, quan deixes el mapa quiet en una zona nova, els camins es baixen sols.
 - Si el mapa està massa allunyat, et dirà que t'apropis.
 - Les zones que mires queden desades per veure-les sense cobertura.
 
 ## Navegar una ruta
 paraules: navegar, seguir la ruta, gps, on sóc, guiar, avisos, desviar, perdut, navegación, seguir, navigate, follow, where am i
 porta: nav
-1. Toca **➤ Navegar** (a baix).
+1. Toca **Navegar** (a baix, a la targeta de la ruta).
 2. El mapa es posa a pantalla completa, amb el nord amunt, i et segueix.
-3. Si mous el mapa amb el dit, deixa de seguir-te; toca **⦿ Seguir-me** per tornar-hi.
-4. Amb **🏷️ Noms** mostres o amagues el nom dels punts.
+3. Si mous el mapa amb el dit, deixa de seguir-te; toca el botó verd de dalt a la dreta (**On sóc**) per tornar-hi. A la mateixa columna, la **brúixola**.
+4. A **Mapes i capes** pots mostrar o amagar els **noms dels punts** i la **meteo dels punts que queden**.
+5. **SOS** obre les emergències; amb la fletxa enrere tornes a navegar.
 L'app t'avisa si et desvies de la ruta o si arribes a un punt de pas. A l'Android segueix funcionant amb la pantalla apagada.
 
 ## Zoom durant la navegació
@@ -213,7 +230,7 @@ La **fitxa tècnica del guia** surt en PDF A4 de diverses pàgines, com una fitx
 ## Compartir una ruta (WhatsApp o GPX)
 paraules: compartir, enviar, exportar, gpx, descarregar, passar la ruta, whatsapp, compartir ruta, exportar, share, export, send
 porta: marca:m-comp
-Toca la targeta de la ruta (a dalt) → **📤 Compartir**, o al mapa **⋯ Més** → **📤 Compartir**, i tria:
+Amb la ruta oberta, toca **⋯** a la targeta de baix → **Compartir** (a l'ordinador, la targeta de dalt), i tria:
 - **💬 Missatge per als clients (WhatsApp)**: un missatge amb el dia, l'hora de trobada i de començar a caminar, el punt de trobada, l'avís d'arribar d'hora perquè l'aparcament s'omple, una meteo senzilla, el calçat i la roba, l'aigua, el menjar i els enllaços de la fitxa i del track (si ja els has pujat des de **Fitxes**).
 - **🗺️ Track GPX**: tria què comparteixes. **Pla A** (per al rellotge GPS: Garmin, COROS, Suunto, Polar…), amb les cruïlles dels plans B com a punts de pas; **un pla B o A+** sol; o **tots els plans junts**, un track per pla, per a Land, Wikiloc o OsmAnd. Els rellotges i COROS ajunten tots els tracks d'un fitxer en un de sol (i hi dibuixen línies rectes entre l'un i l'altre): per seguir-lo, comparteix un sol pla.
 
@@ -241,6 +258,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.28**: **Editor nou**, amb la mateixa pantalla neta: una targeta amb les xifres, els plans i quatre eines (Dibuixar, Refer, Esborrar i Punt de pas), i la resta a **⋯**. **+** al mapa per dibuixar una ruta al lloc que mires. L'editor i el mapa compten igual el desnivell i el temps. **Pantalla neta**: amb la ruta oberta, una sola targeta a baix (perfil, plans i Navegar) que s'estira per veure horari, meteo, neu i fitxes, i només tres botons a la dreta. **Mapes i capes** nou, amb una mostra de cada mapa. **Pendents** per trams (30, 35, 40 i 45°) i **ruta pintada segons la inclinació**, també en 3D. **SOS** també navegant. Icones noves. La targeta es plega sola quan toques el mapa. Navegant, la **brúixola** a la dreta en lloc del botó «Seguir-me».
 - **1.28**: **mapa en 3D**: toca **3D** a la dreta del mapa i el mateix mapa es posa sobre el relleu, amb ruta o sense. Hi pots cercar, canviar de capes, tocar els plans A, B i A+ i **navegar**: el mapa et segueix i gira amb tu. També sense cobertura, amb els mapes descarregats.
 - **1.27**: al mapa d'allaus, en una travessa, pots triar el dia (Dia 1, Dia 2…) per veure si la ruta de cada dia passa per terreny d'allaus.
 - **1.26**: **🥾 Camins i dificultat** a l'horari: grau SAC de cada tram, senders senyalitzats i avís dels corriols sense marcar (també a les fitxes); opció de temps segons la dificultat. A Meteo al vostre pas, la isozero i el gruix de neu a cada punt. A l'editor, si «el més suau» fa massa volta, s'agafa el camí més curt i t'ho diu.
@@ -248,7 +266,7 @@ porta:
 - **1.24**: al menú **Més**, **Configuració** és al costat d'Activitats; on un pla B passa pel mateix camí que el pla A, toca dos cops per triar el pla B.
 - **1.23**: el mapa ja no es talla als extrems (es pot donar la volta al món); sense cap ruta, el mapa s'obre veient tota la península; l'escala del mapa funciona també amb el zoom allunyat. Després de donar la volta al món, el mapa de cada zona es tria bé.
 - **1.22**: el mapa ja no queda en blanc fora de la zona del mapa triat (p. ex. ICGC a l'Aneto): s'hi posa sol el mapa recomanat d'aquella zona; Catalunya, Andorra, Aragó i el Rosselló es distingeixen millor a les fronteres.
-- **1.21**: dividir en dies és més fàcil: requadre **Dies** a l'editor amb una targeta per dia, **✨ Proposar** (reparteix la ruta en els dies que diguis, amb hores semblants i buscant refugis) i **tendes** al mapa que pots arrossegar, posar-hi nom o treure. A **Horari**, **Resum de la travessa** amb l'horari de cada dia; els dies es trien sota la targeta de la ruta i el del dia es tria sol. Al mapa, el tram ja fet es torna gris; toca la línia d'un altre dia per triar-lo; **🗑️ Treure el dia** escurça una travessa i **🔗 Ajuntar** uneix dies. A l'editor, el botó **Color** canvia el color del pla que edites (pla A, plans B, A+ o el dia).
+- **1.21**: dividir en dies és més fàcil: requadre **Dies** a l'editor amb una targeta per dia, **Proposar** (reparteix la ruta en els dies que diguis, amb hores semblants i buscant refugis) i **tendes** al mapa que pots arrossegar, posar-hi nom o treure. A **Horari**, **Resum de la travessa** amb l'horari de cada dia; els dies es trien sota la targeta de la ruta i el del dia es tria sol. Al mapa, el tram ja fet es torna gris; toca la línia d'un altre dia per triar-lo; **Treure el dia** escurça una travessa i **Ajuntar** uneix dies. A l'editor, el botó **Color** canvia el color del pla que edites (pla A, plans B, A+ o el dia).
 - **1.20**: les funcions amb Claude fan servir **Sonnet 5.6** i **Opus 5.6** (qui tenia la versió 5.5 hi passa sol), amb una cerca al web més precisa. Si la resposta queda tallada o falta algun punt, ara t'ho diu. Al **núvol**, les rutes i els tracks molt grans ja es baixen sencers.
 - **1.19**: **Faig tota la ruta i arribo a l'hora** calcula sempre el ritme que cal portar per arribar a l'hora posada (abans, si no canviaves l'hora d'arribada, feia servir el ritme de senderisme o el teu); avisa si l'hora no és possible. La mitjana que cal portar surt a la mateixa opció i a la targeta de la ruta.
 - **1.18**: l'editor va molt més fluid en arrossegar el mapa amb molts camins i senders carregats.

@@ -15,35 +15,35 @@ Para dar una vuelta por los botones principales, toca «Llévame» y empezará l
 paraules: buscar, buscador, cima, pico, pueblo, montaña, lugar, zona, ir a, cercar, cim, poble, search, place, peak
 porta: cerca
 En el mapa principal, escribe el nombre en el buscador de arriba (por ejemplo «Pedraforca» o «Montserrat»). Salen primero las cimas y los macizos, y después los pueblos.
-Toca un resultado y el mapa va allí. En el editor de rutas también está el botón **🔍 Buscar lugar**, en la columna de la derecha.
+Toca un resultado y el mapa va allí. En el editor de rutas también está la lupa, a la derecha.
 
 ## Crear una ruta nueva
 paraules: crear, nueva, nuevo, hacer una ruta, dibujar, trazar, planificar, crear ruta, nova, dibuixar, new route, draw, plan
 porta: nova
-1. Toca el botón **+ Nueva ruta** del mapa → **Dibujar una ruta nueva**.
-2. Busca el lugar con **🔍 Buscar lugar** o mueve el mapa hasta la zona.
-3. Abre **Herramientas** (a la izquierda) y elige **Salida 🟢** u **Objetivo 🏁**.
-4. Toca el mapa para ir añadiendo puntos. Con **Fast-track ⚡** la ruta sigue los caminos sola; con **A mano ✍️** hace líneas rectas entre los puntos.
-5. Cuando acabes, toca **Guardar**. La app calcula tiempos, desnivel, puntos de paso y, si lo has marcado, planes B.
-También puedes empezar cargando un GPX con **📂 Cargar GPX**.
+1. En el mapa, sin ninguna ruta abierta, busca el lugar (p. ej. «Aneto») y toca **+** → **Dibujar una ruta aquí**: el editor se abre allí mismo. También lo tienes en **Rutas → + Nueva ruta**.
+2. En el editor, la lupa de la derecha busca otro lugar; también puedes mover el mapa.
+3. Con **Dibujar**, elige si empiezas **Desde la salida** o **Desde la cima** (primero tocas a dónde quieres llegar y después de dónde sales).
+4. Toca el mapa para ir añadiendo puntos. Con **Por caminos** la ruta sigue los caminos sola; toca ese botón para pasar a **A mano**, que hace líneas rectas entre los puntos.
+5. Cuando acabes, toca **Guardar** y ponle nombre. La app calcula tiempos, desnivel, puntos de paso y planes B (si no los quieres, desmárcalo en **⋯ → Nombre, fecha y horas**).
+También puedes empezar cargando un GPX con **+ Nueva ruta → Cargar un GPX**.
 
-**Cargar waypoints** (GPX, KML o WPT de TwoNav/CompeGPS y OziExplorer, por ejemplo los puntos que te pasa un cliente): **+ Nueva ruta → 📍 Cargar waypoints**, o en el editor **Herramientas → 📍 Cargar waypoints**. En el ordenador, también puedes arrastrar el archivo sobre el mapa (si solo tiene waypoints). Salen como marcas con el nombre: toca **🔗 Conectarlos automáticamente** (la ruta pasa por ellos en el orden del archivo, por los caminos) o ve tocándolos tú (la ruta va exacta). Al guardar, los waypoints por donde pasa la ruta son puntos de paso con su nombre; los demás se quedan como puntos de interés en el mapa. Los puedes renombrar o quitar en **Puntos de paso → Waypoints cargados**.
+**Cargar waypoints** (GPX, KML o WPT de TwoNav/CompeGPS y OziExplorer, por ejemplo los puntos que te pasa un cliente): **+ Nueva ruta → 📍 Cargar waypoints**, o en el editor **⋯ → Cargar waypoints**. En el ordenador, también puedes arrastrar el archivo sobre el mapa (si solo tiene waypoints). Salen como marcas con el nombre: toca **Conectarlos automáticamente** (la ruta pasa por ellos en el orden del archivo, por los caminos) o ve tocándolos tú (la ruta va exacta). Al guardar, los waypoints por donde pasa la ruta son puntos de paso con su nombre; los demás se quedan como puntos de interés en el mapa. Los puedes renombrar o quitar en **Puntos de paso → Waypoints cargados**.
 
 **Desde otra app del móvil**: en un archivo GPX, WPT o KML (descargas, WhatsApp, correo…), toca **Abrir con…** o **Compartir** y elige **Fita**: si es un track, se abre como ruta; si solo tiene waypoints, se cargan en el editor para conectarlos.
 ## Cargar un GPX (por ejemplo de Wikiloc)
 paraules: gpx, importar, cargar, track, archivo, fichero, wikiloc, kml, descargar ruta, carregar, fitxer, load, import, file
 porta: gpx
-1. Toca **+ Nueva ruta** → **Cargar un GPX** en el mapa principal (o **📂 Cargar GPX** en el editor).
+1. En **Rutas**, toca **+ Nueva ruta** → **Cargar un GPX** (o **⋯ → Cargar un GPX** en el editor).
 2. Elige el archivo GPX del móvil o del ordenador.
 3. Sale un menú para elegir qué quieres que haga la app: importar los puntos que trae el GPX, calcular puntos de paso automáticos, calcular planes B y calcular el desnivel con el modelo del terreno.
 4. Toca **Crear** y la ruta queda guardada en **Rutas**.
-En el editor, **📂 Cargar GPX** añade el track a la ruta que estás editando (en un día vacío o como día nuevo).
+En el editor, **⋯ → Cargar un GPX** añade el track a la ruta que estás editando (en un día vacío o como día nuevo).
 
 ## Buscar rutas hechas por otros (Wikiloc)
 paraules: wikiloc, buscar rutas, rutas parecidas, ideas, otras rutas, encontrar rutas, buscar rutes, find routes, other routes
 porta: vista:vedit
-En el editor, el botón **🔎 Buscar rutas** abre Wikiloc en la zona que ves en el mapa (antes te confirma qué zona es). También cada resultado del buscador del editor tiene **🔎 Rutas aquí**.
-Cuando encuentres una ruta, descarga su GPX y vuelve a Fita con **📂 Cargar GPX**.
+En el editor, **⋯ → Buscar rutas en Wikiloc** abre Wikiloc en la zona que ves en el mapa (antes te confirma qué zona es). También cada resultado del buscador del editor tiene **🔎 Rutas aquí**.
+Cuando encuentres una ruta, descarga su GPX y vuelve a Fita con **+ Nueva ruta → Cargar un GPX**.
 
 ## Abrir, cambiar o borrar mis rutas
 paraules: rutas, mis rutas, abrir, cambiar de ruta, lista, borrar, eliminar, rutes, esborrar, my routes, delete, open
@@ -56,40 +56,44 @@ En **📚 Rutas** (abajo) están todas tus rutas.
 ## Editar una ruta
 paraules: editar, modificar, cambiar, corregir, arreglar, mover puntos, canviar, edit, modify
 porta: vista:vedit
-Toca la tarjeta de la ruta (arriba) → **✏️ Editar la ruta**, o **Más → Editar**.
-- **Herramientas**: añadir tramo, salida, objetivo, rehacer tramo, punto de paso, borrar punto o tramo, empezar de nuevo.
-- **Plan A / planes B**: elige qué editas con el botón del plan (a la izquierda).
-- **Fast-track ⚡ / A mano ✍️**: seguir los caminos o hacer líneas rectas. En «Qué camino busca» eliges si el Fast-track va por el camino **más corto** (por defecto: el más rápido, prefiriendo los senderos señalizados GR, PR y SL, que son los que hace todo el mundo) o por el **más suave** (evita las pendientes fuertes aunque sea más largo).
-- **↶** deshace el último cambio; **Descartar** lo deja como estaba; **Guardar** lo guarda y lo vuelve a calcular todo.
+Con la ruta abierta, toca **⋯** en la tarjeta de abajo → **Editar la ruta**. En el ordenador, toca la tarjeta de arriba.
+Abajo hay una tarjeta con los km, el desnivel y el tiempo de lo que editas, los planes y cuatro herramientas. Debajo siempre dice qué tienes que tocar. Cuando tocas el mapa, la tarjeta se pliega en una franja pequeña para que veas el mapa; tócala, o la flecha, para volver a sacar las herramientas:
+- **Dibujar**: alarga la ruta **por el final** o **por el principio**. **Por caminos** sigue los caminos sola; **A mano** hace líneas rectas.
+- **Rehacer**: cambia un trozo. Toca dónde empieza, dónde acaba y, punto por punto, por dónde debe pasar; cuando acabes, **Hecho**.
+- **Borrar**: un punto, un trozo o toda la ruta.
+- **Punto de paso**: toca la ruta donde lo quieres y ponle nombre.
+- **A, B1, B2…**: elige qué plan editas; **+** añade uno (plan B o A+). En un plan B, **Nombre y tipo** cambia sus datos.
+- **⋯** (o estira la tarjeta hacia arriba) abre el resto: nombre, fecha y horas, días y noches, puntos de paso, color, invertir el sentido, GPX, waypoints y rutas similares. En **Camino que busca** eliges el **más corto** (por defecto: el más rápido, prefiriendo los senderos señalizados GR, PR y SL, que son los que hace todo el mundo) o el **más suave** (evita las pendientes fuertes aunque sea más largo).
+- **↶** deshace el último cambio y **Guardar** lo guarda y lo vuelve a calcular todo. Si sales con **←** sin guardar, te pregunta si quieres guardar o descartar los cambios.
 
 ## Dividir una ruta en varios días
 paraules: días, dividir, partir, etapas, travesía, dos días, varios días, dies, dividir en dies, stages, split, multi day
 porta: vista:vedit
-1. En el editor, debajo de la fecha, está el recuadro **Días** con una tarjeta por día (km, desnivel y horas).
-2. **✨ Proponer**: elige cuántos días y Fita reparte la ruta con horas parecidas; si hay un refugio cerca del final de un día, pone allí la noche.
+1. En el editor, toca **⋯ → Días y noches**: hay una tarjeta por día (km, desnivel y horas).
+2. **Proponer**: elige cuántos días y Fita reparte la ruta con horas parecidas; si hay un refugio cerca del final de un día, pone allí la noche.
 3. O bien **Añadir una noche** y toca el lugar del recorrido donde dormís: se pone una tienda.
 4. **Arrastra una tienda** por el recorrido para moverla (mientras la arrastras ves los km y las horas de cada día). **Tócala** para ponerle nombre (refugio, camping…) o quitarla.
 5. Toca una tarjeta para editar ese día y guarda. Funciona igual con una ruta nueva que con una ya hecha.
-   Para acortar una travesía, toca el día y **🗑️ Quitar el día**: se borra ese día con su recorrido. Para unir días, **🔗 Unir con el día…** (o **🔗 Todo en un día**); quitar una tienda hace lo mismo.
+   Para acortar una travesía, toca el día y **Quitar el día**: se borra ese día con su recorrido. Para unir días, **Unir con el día…** (o **Todo en un día**); quitar una tienda hace lo mismo.
 6. En el mapa, toca la línea de otro día para elegirlo. Fuera del editor, debajo de la tarjeta de la ruta salen los botones de los días (Día 1, Día 2…). En el mapa se ven todos los días (los demás, de puntos) y las tiendas. En **Horario**, el **Resumen de la travesía** da para cada día la salida, la llegada prevista, los km y dónde dormís, con un aviso si llegáis tarde o de noche; toca uno para planificar ese día (cada día tiene su salida y hora objetivo). El día que toca según la fecha se elige solo.
 
 ## Colores de las líneas
 paraules: colores, color, paleta, cambiar color, plan A, plan B, A+, colors, colour, color palette, couleur, colore
 porta: vista:vedit
-En el editor, el botón **Color** de la barra de la izquierda (el circulito de color) abre un menú con el color del plan que estás editando: el **plan A** (en una travesía, el del día), los **planes B** o los **planes A+**. Toca un color o **＋** para elegir cualquier otro; **↺ Color de siempre** lo deja como estaba.
+En el editor, **⋯ → Color** abre un menú con el color del plan que estás editando: el **plan A** (en una travesía, el del día), los **planes B** o los **planes A+**. Toca un color o **＋** para elegir cualquier otro; **Color de siempre** lo deja como estaba.
 Los colores valen para todas las rutas: el mapa, el editor, la navegación y el mapa de las fichas.
 
 ## Invertir el sentido de la ruta
 paraules: invertir, al revés, sentido contrario, girar, dar la vuelta, invertir sentit, reverse
 porta: vista:vedit
-En el editor, con el **Plan A** elegido, abre **Herramientas** y toca **⇄ Invertir el sentido de la ruta**. Después guarda para que se vuelvan a calcular los tiempos y los desniveles.
+En el editor, con el **plan A** elegido, toca **⋯ → Invertir el sentido**. Después guarda para que se vuelvan a calcular los tiempos y los desniveles.
 
 ## Puntos de paso
 paraules: puntos de paso, waypoints, puntos, fuentes, collados, cimas, nombres de los puntos, añadir punto, punts de pas, waypoint
 porta: vista:vedit
 Los puntos de paso (P1, P2…) marcan lugares importantes: collados, fuentes, cruces, refugios. La app puede calcular automáticos al guardar: cimas, collados, fuentes, «Antes de la subida» (para beber, quitarse una capa y agruparse), puntos de descanso y los **cruces complejos**, donde es fácil equivocarse de camino y hay que reagrupar al grupo.
-- Para añadir uno a mano: **Herramientas → 📌 Punto de paso** y toca el mapa.
-- Para cambiar su nombre o las notas: botón **🚩 Puntos de paso** del editor.
+- Para añadir uno a mano: en el editor, **Punto de paso** y toca la ruta.
+- Para cambiar su nombre, icono o código, o quitarlo: **⋯ → Puntos de paso** en el editor.
 - En **Más → Briefing y puntos** tienes el guion de cada punto para explicar al grupo.
 
 En el editor, en **Puntos de paso**, también puedes cambiar el **código** del punto (P1, P4c…): es el que sale en el mapa, en el horario y en las fichas; las notas del punto lo siguen.
@@ -98,7 +102,7 @@ paraules: distancia, tiempo, horas, duración, desnivel, subida, bajada, kilóme
 porta: pestanya:final
 En el panel de debajo del mapa principal, la pestaña **📏 Resumen** te dice los kilómetros, las horas y el desnivel de la ruta: el total, lo que ya habéis hecho y lo que os falta hasta el final (o hasta el punto que elijas). Mientras camináis se actualiza solo con el GPS.
 Estira el panel hacia arriba para verlo entero.
-**Perfil en el mapa** (también en navegación): en el menú **⋯** del mapa, **⛰️ Perfil** muestra u oculta el perfil altimétrico debajo del mapa, semitransparente. Se puede colorear por **Umbría / solana**, **% de pendiente** o **Un solo color**. Pasando el ratón o el dedo por el perfil ves en el mapa dónde está ese punto, con la altitud, los km y la pendiente; tocándolo, el mapa se centra allí.
+**Perfil en el mapa** (también en navegación): toca el perfil pequeño de la tarjeta de la ruta, o **Mapas y capas → Perfil**: muestra u oculta el perfil altimétrico debajo del mapa, semitransparente. Se puede colorear por **Umbría / solana**, **% de pendiente** o **Un solo color**. Pasando el ratón o el dedo por el perfil ves en el mapa dónde está ese punto, con la altitud, los km y la pendiente; tocándolo, el mapa se centra allí.
 
 **Tocar un plan en el mapa**: toca la línea del plan A o de un plan B (o A+) y sale su resumen: km, desnivel, tiempo en marcha, de dónde sale y dónde vuelve, y cuánto ganas o pierdes respecto al plan A. El plan tocado queda resaltado y el resto, más apagado. Vuelve a tocarlo (o ✕) para quitarlo. Donde dos planes comparten camino (p. ej. un plan B que vuelve por el mismo camino del plan A), el primer toque elige el plan A, el segundo el plan B y el siguiente lo quita.
 
@@ -113,14 +117,26 @@ La pestaña **🕒 Horario**, en el panel de debajo del mapa principal, es el ho
 - El resumen de arriba del panel te dice a qué hora llegaréis y, si vais tarde, qué plan B os conviene y hasta qué hora lo podéis decidir. Si la ruta no cabe en un día, también te lo dice. Tócalo para abrir la planificación.
 - **🥾 Caminos y dificultad** (debajo del horario): el grado de dificultad SAC de la ruta (de T1 a T6, y las vías ferratas), con una marca en cada tramo T3 o más difícil, y los senderos señalizados por donde pasáis (GR, PR…), en orden. Te avisa de los tramos por sendas sin señalizar. Los datos son de OpenStreetMap. Si marcas **Tiempo según la dificultad del camino**, los tramos difíciles cuentan más tiempo en el horario (T3 +20 %, T4 +35 %, T5 +55 %, T6 +75 %, vía ferrata +50 %, solo en la parte difícil); con «hago toda la ruta y llego a la hora» la llegada no cambia y se ajusta el ritmo necesario.
 
+## La pantalla de la ruta
+paraules: ruta abierta, tarjeta, panel, cerrar la ruta, dónde está, menú, botones, pantalla, perfil pequeño, planes, ruta oberta, targeta, open route, card
+porta: pestanya:final
+Con una ruta abierta, el mapa ocupa toda la pantalla. Abajo está la tarjeta de la ruta: nombre, km, desnivel, horas, perfil y los planes.
+- Toca **A**, **B1**, **B2**… o la línea en el mapa para ver cada plan. Vuelve a tocarlo para dejar de resaltarlo.
+- **Estira la tarjeta hacia arriba** (o toca el tirador o el nombre). Un segundo toque, o tocar la pestaña que ya está abierta, la abre del todo; un tercero, o tocar el mapa, la cierra. Ahí tienes: Resumen, Horario, Planes B, Meteo, Nieve, Seguridad y Fichas.
+- **⋯**: editar, compartir, briefing, invertir el sentido, cambiar de ruta y todos los menús.
+- Arriba: **✕** cierra la ruta (queda guardada en Rutas), la **lupa** busca un lugar y **SOS** abre las emergencias.
+- A la derecha: dónde estás o toda la ruta, mapas y capas, y 3D.
+- **Baja la tarjeta** (o toca el mapa) para ver más mapa: queda el nombre. Tócalo, estíralo hacia arriba o vuelve a tocar el mapa para que salga otra vez con el perfil. En el ordenador, si cierras el perfil, el botón **Perfil** de debajo del mapa lo vuelve a abrir.
+
 ## Mapas y capas
 paraules: mapa, mapas, capas, topográfico, satélite, foto aérea, icgc, ign, opentopomap, cambiar mapa, mapes, capes, layers, satellite, base map
 porta: capes
-Toca **Mapas** (a la derecha del mapa). Salen:
-- **Capas** encima: mapa de calor de Strava, pendientes de más de 30° y cobertura teórica del 112 (en Cataluña).
-- **Mapas recomendados** para el país de la ruta (por ejemplo ICGC en Cataluña).
-- **Todo el mundo** y, plegados, **mapas de otros países**.
-Puedes activar más de uno: se apilan.
+Toca el botón de las capas (a la derecha del mapa). Hay:
+- **El mapa**: una muestra de cada mapa de la zona donde estás (ICGC en Cataluña, IGN, ortofoto…) y de los de todo el mundo. Toca uno para cambiarlo.
+- **Capas**: **pendientes de más de 30°** (toca 30–35°, 35–40°, 40–45° o > 45° para elegir cuáles se pintan), caminos y senderos, mapa de calor de Strava y cobertura del 112 (en Cataluña). La capa de pendientes sale del modelo del terreno: orienta, pero no sustituye al boletín de aludes.
+- **La ruta**: **color según la inclinación** (verde, menos del 10 %; amarillo, 10–20 %; naranja, 20–30 %; rojo, más del 30 %), planes B y A+, flechas de sentido y pasos delicados. Navegando, también los nombres y la meteo de los puntos.
+- **Perfil**, **Brújula** y **Descargar mapas** para ir sin cobertura.
+- **Más opciones**: mapas de otros países, poner más de uno encima de otro, opacidad y elegir los planes B uno a uno.
 
 ## Mapa en 3D
 paraules: 3d, 3D, relieve, vista 3d, mapa 3d, inclinar, girar el mapa, relleu, terrain, tilt, relief, rilievo
@@ -130,14 +146,14 @@ Toca **3D** (a la derecha del mapa, debajo de Mapas): se abre en la misma zona q
 - **Navegar en 3D**: entra en Navegar con el 3D abierto (o toca 3D mientras navegas). El mapa te sigue y gira hacia donde caminas, con los mismos avisos de cruce y de desvío. Si una pared te tapa, se mira más desde arriba.
 - Con **dos dedos**: arrastra arriba o abajo para inclinarlo y gíralos para girarlo. La flecha roja y gris (sale cuando el mapa está girado) vuelve a poner el norte arriba; navegando, un segundo toque hace que vuelva a girar contigo.
 - **2D** vuelve al mapa normal, en el mismo sitio.
-- Sin cobertura funciona si has descargado los mapas de la ruta (botón «Descargar mapas para ir sin cobertura», en **Capas**): incluye el relieve. Las rutas descargadas antes de la 1.28 hay que volver a descargarlas.
+- Sin cobertura funciona si has descargado los mapas de la ruta (**Mapas y capas → Descargar mapas**): incluye el relieve. Las rutas descargadas antes de la 1.28 hay que volver a descargarlas.
 - El 3D gasta más batería que el 2D.
 
 ## Mostrar caminos y senderos
 paraules: caminos, senderos, gr, pr, sl, sendas, pistas, mostrar caminos, marcas, osm, camins, senders, trails, paths
 porta: marca:m-cam
-El botón **Mostrar caminos**, dentro del menú **⋯ Más** del mapa (la marca blanca y roja de los GR) muestra u oculta los caminos de OpenStreetMap y los senderos homologados GR, PR y SL.
-- Con el botón encendido, cuando dejas el mapa quieto en una zona nueva, los caminos se descargan solos.
+En **Mapas y capas** (botón de las capas, a la derecha del mapa), **Caminos y senderos** muestra u oculta los caminos de OpenStreetMap y los senderos homologados GR, PR y SL.
+- Con la capa encendida, cuando dejas el mapa quieto en una zona nueva, los caminos se descargan solos.
 - Si el mapa está demasiado alejado, te dirá que te acerques.
 - Las zonas que miras quedan guardadas para verlas sin cobertura.
 
@@ -146,8 +162,9 @@ paraules: navegar, seguir la ruta, gps, dónde estoy, guiar, avisos, desviarse, 
 porta: nav
 1. Toca **➤ Navegar** (abajo).
 2. El mapa se pone a pantalla completa, con el norte arriba, y te sigue.
-3. Si mueves el mapa con el dedo, deja de seguirte; toca **⦿ Seguirme** para volver.
-4. Con **🏷️ Nombres** muestras u ocultas el nombre de los puntos.
+3. Si mueves el mapa con el dedo, deja de seguirte; toca el botón verde de arriba a la derecha (**Dónde estoy**) para volver. En la misma columna, la **brújula**.
+4. En **Mapas y capas** puedes mostrar u ocultar los **nombres de los puntos** y la **meteo de los puntos que quedan**.
+5. **SOS** abre las emergencias; con la flecha atrás vuelves a navegar.
 La app te avisa si te desvías de la ruta o si llegas a un punto de paso. En Android sigue funcionando con la pantalla apagada.
 
 ## Zoom durante la navegación
@@ -203,7 +220,7 @@ La **ficha técnica del guía** sale en PDF A4 de varias páginas, como una fich
 ## Compartir una ruta (WhatsApp o GPX)
 paraules: compartir, enviar, exportar, gpx, descargar, pasar la ruta, whatsapp, compartir ruta, share, export, send
 porta: marca:m-comp
-Toca la tarjeta de la ruta (arriba) → **📤 Compartir**, o en el mapa **⋯ Más** → **📤 Compartir**, y elige:
+Con la ruta abierta, toca **⋯** en la tarjeta de abajo → **Compartir** (en el ordenador, la tarjeta de arriba), y elige:
 - **💬 Mensaje para los clientes (WhatsApp)**: un mensaje con el día, la hora de encuentro y de empezar a caminar, el punto de encuentro, el aviso de llegar pronto porque el aparcamiento se llena, una meteo sencilla, el calzado y la ropa, el agua, la comida y los enlaces de la ficha y del track (si ya los has subido desde **Fichas**).
 - **🗺️ Track GPX**: elige qué compartes. **Plan A** (para el reloj GPS: Garmin, COROS, Suunto, Polar…), con los cruces de los planes B como puntos de paso; **un plan B o A+** solo; o **todos los planes juntos**, un track por plan, para Land, Wikiloc u OsmAnd. Los relojes y COROS juntan todos los tracks de un archivo en uno solo (y dibujan líneas rectas entre ellos): para seguirlo, comparte un solo plan.
 
@@ -231,6 +248,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.28**: **Editor nuevo**, con la misma pantalla limpia: una tarjeta con las cifras, los planes y cuatro herramientas (Dibujar, Rehacer, Borrar y Punto de paso), y el resto en **⋯**. **+** en el mapa para dibujar una ruta en el lugar que miras. El editor y el mapa cuentan igual el desnivel y el tiempo. **Pantalla limpia**: con la ruta abierta, una sola tarjeta abajo (perfil, planes y Navegar) que se estira para ver horario, meteo, nieve y fichas, y solo tres botones a la derecha. **Mapas y capas** nuevo, con una muestra de cada mapa. **Pendientes** por tramos (30, 35, 40 y 45°) y **ruta pintada según la inclinación**, también en 3D. **SOS** también navegando. Iconos nuevos. La tarjeta se pliega sola al tocar el mapa. Navegando, la **brújula** a la derecha en lugar del botón «Seguirme».
 - **1.28**: **mapa en 3D**: toca **3D** a la derecha del mapa y el mismo mapa se pone sobre el relieve, con ruta o sin ella. Puedes buscar, cambiar de capas, tocar los planes A, B y A+ y **navegar**: el mapa te sigue y gira contigo. También sin cobertura, con los mapas descargados.
 - **1.27**: en el mapa de aludes, en una travesía, puedes elegir el día (Día 1, Día 2…) para ver si la ruta de cada día pasa por terreno de aludes.
 - **1.26**: **🥾 Caminos y dificultad** en el horario: grado SAC de cada tramo, senderos señalizados y aviso de las sendas sin marcar (también en las fichas); opción de tiempo según la dificultad. En Meteo a vuestro paso, la isoterma cero y el espesor de nieve en cada punto. En el editor, si «el más suave» da demasiada vuelta, se coge el camino más corto y te lo dice.
@@ -238,7 +256,7 @@ porta:
 - **1.24**: en el menú **Más**, **Configuración** está al lado de Actividades; donde un plan B pasa por el mismo camino que el plan A, toca dos veces para elegir el plan B.
 - **1.23**: el mapa ya no se corta en los extremos (se puede dar la vuelta al mundo); sin ninguna ruta, el mapa se abre viendo toda la península; la escala del mapa funciona también con el zoom alejado. Después de dar la vuelta al mundo, el mapa de cada zona se elige bien.
 - **1.22**: el mapa ya no queda en blanco fuera de la zona del mapa elegido (p. ej. ICGC en el Aneto): se pone solo el mapa recomendado de esa zona; Cataluña, Andorra, Aragón y el Rosellón se distinguen mejor en las fronteras.
-- **1.21**: dividir en días es más fácil: recuadro **Días** en el editor con una tarjeta por día, **✨ Proponer** (reparte la ruta en los días que digas, con horas parecidas y buscando refugios) y **tiendas** en el mapa que puedes arrastrar, ponerles nombre o quitar. En **Horario**, **Resumen de la travesía** con el horario de cada día; los días se eligen debajo de la tarjeta de la ruta y el de hoy se elige solo. En el mapa, el tramo ya hecho se vuelve gris; toca la línea de otro día para elegirlo; **🗑️ Quitar el día** acorta una travesía y **🔗 Unir** junta días. En el editor, el botón **Color** cambia el color del plan que editas (plan A, planes B, A+ o el día).
+- **1.21**: dividir en días es más fácil: recuadro **Días** en el editor con una tarjeta por día, **Proponer** (reparte la ruta en los días que digas, con horas parecidas y buscando refugios) y **tiendas** en el mapa que puedes arrastrar, ponerles nombre o quitar. En **Horario**, **Resumen de la travesía** con el horario de cada día; los días se eligen debajo de la tarjeta de la ruta y el de hoy se elige solo. En el mapa, el tramo ya hecho se vuelve gris; toca la línea de otro día para elegirlo; **Quitar el día** acorta una travesía y **Unir** junta días. En el editor, el botón **Color** cambia el color del plan que editas (plan A, planes B, A+ o el día).
 - **1.20**: las funciones con Claude usan **Sonnet 5.6** y **Opus 5.6** (quien tenía la versión 5.5 pasa solo), con una búsqueda en la web más precisa. Si la respuesta queda cortada o falta algún punto, ahora te lo dice. En la **nube**, las rutas y los tracks muy grandes ya se bajan enteros.
 - **1.19**: **Hago toda la ruta y llego a la hora** calcula siempre el ritmo que hay que llevar para llegar a la hora puesta (antes, si no cambiabas la hora de llegada, usaba el ritmo de senderismo o el tuyo); avisa si la hora no es posible. La media que hay que llevar sale en la misma opción y en la tarjeta de la ruta.
 - **1.18**: el editor va mucho más fluido al arrastrar el mapa con muchos caminos y senderos cargados.
