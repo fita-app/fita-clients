@@ -234,15 +234,18 @@ Les tiens s'ajoutent dans l'**éditeur**, avec l'outil **Danger**. Si l'app ne t
 Sur la carte, ce sont les **triangles** (des points de loin) : **touche-en un** pour voir sur place de quel danger il s'agit, sa gravité et où il se trouve. **En savoir plus** l'ouvre dans Sécurité.
 
 ## Briefing et explications
-paraules: briefing, explications, expliquer, script, lieux d'intérêt, points d'intérêt, géologie, faune, flore, patrimoine, paysage, histoire, chercher des informations, explicacions, explicaciones, talking points, heritage
+paraules: briefing, explications, expliquer, script, lieux d'intérêt, points d'intérêt, géologie, faune, flore, patrimoine, paysage, histoire, chercher des informations, explicacions, explicaciones, talking points, heritage, inaturalist, foto, fotos, photo, bolets, setas, mushrooms
 porta: vista:vguio
 Dans **Plus → Briefing et explications**, tu prépares **ce que tu expliqueras et où**. La carte de l'itinéraire montre les explications numérotées, en 2D ou 3D, et en dessous une à la fois : glisse ou touche un numéro.
 
 - **En ajouter une** : touche le lieu sur la carte. Choisis le thème (géologie, faune, flore, patrimoine, paysage ou autres), mets un titre et ce que tu expliqueras et, si tu veux, une question pour le groupe. Touche de nouveau la carte pour déplacer le point. **Propose-moi un texte** remplit ce que disent les sources sur ce lieu.
 - **Chercher des lieux d'intérêt** : choisis les thèmes et l'app cherche le long du chemin, partout dans le monde. Les propositions ont un numéro vide : **Ajouter**, **Modifier** ou **Écarter**. Seules celles que tu ajoutes vont sur l'itinéraire. Si tu cherches à nouveau, celles que tu avais écartées ou supprimées pour ces thèmes réapparaissent.
-- **D'où ça vient** : Wikipédia (ta langue, celle du pays et l'anglais), Wikidata, OpenStreetMap, les cartes géologiques de Macrostrat et les espèces observées de GBIF. La recherche se fait par les coordonnées du chemin, pas par le nom des points. Chaque texte porte sa source : vérifie-le avant de l'expliquer.
+- **D'où ça vient** : l'article complet de Wikipédia (ta langue, celle du pays et l'anglais), dont on retient ce que c'est, l'**histoire** et la **description** ; Wikidata (époque, style, architecte, protection), OpenStreetMap, les cartes géologiques de Macrostrat et les espèces vues sur **iNaturalist** et GBIF. En Espagne, aussi les sites d'intérêt géologique de l'IGME et, dans la province de Barcelone, les Cartes du patrimoine culturel de la Diputació. La recherche se fait par les coordonnées du chemin, pas par le nom des points. Chaque texte porte sa source : vérifie-le avant de l'expliquer.
+- **Photos** : les lieux et les espèces ont une photo d'exemple pour les reconnaître, avec l'auteur et la licence. Touche-la pour l'agrandir. Celles des explications que tu ajoutes sont enregistrées sur le mobile et se voient **sans réseau**. Certaines n'en ont pas : seules les photos sous licence ouverte sont utilisées.
 - **Flore** : arbres, arbustes et fleurs vus dans la zone et à l'altitude de l'itinéraire. Les arbres et arbustes vus au bord du chemin apparaissent **sur la carte** ; pour les fleurs, on dit lesquelles mais pas où, pour les protéger. L'app marque aussi où le chemin passe **du versant ensoleillé au versant ombragé**. En hiver, il y a moins de fleurs.
 - **Faune** : les espèces les plus vues dans la zone. Ni la faune ni les fleurs n'ont de lieu fixe ; si tu veux, **La placer sur la carte**.
+- **Toutes d'un coup** : dans la liste, **Tout ajouter** met sur l'itinéraire les espèces proposées.
+- **Champignons** : on dit comment ils sont et où ils vivent, mais pas s'ils se mangent. Une photo ne suffit pas pour les identifier.
 - Avec la clé Claude (Réglages), **Chercher aussi sur le web** trouve d'autres lieux et **Rédiger le texte** l'écrit pour le dire à voix haute, toujours avec la source. Cela utilise le crédit de ta clé.
 
 Ce que tu ajoutes apparaît sur la **carte principale** (touche l'icône pour le lire sur place), dans **Expliquer** pendant la navigation et dans la **fiche du guide**, avec carte et liste. On peut le masquer dans **Cartes et couches → Explications**. Les notes que tu avais aux points de passage y sont aussi.
@@ -295,6 +298,7 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.36** : **Explications** beaucoup plus complètes : histoire et description de chaque lieu, et comment reconnaître chaque plante et chaque animal, avec une **photo** (aussi sans réseau). Plus de sources : iNaturalist, Diputació de Barcelona et IGME. Appuie de nouveau sur **Chercher des lieux d'intérêt** pour les itinéraires que tu avais déjà.
 - **1.35** : **passer des itinéraires entre le mobile et l'ordinateur** avec un fichier : **Partager → Itinéraire complet, à ouvrir avec Fita**. Le fichier et le **cloud** contiennent maintenant aussi l'heure de départ, le rythme, les pauses et les passages délicats vérifiés.
 - **1.34** : **points de passage** : le code et le nom que tu mets dans l'éditeur sont les mêmes que sur la carte et partout ailleurs, et le **code ne disparaît plus** quand tu changes le nom. Si tu mets un code déjà utilisé plus loin, les suivants avancent d'un numéro. Nouveau : **Numéroter dans l'ordre**.
 - **1.33** : sur la carte principale, si tu déplaces la carte pour regarder l'itinéraire, **elle ne revient plus toute seule là où tu es**. Dans **Réglages → Contrôle**, tu choisis si elle y revient seulement en navigation, toujours ou jamais.

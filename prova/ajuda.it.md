@@ -234,15 +234,18 @@ I tuoi si aggiungono nell'**editor**, con lo strumento **Pericolo**. Se l'app no
 Sulla mappa sono i **triangoli** (da lontano, punti): **toccane uno** e vedi lì stesso che pericolo è, quanto è grave e dove. **Vedi altro** lo apre in Sicurezza.
 
 ## Briefing e spiegazioni
-paraules: briefing, spiegazioni, spiegare, copione, luoghi d'interesse, punti d'interesse, geologia, fauna, flora, patrimonio, paesaggio, storia, cercare informazioni, explicacions, explicaciones, talking points, heritage
+paraules: briefing, spiegazioni, spiegare, copione, luoghi d'interesse, punti d'interesse, geologia, fauna, flora, patrimonio, paesaggio, storia, cercare informazioni, explicacions, explicaciones, talking points, heritage, inaturalist, foto, fotos, photo, bolets, setas, mushrooms
 porta: vista:vguio
 In **Altro → Briefing e spiegazioni** prepari **che cosa spiegherai e dove**. Si vede la mappa del percorso con le spiegazioni numerate, in 2D o 3D, e sotto una alla volta: scorri o tocca un numero.
 
 - **Aggiungerne una**: tocca il luogo sulla mappa. Scegli il tema (geologia, fauna, flora, patrimonio, paesaggio o altro), metti un titolo e ciò che spiegherai e, se vuoi, una domanda per il gruppo. Tocca di nuovo la mappa per spostare il punto. **Proponimi un testo** riempie ciò che dicono le fonti di quel luogo.
 - **Cerca luoghi d'interesse**: scegli i temi e l'app cerca lungo il sentiero, in qualsiasi parte del mondo. Le proposte hanno il numero vuoto: **Aggiungi**, **Modifica** o **Scarta**. Solo quelle che aggiungi vanno nel percorso. Se cerchi di nuovo, quelle che avevi scartato o eliminato per quei temi tornano a comparire.
-- **Da dove arriva**: Wikipedia (la tua lingua, quella del paese e l'inglese), Wikidata, OpenStreetMap, le carte geologiche di Macrostrat e le specie osservate di GBIF. Si cerca in base alle coordinate del sentiero, non al nome dei punti. Ogni testo porta la fonte: verificalo prima di spiegarlo.
+- **Da dove arriva**: l'articolo intero di Wikipedia (la tua lingua, quella del paese e l'inglese), scegliendone che cos'è, la **storia** e **com'è**; Wikidata (epoca, stile, architetto, tutela), OpenStreetMap, le carte geologiche di Macrostrat e le specie viste su **iNaturalist** e GBIF. In Spagna, anche i siti di interesse geologico dell'IGME e, nella provincia di Barcellona, le Mappe del patrimonio culturale della Diputació. Si cerca in base alle coordinate del sentiero, non al nome dei punti. Ogni testo porta la fonte: verificalo prima di spiegarlo.
+- **Foto**: i luoghi e le specie hanno una foto d'esempio per riconoscerli, con l'autore e la licenza. Toccala per ingrandirla. Quelle delle spiegazioni che aggiungi si salvano sul telefono e si vedono **senza rete**. Non tutte ce l'hanno: si usano solo quelle con licenza aperta.
 - **Flora**: alberi, arbusti e fiori visti nella zona e all'altitudine del percorso. Gli alberi e gli arbusti visti accanto al sentiero compaiono **sulla mappa**; dei fiori si dice quali, ma non dove, per proteggerli. Segna anche dove il sentiero passa **dal versante soleggiato a quello in ombra**. D'inverno ci sono meno fiori.
 - **Fauna**: le specie più viste nella zona. Né la fauna né i fiori hanno un luogo fisso; se vuoi, **Mettila sulla mappa**.
+- **Tutte insieme**: nell'elenco, **Aggiungile tutte** mette nel percorso le specie proposte.
+- **Funghi**: si dice come sono e dove vivono, ma non se si possono mangiare. Una foto non basta per identificarli.
 - Con la chiave di Claude (Impostazioni), **Cerca anche sul web** trova altri luoghi e **Scrivi il testo** lo redige per dirlo ad alta voce, sempre con la fonte. Consuma il credito della tua chiave.
 
 Ciò che aggiungi compare sulla **mappa principale** (tocca l'icona e si legge lì), in **Spiegare** mentre navighi e nella **scheda della guida**, con mappa ed elenco. Si può nascondere in **Mappe e livelli → Spiegazioni**. Ci sono anche le note che avevi nei punti di passaggio.
@@ -295,6 +298,7 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.36**: **Spiegazioni** molto più complete: storia e descrizione di ogni luogo, e come riconoscere ogni pianta e ogni animale, con **foto** (anche senza rete). Più fonti: iNaturalist, Diputació de Barcelona e IGME. Premi di nuovo **Cerca luoghi d'interesse** nei percorsi che avevi già.
 - **1.35**: **passare percorsi tra telefono e computer** con un file: **Condividi → Percorso completo, da aprire con Fita**. Nel file e nel **cloud** ora ci sono anche l'ora di partenza, il ritmo, le soste e i passaggi delicati rivisti.
 - **1.34**: **punti di passaggio**: il codice e il nome che metti nell'editor sono gli stessi che si vedono sulla mappa e ovunque, e il **codice non sparisce più** quando cambi il nome. Se metti un codice che c'è già più avanti, i successivi avanzano di un numero. Nuovo: **Numerare in ordine**.
 - **1.33**: sulla mappa principale, se sposti la mappa per guardare il percorso, **non torna più da sola dove sei**. In **Impostazioni → Controllo** scegli se deve tornarci solo durante la navigazione, sempre o mai.

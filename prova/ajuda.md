@@ -244,15 +244,18 @@ Els teus s'afegeixen a l'**editor**, amb l'eina **Perill**. Que l'app no trobi r
 Al mapa són els **triangles** (de lluny, punts): **toca'n un** i surt allà mateix quin perill és, amb quina gravetat i on. **Veure'n més** l'obre a Seguretat.
 
 ## Briefing i explicacions
-paraules: briefing, explicacions, explicar, guió, punts d'interès, llocs d'interès, geologia, fauna, flora, patrimoni, paisatge, història, buscar informació, explicaciones, patrimonio, talking points, heritage, wildlife
+paraules: briefing, explicacions, explicar, guió, punts d'interès, llocs d'interès, geologia, fauna, flora, patrimoni, paisatge, història, buscar informació, explicaciones, patrimonio, talking points, heritage, wildlife, inaturalist, foto, fotos, photo, bolets, setas, mushrooms
 porta: vista:vguio
 A **Més → Briefing i explicacions** prepares **què explicaràs i on**. Surt el mapa de la ruta amb les explicacions numerades, en 2D o 3D, i a sota una cada vegada: llisca o toca un número.
 
 - **Afegir-ne una**: toca el lloc al mapa. Tria el tema (geologia, fauna, flora, patrimoni, paisatge o altres), posa-hi un títol i el que explicaràs i, si vols, una pregunta per al grup. Torna a tocar el mapa per moure el punt. **Proposa'm un text** t'omple el que diuen les fonts d'aquell lloc.
 - **Buscar llocs d'interès**: tria els temes i l'app busca al llarg del camí, a qualsevol lloc del món. Les propostes surten amb el número buit: **Afegir**, **Editar** o **Descartar**. Només les que afegeixes van a la ruta. Si tornes a buscar, les que havies descartat o esborrat d'aquells temes tornen a sortir.
-- **D'on surt**: Viquipèdia (el teu idioma, el del país i anglès), Wikidata, OpenStreetMap, mapes geològics de Macrostrat i espècies observades de GBIF. Es busca per les coordenades del camí, no pel nom dels punts. Cada text porta la font: contrasta'l abans d'explicar-lo.
+- **D'on surt**: l'article sencer de la Viquipèdia (el teu idioma, el del país i anglès), triant-ne què és, la **història** i **com és**; Wikidata (època, estil, arquitecte, protecció), OpenStreetMap, mapes geològics de Macrostrat i espècies vistes a **iNaturalist** i GBIF. A l'estat espanyol, també els llocs d'interès geològic de l'IGME, i a la província de Barcelona, els Mapes de Patrimoni Cultural de la Diputació. Es busca per les coordenades del camí, no pel nom dels punts. Cada text porta la font: contrasta'l abans d'explicar-lo.
+- **Fotos**: els llocs i les espècies porten una foto d'exemple per reconèixer-los, amb l'autor i la llicència. Toca-la per veure-la gran. Les de les explicacions que afegeixes es desen al mòbil i es veuen **sense cobertura**. No totes en tenen: només es fan servir les de llicència oberta.
 - **Flora**: arbres, arbustos i flors que s'han vist a la zona i a l'altitud de la ruta. Els arbres i arbustos vistos a tocar del camí surten **al mapa**; de les flors es diu quines, però no on, per protegir-les. També et marca on el camí passa **del solell a l'obaga**. A l'hivern hi ha menys flors.
 - **Fauna**: les espècies més vistes a la zona. Ni la fauna ni les flors tenen lloc fix; si vols, **Posar-la al mapa**.
+- **Totes de cop**: a la llista, **Afegir-les totes** posa a la ruta les espècies proposades.
+- **Bolets**: es diu com són i on viuen, però no si es poden menjar. Amb una foto no n'hi ha prou per identificar-los.
 - Amb la clau de Claude (Configuració), **Buscar també al web** troba més llocs i **Redactar el text** l'escriu per dir-lo en veu alta, sempre amb la font. Gasta saldo de la teva clau.
 
 El que afegeixes surt al **mapa principal** (toca la icona i es llegeix allà mateix), a **Explicar** mentre navegues i a la **fitxa del guia**, amb mapa i llista. Es pot amagar a **Mapes i capes → Explicacions**. Les notes que tenies als punts de pas també hi són.
@@ -305,6 +308,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.36**: **Explicacions** molt més completes: història i descripció de cada lloc, i com reconèixer cada planta i cada animal, amb **foto** (també sense cobertura). Més fonts: iNaturalist, Diputació de Barcelona i IGME. Torna a prémer **Buscar llocs d'interès** a les rutes que ja tenies.
 - **1.35**: **passar rutes entre el mòbil i l'ordinador** amb un fitxer: **Compartir → Ruta sencera, per obrir-la amb Fita**. Al fitxer i al **núvol** ara hi van també l'hora de sortida, el ritme, les parades i els passos delicats revisats.
 - **1.34**: **punts de pas**: el codi i el nom que hi poses a l'editor són els mateixos que es veuen al mapa i a tot arreu, i el **codi ja no desapareix** quan canvies el nom. Si poses un codi que ja hi és més endavant, els següents corren un número. Nou: **Numerar en ordre**.
 - **1.33**: al mapa principal, si mous el mapa per mirar la ruta, **ja no torna sol on ets**. A **Configuració → Control** tries si vols que hi torni només navegant, sempre o mai.

@@ -234,15 +234,18 @@ Add your own in the **editor**, with the **Hazard** tool. If the app finds nothi
 On the map they are the **triangles** (dots from far away): **tap one** to see right there what the danger is, how serious and where. **See more** opens it in Safety.
 
 ## Briefing and talking points
-paraules: briefing, talking points, explain, script, points of interest, geology, wildlife, fauna, flora, plants, heritage, landscape, history, find information, explicacions, explicaciones, patrimoni
+paraules: briefing, talking points, explain, script, points of interest, geology, wildlife, fauna, flora, plants, heritage, landscape, history, find information, explicacions, explicaciones, patrimoni, inaturalist, foto, fotos, photo, bolets, setas, mushrooms
 porta: vista:vguio
 In **More → Briefing and talking points** you prepare **what you will explain and where**. You see the route map with the talking points numbered, in 2D or 3D, and below it one at a time: swipe or tap a number.
 
 - **Add one**: tap the place on the map. Choose the topic (geology, wildlife, plants, heritage, landscape or other), add a title and what you will explain and, if you like, a question for the group. Tap the map again to move the point. **Suggest a text** fills in what the sources say about that place.
 - **Find points of interest**: choose the topics and the app searches along the trail, anywhere in the world. Suggestions have a hollow number: **Add**, **Edit** or **Discard**. Only the ones you add go on the route. If you search again, the ones you had discarded or deleted for those themes come back.
-- **Where it comes from**: Wikipedia (your language, the country's and English), Wikidata, OpenStreetMap, Macrostrat's geological maps and species observed in GBIF. The search uses the trail's coordinates, not the names of the points. Every text shows its source: check it before you explain it.
+- **Where it comes from**: the full Wikipedia article (your language, the country's and English), picking what it is, its **history** and **what it is like**; Wikidata (period, style, architect, protection), OpenStreetMap, Macrostrat's geological maps and species seen on **iNaturalist** and GBIF. In Spain, also the IGME sites of geological interest and, in the province of Barcelona, the Provincial Council's Cultural Heritage Maps. The search uses the trail's coordinates, not the names of the points. Every text shows its source: check it before you explain it.
+- **Photos**: places and species have an example photo to help you recognise them, with its author and licence. Tap it to enlarge it. Photos of the talking points you add are saved on the phone and show **without coverage**. Not all have one: only openly licensed photos are used.
 - **Plants**: trees, shrubs and flowers seen in the area at the altitude of the route. Trees and shrubs seen right by the trail appear **on the map**; for flowers it says which ones but not where, to protect them. It also marks where the trail goes **from the sunny side to the shady side**. There are fewer flowers in winter.
 - **Wildlife**: the species most often seen in the area. Wildlife and flowers have no fixed place; if you want, **Put it on the map**.
+- **All at once**: in the list, **Add all** puts the suggested species on the route.
+- **Mushrooms**: it says what they look like and where they live, but not whether they can be eaten. A photo is not enough to identify them.
 - With a Claude key (Settings), **Search the web too** finds more places and **Write the text** words it for saying aloud, always with the source. It uses your key's credit.
 
 What you add appears on the **main map** (tap the icon to read it there), in **Explain** while you navigate and in the **guide sheet**, with a map and a list. You can hide it in **Maps and layers → Talking points**. The notes you had on waypoints are here too.
@@ -295,6 +298,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.36**: much fuller **talking points**: the history and description of each place, and how to recognise each plant and animal, with a **photo** (also without coverage). More sources: iNaturalist, Barcelona Provincial Council and IGME. Press **Find points of interest** again on routes you already had.
 - **1.35**: **move routes between phone and computer** with a file: **Share → Whole route, to open in Fita**. The file and the **cloud** now also carry the start time, pace, stops and reviewed tricky passages.
 - **1.34**: **waypoints**: the code and name you set in the editor are now the same ones you see on the map and everywhere else, and the **code no longer disappears** when you change the name. If you use a code that already appears further on, the following ones move up one number. New: **Number in order**.
 - **1.33**: on the main map, if you move the map to look at the route, **it no longer jumps back to where you are**. In **Settings → Control** you choose whether it goes back only while navigating, always or never.

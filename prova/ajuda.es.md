@@ -234,15 +234,18 @@ Los tuyos se añaden en el **editor**, con la herramienta **Peligro**. Que la ap
 En el mapa son los **triángulos** (de lejos, puntos): **toca uno** y sale ahí mismo qué peligro es, su gravedad y dónde está. **Ver más** lo abre en Seguridad.
 
 ## Briefing y explicaciones
-paraules: briefing, explicaciones, explicar, guion, puntos de interés, lugares de interés, geología, fauna, flora, patrimonio, paisaje, historia, buscar información, explicacions, patrimoni, talking points, heritage, wildlife
+paraules: briefing, explicaciones, explicar, guion, puntos de interés, lugares de interés, geología, fauna, flora, patrimonio, paisaje, historia, buscar información, explicacions, patrimoni, talking points, heritage, wildlife, inaturalist, foto, fotos, photo, bolets, setas, mushrooms
 porta: vista:vguio
 En **Más → Briefing y explicaciones** preparas **qué explicarás y dónde**. Sale el mapa de la ruta con las explicaciones numeradas, en 2D o 3D, y debajo una cada vez: desliza o toca un número.
 
 - **Añadir una**: toca el lugar en el mapa. Elige el tema (geología, fauna, flora, patrimonio, paisaje u otros), pon un título y lo que explicarás y, si quieres, una pregunta para el grupo. Vuelve a tocar el mapa para mover el punto. **Proponme un texto** te rellena lo que dicen las fuentes de ese lugar.
 - **Buscar lugares de interés**: elige los temas y la app busca a lo largo del camino, en cualquier lugar del mundo. Las propuestas salen con el número vacío: **Añadir**, **Editar** o **Descartar**. Solo las que añades van a la ruta. Si vuelves a buscar, las que habías descartado o borrado de esos temas vuelven a salir.
-- **De dónde sale**: Wikipedia (tu idioma, el del país e inglés), Wikidata, OpenStreetMap, mapas geológicos de Macrostrat y especies observadas de GBIF. Se busca por las coordenadas del camino, no por el nombre de los puntos. Cada texto lleva la fuente: contrástalo antes de explicarlo.
+- **De dónde sale**: el artículo entero de Wikipedia (tu idioma, el del país e inglés), eligiendo qué es, la **historia** y **cómo es**; Wikidata (época, estilo, arquitecto, protección), OpenStreetMap, mapas geológicos de Macrostrat y especies vistas en **iNaturalist** y GBIF. En España, también los lugares de interés geológico del IGME, y en la provincia de Barcelona, los Mapas de Patrimonio Cultural de la Diputació. Se busca por las coordenadas del camino, no por el nombre de los puntos. Cada texto lleva la fuente: contrástalo antes de explicarlo.
+- **Fotos**: los lugares y las especies llevan una foto de ejemplo para reconocerlos, con el autor y la licencia. Tócala para verla grande. Las de las explicaciones que añades se guardan en el móvil y se ven **sin cobertura**. No todas tienen: solo se usan las de licencia abierta.
 - **Flora**: árboles, arbustos y flores que se han visto en la zona y a la altitud de la ruta. Los árboles y arbustos vistos junto al camino salen **en el mapa**; de las flores se dice cuáles, pero no dónde, para protegerlas. También te marca dónde el camino pasa **de la solana a la umbría**. En invierno hay menos flores.
 - **Fauna**: las especies más vistas en la zona. Ni la fauna ni las flores tienen lugar fijo; si quieres, **Ponerla en el mapa**.
+- **Todas de golpe**: en la lista, **Añadirlas todas** pone en la ruta las especies propuestas.
+- **Setas**: se dice cómo son y dónde viven, pero no si se pueden comer. Con una foto no basta para identificarlas.
 - Con la clave de Claude (Configuración), **Buscar también en la web** encuentra más lugares y **Redactar el texto** lo escribe para decirlo en voz alta, siempre con la fuente. Gasta saldo de tu clave.
 
 Lo que añades sale en el **mapa principal** (toca el icono y se lee allí mismo), en **Explicar** mientras navegas y en la **ficha del guía**, con mapa y lista. Se puede ocultar en **Mapas y capas → Explicaciones**. Las notas que tenías en los puntos de paso también están.
@@ -295,6 +298,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.36**: **Explicaciones** mucho más completas: historia y descripción de cada lugar, y cómo reconocer cada planta y cada animal, con **foto** (también sin cobertura). Más fuentes: iNaturalist, Diputació de Barcelona e IGME. Vuelve a pulsar **Buscar lugares de interés** en las rutas que ya tenías.
 - **1.35**: **pasar rutas entre el móvil y el ordenador** con un archivo: **Compartir → Ruta entera, para abrirla con Fita**. En el archivo y en la **nube** ahora van también la hora de salida, el ritmo, las paradas y los pasos delicados revisados.
 - **1.34**: **puntos de paso**: el código y el nombre que pones en el editor son los mismos que se ven en el mapa y en todas partes, y el **código ya no desaparece** al cambiar el nombre. Si pones un código que ya está más adelante, los siguientes corren un número. Nuevo: **Numerar en orden**.
 - **1.33**: en el mapa principal, si mueves el mapa para mirar la ruta, **ya no vuelve solo a donde estás**. En **Configuración → Control** eliges si quieres que vuelva solo navegando, siempre o nunca.
