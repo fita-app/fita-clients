@@ -217,15 +217,14 @@ img,svg,iframe,video{max-width:100%}
 #tiles img{max-width:none}#av-map img{max-width:none!important}
 .fil{display:inline-block;color:#fff;font-size:11.5px;font-weight:700;border-radius:6px;padding:2px 7px;margin:2px 4px 4px 0}
 .filintro{font-size:13px;line-height:1.45;border-left:4px solid;padding:4px 0 4px 8px;margin:6px 0}
-#sec-zona:has(#guio-zona:empty){display:none}
-#sec-tots:has(#guio-tots:empty):has(#flora:empty){display:none}
+#sec-zona:has(#guio-zona:empty):has(#flora:empty){display:none}
 </style>
 <script src="espai.js"></script>
 <script src="natiu.js"></script>
 <script src="i18n.js"></script>
 <script src="icones.js"></script>
 <link rel="preconnect" href="https://api.open-meteo.com" crossorigin><link rel="preconnect" href="https://api.rainviewer.com" crossorigin><link rel="preconnect" href="https://tilecache.rainviewer.com" crossorigin><link rel="preconnect" href="https://server.arcgisonline.com" crossorigin><link rel="preconnect" href="https://embed.windy.com" crossorigin><link rel="preconnect" href="https://static-m.meteo.cat" crossorigin>
-<link rel="stylesheet" href="fita.css?v=1798288642448">
+<link rel="stylesheet" href="fita.css?v=1798295487927">
 </head>
 <body>
 <div id="ft-splash" aria-hidden="true"><style>
@@ -256,7 +255,7 @@ img,svg,iframe,video{max-width:100%}
   <div class="marca"><h1>Fita <span>·</span> <i id="nom-ruta" style="font-style:normal">Rutes de senderisme</i></h1><small id="rellotge">--:--</small></div>
   <nav class="vistes">
     <button data-v="vruta" class="on"><b>🧭</b>Ruta</button>
-    <button data-v="vguio"><b>📖</b>Què explicarem?</button>
+    <button data-v="vguio"><b>📖</b>Briefing i explicacions</button>
     <button data-v="vmet"><b>⛅</b>Meteo</button>
     <button data-v="v112" class="e112"><b>✚</b>112</button>
     <button data-v="vlib"><b>📚</b>Rutes</button>
@@ -330,6 +329,7 @@ img,svg,iframe,video{max-width:100%}
       <label><input type="checkbox" id="c-osm" checked> Camins OSM <span class="lleg"><i style="border-color:#d0342c"></i>corriol <i style="border-color:#8b5a2b"></i>pista</span></label>
       <label><input type="checkbox" id="c-snd" checked> Senders homologats <span class="lleg"><i class="snd" style="border-color:#d4201f"></i>GR <i class="snd" style="border-color:#f2c200"></i>PR <i class="snd" style="border-color:#1e9e3a"></i>SL</span></label>
       <span class="nota" id="snd-estat"></span>
+      <label><input type="checkbox" id="c-explica" checked> Explicacions <span class="lleg">punts que has afegit</span></label>
       <label><input type="checkbox" id="c-perill" checked> Perills de seguretat <span class="lleg">⚠️ triangles al mapa</span></label>
  <details class="mapes"><summary>Mapes i capes (toca per triar)</summary><div id="c-mapes"></div></details>
       <label>Opacitat del mapa <input type="range" id="c-op" min="0" max="100" step="10" value="100"> <span id="c-opv">100 %</span></label>
@@ -387,40 +387,18 @@ img,svg,iframe,video{max-width:100%}
 </main>
 
 <main id="vguio" hidden>
-  <details class="card bri-cap" id="bri-cap"><summary><h2 style="display:inline">📣 Briefing <b>abans de començar a caminar · toca per obrir</b></h2></summary><div id="bri" class="bri" style="margin-top:8px"></div></details>
+  <div id="exp-seg" role="tablist"><button role="tab" data-tab="exp" aria-selected="true">Explicacions</button><button role="tab" data-tab="bri" aria-selected="false">Briefing</button></div>
+  <div id="exp"></div>
+  <div id="exp-bri" hidden>
+    <div id="bri" class="bri"></div>
+    <section class="card" id="sec-zona"><h2>La zona <b>informació d'interès</b></h2><div id="guio-zona" data-noi18n></div><div id="flora"></div></section>
+  </div>
   <section class="card guio" id="guio-ara">
     <h2><span id="guio-tag">Per explicar</span> <b id="guio-dist"></b></h2>
     <div class="nom2" id="guio-nom" data-noi18n></div>
-    <div id="guio-fil"></div>
-    <ul id="guio-punts" data-noi18n></ul>
-    <p class="preg" id="guio-preg"></p>
-  </section>
-
-  <section class="card" id="sec-notes">
-    <h2>Notes i info de cada punt <b>les teves anotacions</b></h2>
-    <div class="botons" style="margin-bottom:6px"><button class="btn s" id="np-tots">Buscar info al web de tots els punts</button><button class="btn s" id="np-xat">Fer-ho amb el xat de Claude (sense clau d'API)</button></div>
-    <div id="np-xat-box" hidden><p class="nota">1) <a href="https://claude.ai/new" target="_blank" rel="noopener">Obre el xat de Claude</a>, enganxa la petició i envia-la (cal tenir la cerca web activada). 2) Copia tota la resposta i enganxa-la aquí:</p>
-      <textarea id="np-xat-p" rows="4" hidden readonly style="width:100%;font:inherit;font-size:12px;border:1px solid #d9d3c6;border-radius:8px;padding:6px"></textarea>
-      <textarea id="np-xat-r" rows="5" placeholder="Enganxa aquí la resposta de Claude" style="width:100%;font:inherit;border:1px solid #d9d3c6;border-radius:8px;padding:8px"></textarea>
-      <div class="botons"><button class="btn t" id="np-xat-desa">Desar la info dels punts</button></div></div>
-    <pre class="log" id="np-log"></pre>
-    <div id="np-punts" data-noi18n></div>
-  </section>
-
-  <section class="card" id="sec-sense-guio" hidden>
-    <h2>Què hi ha a prop de cada punt <b>automàtic</b></h2>
-    <div id="wiki-punts" data-noi18n><p class="nota">Cal cobertura la primera vegada; després queda desat.</p></div>
-  </section>
-
-  <section class="card" id="sec-zona">
-    <h2>La zona <b>informació d'interès</b></h2>
-    <div id="guio-zona" data-noi18n></div>
-  </section>
-
-  <section class="card" id="sec-tots">
-    <h2>Guió de tots els punts <b>toca per obrir</b></h2>
-    <div id="guio-tots" data-noi18n></div>
-    <div id="flora"></div>
+    <div id="guio-fil" data-noi18n></div>
+    <p class="preg" id="guio-preg" data-noi18n></p>
+    <div id="guio-punts" data-noi18n></div>
   </section>
 </main>
 
@@ -616,6 +594,6 @@ img,svg,iframe,video{max-width:100%}
 </main>
 <script src="core.js"></script>
 <script>(()=>{const s=document.getElementById('sel-lang'); if(s&&window.LANGS){ s.innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}"${k===LANG?' selected':''}>${v}</option>`).join(''); s.onchange=()=>setLang(s.value); }})(); arrencaApp();</script>
-<script src="fita.js?v=1798288642448"></script>
+<script src="fita.js?v=1798295487927"></script>
 <div style="position:fixed;left:50%;transform:translateX(-50%);top:0;z-index:99999;background:#c0392b;color:#fff;font:700 11px system-ui;padding:2px 10px;border-radius:0 0 8px 8px;pointer-events:none">PROVA · editor-gris</div></body>
 </html>

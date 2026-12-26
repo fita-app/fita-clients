@@ -105,7 +105,7 @@ porta: vista:vedit
 Els punts de pas (P1, P2…) marquen llocs importants: colls, fonts, cruïlles, refugis. L'app en pot calcular d'automàtics en desar: cims, colls, fonts, «Abans de la pujada» (per beure, treure capa i agrupar), punts de descans i les **cruïlles complexes**, on és fàcil equivocar-se de camí i cal reagrupar el grup.
 - Per afegir-ne un a mà: a l'editor, **Punt de pas** i toca la ruta.
 - Per canviar-ne el nom, la icona o el codi, o treure'l: **⋯ → Punts de pas** a l'editor.
-- A **Més → Briefing i punts** tens el guió de cada punt per explicar al grup.
+- El que explicaràs pel camí es prepara a **Més → Briefing i explicacions**.
 
 A l'editor, a **Punts de pas**, també pots canviar el **codi** del punt (P1, P4c…): és el que surt al mapa, a l'horari i a les fitxes; les notes del punt el segueixen.
 ## Distància, temps i desnivell
@@ -243,6 +243,21 @@ Els teus s'afegeixen a l'**editor**, amb l'eina **Perill**. Que l'app no trobi r
 
 Al mapa són els **triangles** (de lluny, punts): **toca'n un** i surt allà mateix quin perill és, amb quina gravetat i on. **Veure'n més** l'obre a Seguretat.
 
+## Briefing i explicacions
+paraules: briefing, explicacions, explicar, guió, punts d'interès, llocs d'interès, geologia, fauna, flora, patrimoni, paisatge, història, buscar informació, explicaciones, patrimonio, talking points, heritage, wildlife
+porta: vista:vguio
+A **Més → Briefing i explicacions** prepares **què explicaràs i on**. Surt el mapa de la ruta amb les explicacions numerades, en 2D o 3D, i a sota una cada vegada: llisca o toca un número.
+
+- **Afegir-ne una**: toca el lloc al mapa. Tria el tema (geologia, fauna, flora, patrimoni, paisatge o altres), posa-hi un títol i el que explicaràs i, si vols, una pregunta per al grup. Torna a tocar el mapa per moure el punt. **Proposa'm un text** t'omple el que diuen les fonts d'aquell lloc.
+- **Buscar llocs d'interès**: tria els temes i l'app busca al llarg del camí, a qualsevol lloc del món. Les propostes surten amb el número buit: **Afegir**, **Editar** o **Descartar**. Només les que afegeixes van a la ruta.
+- **D'on surt**: Viquipèdia (el teu idioma, el del país i anglès), Wikidata, OpenStreetMap, mapes geològics de Macrostrat i espècies observades de GBIF. Es busca per les coordenades del camí, no pel nom dels punts. Cada text porta la font: contrasta'l abans d'explicar-lo.
+- **Fauna i flora**: són les espècies més observades a la zona en l'època de la sortida. No tenen lloc fix; si vols, **Posar-la al mapa**.
+- Amb la clau de Claude (Configuració), **Buscar també al web** troba més llocs i **Redactar el text** l'escriu per dir-lo en veu alta, sempre amb la font. Gasta saldo de la teva clau.
+
+El que afegeixes surt al **mapa principal** (toca la icona i es llegeix allà mateix), a **Explicar** mentre navegues i a la **fitxa del guia**, amb mapa i llista. Es pot amagar a **Mapes i capes → Explicacions**. Les notes que tenies als punts de pas també hi són.
+
+La pestanya **Briefing** és el guió d'abans de començar a caminar: presentació, on som, detalls de la ruta, material i normes del grup.
+
 ## Emergències i 112
 paraules: 112, emergència, sos, socors, accident, rescat, telèfon, coordenades, emergencia, rescate, emergency, rescue
 porta: vista:v112
@@ -286,7 +301,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
-- **1.30**: a l'**editor**, només el pla que edites porta color; els altres surten en gris i amb el seu nom; també pots posar **punts de pas als plans B i A+**, amb la seva hora. **Mapes i capes**, sense llistes repetides. Logo nou. Nou: **Els teus mapes**, per obrir mapes teus en MBTiles o PMTiles, també d'OpenStreetMap. Les dues barres d'**opacitat** són a la vista a **Mapes i capes**; «Més opcions» ja no hi és. Toca un **triangle de pas delicat** al mapa i t'explica el perill allà mateix. **3D a l'ordinador**: fletxes per girar i inclinar el mapa. Capa **Zones d'allaus** de l'ICGC al mapa principal, a l'editor i en 3D. **Seguretat amb mapa**: els perills que troba l'app surten numerats al mapa (2D i 3D) i els revises d'un en un; només els que acceptes van al mapa principal, al briefing i a la fitxa del guia. A l'**editor**, eina nova **Perill** per posar-hi els teus. **Fitxa del guia**: l'annex de passos delicats és ara un mapa amb els perills numerats i, a sota, la llista en el mateix ordre; els tracks es baixen amb un enllaç curt i ja no queda una pàgina quasi buida. **Visita guiada**: ensenya on són el Resum i l'Horari encara que el panell estigui amagat, i també Seguretat. La targeta de la ruta també es plega si l'abaixes a poc a poc. **Taula de trams**: toca un punt i el mapa hi va; queda marcat al mapa, al perfil i a la taula.
+- **1.30**: a l'**editor**, només el pla que edites porta color; els altres surten en gris i amb el seu nom; també pots posar **punts de pas als plans B i A+**, amb la seva hora. **Mapes i capes**, sense llistes repetides. Logo nou. Nou: **Els teus mapes**, per obrir mapes teus en MBTiles o PMTiles, també d'OpenStreetMap. Les dues barres d'**opacitat** són a la vista a **Mapes i capes**; «Més opcions» ja no hi és. Toca un **triangle de pas delicat** al mapa i t'explica el perill allà mateix. **3D a l'ordinador**: fletxes per girar i inclinar el mapa. Capa **Zones d'allaus** de l'ICGC al mapa principal, a l'editor i en 3D. **Seguretat amb mapa**: els perills que troba l'app surten numerats al mapa (2D i 3D) i els revises d'un en un; només els que acceptes van al mapa principal, al briefing i a la fitxa del guia. A l'**editor**, eina nova **Perill** per posar-hi els teus. **Fitxa del guia**: l'annex de passos delicats és ara un mapa amb els perills numerats i, a sota, la llista en el mateix ordre; els tracks es baixen amb un enllaç curt i ja no queda una pàgina quasi buida. **Visita guiada**: ensenya on són el Resum i l'Horari encara que el panell estigui amagat, i també Seguretat. La targeta de la ruta també es plega si l'abaixes a poc a poc. **Taula de trams**: toca un punt i el mapa hi va; queda marcat al mapa, al perfil i a la taula. **Briefing i explicacions**, pantalla nova: toca el mapa per posar el que explicaràs (geologia, fauna, flora, patrimoni, paisatge) i busca llocs d'interès al llarg de la ruta, a tot el món i en diverses fonts; el que afegeixes va al mapa, a la navegació i a la fitxa del guia.
 - **1.29**: en **3D**, noms de cims, colls, refugis i pobles drets sobre el relleu, i els dels punts de la ruta sempre llegibles. Navegant, la meteo dels punts es veu més gran i, si el punt següent no surt a la pantalla, a sota hi ha els tres propers. **Allaus**: si no hi ha butlletí per al dia de la sortida, es mostra el més proper, ben avisat.
 - **1.28**: **Editor nou**, amb la mateixa pantalla neta: una targeta amb les xifres, els plans i quatre eines (Dibuixar, Refer, Esborrar i Punt de pas), i la resta a **⋯**. **+** al mapa per dibuixar una ruta al lloc que mires. L'editor i el mapa compten igual el desnivell i el temps. **Pantalla neta**: amb la ruta oberta, una sola targeta a baix (perfil, plans i Navegar) que s'estira per veure horari, meteo, neu i fitxes, i només tres botons a la dreta. **Mapes i capes** nou, amb una mostra de cada mapa. **Pendents** per trams (30, 35, 40 i 45°) i **ruta pintada segons la inclinació**, també en 3D. **SOS** també navegant. Icones noves. La targeta es plega sola quan toques el mapa. Navegant, la **brúixola** a la dreta en lloc del botó «Seguir-me».
 - **1.28**: **mapa en 3D**: toca **3D** a la dreta del mapa i el mateix mapa es posa sobre el relleu, amb ruta o sense. Hi pots cercar, canviar de capes, tocar els plans A, B i A+ i **navegar**: el mapa et segueix i gira amb tu. També sense cobertura, amb els mapes descarregats.
