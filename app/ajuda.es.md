@@ -262,11 +262,14 @@ El nombre, el teléfono, la empresa y la titulación del guía se ponen una sola
 La **ficha técnica del guía** sale en PDF A4 de varias páginas, como una ficha hecha a mano: portada con logística, material y seguridad; para cada día, el plan A con horas límite y una columna para la hora real, el perfil, el mapa de los planes B con los puntos clave en UTM y las fichas de cada plan B; los planes A+; el plan C; la previsión del día (como en la pestaña Meteo), el hora a hora, la meteo sobre la ruta, los avisos meteorológicos de la zona, el mapa de frentes y los umbrales de decisión; la cobertura del 112; el boletín de aludes con el peligro principal y el secundario bien destacados (siempre que haya en la zona), y los anexos de reconocimiento y pasos delicados. Los tracks GPX van adjuntos dentro del PDF. Al final del formulario hay campos para la pernocta, los vehículos, cuándo se activan los B, los umbrales y el reconocimiento.
 
 ## Compartir una ruta (WhatsApp o GPX)
-paraules: compartir, enviar, exportar, gpx, descargar, pasar la ruta, whatsapp, compartir ruta, share, export, send
+paraules: compartir, enviar, exportar, gpx, descargar, pasar la ruta, whatsapp, compartir ruta, share, export, send, archivo de fita, json, pasar al móvil, pasar al ordenador, otro móvil
 porta: marca:m-comp
 Con la ruta abierta, toca **⋯** en la tarjeta de abajo → **Compartir** (en el ordenador, la tarjeta de arriba), y elige:
-- **💬 Mensaje para los clientes (WhatsApp)**: un mensaje con el día, la hora de encuentro y de empezar a caminar, el punto de encuentro, el aviso de llegar pronto porque el aparcamiento se llena, una meteo sencilla, el calzado y la ropa, el agua, la comida y los enlaces de la ficha y del track (si ya los has subido desde **Fichas**).
-- **🗺️ Track GPX**: elige qué compartes. **Plan A** (para el reloj GPS: Garmin, COROS, Suunto, Polar…), con los cruces de los planes B como puntos de paso; **un plan B o A+** solo; o **todos los planes juntos**, un track por plan, para Land, Wikiloc u OsmAnd. Los relojes y COROS juntan todos los tracks de un archivo en uno solo (y dibujan líneas rectas entre ellos): para seguirlo, comparte un solo plan.
+- **Mensaje para los clientes (WhatsApp)**: un mensaje con el día, la hora de encuentro y de empezar a caminar, el punto de encuentro, el aviso de llegar pronto porque el aparcamiento se llena, una meteo sencilla, el calzado y la ropa, el agua, la comida y los enlaces de la ficha y del track (si ya los has subido desde **Fichas**).
+- **Track GPX**: elige qué compartes. **Plan A** (para el reloj GPS: Garmin, COROS, Suunto, Polar…), con los cruces de los planes B como puntos de paso; **un plan B o A+** solo; o **todos los planes juntos**, un track por plan, para Land, Wikiloc u OsmAnd. Los relojes y COROS juntan todos los tracks de un archivo en uno solo (y dibujan líneas rectas entre ellos): para seguirlo, comparte un solo plan.
+- **Ruta entera, para abrirla con Fita**: un archivo `.fita.json` para pasar la ruta del móvil al ordenador o al revés, sin cuenta ni nube. Va todo: horarios, paradas, planes B, pasos delicados, explicaciones, notas y ficha.
+
+**Abrirla en el otro dispositivo**: envíate el archivo (WhatsApp, Drive, correo…). En Android, tócalo y elige **Fita**. En iPhone y en la web, **Rutas → + Nueva ruta → Abrir un archivo de Fita**. En el programa de Windows, **Fitxer → Obre una ruta o un GPX…** o arrástralo a la ventana; el archivo que crea **Fitxer → Desar** también se abre en el móvil. Si ya tienes esa ruta, Fita te pregunta si quieres sustituirla.
 
 ## Funcionar sin cobertura
 paraules: sin cobertura, offline, sin internet, sin conexión, descargar mapas, guardar mapas, sense cobertura, offline maps
@@ -292,6 +295,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.35**: **pasar rutas entre el móvil y el ordenador** con un archivo: **Compartir → Ruta entera, para abrirla con Fita**. En el archivo y en la **nube** ahora van también la hora de salida, el ritmo, las paradas y los pasos delicados revisados.
 - **1.34**: **puntos de paso**: el código y el nombre que pones en el editor son los mismos que se ven en el mapa y en todas partes, y el **código ya no desaparece** al cambiar el nombre. Si pones un código que ya está más adelante, los siguientes corren un número. Nuevo: **Numerar en orden**.
 - **1.33**: en el mapa principal, si mueves el mapa para mirar la ruta, **ya no vuelve solo a donde estás**. En **Configuración → Control** eliges si quieres que vuelva solo navegando, siempre o nunca.
 - **1.32**: **Buscar lugares de interés** otra vez ya no encuentra menos: vuelven a salir las que habías descartado o borrado, y se conserva lo que ya se había encontrado. **Idiomas**: los avisos de los planes B salen enteros en castellano, inglés, francés e italiano, y los nombres de los lugares ya no se traducen.

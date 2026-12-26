@@ -262,11 +262,14 @@ Il nome, il telefono, l'azienda e la qualifica della guida si inseriscono una so
 La **scheda tecnica della guida** esce in PDF A4 di più pagine, come una scheda fatta a mano: copertina con logistica, materiale e sicurezza; per ogni giorno, il piano A con ore limite e una colonna per l'ora reale, il profilo, la mappa dei piani B con i punti chiave in UTM e una scheda per ogni piano B; i piani A+; il piano C; la previsione del giorno (come nella scheda Meteo), l'ora per ora, il meteo sul percorso, le allerte meteo della zona, la mappa dei fronti e le soglie di decisione; la copertura del 112; il bollettino valanghe con il problema principale e quello secondario ben evidenziati (quando la zona ne ha uno) e gli allegati di ricognizione e passaggi delicati. Le tracce GPX sono allegate dentro il PDF. In fondo al modulo ci sono campi per il pernottamento, i veicoli, quando si attivano i B, le soglie e la ricognizione.
 
 ## Condividere un percorso (WhatsApp o GPX)
-paraules: condividere, inviare, esportare, gpx, scaricare, passare il percorso, whatsapp, compartir, exportar, share, export
+paraules: condividere, inviare, esportare, gpx, scaricare, passare il percorso, whatsapp, compartir, exportar, share, export, file di fita, json, passare al telefono, passare al computer, altro telefono
 porta: marca:m-comp
 Con il percorso aperto, tocca **⋯** sulla scheda in basso → **Condividi** (al computer, la scheda in alto), e scegli:
-- **💬 Messaggio per i clienti (WhatsApp)**: un messaggio con il giorno, l'ora di ritrovo e di partenza a piedi, il punto di ritrovo, l'avviso di arrivare presto perché il parcheggio si riempie, un meteo semplice, calzature e abbigliamento, acqua, cibo e i link della scheda e della traccia (se li hai già caricati da **Schede**).
-- **🗺️ Traccia GPX**: scegli cosa condividere. **Piano A** (per l'orologio GPS: Garmin, COROS, Suunto, Polar…), con i bivi dei piani B come punti di passaggio; **un solo piano B o A+**; oppure **tutti i piani insieme**, una traccia per piano, per Land, Wikiloc o OsmAnd. Gli orologi e COROS uniscono tutte le tracce di un file in una sola (e tracciano linee rette tra loro): per seguirla, condividi un solo piano.
+- **Messaggio per i clienti (WhatsApp)**: un messaggio con il giorno, l'ora di ritrovo e di partenza a piedi, il punto di ritrovo, l'avviso di arrivare presto perché il parcheggio si riempie, un meteo semplice, calzature e abbigliamento, acqua, cibo e i link della scheda e della traccia (se li hai già caricati da **Schede**).
+- **Traccia GPX**: scegli cosa condividere. **Piano A** (per l'orologio GPS: Garmin, COROS, Suunto, Polar…), con i bivi dei piani B come punti di passaggio; **un solo piano B o A+**; oppure **tutti i piani insieme**, una traccia per piano, per Land, Wikiloc o OsmAnd. Gli orologi e COROS uniscono tutte le tracce di un file in una sola (e tracciano linee rette tra loro): per seguirla, condividi un solo piano.
+- **Percorso completo, da aprire con Fita**: un file `.fita.json` per passare il percorso dal telefono al computer o viceversa, senza account né cloud. C'è tutto: orari, soste, piani B, passaggi delicati, spiegazioni, note e scheda.
+
+**Aprirlo sull'altro dispositivo**: inviati il file (WhatsApp, Drive, email…). Su Android, toccalo e scegli **Fita**. Su iPhone e sul web, **Percorsi → + Nuovo percorso → Aprire un file di Fita**. Nel programma Windows, **Fitxer → Obre una ruta o un GPX…** o trascinalo sulla finestra; il file creato da **Fitxer → Desar** si apre anche sul telefono. Se hai già quel percorso, Fita ti chiede se vuoi sostituirlo.
 
 ## Funzionare senza copertura
 paraules: senza copertura, offline, senza internet, senza connessione, scaricare mappe, salvare mappe, sin cobertura, sense cobertura, offline maps
@@ -292,6 +295,7 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.35**: **passare percorsi tra telefono e computer** con un file: **Condividi → Percorso completo, da aprire con Fita**. Nel file e nel **cloud** ora ci sono anche l'ora di partenza, il ritmo, le soste e i passaggi delicati rivisti.
 - **1.34**: **punti di passaggio**: il codice e il nome che metti nell'editor sono gli stessi che si vedono sulla mappa e ovunque, e il **codice non sparisce più** quando cambi il nome. Se metti un codice che c'è già più avanti, i successivi avanzano di un numero. Nuovo: **Numerare in ordine**.
 - **1.33**: sulla mappa principale, se sposti la mappa per guardare il percorso, **non torna più da sola dove sei**. In **Impostazioni → Controllo** scegli se deve tornarci solo durante la navigazione, sempre o mai.
 - **1.32**: **Cerca luoghi d'interesse** una seconda volta non ne trova più di meno: tornano quelle che avevi scartato o eliminato, e si conserva ciò che era già stato trovato. **Lingue**: gli avvisi dei piani B sono completi in spagnolo, inglese, francese e italiano, e i nomi dei luoghi non si traducono più.

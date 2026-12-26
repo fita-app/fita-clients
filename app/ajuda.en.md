@@ -262,11 +262,14 @@ The guide's name, phone, company and qualification are entered once in **Setting
 The **guide's technical sheet** comes out as a multi-page A4 PDF, like a hand-made sheet: a cover with logistics, kit and safety; for each day, plan A with cut-off times and a column for the actual time, the profile, the plan B map with key points in UTM and a card for each plan B; the A+ plans; plan C; the day's forecast (as in the Weather tab), hour by hour, the weather on the route, the area's weather warnings, the fronts map and decision thresholds; 112 coverage; the avalanche bulletin with the main and secondary problems clearly highlighted (whenever the area has one), and annexes for reconnaissance and delicate sections. The GPX tracks are attached inside the PDF. At the end of the form there are fields for the overnight stay, vehicles, when the Bs apply, thresholds and reconnaissance.
 
 ## Share a route (WhatsApp or GPX)
-paraules: share, send, export, gpx, download, pass on the route, whatsapp, share route, compartir, exportar
+paraules: share, send, export, gpx, download, pass on the route, whatsapp, share route, compartir, exportar, fita file, json, move to phone, move to computer, another phone
 porta: marca:m-comp
 With the route open, tap **⋯** on the card at the bottom → **Share** (on a computer, the card at the top), and choose:
-- **💬 Message for clients (WhatsApp)**: a message with the day, meeting and start time, meeting point, a reminder to arrive early because the car park fills up, a simple forecast, footwear and clothing, water, food and the links to the sheet and the track (if you have already uploaded them from **Sheets**).
-- **🗺️ GPX track**: choose what to share. **Plan A** (for the GPS watch: Garmin, COROS, Suunto, Polar…), with the plan B junctions as waypoints; **a single plan B or A+**; or **all plans together**, one track per plan, for Land, Wikiloc or OsmAnd. Watches and COROS merge all the tracks in a file into one (and draw straight lines between them): to follow it, share a single plan.
+- **Message for clients (WhatsApp)**: a message with the day, meeting and start time, meeting point, a reminder to arrive early because the car park fills up, a simple forecast, footwear and clothing, water, food and the links to the sheet and the track (if you have already uploaded them from **Sheets**).
+- **GPX track**: choose what to share. **Plan A** (for the GPS watch: Garmin, COROS, Suunto, Polar…), with the plan B junctions as waypoints; **a single plan B or A+**; or **all plans together**, one track per plan, for Land, Wikiloc or OsmAnd. Watches and COROS merge all the tracks in a file into one (and draw straight lines between them): to follow it, share a single plan.
+- **Whole route, to open in Fita**: a `.fita.json` file to move the route from the phone to the computer or the other way round, with no account or cloud. Everything goes with it: timings, stops, plan Bs, tricky passages, talking points, notes and sheet.
+
+**Opening it on the other device**: send yourself the file (WhatsApp, Drive, email…). On Android, tap it and choose **Fita**. On iPhone and the web, **Routes → + New route → Open a Fita file**. In the Windows program, **Fitxer → Obre una ruta o un GPX…** or drag it onto the window; the file made by **Fitxer → Desar** also opens on the phone. If you already have that route, Fita asks whether to replace it.
 
 ## Working without signal
 paraules: no signal, offline, no internet, no connection, download maps, save maps, offline maps, sin cobertura, sense cobertura
@@ -292,6 +295,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.35**: **move routes between phone and computer** with a file: **Share → Whole route, to open in Fita**. The file and the **cloud** now also carry the start time, pace, stops and reviewed tricky passages.
 - **1.34**: **waypoints**: the code and name you set in the editor are now the same ones you see on the map and everywhere else, and the **code no longer disappears** when you change the name. If you use a code that already appears further on, the following ones move up one number. New: **Number in order**.
 - **1.33**: on the main map, if you move the map to look at the route, **it no longer jumps back to where you are**. In **Settings → Control** you choose whether it goes back only while navigating, always or never.
 - **1.32**: **Find points of interest** no longer finds fewer the second time: the ones you had discarded or deleted come back, and what was already found is kept. **Languages**: plan B alerts are now complete in Spanish, English, French and Italian, and place names are no longer translated.

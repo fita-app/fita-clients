@@ -895,3 +895,6 @@ body.ft-gran.ft-exp #exp-seg{position:static;margin:4px 0 8px!important;box-shad
 .sg-pas u{display:flex;transform:scaleX(-1);text-decoration:none}
 .ft-tvb{outline:3px solid #f5a623!important;outline-offset:2px}
 #guio-ara .nom2{font-family:Inter,system-ui,sans-serif;font-size:18px}
+
+/* compartir la ruta */
+#m-compm{left:50%;bottom:calc(90px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(92vw,370px)}#m-compm small{display:block;margin-top:3px;font:400 13px/1.4 Inter,system-ui,sans-serif;color:#5b6660}#m-compm .nota{margin:2px 14px 8px}#m-compm .nota:empty{display:none}
