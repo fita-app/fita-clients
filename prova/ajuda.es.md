@@ -97,7 +97,7 @@ Los puntos de paso (P1, P2…) marcan lugares importantes: collados, fuentes, cr
 - Para cambiar su nombre, icono o código, o quitarlo: **⋯ → Puntos de paso** en el editor.
 - Lo que explicarás por el camino se prepara en **Más → Briefing y explicaciones**.
 
-En el editor, en **Puntos de paso**, también puedes cambiar el **código** del punto (P1, P4c…): es el que sale en el mapa, en el horario y en las fichas; las notas del punto lo siguen.
+En el editor, en **Puntos de paso**, también puedes cambiar el **código** del punto (P1, P4c…): es el que sale en el mapa, en el horario y en las fichas; las notas del punto lo siguen. El código y el nombre también se pueden cambiar tocando el icono del punto. Si el código nuevo ya es de un punto de más adelante, ese y los siguientes **corren un número**. **Numerar en orden** los vuelve a poner P1, P2, P3… de arriba abajo.
 ## Distancia, tiempo y desnivel
 paraules: distancia, tiempo, horas, duración, desnivel, subida, bajada, kilómetros, km, cuánto falta, hecho hasta ahora, perfil, distància, temps, desnivell, time, elevation, distance, profile
 porta: pestanya:final
@@ -292,6 +292,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.34**: **puntos de paso**: el código y el nombre que pones en el editor son los mismos que se ven en el mapa y en todas partes, y el **código ya no desaparece** al cambiar el nombre. Si pones un código que ya está más adelante, los siguientes corren un número. Nuevo: **Numerar en orden**.
 - **1.33**: en el mapa principal, si mueves el mapa para mirar la ruta, **ya no vuelve solo a donde estás**. En **Configuración → Control** eliges si quieres que vuelva solo navegando, siempre o nunca.
 - **1.32**: **Buscar lugares de interés** otra vez ya no encuentra menos: vuelven a salir las que habías descartado o borrado, y se conserva lo que ya se había encontrado. **Idiomas**: los avisos de los planes B salen enteros en castellano, inglés, francés e italiano, y los nombres de los lugares ya no se traducen.
 - **1.31**: **Flora** en «Buscar lugares de interés»: ahora encuentra árboles, arbustos y flores de la ruta en todo el mundo, también en alta montaña. Los árboles y arbustos vistos junto al camino salen en el mapa, y se marca dónde pasas de la solana a la umbría.

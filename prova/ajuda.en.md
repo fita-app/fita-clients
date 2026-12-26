@@ -97,7 +97,7 @@ Waypoints (P1, P2…) mark important places: cols, springs, junctions, huts. The
 - To change its name, icon or code, or remove it: **⋯ → Waypoints** in the editor.
 - What you will explain along the way is prepared in **More → Briefing and talking points**.
 
-In the editor, under **Waypoints**, you can also change the point's **code** (P1, P4c…): it's what appears on the map, in the schedule and on the sheets; the point's notes follow it.
+In the editor, under **Waypoints**, you can also change the point's **code** (P1, P4c…): it's what appears on the map, in the schedule and on the sheets; the point's notes follow it. You can also change the code and the name by tapping the point's icon. If the new code already belongs to a later point, that one and the ones after it **move up one number**. **Number in order** sets them back to P1, P2, P3… from top to bottom.
 ## Distance, time and elevation
 paraules: distance, time, hours, duration, elevation, ascent, descent, climb, kilometres, km, how far, how long left, done so far, profile, distancia, tiempo, desnivel, distància, temps, desnivell
 porta: pestanya:final
@@ -292,6 +292,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.34**: **waypoints**: the code and name you set in the editor are now the same ones you see on the map and everywhere else, and the **code no longer disappears** when you change the name. If you use a code that already appears further on, the following ones move up one number. New: **Number in order**.
 - **1.33**: on the main map, if you move the map to look at the route, **it no longer jumps back to where you are**. In **Settings → Control** you choose whether it goes back only while navigating, always or never.
 - **1.32**: **Find points of interest** no longer finds fewer the second time: the ones you had discarded or deleted come back, and what was already found is kept. **Languages**: plan B alerts are now complete in Spanish, English, French and Italian, and place names are no longer translated.
 - **1.31**: **Plants** in “Find points of interest”: it now finds the trees, shrubs and flowers of your route anywhere in the world, high mountains included. Trees and shrubs seen right by the trail appear on the map, and it marks where you go from the sunny side to the shady side.

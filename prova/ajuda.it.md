@@ -97,7 +97,7 @@ I punti di passaggio (P1, P2…) segnano i luoghi importanti: colli, sorgenti, i
 - Per cambiarne il nome, l'icona o il codice, o toglierlo: **⋯ → Punti di passaggio** nell'editor.
 - Ciò che spiegherai lungo il cammino si prepara in **Altro → Briefing e spiegazioni**.
 
-Nell'editor, in **Punti di passaggio**, puoi anche cambiare il **codice** del punto (P1, P4c…): è quello che appare sulla mappa, nell'orario e nelle schede; le note del punto lo seguono.
+Nell'editor, in **Punti di passaggio**, puoi anche cambiare il **codice** del punto (P1, P4c…): è quello che appare sulla mappa, nell'orario e nelle schede; le note del punto lo seguono. Codice e nome si possono cambiare anche toccando l'icona del punto. Se il nuovo codice è già di un punto più avanti, quello e i successivi **avanzano di un numero**. **Numerare in ordine** li rimette P1, P2, P3… dall'alto in basso.
 ## Distanza, tempo e dislivello
 paraules: distanza, tempo, ore, durata, dislivello, salita, discesa, chilometri, km, quanto manca, fatto finora, profilo, distancia, tiempo, desnivel, time, elevation
 porta: pestanya:final
@@ -292,6 +292,7 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.34**: **punti di passaggio**: il codice e il nome che metti nell'editor sono gli stessi che si vedono sulla mappa e ovunque, e il **codice non sparisce più** quando cambi il nome. Se metti un codice che c'è già più avanti, i successivi avanzano di un numero. Nuovo: **Numerare in ordine**.
 - **1.33**: sulla mappa principale, se sposti la mappa per guardare il percorso, **non torna più da sola dove sei**. In **Impostazioni → Controllo** scegli se deve tornarci solo durante la navigazione, sempre o mai.
 - **1.32**: **Cerca luoghi d'interesse** una seconda volta non ne trova più di meno: tornano quelle che avevi scartato o eliminato, e si conserva ciò che era già stato trovato. **Lingue**: gli avvisi dei piani B sono completi in spagnolo, inglese, francese e italiano, e i nomi dei luoghi non si traducono più.
 - **1.31**: **Flora** in «Cerca luoghi d'interesse»: ora trova alberi, arbusti e fiori del percorso in tutto il mondo, anche in alta montagna. Gli alberi e gli arbusti visti accanto al sentiero compaiono sulla mappa, e si segna dove passi dal versante soleggiato a quello in ombra.
