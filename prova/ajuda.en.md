@@ -15,35 +15,35 @@ To take a tour of the main buttons, tap «Take me there» and the guided tour wi
 paraules: search, find, search box, peak, summit, village, town, mountain, place, area, go to, buscar, cercar, cim, poble
 porta: cerca
 On the main map, type the name in the search box at the top (for example «Pedraforca» or «Montserrat»). Peaks and massifs come first, then villages.
-Tap a result and the map goes there. In the route editor there is also the **🔍 Find place** button, in the right-hand column.
+Tap a result and the map goes there. In the route editor there is also the magnifying glass, on the right.
 
 ## Create a new route
 paraules: create, new, make a route, draw, plot, plan, new route, crear, nova, dibuixar
 porta: nova
-1. Open **Routes** (at the bottom) and tap **+ New route** → **Draw a new route**. (If you have no routes yet, the button is also on the map.)
-2. Find the place with **🔍 Find place** or move the map to the area.
-3. Open **Tools** (on the left) and choose **Start 🟢** or **Goal 🏁**.
-4. Tap the map to add points. With **Fast-track ⚡** the route follows the paths by itself; with **By hand ✍️** it draws straight lines between points.
-5. When you're done, tap **Save**. The app works out times, elevation, waypoints and, if you ticked it, plan Bs.
-You can also start by loading a GPX with **📂 Load GPX**.
+1. On the map, with no route open, search for the place (e.g. “Aneto”) and tap **+** → **Draw a route here**: the editor opens right there. It is also in **Routes → + New route**.
+2. In the editor, the magnifying glass on the right finds another place; you can also move the map.
+3. With **Draw**, choose whether you begin **From the start** or **From the summit** (first tap where you want to get to, then where you set off).
+4. Tap the map to add points. With **On paths** the route follows the paths by itself; tap that button to switch to **By hand**, which draws straight lines between points.
+5. When you're done, tap **Save** and give it a name. The app works out times, elevation, waypoints and plan Bs (if you don't want them, untick it under **⋯ → Name, date and times**).
+You can also start by loading a GPX with **+ New route → Load a GPX**.
 
-**Load waypoints** (GPX, KML or WPT from TwoNav/CompeGPS and OziExplorer, for example the points a client sends you): **+ New route → 📍 Load waypoints**, or in the editor **Tools → 📍 Load waypoints**. On the computer you can also drag the file onto the map (if it only has waypoints). They appear as named markers: tap **🔗 Connect them automatically** (the route goes through them in file order, along the paths) or tap them one by one yourself (the route goes exactly there). When saving, the waypoints the route goes through become waypoints of the route with their name; the rest stay as points of interest on the map. You can rename or remove them in **Waypoints → Loaded waypoints**.
+**Load waypoints** (GPX, KML or WPT from TwoNav/CompeGPS and OziExplorer, for example the points a client sends you): **+ New route → 📍 Load waypoints**, or in the editor **⋯ → Load waypoints**. On the computer you can also drag the file onto the map (if it only has waypoints). They appear as named markers: tap **Connect them automatically** (the route goes through them in file order, along the paths) or tap them one by one yourself (the route goes exactly there). When saving, the waypoints the route goes through become waypoints of the route with their name; the rest stay as points of interest on the map. You can rename or remove them in **Waypoints → Loaded waypoints**.
 
 **From another app on the phone**: on a GPX, WPT or KML file (downloads, WhatsApp, email…), tap **Open with…** or **Share** and choose **Fita**: a track opens as a route; a file with only waypoints loads them in the editor to connect them.
 ## Load a GPX (for example from Wikiloc)
 paraules: gpx, import, load, track, file, wikiloc, kml, download route, open file, cargar, carregar, importar
 porta: gpx
-1. In **Routes**, tap **+ New route** → **Load a GPX** (or **📂 Load GPX** in the editor).
+1. In **Routes**, tap **+ New route** → **Load a GPX** (or **⋯ → Load a GPX** in the editor).
 2. Choose the GPX file on your phone or computer.
 3. A menu lets you choose what the app should do: import the GPX's own points, work out automatic waypoints, work out plan Bs and calculate the elevation with the terrain model.
 4. Tap **Create** and the route is saved in **Routes**.
-In the editor, **📂 Load GPX** adds the track to the route you are editing (in an empty day or as a new day).
+In the editor, **⋯ → Load a GPX** adds the track to the route you are editing (in an empty day or as a new day).
 
 ## Find routes made by others (Wikiloc)
 paraules: wikiloc, find routes, similar routes, ideas, other routes, search routes, buscar rutas, buscar rutes
 porta: vista:vedit
-In the editor, the **🔎 Find routes** button opens Wikiloc on the area you see on the map (it first confirms which area). Each result in the editor's search box also has **🔎 Routes here**.
-When you find a route, download its GPX and come back to Fita with **📂 Load GPX**.
+In the editor, **⋯ → Find routes on Wikiloc** opens Wikiloc on the area you see on the map (it first confirms which area). Each result in the editor's search box also has **🔎 Routes here**.
+When you find a route, download its GPX and come back to Fita with **+ New route → Load a GPX**.
 
 ## Open, switch or delete my routes
 paraules: routes, my routes, open, switch route, change route, list, delete, remove, rutas, rutes, esborrar, borrar
@@ -57,39 +57,43 @@ In **📚 Routes** (at the bottom) are all your routes.
 paraules: edit, modify, change, correct, fix, move points, editar, modificar
 porta: vista:vedit
 With the route open, tap **⋯** on the card at the bottom → **Edit the route**. On a computer, tap the card at the top.
-- **Tools**: add section, start, goal, redo section, waypoint, delete point or section, start again.
-- **Plan A / plan Bs**: choose what you are editing with the plan button (on the left).
-- **Fast-track ⚡ / By hand ✍️**: follow the paths or draw straight lines. Under «Which path it looks for» you choose whether Fast-track takes the **shortest** path (default: the quickest, preferring waymarked GR, PR and SL trails, the ones everyone uses) or the **gentlest** (avoids steep slopes even if it is longer).
-- **↶** undoes the last change; **Discard** leaves it as it was; **Save** saves it and recalculates everything.
+At the bottom there is a card with the km, elevation and time of what you are editing, the plans and four tools. Below them it always says what to tap:
+- **Draw**: extends the route **at the end** or **at the start**. **On paths** follows the paths by itself; **By hand** draws straight lines.
+- **Redraw**: changes a section. Tap where it starts, where it ends and where it should go; when finished, **Done**.
+- **Delete**: one point, a section or the whole route.
+- **Waypoint**: tap the route where you want it and name it.
+- **A, B1, B2…**: choose which plan you are editing; **+** adds one (plan B or A+). On a plan B, **Name and type** changes its details.
+- **⋯** (or pull the card up) opens the rest: name, date and times, days and nights, waypoints, colour, reverse direction, GPX, waypoint files and similar routes. Under **Path to look for** you choose the **shorter** one (default: the quickest, preferring waymarked GR, PR and SL trails, the ones everyone uses) or the **gentler** one (avoids steep slopes even if it is longer).
+- **↶** undoes the last change and **Save** saves it and recalculates everything. If you leave with **←** without saving, it asks whether to save or discard the changes.
 
 ## Split a route into several days
 paraules: days, split, divide, stages, traverse, two days, several days, multi day, dividir, dies, días
 porta: vista:vedit
-1. In the editor, below the date, there is the **Days** box with one card per day (km, elevation and hours).
-2. **✨ Suggest**: choose how many days and Fita splits the route into days of similar hours; if there is a hut near the end of a day, the night goes there.
+1. In the editor, tap **⋯ → Days and nights**: there is one card per day (km, elevation and hours).
+2. **Suggest**: choose how many days and Fita splits the route into days of similar hours; if there is a hut near the end of a day, the night goes there.
 3. Or **Add a night** and tap the spot on the route where you sleep: a tent is placed there.
 4. **Drag a tent** along the route to move it (while dragging you see each day's km and hours). **Tap it** to name it (hut, campsite…) or remove it.
 5. Tap a card to edit that day and save. It works the same for a new route and an existing one.
-   To shorten a trek, tap the day and **🗑️ Remove day**: that day and its route are deleted. To join days, **🔗 Join with day…** (or **🔗 All in one day**); removing a tent does the same.
+   To shorten a trek, tap the day and **Remove day**: that day and its route are deleted. To join days, **Join with day…** (or **All in one day**); removing a tent does the same.
 6. On the map, tap another day's line to pick it. Outside the editor, the day buttons (Day 1, Day 2…) are below the route card. The map shows all days (the others dotted) and the tents. In **Schedule**, the **Trek summary** gives each day's start, expected arrival, km and where you sleep, with a warning if you arrive late or after dark; tap one to plan that day (each day has its own start and target time). Today's day is picked automatically from the date.
 
 ## Line colours
 paraules: colours, colors, colour, palette, change colour, plan A, plan B, A+, colors, colores, couleur, colore
 porta: vista:vedit
-In the editor, the **Colour** button on the left bar (the coloured dot) opens a menu with the colour of the plan you are editing: **plan A** (in a trek, that day's), **plan Bs** or **plan A+s**. Tap a colour or **＋** to pick any other; **↺ Usual colour** puts it back.
+In the editor, **⋯ → Colour** opens a menu with the colour of the plan you are editing: **plan A** (in a trek, that day's), **plan Bs** or **plan A+s**. Tap a colour or **＋** to pick any other; **Usual colour** puts it back.
 The colours apply to all routes: the map, the editor, navigation and the map in the route sheets.
 
 ## Reverse the route direction
 paraules: reverse, backwards, opposite direction, turn around, invert, invertir
 porta: vista:vedit
-In the editor, with **Plan A** selected, open **Tools** and tap **⇄ Reverse the route direction**. Then save so that times and elevation are recalculated.
+In the editor, with **plan A** selected, tap **⋯ → Reverse direction**. Then save so that times and elevation are recalculated.
 
 ## Waypoints
 paraules: waypoints, points, springs, cols, passes, peaks, point names, add point, punts de pas, puntos de paso
 porta: vista:vedit
 Waypoints (P1, P2…) mark important places: cols, springs, junctions, huts. The app can work out automatic ones when you save: peaks, cols, springs, «Before the climb» (to drink, take off a layer and regroup), rest stops and **complex junctions**, where it is easy to take the wrong path and the group must be regrouped.
-- To add one by hand: **Tools → 📌 Waypoint** and tap the map.
-- To change its name or notes: the editor's **🚩 Waypoints** button.
+- To add one by hand: in the editor, **Waypoint** and tap the route.
+- To change its name, icon or code, or remove it: **⋯ → Waypoints** in the editor.
 - In **More → Briefing and points** you have the script for each point to explain to the group.
 
 In the editor, under **Waypoints**, you can also change the point's **code** (P1, P4c…): it's what appears on the map, in the schedule and on the sheets; the point's notes follow it.
@@ -244,7 +248,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
-- **1.29**: **cleaner screen**: with a route open, a single card at the bottom (profile, plans and Navigate) that you pull up for schedule, weather, snow and sheets, and only three buttons on the right. New **Maps and layers**, with a sample of each map. **Slopes** by bands (30, 35, 40 and 45°) and **route coloured by steepness**, also in 3D. **SOS** while navigating too. New icons.
+- **1.29**: **New editor**, with the same clean screen: a card with the figures, the plans and four tools (Draw, Redraw, Delete and Waypoint), and the rest under **⋯**. **Redraw** also follows the paths. **+** on the map to draw a route at the place you are looking at. The editor and the map now count elevation and time the same way. **Cleaner screen**: with a route open, a single card at the bottom (profile, plans and Navigate) that you pull up for schedule, weather, snow and sheets, and only three buttons on the right. New **Maps and layers**, with a sample of each map. **Slopes** by bands (30, 35, 40 and 45°) and **route coloured by steepness**, also in 3D. **SOS** while navigating too. New icons.
 - **1.28**: **3D map**: tap **3D** on the right of the map and the same map is laid over the terrain, with or without a route. You can search, change layers, tap plans A, B and A+ and **navigate**: the map follows you and turns with you. Also offline, with downloaded maps.
 - **1.27**: on the avalanche map, on a multi-day trek, you can pick the day (Day 1, Day 2…) to see whether each day's route crosses avalanche terrain.
 - **1.26**: **🥾 Paths and difficulty** in the schedule: SAC grade of each section, waymarked trails and a warning about unmarked paths (also in the route sheets); option to adjust time by difficulty. In Weather along your way, the freezing level and snow depth at each point. In the editor, if «the gentlest» takes too long a detour, the shortest path is used and you are told.
@@ -252,7 +256,7 @@ porta:
 - **1.24**: in the **More** menu, **Settings** is next to Activities; where a plan B runs along plan A's path, tap twice to pick the plan B.
 - **1.23**: the map no longer cuts off at the edges (you can go round the world); with no route, the map opens showing the whole Iberian Peninsula; the map scale also works when zoomed out. After going round the world, each area's map is picked correctly.
 - **1.22**: the map no longer goes blank outside the area of the chosen map (e.g. ICGC at Aneto): the recommended map for that area is used automatically; Catalonia, Andorra, Aragon and Roussillon are told apart better at the borders.
-- **1.21**: splitting into days is easier: **Days** box in the editor with one card per day, **✨ Suggest** (splits the route into the number of days you choose, with similar hours and looking for huts) and **tents** on the map that you can drag, name or remove. In **Schedule**, a **Trek summary** with each day's times; days are picked below the route card and today's day is picked automatically. On the map, the walked section turns grey; tap another day's line to pick it; **🗑️ Remove day** shortens a trek and **🔗 Join** merges days. In the editor, the **Colour** button changes the colour of the plan you are editing (plan A, plan Bs, A+s or the day).
+- **1.21**: splitting into days is easier: **Days** box in the editor with one card per day, **Suggest** (splits the route into the number of days you choose, with similar hours and looking for huts) and **tents** on the map that you can drag, name or remove. In **Schedule**, a **Trek summary** with each day's times; days are picked below the route card and today's day is picked automatically. On the map, the walked section turns grey; tap another day's line to pick it; **Remove day** shortens a trek and **Join** merges days. In the editor, the **Colour** button changes the colour of the plan you are editing (plan A, plan Bs, A+s or the day).
 - **1.20**: the Claude features use **Sonnet 5.6** and **Opus 5.6** (anyone on version 5.5 moves automatically), with more accurate web search. If the reply is cut off or a point is missing, the app now tells you. In the **cloud**, very large routes and tracks now download in full.
 - **1.19**: **I do the whole route and arrive on time** always works out the pace needed to arrive at the time set (before, if you didn't change the arrival time, it used the hiking pace or yours); it warns if the time isn't possible. The average pace needed is shown in the option itself and on the route card.
 - **1.18**: the editor is much smoother when dragging the map with many paths and trails loaded.

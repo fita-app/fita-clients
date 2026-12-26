@@ -15,35 +15,35 @@ Per fare un giro tra i pulsanti principali, tocca «Portami lì» e partirà il 
 paraules: cercare, ricerca, cima, vetta, picco, paese, montagna, luogo, zona, andare a, buscar, cercar, search, place, peak
 porta: cerca
 Sulla mappa principale, scrivi il nome nella casella di ricerca in alto (per esempio «Pedraforca» o «Montserrat»). Escono prima le cime e i massicci, poi i paesi.
-Tocca un risultato e la mappa ci va. Nell'editor dei percorsi c'è anche il pulsante **🔍 Cerca luogo**, nella colonna a destra.
+Tocca un risultato e la mappa ci va. Nell'editor dei percorsi c'è anche la lente, a destra.
 
 ## Creare un nuovo percorso
 paraules: creare, nuovo, nuova, fare un percorso, disegnare, tracciare, pianificare, escursione, crear, nova, new route, draw
 porta: nova
-1. Apri **Percorsi** (in basso) e tocca **+ Nuovo percorso** → **Disegnare un nuovo percorso**. (Se non hai ancora nessun percorso, il pulsante è anche sulla mappa.)
-2. Cerca il luogo con **🔍 Cerca luogo** o sposta la mappa fino alla zona.
-3. Apri **Strumenti** (a sinistra) e scegli **Partenza 🟢** o **Obiettivo 🏁**.
-4. Tocca la mappa per aggiungere punti. Con **Fast-track ⚡** il percorso segue i sentieri da solo; con **A mano ✍️** traccia linee rette tra i punti.
-5. Quando hai finito, tocca **Salva**. L'app calcola tempi, dislivello, punti di passaggio e, se l'hai spuntato, piani B.
-Puoi anche iniziare caricando un GPX con **📂 Carica GPX**.
+1. Sulla mappa, senza nessun percorso aperto, cerca il luogo (es. «Aneto») e tocca **+** → **Disegnare un percorso qui**: l'editor si apre proprio lì. È anche in **Percorsi → + Nuovo percorso**.
+2. Nell'editor, la lente a destra cerca un altro luogo; puoi anche spostare la mappa.
+3. Con **Disegna**, scegli se iniziare **Dalla partenza** o **Dalla cima** (prima tocchi dove vuoi arrivare e poi da dove parti).
+4. Tocca la mappa per aggiungere punti. Con **Sui sentieri** il percorso segue i sentieri da solo; tocca quel pulsante per passare a **A mano**, che traccia linee rette tra i punti.
+5. Quando hai finito, tocca **Salva** e dagli un nome. L'app calcola tempi, dislivello, punti di passaggio e piani B (se non li vuoi, togli la spunta in **⋯ → Nome, data e orari**).
+Puoi anche iniziare caricando un GPX con **+ Nuovo percorso → Caricare un GPX**.
 
-**Caricare waypoint** (GPX, KML o WPT di TwoNav/CompeGPS e OziExplorer, per esempio i punti che ti manda un cliente): **+ Nuovo percorso → 📍 Carica waypoint**, oppure nell'editor **Strumenti → 📍 Carica waypoint**. Sul computer puoi anche trascinare il file sulla mappa (se ha solo waypoint). Compaiono come segnaposto con il nome: tocca **🔗 Collegali automaticamente** (il percorso ci passa nell'ordine del file, lungo i sentieri) o toccali uno a uno (il percorso ci va esatto). Al salvataggio, i waypoint dove passa il percorso diventano punti di passaggio con il loro nome; gli altri restano punti di interesse sulla mappa. Puoi rinominarli o toglierli in **Punti di passaggio → Waypoint caricati**.
+**Caricare waypoint** (GPX, KML o WPT di TwoNav/CompeGPS e OziExplorer, per esempio i punti che ti manda un cliente): **+ Nuovo percorso → 📍 Carica waypoint**, oppure nell'editor **⋯ → Carica waypoint**. Sul computer puoi anche trascinare il file sulla mappa (se ha solo waypoint). Compaiono come segnaposto con il nome: tocca **Collegali automaticamente** (il percorso ci passa nell'ordine del file, lungo i sentieri) o toccali uno a uno (il percorso ci va esatto). Al salvataggio, i waypoint dove passa il percorso diventano punti di passaggio con il loro nome; gli altri restano punti di interesse sulla mappa. Puoi rinominarli o toglierli in **Punti di passaggio → Waypoint caricati**.
 
 **Da un'altra app del telefono**: su un file GPX, WPT o KML (download, WhatsApp, email…), tocca **Apri con…** o **Condividi** e scegli **Fita**: una traccia si apre come percorso; un file con soli waypoint li carica nell'editor per collegarli.
 ## Caricare un GPX (per esempio da Wikiloc)
 paraules: gpx, importare, caricare, traccia, file, wikiloc, kml, scaricare percorso, cargar, carregar, load, import
 porta: gpx
-1. In **Percorsi**, tocca **+ Nuovo percorso** → **Caricare un GPX** (o **📂 Carica GPX** nell'editor).
+1. In **Percorsi**, tocca **+ Nuovo percorso** → **Caricare un GPX** (o **⋯ → Caricare un GPX** nell'editor).
 2. Scegli il file GPX dal telefono o dal computer.
 3. Un menu ti fa scegliere cosa deve fare l'app: importare i punti del GPX, calcolare punti di passaggio automatici, calcolare piani B e calcolare il dislivello con il modello del terreno.
 4. Tocca **Crea** e il percorso viene salvato in **Percorsi**.
-Nell'editor, **📂 Carica GPX** aggiunge la traccia al percorso che stai modificando (in un giorno vuoto o come nuovo giorno).
+Nell'editor, **⋯ → Caricare un GPX** aggiunge la traccia al percorso che stai modificando (in un giorno vuoto o come nuovo giorno).
 
 ## Trovare percorsi fatti da altri (Wikiloc)
 paraules: wikiloc, cercare percorsi, percorsi simili, idee, altri percorsi, buscar rutas, buscar rutes, find routes
 porta: vista:vedit
-Nell'editor, il pulsante **🔎 Cerca percorsi** apre Wikiloc sulla zona che vedi sulla mappa (prima ti conferma quale zona). Anche ogni risultato della ricerca dell'editor ha **🔎 Percorsi qui**.
-Quando trovi un percorso, scarica il GPX e torna su Fita con **📂 Carica GPX**.
+Nell'editor, **⋯ → Cerca percorsi su Wikiloc** apre Wikiloc sulla zona che vedi sulla mappa (prima ti conferma quale zona). Anche ogni risultato della ricerca dell'editor ha **🔎 Percorsi qui**.
+Quando trovi un percorso, scarica il GPX e torna su Fita con **+ Nuovo percorso → Caricare un GPX**.
 
 ## Aprire, cambiare o eliminare i miei percorsi
 paraules: percorsi, i miei percorsi, aprire, cambiare percorso, elenco, lista, eliminare, cancellare, rutas, rutes, delete
@@ -57,39 +57,43 @@ In **📚 Percorsi** (in basso) ci sono tutti i tuoi percorsi.
 paraules: modificare, cambiare, correggere, sistemare, spostare punti, editar, edit
 porta: vista:vedit
 Con il percorso aperto, tocca **⋯** sulla scheda in basso → **Modificare il percorso**. Al computer, tocca la scheda in alto.
-- **Strumenti**: aggiungi tratto, partenza, obiettivo, rifai tratto, punto di passaggio, elimina punto o tratto, ricomincia.
-- **Piano A / piani B**: scegli cosa modifichi con il pulsante del piano (a sinistra).
-- **Fast-track ⚡ / A mano ✍️**: seguire i sentieri o tracciare linee rette. In «Quale sentiero cerca» scegli se il Fast-track prende il sentiero **più corto** (predefinito: il più veloce, preferendo i sentieri segnalati GR, PR e SL, quelli che fanno tutti) o il **più dolce** (evita le pendenze forti anche se è più lungo).
-- **↶** annulla l'ultima modifica; **Annulla modifiche** lascia tutto com'era; **Salva** salva e ricalcola tutto.
+In basso c'è una scheda con i km, il dislivello e il tempo di ciò che modifichi, i piani e quattro strumenti. Sotto indica sempre cosa toccare:
+- **Disegna**: allunga il percorso **dalla fine** o **dall'inizio**. **Sui sentieri** segue i sentieri da solo; **A mano** traccia linee rette.
+- **Rifai**: cambia un tratto. Tocca dove inizia, dove finisce e dove deve passare; alla fine, **Fatto**.
+- **Elimina**: un punto, un tratto o tutto il percorso.
+- **Punto di passaggio**: tocca il percorso dove lo vuoi e dagli un nome.
+- **A, B1, B2…**: scegli quale piano modifichi; **+** ne aggiunge uno (piano B o A+). In un piano B, **Nome e tipo** ne cambia i dati.
+- **⋯** (o tira su la scheda) apre il resto: nome, data e orari, giorni e notti, punti di passaggio, colore, invertire il senso, GPX, waypoint e percorsi simili. In **Sentiero da cercare** scegli il **più corto** (predefinito: il più veloce, preferendo i sentieri segnalati GR, PR e SL, quelli che fanno tutti) o il **più dolce** (evita le pendenze forti anche se è più lungo).
+- **↶** annulla l'ultima modifica e **Salva** salva e ricalcola tutto. Se esci con **←** senza salvare, ti chiede se salvare o scartare le modifiche.
 
 ## Dividere un percorso in più giorni
 paraules: giorni, dividere, spezzare, tappe, traversata, due giorni, più giorni, dividir, dies, días, split, multi day
 porta: vista:vedit
-1. Nell'editor, sotto la data, c'è il riquadro **Giorni** con una scheda per giorno (km, dislivello e ore).
-2. **✨ Proporre**: scegli quanti giorni e Fita divide il percorso in giorni di ore simili; se c'è un rifugio vicino alla fine di un giorno, la notte va lì.
+1. Nell'editor, tocca **⋯ → Giorni e notti**: c'è una scheda per giorno (km, dislivello e ore).
+2. **Proporre**: scegli quanti giorni e Fita divide il percorso in giorni di ore simili; se c'è un rifugio vicino alla fine di un giorno, la notte va lì.
 3. Oppure **Aggiungere una notte** e tocca il punto del percorso dove dormite: vi si mette una tenda.
 4. **Trascina una tenda** lungo il percorso per spostarla (mentre la trascini vedi i km e le ore di ogni giorno). **Toccala** per darle un nome (rifugio, campeggio…) o toglierla.
 5. Tocca una scheda per modificare quel giorno e salva. Funziona allo stesso modo per un percorso nuovo e per uno già fatto.
-   Per accorciare una traversata, tocca il giorno e **🗑️ Togliere il giorno**: si cancella quel giorno con il suo percorso. Per unire giorni, **🔗 Unire con il giorno…** (o **🔗 Tutto in un giorno**); togliere una tenda fa lo stesso.
+   Per accorciare una traversata, tocca il giorno e **Togliere il giorno**: si cancella quel giorno con il suo percorso. Per unire giorni, **Unire con il giorno…** (o **Tutto in un giorno**); togliere una tenda fa lo stesso.
 6. Sulla mappa, tocca la linea di un altro giorno per sceglierlo. Fuori dall'editor, sotto la scheda del percorso ci sono i pulsanti dei giorni (Giorno 1, Giorno 2…). La mappa mostra tutti i giorni (gli altri tratteggiati) e le tende. In **Orario**, il **Riepilogo della traversata** dà per ogni giorno la partenza, l'arrivo previsto, i km e dove dormite, con un avviso se arrivate tardi o di notte; toccane uno per pianificare quel giorno (ogni giorno ha la sua partenza e ora obiettivo). Il giorno che corrisponde alla data si sceglie da solo.
 
 ## Colori delle linee
 paraules: colori, colore, tavolozza, cambiare colore, piano A, piano B, A+, colors, colores, colour, couleur
 porta: vista:vedit
-Nell'editor, il pulsante **Colore** della barra a sinistra (il pallino colorato) apre un menu con il colore del piano che stai modificando: il **piano A** (in una traversata, quello del giorno), i **piani B** o i **piani A+**. Tocca un colore o **＋** per sceglierne un altro; **↺ Colore di sempre** lo rimette com'era.
+Nell'editor, **⋯ → Colore** apre un menu con il colore del piano che stai modificando: il **piano A** (in una traversata, quello del giorno), i **piani B** o i **piani A+**. Tocca un colore o **＋** per sceglierne un altro; **Colore di sempre** lo rimette com'era.
 I colori valgono per tutti i percorsi: la mappa, l'editor, la navigazione e la mappa delle schede.
 
 ## Invertire il senso del percorso
 paraules: invertire, al contrario, senso opposto, girare, invertir, reverse
 porta: vista:vedit
-Nell'editor, con il **Piano A** scelto, apri **Strumenti** e tocca **⇄ Inverti il senso del percorso**. Poi salva perché tempi e dislivelli vengano ricalcolati.
+Nell'editor, con il **piano A** scelto, tocca **⋯ → Inverti il senso**. Poi salva perché tempi e dislivelli vengano ricalcolati.
 
 ## Punti di passaggio
 paraules: punti di passaggio, waypoint, punti, sorgenti, colli, cime, nomi dei punti, aggiungere punto, punts de pas, puntos de paso
 porta: vista:vedit
 I punti di passaggio (P1, P2…) segnano i luoghi importanti: colli, sorgenti, incroci, rifugi. L'app può calcolarne di automatici quando salvi: cime, colli, sorgenti, «Prima della salita» (per bere, togliersi uno strato e raggrupparsi), punti di sosta e **bivi complessi**, dove è facile sbagliare sentiero e bisogna raggruppare il gruppo.
-- Per aggiungerne uno a mano: **Strumenti → 📌 Punto di passaggio** e tocca la mappa.
-- Per cambiarne il nome o le note: pulsante **🚩 Punti di passaggio** dell'editor.
+- Per aggiungerne uno a mano: nell'editor, **Punto di passaggio** e tocca il percorso.
+- Per cambiarne il nome, l'icona o il codice, o toglierlo: **⋯ → Punti di passaggio** nell'editor.
 - In **Altro → Briefing e punti** hai il testo di ogni punto da spiegare al gruppo.
 
 Nell'editor, in **Punti di passaggio**, puoi anche cambiare il **codice** del punto (P1, P4c…): è quello che appare sulla mappa, nell'orario e nelle schede; le note del punto lo seguono.
@@ -244,7 +248,7 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
-- **1.29**: **schermata pulita**: con il percorso aperto, una sola scheda in basso (profilo, piani e Naviga) da tirare su per vedere orario, meteo, neve e schede, e solo tre pulsanti a destra. Nuovo **Mappe e livelli**, con un'anteprima di ogni mappa. **Pendenze** per fasce (30, 35, 40 e 45°) e **percorso colorato in base alla pendenza**, anche in 3D. **SOS** anche navigando. Icone nuove.
+- **1.29**: **Editor nuovo**, con la stessa schermata pulita: una scheda con le cifre, i piani e quattro strumenti (Disegna, Rifai, Elimina e Punto di passaggio), e il resto in **⋯**. **Rifai** segue anche i sentieri. **+** sulla mappa per disegnare un percorso nel luogo che guardi. L'editor e la mappa contano il dislivello e il tempo allo stesso modo. **Schermata pulita**: con il percorso aperto, una sola scheda in basso (profilo, piani e Naviga) da tirare su per vedere orario, meteo, neve e schede, e solo tre pulsanti a destra. Nuovo **Mappe e livelli**, con un'anteprima di ogni mappa. **Pendenze** per fasce (30, 35, 40 e 45°) e **percorso colorato in base alla pendenza**, anche in 3D. **SOS** anche navigando. Icone nuove.
 - **1.28**: **mappa in 3D**: tocca **3D** a destra della mappa e la stessa mappa si stende sul rilievo, con o senza percorso. Puoi cercare, cambiare livelli, toccare i piani A, B e A+ e **navigare**: la mappa ti segue e gira con te. Anche senza copertura, con le mappe scaricate.
 - **1.27**: sulla mappa delle valanghe, in una traversata, puoi scegliere il giorno (Giorno 1, Giorno 2…) per vedere se il percorso di ogni giorno passa per terreno valanghivo.
 - **1.26**: **🥾 Sentieri e difficoltà** nell'orario: grado SAC di ogni tratto, sentieri segnati e avviso dei sentieri non segnati (anche nelle schede); opzione di tempo secondo la difficoltà. In Meteo al vostro passaggio, lo zero termico e lo spessore di neve in ogni punto. Nell'editor, se «il più dolce» fa troppo giro, si prende il sentiero più corto e te lo dice.
@@ -252,7 +256,7 @@ porta:
 - **1.24**: nel menu **Altro**, **Impostazioni** è accanto ad Attività; dove un piano B passa per il sentiero del piano A, tocca due volte per scegliere il piano B.
 - **1.23**: la mappa non si taglia più ai bordi (si può fare il giro del mondo); senza nessun percorso, la mappa si apre mostrando tutta la penisola iberica; la scala della mappa funziona anche con lo zoom lontano. Dopo aver fatto il giro del mondo, la mappa di ogni zona si sceglie bene.
 - **1.22**: la mappa non resta più bianca fuori dalla zona della mappa scelta (p. es. ICGC sull'Aneto): si usa da sola la mappa consigliata di quella zona; Catalogna, Andorra, Aragona e Rossiglione si distinguono meglio ai confini.
-- **1.21**: dividere in giorni è più facile: riquadro **Giorni** nell'editor con una scheda per giorno, **✨ Proporre** (divide il percorso nel numero di giorni che scegli, con ore simili e cercando rifugi) e **tende** sulla mappa che puoi trascinare, nominare o togliere. In **Orario**, **Riepilogo della traversata** con l'orario di ogni giorno; i giorni si scelgono sotto la scheda del percorso e quello di oggi si sceglie da solo. Sulla mappa, il tratto già fatto diventa grigio; tocca la linea di un altro giorno per sceglierlo; **🗑️ Togliere il giorno** accorcia una traversata e **🔗 Unire** unisce giorni. Nell'editor, il pulsante **Colore** cambia il colore del piano che stai modificando (piano A, piani B, A+ o il giorno).
+- **1.21**: dividere in giorni è più facile: riquadro **Giorni** nell'editor con una scheda per giorno, **Proporre** (divide il percorso nel numero di giorni che scegli, con ore simili e cercando rifugi) e **tende** sulla mappa che puoi trascinare, nominare o togliere. In **Orario**, **Riepilogo della traversata** con l'orario di ogni giorno; i giorni si scelgono sotto la scheda del percorso e quello di oggi si sceglie da solo. Sulla mappa, il tratto già fatto diventa grigio; tocca la linea di un altro giorno per sceglierlo; **Togliere il giorno** accorcia una traversata e **Unire** unisce giorni. Nell'editor, il pulsante **Colore** cambia il colore del piano che stai modificando (piano A, piani B, A+ o il giorno).
 - **1.20**: le funzioni con Claude usano **Sonnet 5.6** e **Opus 5.6** (chi aveva la versione 5.5 passa da solo), con una ricerca sul web più precisa. Se la risposta è troncata o manca un punto, ora te lo dice. Nel **cloud**, i percorsi e le tracce molto grandi si scaricano interi.
 - **1.19**: **Faccio tutto il percorso e arrivo in orario** calcola sempre il ritmo necessario per arrivare all'ora indicata (prima, se non cambiavi l'ora di arrivo, usava il ritmo escursionistico o il tuo); avvisa se l'ora non è possibile. La media da tenere appare nell'opzione stessa e nella scheda del percorso.
 - **1.18**: l'editor è molto più fluido trascinando la mappa con molti sentieri caricati.
