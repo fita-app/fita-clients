@@ -179,15 +179,15 @@ paraules: navegar, seguir la ruta, gps, dónde estoy, guiar, avisos, desviarse, 
 porta: nav
 1. Toca **➤ Navegar** (abajo).
 2. El mapa se pone a pantalla completa, con el norte arriba, y te sigue.
-3. Si mueves el mapa con el dedo, deja de seguirte; toca el botón verde de arriba a la derecha (**Dónde estoy**) para volver. En la misma columna, la **brújula**.
+3. Si mueves el mapa con el dedo, deja de seguirte; toca el botón verde de arriba a la derecha (**Dónde estoy**) para volver. En la misma columna, la **brújula**. A los 10 segundos vuelve solo; se puede quitar en **Configuración → Control**.
 4. En **Mapas y capas** puedes mostrar u ocultar los **nombres de los puntos** y la **meteo de los puntos que quedan**.
 5. **SOS** abre las emergencias; con la flecha atrás vuelves a navegar.
 La app te avisa si te desvías de la ruta o si llegas a un punto de paso. En Android sigue funcionando con la pantalla apagada.
 
 ## Zoom durante la navegación
-paraules: zoom, acercar, alejar, escala, navegación, apropar, allunyar, zoom level
+paraules: zoom, acercar, alejar, escala, navegación, apropar, allunyar, zoom level, volver solo, recentrar, el mapa se mueve solo, centrar
 porta: conf:control
-En **Configuración → Control** puedes elegir el zoom del mapa cuando navegas (de 14 a 19; por defecto 18). Si vas rápido (bici, coche), el mapa se aleja solo. Si haces zoom con + y − mientras navegas, también queda guardado.
+En **Configuración → Control** puedes elegir el zoom del mapa cuando navegas (de 14 a 19; por defecto 18). Si vas rápido (bici, coche), el mapa se aleja solo. Si haces zoom con + y − mientras navegas, también queda guardado. También está **Volver solo a mi posición después de mover el mapa**: **Solo navegando** (por defecto), **Siempre** o **Nunca**. Cuando vuelve, lo hace a los 10 segundos.
 
 ## GPS y ubicación
 paraules: gps, ubicación, localización, posición, permiso, no me encuentra, ubicació, location, permission
@@ -292,6 +292,7 @@ En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta 
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.33**: en el mapa principal, si mueves el mapa para mirar la ruta, **ya no vuelve solo a donde estás**. En **Configuración → Control** eliges si quieres que vuelva solo navegando, siempre o nunca.
 - **1.32**: **Buscar lugares de interés** otra vez ya no encuentra menos: vuelven a salir las que habías descartado o borrado, y se conserva lo que ya se había encontrado. **Idiomas**: los avisos de los planes B salen enteros en castellano, inglés, francés e italiano, y los nombres de los lugares ya no se traducen.
 - **1.31**: **Flora** en «Buscar lugares de interés»: ahora encuentra árboles, arbustos y flores de la ruta en todo el mundo, también en alta montaña. Los árboles y arbustos vistos junto al camino salen en el mapa, y se marca dónde pasas de la solana a la umbría.
 - **1.30**: en el **editor**, solo el plan que editas lleva color; los demás salen en gris y con su nombre; también puedes poner **puntos de paso en los planes B y A+**, con su hora. **Mapas y capas**, sin listas repetidas. Logo nuevo. Nuevo: **Tus mapas**, para abrir mapas tuyos en MBTiles o PMTiles, también de OpenStreetMap. Las dos barras de **opacidad** están a la vista en **Mapas y capas**; «Más opciones» ya no está. Toca un **triángulo de paso delicado** en el mapa y te explica el peligro ahí mismo. **3D en el ordenador**: flechas para girar e inclinar el mapa. Capa **Zonas de aludes** del ICGC en el mapa principal, en el editor y en 3D. **Seguridad con mapa**: los peligros que encuentra la app salen numerados en el mapa (2D y 3D) y los revisas de uno en uno; solo los que aceptas van al mapa principal, al briefing y a la ficha del guía. En el **editor**, herramienta nueva **Peligro** para poner los tuyos. **Ficha del guía**: el anexo de pasos delicados es ahora un mapa con los peligros numerados y, debajo, la lista en el mismo orden; los tracks se descargan con un enlace corto y ya no queda una página casi vacía. **Visita guiada**: enseña dónde están el Resumen y el Horario aunque el panel esté escondido, y también Seguridad. La tarjeta de la ruta también se pliega si la bajas despacio. **Tabla de tramos**: toca un punto y el mapa va hasta él; queda marcado en el mapa, en el perfil y en la tabla. **Briefing y explicaciones**, pantalla nueva: toca el mapa para poner lo que explicarás (geología, fauna, flora, patrimonio, paisaje) y busca lugares de interés a lo largo de la ruta, en todo el mundo y en varias fuentes; lo que añades va al mapa, a la navegación y a la ficha del guía.

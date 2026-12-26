@@ -179,15 +179,15 @@ paraules: navigate, follow the route, gps, where am i, guide, alerts, off route,
 porta: nav
 1. Tap **➤ Navigate** (at the bottom).
 2. The map goes full screen, north up, and follows you.
-3. If you move the map with your finger, it stops following you; tap the green button at the top right (**Where I am**) to go back. The **compass** is in the same column.
+3. If you move the map with your finger, it stops following you; tap the green button at the top right (**Where I am**) to go back. The **compass** is in the same column. After 10 seconds it goes back by itself; you can turn that off in **Settings → Control**.
 4. In **Maps and layers** you can show or hide the **point names** and the **weather at the remaining points**.
 5. **SOS** opens the emergency page; the back arrow returns you to navigation.
 The app warns you if you go off route or reach a waypoint. On Android it keeps working with the screen off.
 
 ## Zoom while navigating
-paraules: zoom, zoom in, zoom out, scale, navigation, zoom level, apropar, acercar
+paraules: zoom, zoom in, zoom out, scale, navigation, zoom level, apropar, acercar, recenter, recentre, map jumps back, map moves by itself
 porta: conf:control
-In **Settings → Control** you can choose the map zoom when navigating (14 to 19; default 18). If you go fast (bike, car), the map zooms out by itself. If you zoom with + and − while navigating, that is saved too.
+In **Settings → Control** you can choose the map zoom when navigating (14 to 19; default 18). If you go fast (bike, car), the map zooms out by itself. If you zoom with + and − while navigating, that is saved too. There is also **Go back to my position by itself after moving the map**: **Only while navigating** (default), **Always** or **Never**. When it goes back, it does so after 10 seconds.
 
 ## GPS and location
 paraules: gps, location, position, permission, can't find me, locate, ubicación, ubicació
@@ -292,6 +292,7 @@ In the Windows program, the **Fitxer** (File) menu has **Desar** (Save, Ctrl+S: 
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.33**: on the main map, if you move the map to look at the route, **it no longer jumps back to where you are**. In **Settings → Control** you choose whether it goes back only while navigating, always or never.
 - **1.32**: **Find points of interest** no longer finds fewer the second time: the ones you had discarded or deleted come back, and what was already found is kept. **Languages**: plan B alerts are now complete in Spanish, English, French and Italian, and place names are no longer translated.
 - **1.31**: **Plants** in “Find points of interest”: it now finds the trees, shrubs and flowers of your route anywhere in the world, high mountains included. Trees and shrubs seen right by the trail appear on the map, and it marks where you go from the sunny side to the shady side.
 - **1.30**: in the **editor**, only the plan you are editing is coloured; the others are grey, with their name; you can also add **waypoints to plans B and A+**, each with its time. **Maps and layers**, without repeated lists. New logo. New: **Your maps**, to open your own MBTiles or PMTiles maps, including OpenStreetMap. The two **opacity** sliders are now in plain view in **Maps and layers**; “More options” is gone. Tap a **hazard triangle** on the map to see right there what the danger is. **3D on a computer**: arrows to rotate and tilt the map. ICGC **Avalanche zones** layer on the main map, in the editor and in 3D. **Safety with a map**: the hazards the app finds are numbered on the map (2D and 3D) and you review them one at a time; only the ones you accept go to the main map, the briefing and the guide sheet. In the **editor**, a new **Hazard** tool to add your own. **Guide sheet**: the tricky sections annex is now a map with numbered hazards and, below it, the list in the same order; tracks download from a short link and there is no longer a nearly empty page. **Guided tour**: shows where the Summary and Schedule are even if the panel is hidden, and Safety too. The route card now folds away when you drag it down slowly too. **Sections table**: tap a point and the map goes there; it is marked on the map, on the profile and in the table. **Briefing and talking points**, a new screen: tap the map to place what you will explain (geology, wildlife, plants, heritage, landscape) and find points of interest along the route, worldwide and from several sources; what you add goes to the map, navigation and the guide sheet.

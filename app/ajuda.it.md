@@ -179,15 +179,15 @@ paraules: navigare, navigazione, seguire il percorso, gps, dove sono, guidare, a
 porta: nav
 1. Tocca **➤ Navigare** (in basso).
 2. La mappa va a schermo intero, con il nord in alto, e ti segue.
-3. Se sposti la mappa con il dito, smette di seguirti; tocca il pulsante verde in alto a destra (**Dove sono**) per tornare. Nella stessa colonna, la **bussola**.
+3. Se sposti la mappa con il dito, smette di seguirti; tocca il pulsante verde in alto a destra (**Dove sono**) per tornare. Nella stessa colonna, la **bussola**. Dopo 10 secondi torna da sola; si può disattivare in **Impostazioni → Controllo**.
 4. In **Mappe e livelli** puoi mostrare o nascondere i **nomi dei punti** e il **meteo dei punti rimanenti**.
 5. **SOS** apre le emergenze; con la freccia indietro torni a navigare.
 L'app ti avvisa se devii dal percorso o se arrivi a un punto di passaggio. Su Android continua a funzionare a schermo spento.
 
 ## Zoom durante la navigazione
-paraules: zoom, avvicinare, allontanare, scala, navigazione, apropar, acercar, zoom level
+paraules: zoom, avvicinare, allontanare, scala, navigazione, apropar, acercar, zoom level, ricentrare, la mappa si sposta da sola, centrare
 porta: conf:control
-In **Impostazioni → Controllo** puoi scegliere lo zoom della mappa durante la navigazione (da 14 a 19; predefinito 18). Se vai veloce (bici, auto), la mappa si allontana da sola. Se zoomi con + e − mentre navighi, viene salvato anche quello.
+In **Impostazioni → Controllo** puoi scegliere lo zoom della mappa durante la navigazione (da 14 a 19; predefinito 18). Se vai veloce (bici, auto), la mappa si allontana da sola. Se zoomi con + e − mentre navighi, viene salvato anche quello. C'è anche **Tornare da solo alla mia posizione dopo aver spostato la mappa**: **Solo durante la navigazione** (predefinito), **Sempre** o **Mai**. Quando ci torna, lo fa dopo 10 secondi.
 
 ## GPS e posizione
 paraules: gps, posizione, localizzazione, permesso, non mi trova, ubicación, ubicació, location, permission
@@ -292,6 +292,7 @@ Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.33**: sulla mappa principale, se sposti la mappa per guardare il percorso, **non torna più da sola dove sei**. In **Impostazioni → Controllo** scegli se deve tornarci solo durante la navigazione, sempre o mai.
 - **1.32**: **Cerca luoghi d'interesse** una seconda volta non ne trova più di meno: tornano quelle che avevi scartato o eliminato, e si conserva ciò che era già stato trovato. **Lingue**: gli avvisi dei piani B sono completi in spagnolo, inglese, francese e italiano, e i nomi dei luoghi non si traducono più.
 - **1.31**: **Flora** in «Cerca luoghi d'interesse»: ora trova alberi, arbusti e fiori del percorso in tutto il mondo, anche in alta montagna. Gli alberi e gli arbusti visti accanto al sentiero compaiono sulla mappa, e si segna dove passi dal versante soleggiato a quello in ombra.
 - **1.30**: nell'**editor**, solo il piano che modifichi è a colori; gli altri sono in grigio, con il loro nome; puoi anche mettere **punti di passaggio nei piani B e A+**, con la loro ora. **Mappe e livelli**, senza elenchi ripetuti. Nuovo logo. Nuovo: **Le tue mappe**, per aprire le tue mappe MBTiles o PMTiles, anche di OpenStreetMap. Le due barre di **opacità** sono in vista in **Mappe e livelli**; «Altre opzioni» non c'è più. Tocca un **triangolo di passaggio delicato** sulla mappa e ti spiega il pericolo lì stesso. **3D al computer**: frecce per ruotare e inclinare la mappa. Livello **Zone valanghive** dell'ICGC sulla mappa principale, nell'editor e in 3D. **Sicurezza con mappa**: i pericoli trovati dall'app sono numerati sulla mappa (2D e 3D) e li controlli uno alla volta; solo quelli che accetti vanno sulla mappa principale, nel briefing e nella scheda della guida. Nell'**editor**, nuovo strumento **Pericolo** per mettere i tuoi. **Scheda della guida**: l'allegato dei passaggi delicati è ora una mappa con i pericoli numerati e, sotto, l'elenco nello stesso ordine; i track si scaricano con un link breve e non resta più una pagina quasi vuota. **Visita guidata**: mostra dove sono il Riepilogo e l'Orario anche se il pannello è nascosto, e anche Sicurezza. La scheda del percorso si chiude anche se la abbassi lentamente. **Tabella dei tratti**: tocca un punto e la mappa ci va; resta segnato sulla mappa, sul profilo e nella tabella. **Briefing e spiegazioni**, nuova schermata: tocca la mappa per mettere ciò che spiegherai (geologia, fauna, flora, patrimonio, paesaggio) e cerca luoghi d'interesse lungo il percorso, in tutto il mondo e in più fonti; ciò che aggiungi va sulla mappa, nella navigazione e nella scheda della guida.
