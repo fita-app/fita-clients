@@ -189,15 +189,15 @@ paraules: navegar, seguir la ruta, gps, on sóc, guiar, avisos, desviar, perdut,
 porta: nav
 1. Toca **Navegar** (a baix, a la targeta de la ruta).
 2. El mapa es posa a pantalla completa, amb el nord amunt, i et segueix.
-3. Si mous el mapa amb el dit, deixa de seguir-te; toca el botó verd de dalt a la dreta (**On sóc**) per tornar-hi. A la mateixa columna, la **brúixola**.
+3. Si mous el mapa amb el dit, deixa de seguir-te; toca el botó verd de dalt a la dreta (**On sóc**) per tornar-hi. A la mateixa columna, la **brúixola**. Al cap de 10 segons hi torna sol; es pot treure a **Configuració → Control**.
 4. A **Mapes i capes** pots mostrar o amagar els **noms dels punts** i la **meteo dels punts que queden**.
 5. **SOS** obre les emergències; amb la fletxa enrere tornes a navegar.
 L'app t'avisa si et desvies de la ruta o si arribes a un punt de pas. A l'Android segueix funcionant amb la pantalla apagada.
 
 ## Zoom durant la navegació
-paraules: zoom, apropar, allunyar, escala, navegació, zoom navegación, zoom level
+paraules: zoom, apropar, allunyar, escala, navegació, zoom navegación, zoom level, tornar sol, recentrar, mapa es mou sol, centrar
 porta: conf:control
-A **Configuració → Control** pots triar el zoom del mapa quan navegues (de 14 a 19; per defecte 18). Si vas ràpid (bici, cotxe), el mapa s'allunya sol. Si fas zoom amb + i − mentre navegues, també queda desat.
+A **Configuració → Control** pots triar el zoom del mapa quan navegues (de 14 a 19; per defecte 18). Si vas ràpid (bici, cotxe), el mapa s'allunya sol. Si fas zoom amb + i − mentre navegues, també queda desat. Hi ha també **Tornar sol on sóc després de moure el mapa**: **Només navegant** (per defecte), **Sempre** o **Mai**. Quan hi torna, ho fa al cap de 10 segons.
 
 ## GPS i ubicació
 paraules: gps, ubicació, localització, posició, permís, no em troba, ubicación, location, permission
@@ -302,6 +302,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.33**: al mapa principal, si mous el mapa per mirar la ruta, **ja no torna sol on ets**. A **Configuració → Control** tries si vols que hi torni només navegant, sempre o mai.
 - **1.32**: **Buscar llocs d'interès** una altra vegada ja no en troba menys: tornen a sortir les que havies descartat o esborrat, i es conserva el que ja s'havia trobat. **Idiomes**: els avisos dels plans B surten sencers en castellà, anglès, francès i italià, i els noms dels llocs ja no es tradueixen.
 - **1.31**: **Flora** a «Buscar llocs d'interès»: ara troba arbres, arbustos i flors de la ruta a tot el món, també a l'alta muntanya. Els arbres i arbustos vistos a tocar del camí surten al mapa, i es marca on passes del solell a l'obaga.
 - **1.30**: a l'**editor**, només el pla que edites porta color; els altres surten en gris i amb el seu nom; també pots posar **punts de pas als plans B i A+**, amb la seva hora. **Mapes i capes**, sense llistes repetides. Logo nou. Nou: **Els teus mapes**, per obrir mapes teus en MBTiles o PMTiles, també d'OpenStreetMap. Les dues barres d'**opacitat** són a la vista a **Mapes i capes**; «Més opcions» ja no hi és. Toca un **triangle de pas delicat** al mapa i t'explica el perill allà mateix. **3D a l'ordinador**: fletxes per girar i inclinar el mapa. Capa **Zones d'allaus** de l'ICGC al mapa principal, a l'editor i en 3D. **Seguretat amb mapa**: els perills que troba l'app surten numerats al mapa (2D i 3D) i els revises d'un en un; només els que acceptes van al mapa principal, al briefing i a la fitxa del guia. A l'**editor**, eina nova **Perill** per posar-hi els teus. **Fitxa del guia**: l'annex de passos delicats és ara un mapa amb els perills numerats i, a sota, la llista en el mateix ordre; els tracks es baixen amb un enllaç curt i ja no queda una pàgina quasi buida. **Visita guiada**: ensenya on són el Resum i l'Horari encara que el panell estigui amagat, i també Seguretat. La targeta de la ruta també es plega si l'abaixes a poc a poc. **Taula de trams**: toca un punt i el mapa hi va; queda marcat al mapa, al perfil i a la taula. **Briefing i explicacions**, pantalla nova: toca el mapa per posar el que explicaràs (geologia, fauna, flora, patrimoni, paisatge) i busca llocs d'interès al llarg de la ruta, a tot el món i en diverses fonts; el que afegeixes va al mapa, a la navegació i a la fitxa del guia.

@@ -179,15 +179,15 @@ paraules: naviguer, navigation, suivre l'itinéraire, gps, où suis-je, guider, 
 porta: nav
 1. Touche **➤ Naviguer** (en bas).
 2. La carte passe en plein écran, nord en haut, et te suit.
-3. Si tu déplaces la carte avec le doigt, elle arrête de te suivre ; touche le bouton vert en haut à droite (**Où je suis**) pour revenir. Dans la même colonne, la **boussole**.
+3. Si tu déplaces la carte avec le doigt, elle arrête de te suivre ; touche le bouton vert en haut à droite (**Où je suis**) pour revenir. Dans la même colonne, la **boussole**. Au bout de 10 secondes, elle revient toute seule ; tu peux le désactiver dans **Réglages → Contrôle**.
 4. Dans **Cartes et couches**, tu peux afficher ou masquer les **noms des points** et la **météo des points restants**.
 5. **SOS** ouvre les urgences ; la flèche retour te ramène à la navigation.
 L'app t'avertit si tu t'écartes de l'itinéraire ou si tu arrives à un point de passage. Sur Android, elle continue de fonctionner écran éteint.
 
 ## Zoom pendant la navigation
-paraules: zoom, zoomer, dézoomer, échelle, navigation, apropar, acercar, zoom level
+paraules: zoom, zoomer, dézoomer, échelle, navigation, apropar, acercar, zoom level, recentrer, la carte bouge toute seule, revenir, centrer
 porta: conf:control
-Dans **Réglages → Contrôle**, tu peux choisir le zoom de la carte en navigation (de 14 à 19 ; 18 par défaut). Si tu vas vite (vélo, voiture), la carte dézoome toute seule. Si tu zoomes avec + et − pendant la navigation, c'est aussi enregistré.
+Dans **Réglages → Contrôle**, tu peux choisir le zoom de la carte en navigation (de 14 à 19 ; 18 par défaut). Si tu vas vite (vélo, voiture), la carte dézoome toute seule. Si tu zoomes avec + et − pendant la navigation, c'est aussi enregistré. Il y a aussi **Revenir tout seul à ma position après avoir déplacé la carte** : **Seulement en navigation** (par défaut), **Toujours** ou **Jamais**. Quand elle y revient, c'est au bout de 10 secondes.
 
 ## GPS et localisation
 paraules: gps, localisation, position, autorisation, ne me trouve pas, ubicación, ubicació, location, permission
@@ -292,6 +292,7 @@ Dans le programme Windows, le menu **Fitxer** (Fichier) propose **Desar** (Enreg
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.33** : sur la carte principale, si tu déplaces la carte pour regarder l'itinéraire, **elle ne revient plus toute seule là où tu es**. Dans **Réglages → Contrôle**, tu choisis si elle y revient seulement en navigation, toujours ou jamais.
 - **1.32** : **Chercher des lieux d'intérêt** une deuxième fois n'en trouve plus moins : celles que tu avais écartées ou supprimées réapparaissent, et ce qui avait déjà été trouvé est conservé. **Langues** : les alertes des plans B sont complètes en espagnol, anglais, français et italien, et les noms de lieux ne sont plus traduits.
 - **1.31** : **Flore** dans « Chercher des lieux d'intérêt » : l'app trouve maintenant les arbres, arbustes et fleurs de l'itinéraire partout dans le monde, haute montagne comprise. Les arbres et arbustes vus au bord du chemin apparaissent sur la carte, et elle marque où tu passes du versant ensoleillé au versant ombragé.
 - **1.30** : dans l'**éditeur**, seul le plan que tu modifies est en couleur ; les autres sont en gris, avec leur nom ; tu peux aussi ajouter des **points de passage aux plans B et A+**, avec leur heure. **Cartes et couches**, sans listes répétées. Nouveau logo. Nouveau : **Tes cartes**, pour ouvrir tes cartes MBTiles ou PMTiles, y compris d'OpenStreetMap. Les deux curseurs d'**opacité** sont visibles dans **Cartes et couches** ; « Plus d'options » a disparu. Touche un **triangle de passage délicat** sur la carte : le danger est expliqué sur place. **3D sur ordinateur** : flèches pour tourner et incliner la carte. Couche **Zones d'avalanches** de l'ICGC sur la carte principale, dans l'éditeur et en 3D. **Sécurité avec carte** : les dangers trouvés par l'app sont numérotés sur la carte (2D et 3D) et tu les vérifies un à un ; seuls ceux que tu acceptes vont sur la carte principale, dans le briefing et dans la fiche du guide. Dans l'**éditeur**, nouvel outil **Danger** pour ajouter les tiens. **Fiche du guide** : l'annexe des passages délicats est maintenant une carte avec les dangers numérotés et, dessous, la liste dans le même ordre ; les tracks se téléchargent avec un lien court et il ne reste plus de page presque vide. **Visite guidée** : montre où sont le Résumé et l'Horaire même si le panneau est masqué, et aussi Sécurité. La carte de l'itinéraire se replie aussi si tu la baisses lentement. **Tableau des tronçons** : touche un point et la carte s'y déplace ; il est marqué sur la carte, sur le profil et dans le tableau. **Briefing et explications**, nouvel écran : touche la carte pour placer ce que tu expliqueras (géologie, faune, flore, patrimoine, paysage) et cherche des lieux d'intérêt le long de l'itinéraire, partout dans le monde et dans plusieurs sources ; ce que tu ajoutes va sur la carte, dans la navigation et dans la fiche du guide.
