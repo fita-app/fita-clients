@@ -188,13 +188,13 @@ porta: nav
 6. **Pause** (en bas à droite) éteint le GPS et les alertes pour économiser la batterie pendant l'arrêt ; **Reprendre** les rallume. En pause, l'app ne peut pas t'avertir si tu quittes l'itinéraire : sur Android, elle te le rappelle au bout d'une demi-heure et d'une heure.
 7. Si tu marches **en sens inverse** (par exemple, si tu commences une boucle par la fin), elle t'avertit au bout d'environ 100 m. Touche **Guide-moi dans ce sens** et tout est recalculé à l'envers : point suivant, kilomètres, heures et plans B. Tu peux aussi le faire à la main avec le bouton ⏹ → **La faire en sens inverse**. L'itinéraire enregistré ne change pas : en le redémarrant, ou le lendemain, il redevient comme prévu.
 **Terminer l'itinéraire** (bouton ⏹) arrête le temps et garde le résumé tel quel ; si tu le redémarres, il repart de zéro.
-Rien n'est compté tant que tu n'as pas touché **Démarrer** et que tu n'es pas sur l'itinéraire : avant, le panneau t'indique où est le départ et le résumé de tout l'itinéraire. Au démarrage, la carte zoome au maximum. Si tu le rejoins en cours de route, le tronçon d'avant ne compte pas comme fait.
+Rien n'est compté tant que tu n'as pas touché **Démarrer** et que tu n'es pas sur l'itinéraire : avant, le panneau t'indique où est le départ et le résumé de tout l'itinéraire. Au démarrage, la carte zoome (niveau 19 ; avec **+**, on peut encore s'approcher un peu). Si tu le rejoins en cours de route, le tronçon d'avant ne compte pas comme fait.
 L'app t'avertit si tu t'écartes de l'itinéraire (à partir d'environ **30 m** ; tu peux passer à 45 ou 60 m dans les alertes, dans **Réglages**) ou si tu arrives à un point de passage. Sur Android, elle continue de fonctionner écran éteint.
 
 ## Zoom pendant la navigation
 paraules: zoom, zoomer, dézoomer, échelle, navigation, apropar, acercar, zoom level, recentrer, la carte bouge toute seule, revenir, centrer
 porta: conf:control
-Dans **Réglages → Contrôle**, tu peux choisir le zoom de la carte en navigation (de 14 à 19 ; 18 par défaut). Si tu vas vite (vélo, voiture), la carte dézoome toute seule. Si tu zoomes avec + et − pendant la navigation, c'est aussi enregistré. Il y a aussi **Revenir tout seul à ma position après avoir déplacé la carte** : **Seulement en navigation** (par défaut), **Toujours** ou **Jamais**. Quand elle y revient, c'est au bout de 10 secondes.
+Dans **Réglages → Contrôle**, tu peux choisir le zoom de la carte en navigation (de 14 à 20 ; 19 par défaut). Si tu vas vite (vélo, voiture), la carte dézoome toute seule. Chaque itinéraire commence avec ce zoom ; ce que tu changes en marchant vaut pour cet itinéraire. Il y a aussi **Revenir tout seul à ma position après avoir déplacé la carte** : **Seulement en navigation** (par défaut), **Toujours** ou **Jamais**. Quand elle y revient, c'est au bout de 10 secondes.
 
 ## GPS et localisation
 paraules: gps, localisation, position, autorisation, ne me trouve pas, ubicación, ubicació, location, permission

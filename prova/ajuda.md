@@ -198,13 +198,13 @@ porta: nav
 6. **Pausa** (a baix a la dreta) apaga el GPS i els avisos per estalviar bateria mentre pareu; **Reprendre** ho torna a engegar. En pausa, l'app no et pot avisar si surts de la ruta: a l'Android t'ho recorda al cap de mitja hora i d'una hora.
 7. Si camines **en sentit contrari** (per exemple, si comences una ruta circular pel final), al cap d'uns 100 m t'avisa. Toca **Guia'm en aquest sentit** i tot es recalcula al revés: punt següent, quilòmetres, hores i plans B. També ho pots fer a mà amb el botó ⏹ → **Fer-la en sentit contrari**. La ruta desada no canvia: en reiniciar-la, o l'endemà, torna a estar com la vas planificar.
 **Acabar la ruta** (botó ⏹) atura el temps i deixa el resum tal com ha quedat; si la tornes a iniciar, comença de zero.
-No es compta res fins que toques **Iniciar** i ets a la ruta: abans, el panell et diu on és l'inici i el resum de la ruta sencera. En iniciar, el mapa s'acosta al màxim. Si t'hi afegeixes a mig camí, el tros d'abans no compta com a fet.
+No es compta res fins que toques **Iniciar** i ets a la ruta: abans, el panell et diu on és l'inici i el resum de la ruta sencera. En iniciar, el mapa s'acosta (nivell 19; amb **+** encara es pot acostar una mica més). Si t'hi afegeixes a mig camí, el tros d'abans no compta com a fet.
 L'app t'avisa si et desvies de la ruta (a partir d'uns **30 m**; ho pots canviar a 45 o 60 m als avisos, a **Configuració**) o si arribes a un punt de pas. A l'Android segueix funcionant amb la pantalla apagada.
 
 ## Zoom durant la navegació
 paraules: zoom, apropar, allunyar, escala, navegació, zoom navegación, zoom level, tornar sol, recentrar, mapa es mou sol, centrar
 porta: conf:control
-A **Configuració → Control** pots triar el zoom del mapa quan navegues (de 14 a 19; per defecte 18). Si vas ràpid (bici, cotxe), el mapa s'allunya sol. Si fas zoom amb + i − mentre navegues, també queda desat. Hi ha també **Tornar sol on sóc després de moure el mapa**: **Només navegant** (per defecte), **Sempre** o **Mai**. Quan hi torna, ho fa al cap de 10 segons.
+A **Configuració → Control** pots triar el zoom del mapa quan navegues (de 14 a 20; per defecte 19). Si vas ràpid (bici, cotxe), el mapa s'allunya sol. Cada ruta comença amb aquest zoom; el que canviïs caminant val per a aquella ruta. Hi ha també **Tornar sol on sóc després de moure el mapa**: **Només navegant** (per defecte), **Sempre** o **Mai**. Quan hi torna, ho fa al cap de 10 segons.
 
 ## GPS i ubicació
 paraules: gps, ubicació, localització, posició, permís, no em troba, ubicación, location, permission

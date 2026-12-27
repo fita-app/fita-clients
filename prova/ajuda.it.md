@@ -188,13 +188,13 @@ porta: nav
 6. **Pausa** (in basso a destra) spegne il GPS e gli avvisi per risparmiare batteria mentre vi fermate; **Riprendi** li riaccende. In pausa, l'app non può avvisarti se esci dal percorso: su Android te lo ricorda dopo mezz'ora e dopo un'ora.
 7. Se cammini **in senso contrario** (per esempio, se inizi un anello dalla fine), ti avvisa dopo circa 100 m. Tocca **Guidami in questo senso** e tutto viene ricalcolato al contrario: punto successivo, chilometri, orari e piani B. Puoi farlo anche a mano con il pulsante ⏹ → **Farla in senso contrario**. Il percorso salvato non cambia: quando lo riavvii, o il giorno dopo, torna come l'avevi pianificato.
 **Termina il percorso** (pulsante ⏹) ferma il tempo e lascia il riassunto com'è; se lo riavvii, riparte da zero.
-Non si conta nulla finché non tocchi **Avvia** e sei sul percorso: prima, il pannello ti dice dov'è la partenza e il riassunto di tutto il percorso. All'avvio, la mappa si avvicina al massimo. Se ti unisci a metà strada, il tratto precedente non conta come fatto.
+Non si conta nulla finché non tocchi **Avvia** e sei sul percorso: prima, il pannello ti dice dov'è la partenza e il riassunto di tutto il percorso. All'avvio, la mappa si avvicina (livello 19; con **+** ci si può avvicinare ancora un po'). Se ti unisci a metà strada, il tratto precedente non conta come fatto.
 L'app ti avvisa se devii dal percorso (da circa **30 m**; puoi passare a 45 o 60 m negli avvisi, in **Impostazioni**) o se arrivi a un punto di passaggio. Su Android continua a funzionare a schermo spento.
 
 ## Zoom durante la navigazione
 paraules: zoom, avvicinare, allontanare, scala, navigazione, apropar, acercar, zoom level, ricentrare, la mappa si sposta da sola, centrare
 porta: conf:control
-In **Impostazioni → Controllo** puoi scegliere lo zoom della mappa durante la navigazione (da 14 a 19; predefinito 18). Se vai veloce (bici, auto), la mappa si allontana da sola. Se zoomi con + e − mentre navighi, viene salvato anche quello. C'è anche **Torna da solo alla mia posizione dopo aver spostato la mappa**: **Solo durante la navigazione** (predefinito), **Sempre** o **Mai**. Quando ci torna, lo fa dopo 10 secondi.
+In **Impostazioni → Controllo** puoi scegliere lo zoom della mappa durante la navigazione (da 14 a 20; predefinito 19). Se vai veloce (bici, auto), la mappa si allontana da sola. Ogni percorso inizia con questo zoom; ciò che cambi camminando vale per quel percorso. C'è anche **Torna da solo alla mia posizione dopo aver spostato la mappa**: **Solo durante la navigazione** (predefinito), **Sempre** o **Mai**. Quando ci torna, lo fa dopo 10 secondi.
 
 ## GPS e posizione
 paraules: gps, posizione, localizzazione, permesso, non mi trova, ubicación, ubicació, location, permission

@@ -188,13 +188,13 @@ porta: nav
 6. **Pausa** (abajo a la derecha) apaga el GPS y los avisos para ahorrar batería mientras paráis; **Reanudar** lo vuelve a encender. En pausa, la app no te puede avisar si te sales de la ruta: en Android te lo recuerda a la media hora y a la hora.
 7. Si caminas **en sentido contrario** (por ejemplo, si empiezas una ruta circular por el final), a los 100 m más o menos te avisa. Toca **Guíame en este sentido** y todo se recalcula al revés: punto siguiente, kilómetros, horas y planes B. También puedes hacerlo a mano con el botón ⏹ → **Hacerla en sentido contrario**. La ruta guardada no cambia: al reiniciarla, o al día siguiente, vuelve a estar como la planificaste.
 **Acabar la ruta** (botón ⏹) para el tiempo y deja el resumen tal como ha quedado; si la vuelves a iniciar, empieza de cero.
-No se cuenta nada hasta que tocas **Iniciar** y estás en la ruta: antes, el panel te dice dónde está el inicio y el resumen de la ruta entera. Al iniciar, el mapa se acerca al máximo. Si te incorporas a medio camino, el tramo anterior no cuenta como hecho.
+No se cuenta nada hasta que tocas **Iniciar** y estás en la ruta: antes, el panel te dice dónde está el inicio y el resumen de la ruta entera. Al iniciar, el mapa se acerca (nivel 19; con **+** aún se puede acercar un poco más). Si te incorporas a medio camino, el tramo anterior no cuenta como hecho.
 La app te avisa si te desvías de la ruta (a partir de unos **30 m**; puedes cambiarlo a 45 o 60 m en los avisos, en **Configuración**) o si llegas a un punto de paso. En Android sigue funcionando con la pantalla apagada.
 
 ## Zoom durante la navegación
 paraules: zoom, acercar, alejar, escala, navegación, apropar, allunyar, zoom level, volver solo, recentrar, el mapa se mueve solo, centrar
 porta: conf:control
-En **Configuración → Control** puedes elegir el zoom del mapa cuando navegas (de 14 a 19; por defecto 18). Si vas rápido (bici, coche), el mapa se aleja solo. Si haces zoom con + y − mientras navegas, también queda guardado. También está **Volver solo a mi posición después de mover el mapa**: **Solo navegando** (por defecto), **Siempre** o **Nunca**. Cuando vuelve, lo hace a los 10 segundos.
+En **Configuración → Control** puedes elegir el zoom del mapa cuando navegas (de 14 a 20; por defecto 19). Si vas rápido (bici, coche), el mapa se aleja solo. Cada ruta empieza con este zoom; lo que cambies caminando vale para esa ruta. También está **Volver solo a mi posición después de mover el mapa**: **Solo navegando** (por defecto), **Siempre** o **Nunca**. Cuando vuelve, lo hace a los 10 segundos.
 
 ## GPS y ubicación
 paraules: gps, ubicación, localización, posición, permiso, no me encuentra, ubicació, location, permission

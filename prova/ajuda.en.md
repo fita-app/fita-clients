@@ -188,13 +188,13 @@ porta: nav
 6. **Pause** (bottom right) turns off the GPS and the alerts to save battery while you rest; **Resume** turns them back on. While paused, the app can't warn you if you go off route: on Android it reminds you after half an hour and after an hour.
 7. If you walk **the opposite way** (for example, starting a loop from the end), it warns you after about 100 m. Tap **Guide me this way** and everything is recalculated in reverse: next point, kilometres, times and plans B. You can also do it by hand with the ⏹ button → **Do it in the opposite direction**. The saved route doesn't change: when you restart it, or the next day, it's back to how you planned it.
 **Finish the route** (⏹ button) stops the clock and leaves the summary as it is; if you start it again, it begins from zero.
-Nothing is counted until you tap **Start** and you are on the route: before that, the panel tells you where the start is and sums up the whole route. When you start, the map zooms in as far as it can. If you join halfway, the stretch before doesn't count as done.
+Nothing is counted until you tap **Start** and you are on the route: before that, the panel tells you where the start is and sums up the whole route. When you start, the map zooms in (level 19; you can still go a little closer with **+**). If you join halfway, the stretch before doesn't count as done.
 The app warns you if you go off route (from about **30 m**; you can change it to 45 or 60 m in the alerts, in **Settings**) or reach a waypoint. On Android it keeps working with the screen off.
 
 ## Zoom while navigating
 paraules: zoom, zoom in, zoom out, scale, navigation, zoom level, apropar, acercar, recenter, recentre, map jumps back, map moves by itself
 porta: conf:control
-In **Settings → Controls** you can choose the map zoom when navigating (14 to 19; default 18). If you go fast (bike, car), the map zooms out by itself. If you zoom with + and − while navigating, that is saved too. There is also **Go back to my position by itself after moving the map**: **Only while navigating** (default), **Always** or **Never**. When it goes back, it does so after 10 seconds.
+In **Settings → Controls** you can choose the map zoom when navigating (14 to 20; default 19). If you go fast (bike, car), the map zooms out by itself. Each route starts with this zoom; changes you make while walking apply to that route. There is also **Go back to my position by itself after moving the map**: **Only while navigating** (default), **Always** or **Never**. When it goes back, it does so after 10 seconds.
 
 ## GPS and location
 paraules: gps, location, position, permission, can't find me, locate, ubicación, ubicació
