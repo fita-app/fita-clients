@@ -174,8 +174,7 @@ Touche **3D** (à droite de la carte, sous Cartes) : elle s'ouvre sur la zone qu
 paraules: sentiers, chemins, gr, pr, sl, pistes, afficher les sentiers, balisage, osm, caminos, camins, senders, trails, paths
 porta: marca:m-cam
 Dans **Cartes et calques** (le bouton des calques, à droite de la carte), **Chemins et sentiers** affiche ou masque les chemins d'OpenStreetMap et les sentiers balisés GR, PR et SL.
-- Couche activée, quand tu laisses la carte immobile sur une nouvelle zone, les sentiers se téléchargent tout seuls. Si une partie n'a pas pu être téléchargée, un nouvel essai se fait tout seul.
-- Si la carte est trop dézoomée, elle te dira de zoomer.
+- Les chemins apparaissent tout seuls : de loin, on voit les routes principales et, à mesure que tu zoomes, les petites, les pistes et les sentiers. Les sentiers balisés se voient de plus près (environ 5 km de large).
 - Les zones que tu regardes sont enregistrées pour les voir sans réseau.
 
 ## Suivre un itinéraire en navigation
@@ -310,7 +309,7 @@ Dans le programme Windows, le menu **Fichier** propose **Enregistrer** (Ctrl+S :
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
 - **1.41** : itinéraires **très longs**, sans limite : Fita propose de répartir en jours les étapes de plus de 60 km, les traversées utilisent bien moins de mémoire et de données, et tu peux toucher **Annuler** pendant la création d'un itinéraire.
-- **1.41** : les **chemins** restés à moitié chargés dans une zone se complètent maintenant tout seuls quand tu y reviens.
+- **1.41** : nouveaux **chemins** : ils se voient de toute l'Europe jusqu'au sentier, chaque zoom avec son détail, ils apparaissent en douceur et sans zones blanches, et les sentiers GR, PR et SL sont une ligne continue. Aussi dans l'éditeur et en 3D.
 - **1.40** : **en sens inverse ?** Si tu commences une boucle par la fin ou si tu fais demi-tour, Fita s'en rend compte, t'avertit et, si tu veux, te guide dans ce sens. Et un bouton **pause** en navigation : il éteint le GPS pour économiser la batterie. La **carte 2D** se tourne et s'incline maintenant aussi avec **deux doigts**, et en navigation elle ressemble à un GPS de voiture, avec plus de chemin devant toi. Et **rien n'est compté** tant que tu n'as pas démarré et que tu n'es pas sur l'itinéraire, et le temps s'arrête quand tu le termines. Elle t'avertit plus tôt si tu quittes le chemin : à **30 m**. Dans les explications, la **faune et la flore** sont vraiment celles du lieu : en ville, on ne voit plus les animaux de la montagne voisine.
 - **1.39** : la **flore et la faune, sur la carte** : les espèces que quelqu'un a vues tout près du chemin apparaissent là où elles sont, avec l'explication et la photo.
 - **1.38** : les **explications** sont complètes et avec photos aussi sur l'ordinateur (avant, si une source disait qu'on lui posait trop de questions à la suite, il en manquait beaucoup) ; la recherche attend maintenant et, si une source ne donne pas tout, elle te le dit. Toute l'app a été relue en espagnol, anglais, français et italien : aussi les menus de Windows, les notifications du téléphone, les vents et les fiches.

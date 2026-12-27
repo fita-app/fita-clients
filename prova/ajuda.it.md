@@ -174,8 +174,7 @@ Tocca **3D** (a destra della mappa, sotto Mappe): si apre sulla stessa zona che 
 paraules: sentieri, cammini, gr, pr, sl, mulattiere, sterrate, mostra sentieri, segnavia, osm, caminos, camins, senders, trails, paths
 porta: marca:m-cam
 In **Mappe e livelli** (il pulsante dei livelli, a destra della mappa), **Sentieri e percorsi** mostra o nasconde i sentieri di OpenStreetMap e i percorsi segnati GR, PR e SL.
-- Con il livello attivo, quando lasci ferma la mappa su una nuova zona, i sentieri si scaricano da soli. Se una parte non si è potuta scaricare, si riprova da sola.
-- Se la mappa è troppo lontana, ti dirà di avvicinarti.
+- I sentieri appaiono da soli: da lontano si vedono le strade principali e, man mano che ti avvicini, quelle piccole, le sterrate e i sentieri. I percorsi segnati si vedono più da vicino (circa 5 km di larghezza).
 - Le zone che guardi vengono salvate per vederle senza copertura.
 
 ## Navigare un percorso
@@ -310,7 +309,7 @@ Nel programma Windows, il menu **File** ha **Salva** (Ctrl+S: il percorso nella 
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
 - **1.41**: percorsi **molto lunghi**, senza limite: Fita propone di dividere in giorni le tappe di oltre 60 km, le traversate usano molta meno memoria e dati, e mentre si crea un percorso puoi toccare **Annulla**.
-- **1.41**: i **sentieri** rimasti a metà in una zona ora si completano da soli quando ci torni.
+- **1.41**: nuovi **sentieri**: si vedono da tutta l'Europa fino al singolo sentiero, ogni zoom con il suo dettaglio, appaiono gradualmente e senza zone bianche, e i percorsi GR, PR e SL sono una linea continua. Anche nell'editor e in 3D.
 - **1.40**: **vai in senso contrario?** Se inizi un anello dalla fine o torni indietro, Fita se ne accorge, ti avvisa e, se vuoi, ti guida in quel senso. E un pulsante **pausa** durante la navigazione: spegne il GPS per risparmiare batteria. La **mappa 2D** ora si gira e si inclina anche con **due dita**, e in navigazione sembra un navigatore d'auto, con più strada davanti. E **non si conta nulla** finché non avvii il percorso e ci sei sopra, e quando lo termini il tempo si ferma. Ti avvisa prima se esci dal sentiero: a **30 m**. Nelle spiegazioni, **fauna e flora** sono quelle vere della zona: in città non compaiono più gli animali della montagna vicina.
 - **1.39**: la **flora e la fauna, sulla mappa**: le specie che qualcuno ha visto accanto al sentiero compaiono dove sono, con la spiegazione e la foto.
 - **1.38**: le **spiegazioni** escono complete e con foto anche sul computer (prima, se una fonte diceva che le facevamo troppe domande di seguito, ne mancavano molte); ora la ricerca aspetta e, se una fonte non dà tutto, te lo dice. Tutta l'app è stata rivista in spagnolo, inglese, francese e italiano: anche i menu di Windows, le notifiche del telefono, i venti e le schede.
