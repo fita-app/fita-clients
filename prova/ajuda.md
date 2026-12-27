@@ -185,6 +185,7 @@ paraules: camins, senders, gr, pr, sl, corriols, pistes, mostrar camins, marques
 porta: marca:m-cam
 A **Mapes i capes** (botó de les capes, a la dreta del mapa), **Camins i senders** mostra o amaga els camins d'OpenStreetMap i els senders homologats GR, PR i SL.
 - Els camins surten sols: de lluny es veuen les carreteres principals i, a mesura que t'apropes, les petites, les pistes i els corriols. Els senders senyalitzats es veuen de més a prop (uns 5 km d'amplada).
+- **Com es distingeixen**: la pista és una línia color sorra amb vora marró (més clara si és asfaltada); el corriol, una línia discontínua fosca; les escales, a punts, i les voreres i carrils bici dels pobles, en gris fi.
 - Les zones que mires queden desades per veure-les sense cobertura.
 
 ## Navegar una ruta
@@ -318,6 +319,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.41**: el mapa va molt més de pressa (es dibuixa a part i l'app no s'atura), les **pistes** i els **corriols** ja es distingeixen, i «Mapes i capes» torna a oferir els mapes del lloc que mires.
 - **1.41**: **Mapa Fita**, el mapa de fons propi: igual a tot el món, net, amb relleu i corbes de nivell, i es pot desar per anar sense cobertura.
 - **1.41**: **mapa** més net: el mateix a tot el món, i el canvies tu quan vols; allunyant-te arribes a veure el món sencer; els camins ja no tapen els noms; surten per ordre (autopistes, carreteres, GR i PR, pistes i corriols), i en deixar anar el mapa continua lliscant.
 - **1.41**: rutes **molt llargues**, sense límit: Fita proposa repartir en dies les etapes de més de 60 km, les travesses gasten molta menys memòria i dades, i mentre es crea una ruta pots tocar **Cancel·lar**.

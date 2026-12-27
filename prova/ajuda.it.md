@@ -175,6 +175,7 @@ paraules: sentieri, cammini, gr, pr, sl, mulattiere, sterrate, mostra sentieri, 
 porta: marca:m-cam
 In **Mappe e livelli** (il pulsante dei livelli, a destra della mappa), **Sentieri e percorsi** mostra o nasconde i sentieri di OpenStreetMap e i percorsi segnati GR, PR e SL.
 - I sentieri appaiono da soli: da lontano si vedono le strade principali e, man mano che ti avvicini, quelle piccole, le sterrate e i sentieri. I percorsi segnati si vedono più da vicino (circa 5 km di larghezza).
+- **Come si distinguono**: la sterrata è una linea color sabbia con bordo marrone (più chiara se asfaltata); il sentiero, una linea tratteggiata scura; le scale, a puntini, e i marciapiedi e le ciclabili dei paesi, in grigio sottile.
 - Le zone che guardi vengono salvate per vederle senza copertura.
 
 ## Navigare un percorso
@@ -308,6 +309,7 @@ Nel programma Windows, il menu **File** ha **Salva** (Ctrl+S: il percorso nella 
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.41**: la mappa è molto più veloce (si disegna a parte e l'app non si blocca), le **sterrate** e i **sentieri** ora si distinguono, e «Mappe e livelli» torna a offrire le mappe del luogo che guardi.
 - **1.41**: **Mappa Fita**, la nostra mappa di sfondo: uguale in tutto il mondo, pulita, con rilievo e curve di livello, e si può salvare per usarla senza copertura.
 - **1.41**: **mappa** più pulita: la stessa in tutto il mondo, e la cambi tu quando vuoi; allontanandoti arrivi a vedere il mondo intero; i sentieri non coprono più i nomi; appaiono in ordine (autostrade, strade, GR e PR, sterrate e sentieri), e quando lasci la mappa continua a scorrere.
 - **1.41**: percorsi **molto lunghi**, senza limite: Fita propone di dividere in giorni le tappe di oltre 60 km, le traversate usano molta meno memoria e dati, e mentre si crea un percorso puoi toccare **Annulla**.

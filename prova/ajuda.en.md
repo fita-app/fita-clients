@@ -175,6 +175,7 @@ paraules: paths, trails, gr, pr, sl, footpaths, tracks, show paths, waymarks, os
 porta: marca:m-cam
 In **Maps and layers** (the layers button, on the right of the map), **Paths and trails** shows or hides OpenStreetMap paths and the official GR, PR and SL trails.
 - Paths appear by themselves: from far away you see the main roads and, as you zoom in, the smaller ones, the tracks and the footpaths. Waymarked trails show up closer in (about 5 km across).
+- **How to tell them apart**: a track is a sand-coloured line with a brown edge (lighter if paved); a footpath, a dark dashed line; steps are dotted, and pavements and cycle lanes in towns are thin grey.
 - The areas you look at are saved so you can see them without signal.
 
 ## Navigate a route
@@ -308,6 +309,7 @@ In the Windows program, the **File** menu has **Save** (Ctrl+S: the route to the
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.41**: the map is much faster (it is drawn separately and the app does not freeze), **tracks** and **footpaths** now look different, and “Maps and layers” offers the maps of the place you are viewing again.
 - **1.41**: **Fita map**, our own base map: the same all over the world, clean, with relief and contour lines, and you can save it to use without coverage.
 - **1.41**: cleaner **map**: the same all over the world, and you change it when you like; zoom out to see the whole world; paths no longer cover the names; they appear in order (motorways, roads, GR and PR, tracks and footpaths), and the map keeps gliding when you let go.
 - **1.41**: **very long** routes, with no limit: Fita offers to split stages over 60 km into days, multi-day routes use far less memory and data, and you can tap **Cancel** while a route is being created.

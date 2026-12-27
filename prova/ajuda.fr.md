@@ -175,6 +175,7 @@ paraules: sentiers, chemins, gr, pr, sl, pistes, afficher les sentiers, balisage
 porta: marca:m-cam
 Dans **Cartes et calques** (le bouton des calques, à droite de la carte), **Chemins et sentiers** affiche ou masque les chemins d'OpenStreetMap et les sentiers balisés GR, PR et SL.
 - Les chemins apparaissent tout seuls : de loin, on voit les routes principales et, à mesure que tu zoomes, les petites, les pistes et les sentiers. Les sentiers balisés se voient de plus près (environ 5 km de large).
+- **Comment les distinguer** : la piste est une ligne couleur sable à bord marron (plus claire si elle est goudronnée) ; le sentier, une ligne discontinue foncée ; les escaliers, en pointillés, et les trottoirs et pistes cyclables des villages, en gris fin.
 - Les zones que tu regardes sont enregistrées pour les voir sans réseau.
 
 ## Suivre un itinéraire en navigation
@@ -308,6 +309,7 @@ Dans le programme Windows, le menu **Fichier** propose **Enregistrer** (Ctrl+S :
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.41** : la carte est beaucoup plus rapide (elle est dessinée à part et l'appli ne se bloque pas), les **pistes** et les **sentiers** se distinguent enfin, et « Cartes et couches » propose à nouveau les cartes du lieu que tu regardes.
 - **1.41** : **Carte Fita**, notre propre fond de carte : la même dans le monde entier, nette, avec relief et courbes de niveau, et tu peux l'enregistrer pour l'utiliser sans réseau.
 - **1.41** : **carte** plus nette : la même dans le monde entier, et tu la changes quand tu veux ; en dézoomant, tu vois le monde entier ; les chemins ne cachent plus les noms ; ils apparaissent dans l'ordre (autoroutes, routes, GR et PR, pistes et sentiers), et la carte continue de glisser quand tu la lâches.
 - **1.41** : itinéraires **très longs**, sans limite : Fita propose de répartir en jours les étapes de plus de 60 km, les traversées utilisent bien moins de mémoire et de données, et tu peux toucher **Annuler** pendant la création d'un itinéraire.

@@ -175,6 +175,7 @@ paraules: caminos, senderos, gr, pr, sl, sendas, pistas, mostrar caminos, marcas
 porta: marca:m-cam
 En **Mapas y capas** (botón de las capas, a la derecha del mapa), **Caminos y senderos** muestra u oculta los caminos de OpenStreetMap y los senderos homologados GR, PR y SL.
 - Los caminos salen solos: de lejos se ven las carreteras principales y, a medida que te acercas, las pequeñas, las pistas y los senderos. Los senderos señalizados se ven más de cerca (unos 5 km de ancho).
+- **Cómo se distinguen**: la pista es una línea color arena con borde marrón (más clara si está asfaltada); el sendero, una línea discontinua oscura; las escaleras, a puntos, y las aceras y carriles bici de los pueblos, en gris fino.
 - Las zonas que miras quedan guardadas para verlas sin cobertura.
 
 ## Navegar una ruta
@@ -308,6 +309,7 @@ En el programa de Windows, el menú **Archivo** tiene **Guardar** (Ctrl+S: la ru
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.41**: el mapa va mucho más rápido (se dibuja aparte y la app no se para), las **pistas** y los **senderos** ya se distinguen, y «Mapas y capas» vuelve a ofrecer los mapas del lugar que miras.
 - **1.41**: **Mapa Fita**, el mapa de fondo propio: igual en todo el mundo, limpio, con relieve y curvas de nivel, y se puede guardar para ir sin cobertura.
 - **1.41**: **mapa** más limpio: el mismo en todo el mundo, y lo cambias tú cuando quieres; al alejarte llegas a ver el mundo entero; los caminos ya no tapan los nombres; salen por orden (autopistas, carreteras, GR y PR, pistas y senderos), y al soltar el mapa sigue deslizándose.
 - **1.41**: rutas **muy largas**, sin límite: Fita propone repartir en días las etapas de más de 60 km, las travesías gastan mucha menos memoria y datos, y mientras se crea una ruta puedes tocar **Cancelar**.
