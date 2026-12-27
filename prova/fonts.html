@@ -6,7 +6,7 @@
 const q=new URLSearchParams(location.search), LAT=+q.get('lat')||42.2437, LON=+q.get('lon')||1.9965; window.LANG=q.get('l')||'ca'; window.FITA_PROVA=1; document.getElementById('on').textContent=`${LAT}, ${LON} · ${LANG}`;
 window.hav=(a,b)=>{ const r=Math.PI/180, h=Math.sin((b[0]-a[0])*r/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin((b[1]-a[1])*r/2)**2; return 12742000*Math.asin(Math.sqrt(h)); };
 window.fT=async(u,ms,o)=>{ const c=new AbortController(), t=setTimeout(()=>c.abort(),ms||12000); try{ return await fetch(u,{...o,signal:c.signal}); }finally{ clearTimeout(t); } };
-</script><script src="saber.js"></script><script>
+</script><script>document.write(`<script src="saber.js?v=${Date.now()}"><\/script>`)</script><script>
 const R=document.getElementById('r'), S=SABER, e=s=>String(s??'').replace(/[&<>]/g,c=>'&#'+c.charCodeAt(0)+';'), fitxa=x=>`<article>${x.foto?`<img src="${e(x.foto.u)}">`:''}<b>${e(x.tit)}</b><small>${e(x.dades||'')}</small><p>${e(x.txt)}</p><small>${e(x.src||'')}${x.foto?' · '+e(x.foto.a):''}</small></article>`;
 async function sec(nom,f){ const d=document.createElement('section'); d.innerHTML=`<h2>${nom}</h2><p>…</p>`; R.appendChild(d); const t=Date.now(); try{ const L=await f(); d.innerHTML=`<h2>${nom} · ${L.length} · ${Date.now()-t} ms</h2>`+L.map(fitxa).join(''); }catch(x){ d.innerHTML=`<h2>${nom}</h2><p class="ko">Error: ${e(x.name+' '+x.message)}</p>`; } }
 const k=.02, bb=[LAT-k,LON-k,LAT+k,LON+k];
