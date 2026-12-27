@@ -186,6 +186,7 @@ porta: marca:m-cam
 A **Mapes i capes** (botó de les capes, a la dreta del mapa), **Camins i senders** mostra o amaga els camins d'OpenStreetMap i els senders homologats GR, PR i SL.
 - Els camins surten sols: de lluny es veuen les carreteres principals i, a mesura que t'apropes, les petites, les pistes i els corriols. Els senders senyalitzats es veuen de més a prop (uns 5 km d'amplada).
 - **Com es distingeixen**: la pista és una línia color sorra amb vora marró (més clara si és asfaltada); el corriol, una línia discontínua fosca; les escales, a punts, i les voreres i carrils bici dels pobles, en gris fi.
+- **Noms dels senders**: a sobre de cada sender hi surt el codi (GR 11, PR-C 13) o, si no en té, el nom, tal com surt als rètols. Les **grans rutes** d'altres països que no són GR (com la Via Lícia, «Likya Yolu», a Turquia) van en color porpra i es veuen de lluny; els itineraris locals, en gris.
 - Les zones que mires queden desades per veure-les sense cobertura.
 
 ## Navegar una ruta
@@ -319,6 +320,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.41**: els senders sense codi ara porten el **nom** (Via Lícia, a Turquia: «Likya Yolu»), les **grans rutes** d'altres països tenen color propi i la capa de senders cobreix molts més països. El mapa és més fluid: en deixar-lo anar llisca sempre, tots els girs de la rodeta compten i, en allunyar-te, ja no queda en blanc.
 - **1.41**: el mapa va molt més de pressa (es dibuixa a part i l'app no s'atura), les **pistes** i els **corriols** ja es distingeixen, i «Mapes i capes» torna a oferir els mapes del lloc que mires.
 - **1.41**: **Mapa Fita**, el mapa de fons propi: igual a tot el món, net, amb relleu i corbes de nivell, i es pot desar per anar sense cobertura.
 - **1.41**: **mapa** més net: el mateix a tot el món, i el canvies tu quan vols; allunyant-te arribes a veure el món sencer; els camins ja no tapen els noms; surten per ordre (autopistes, carreteres, GR i PR, pistes i corriols), i en deixar anar el mapa continua lliscant.

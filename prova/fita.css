@@ -928,3 +928,5 @@ body:not(.ft-gran) #vseg.ob .sg-fit{display:none}:is(#vguio,#vseg).ob .sg-ansa{h
 .exp-fi{display:flex;align-items:center;border-bottom:1px solid var(--vora)}.exp-fi[data-on]{background:var(--ac2)}#exp .exp-fi>[data-g]{flex:1;min-width:0;display:flex;align-items:center;gap:12px;min-height:58px;padding:6px 4px 6px 8px;border:0;border-radius:0;background:none;text-align:left}#exp .exp-fi>[data-g]>span:nth-child(2){flex:1;min-width:0}
 #exp .exp-tg{flex:none;display:grid;place-items:center;width:52px;height:58px;padding:0;border:0;border-radius:0;background:none}#exp .exp-tg i{display:grid;place-items:center;width:28px;height:28px;box-sizing:border-box;border-radius:50%;border:2px solid #aab5ae;color:#fff;background:#fff}#exp .exp-tg[aria-pressed=true] i{background:var(--ac);border-color:var(--ac)}#exp .exp-tg:active i{transform:scale(.9)}
 .exp-si{color:var(--ac);white-space:nowrap}.exp-si svg{vertical-align:-3px;margin-right:2px}
+
+.cp-lluny{margin:10px 0 0;padding:9px 12px;border-radius:12px;background:var(--sor);color:var(--gris);font:500 13px/1.4 Inter,system-ui,sans-serif}

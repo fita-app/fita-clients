@@ -176,6 +176,7 @@ porta: marca:m-cam
 Dans **Cartes et calques** (le bouton des calques, à droite de la carte), **Chemins et sentiers** affiche ou masque les chemins d'OpenStreetMap et les sentiers balisés GR, PR et SL.
 - Les chemins apparaissent tout seuls : de loin, on voit les routes principales et, à mesure que tu zoomes, les petites, les pistes et les sentiers. Les sentiers balisés se voient de plus près (environ 5 km de large).
 - **Comment les distinguer** : la piste est une ligne couleur sable à bord marron (plus claire si elle est goudronnée) ; le sentier, une ligne discontinue foncée ; les escaliers, en pointillés, et les trottoirs et pistes cyclables des villages, en gris fin.
+- **Noms des sentiers** : chaque sentier porte son code (GR 11, PR-C 13) ou, s'il n'en a pas, son nom, tel qu'il figure sur les panneaux. Les **grands itinéraires** d'autres pays qui ne sont pas des GR (comme la Voie lycienne, « Likya Yolu », en Turquie) sont en violet et se voient de loin ; les itinéraires locaux, en gris.
 - Les zones que tu regardes sont enregistrées pour les voir sans réseau.
 
 ## Suivre un itinéraire en navigation
@@ -309,6 +310,7 @@ Dans le programme Windows, le menu **Fichier** propose **Enregistrer** (Ctrl+S :
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.41** : les sentiers sans code portent maintenant leur **nom** (la Voie lycienne, en Turquie : « Likya Yolu »), les **grands itinéraires** d'autres pays ont leur propre couleur et le calque des sentiers couvre bien plus de pays. La carte est plus fluide : elle glisse toujours quand tu la lâches, chaque cran de la molette compte et, en dézoomant, elle ne reste plus blanche.
 - **1.41** : la carte est beaucoup plus rapide (elle est dessinée à part et l'appli ne se bloque pas), les **pistes** et les **sentiers** se distinguent enfin, et « Cartes et couches » propose à nouveau les cartes du lieu que tu regardes.
 - **1.41** : **Carte Fita**, notre propre fond de carte : la même dans le monde entier, nette, avec relief et courbes de niveau, et tu peux l'enregistrer pour l'utiliser sans réseau.
 - **1.41** : **carte** plus nette : la même dans le monde entier, et tu la changes quand tu veux ; en dézoomant, tu vois le monde entier ; les chemins ne cachent plus les noms ; ils apparaissent dans l'ordre (autoroutes, routes, GR et PR, pistes et sentiers), et la carte continue de glisser quand tu la lâches.

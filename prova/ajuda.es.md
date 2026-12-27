@@ -176,6 +176,7 @@ porta: marca:m-cam
 En **Mapas y capas** (botón de las capas, a la derecha del mapa), **Caminos y senderos** muestra u oculta los caminos de OpenStreetMap y los senderos homologados GR, PR y SL.
 - Los caminos salen solos: de lejos se ven las carreteras principales y, a medida que te acercas, las pequeñas, las pistas y los senderos. Los senderos señalizados se ven más de cerca (unos 5 km de ancho).
 - **Cómo se distinguen**: la pista es una línea color arena con borde marrón (más clara si está asfaltada); el sendero, una línea discontinua oscura; las escaleras, a puntos, y las aceras y carriles bici de los pueblos, en gris fino.
+- **Nombres de los senderos**: sobre cada sendero sale el código (GR 11, PR-C 13) o, si no tiene, el nombre, tal como sale en los letreros. Las **grandes rutas** de otros países que no son GR (como la Vía Licia, «Likya Yolu», en Turquía) van en color púrpura y se ven de lejos; los itinerarios locales, en gris.
 - Las zonas que miras quedan guardadas para verlas sin cobertura.
 
 ## Navegar una ruta
@@ -309,6 +310,7 @@ En el programa de Windows, el menú **Archivo** tiene **Guardar** (Ctrl+S: la ru
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.41**: los senderos sin código ahora llevan el **nombre** (Vía Licia, en Turquía: «Likya Yolu»), las **grandes rutas** de otros países tienen color propio y la capa de senderos cubre muchos más países. El mapa es más fluido: al soltarlo se desliza siempre, cuentan todos los giros de la rueda y, al alejarte, ya no queda en blanco.
 - **1.41**: el mapa va mucho más rápido (se dibuja aparte y la app no se para), las **pistas** y los **senderos** ya se distinguen, y «Mapas y capas» vuelve a ofrecer los mapas del lugar que miras.
 - **1.41**: **Mapa Fita**, el mapa de fondo propio: igual en todo el mundo, limpio, con relieve y curvas de nivel, y se puede guardar para ir sin cobertura.
 - **1.41**: **mapa** más limpio: el mismo en todo el mundo, y lo cambias tú cuando quieres; al alejarte llegas a ver el mundo entero; los caminos ya no tapan los nombres; salen por orden (autopistas, carreteras, GR y PR, pistas y senderos), y al soltar el mapa sigue deslizándose.
