@@ -20,12 +20,12 @@ Tocca un risultato e la mappa ci va. Nell'editor dei percorsi c'è anche la lent
 ## Creare un nuovo percorso
 paraules: creare, nuovo, nuova, fare un percorso, disegnare, tracciare, pianificare, escursione, crear, nova, new route, draw
 porta: nova
-1. Sulla mappa, senza nessun percorso aperto, cerca il luogo (es. «Aneto») e tocca **+** → **Disegnare un percorso qui**: l'editor si apre proprio lì. È anche in **Percorsi → + Nuovo percorso**.
+1. Sulla mappa, senza nessun percorso aperto, cerca il luogo (es. «Aneto») e tocca **+** → **Disegna un percorso qui**: l'editor si apre proprio lì. È anche in **Percorsi → + Nuovo percorso**.
 2. Nell'editor, la lente a destra cerca un altro luogo; puoi anche spostare la mappa.
 3. Con **Disegna**, scegli se iniziare **Dalla partenza** o **Dalla cima** (prima tocchi dove vuoi arrivare e poi da dove parti).
 4. Tocca la mappa per aggiungere punti. Con **Sui sentieri** il percorso segue i sentieri da solo; tocca quel pulsante per passare a **A mano**, che traccia linee rette tra i punti.
 5. Quando hai finito, tocca **Salva** e dagli un nome. L'app calcola tempi, dislivello, punti di passaggio e piani B (se non li vuoi, togli la spunta in **⋯ → Nome, data e orari**).
-Puoi anche iniziare caricando un GPX con **+ Nuovo percorso → Caricare un GPX**.
+Puoi anche iniziare caricando un GPX con **+ Nuovo percorso → Carica un GPX**.
 
 **Caricare waypoint** (GPX, KML o WPT di TwoNav/CompeGPS e OziExplorer, per esempio i punti che ti manda un cliente): **+ Nuovo percorso → 📍 Carica waypoint**, oppure nell'editor **⋯ → Carica waypoint**. Sul computer puoi anche trascinare il file sulla mappa (se ha solo waypoint). Compaiono come segnaposto con il nome: tocca **Collegali automaticamente** (il percorso ci passa nell'ordine del file, lungo i sentieri) o toccali uno a uno (il percorso ci va esatto). Al salvataggio, i waypoint dove passa il percorso diventano punti di passaggio con il loro nome; gli altri restano punti di interesse sulla mappa. Puoi rinominarli o toglierli in **Punti di passaggio → Waypoint caricati**.
 
@@ -33,17 +33,17 @@ Puoi anche iniziare caricando un GPX con **+ Nuovo percorso → Caricare un GPX*
 ## Caricare un GPX (per esempio da Wikiloc)
 paraules: gpx, importare, caricare, traccia, file, wikiloc, kml, scaricare percorso, cargar, carregar, load, import
 porta: gpx
-1. In **Percorsi**, tocca **+ Nuovo percorso** → **Caricare un GPX** (o **⋯ → Caricare un GPX** nell'editor).
+1. In **Percorsi**, tocca **+ Nuovo percorso** → **Carica un GPX** (o **⋯ → Carica un GPX** nell'editor).
 2. Scegli il file GPX dal telefono o dal computer.
 3. Un menu ti fa scegliere cosa deve fare l'app: importare i punti del GPX, calcolare punti di passaggio automatici, calcolare piani B e calcolare il dislivello con il modello del terreno.
 4. Tocca **Crea** e il percorso viene salvato in **Percorsi**.
-Nell'editor, **⋯ → Caricare un GPX** aggiunge la traccia al percorso che stai modificando (in un giorno vuoto o come nuovo giorno).
+Nell'editor, **⋯ → Carica un GPX** aggiunge la traccia al percorso che stai modificando (in un giorno vuoto o come nuovo giorno).
 
 ## Trovare percorsi fatti da altri (Wikiloc)
 paraules: wikiloc, cercare percorsi, percorsi simili, idee, altri percorsi, buscar rutas, buscar rutes, find routes
 porta: vista:vedit
 Nell'editor, **⋯ → Cerca percorsi su Wikiloc** apre Wikiloc sulla zona che vedi sulla mappa (prima ti conferma quale zona). Anche ogni risultato della ricerca dell'editor ha **🔎 Percorsi qui**.
-Quando trovi un percorso, scarica il GPX e torna su Fita con **+ Nuovo percorso → Caricare un GPX**.
+Quando trovi un percorso, scarica il GPX e torna su Fita con **+ Nuovo percorso → Carica un GPX**.
 
 ## Aprire, cambiare o eliminare i miei percorsi
 paraules: percorsi, i miei percorsi, aprire, cambiare percorso, elenco, lista, eliminare, cancellare, rutas, rutes, delete
@@ -56,7 +56,7 @@ In **📚 Percorsi** (in basso) ci sono tutti i tuoi percorsi.
 ## Modificare un percorso
 paraules: modificare, cambiare, correggere, sistemare, spostare punti, editar, edit
 porta: vista:vedit
-Con il percorso aperto, tocca **⋯** sulla scheda in basso → **Modificare il percorso**. Al computer, tocca la scheda in alto.
+Con il percorso aperto, tocca **⋯** sulla scheda in basso → **Modifica il percorso**. Al computer, tocca la scheda in alto.
 In basso c'è una scheda con i km, il dislivello e il tempo di ciò che modifichi, i piani e quattro strumenti. Sotto indica sempre cosa toccare. Quando tocchi la mappa, la scheda si piega in una piccola striscia per lasciar vedere la mappa; toccala, o la freccia, per far tornare gli strumenti:
 - **Disegna**: allunga il percorso **dalla fine** o **dall'inizio**. **Sui sentieri** segue i sentieri da solo; **A mano** traccia linee rette.
 - **Rifai**: cambia un tratto. Tocca dove inizia, dove finisce e, punto per punto, dove deve passare; alla fine, **Fatto**.
@@ -71,11 +71,11 @@ In basso c'è una scheda con i km, il dislivello e il tempo di ciò che modifich
 paraules: giorni, dividere, spezzare, tappe, traversata, due giorni, più giorni, dividir, dies, días, split, multi day
 porta: vista:vedit
 1. Nell'editor, tocca **⋯ → Giorni e notti**: c'è una scheda per giorno (km, dislivello e ore).
-2. **Proporre**: scegli quanti giorni e Fita divide il percorso in giorni di ore simili; se c'è un rifugio vicino alla fine di un giorno, la notte va lì.
-3. Oppure **Aggiungere una notte** e tocca il punto del percorso dove dormite: vi si mette una tenda.
+2. **Proponi**: scegli quanti giorni e Fita divide il percorso in giorni di ore simili; se c'è un rifugio vicino alla fine di un giorno, la notte va lì.
+3. Oppure **Aggiungi una notte** e tocca il punto del percorso dove dormite: vi si mette una tenda.
 4. **Trascina una tenda** lungo il percorso per spostarla (mentre la trascini vedi i km e le ore di ogni giorno). **Toccala** per darle un nome (rifugio, campeggio…) o toglierla.
 5. Tocca una scheda per modificare quel giorno e salva. Funziona allo stesso modo per un percorso nuovo e per uno già fatto.
-   Per accorciare una traversata, tocca il giorno e **Togliere il giorno**: si cancella quel giorno con il suo percorso. Per unire giorni, **Unire con il giorno…** (o **Tutto in un giorno**); togliere una tenda fa lo stesso.
+   Per accorciare una traversata, tocca il giorno e **Togli il giorno**: si cancella quel giorno con il suo percorso. Per unire giorni, **Unisci con il giorno…** (o **Tutto in un giorno**); togliere una tenda fa lo stesso.
 6. Sulla mappa, tocca la linea di un altro giorno per sceglierlo. Fuori dall'editor, sotto la scheda del percorso ci sono i pulsanti dei giorni (Giorno 1, Giorno 2…). La mappa mostra tutti i giorni (gli altri tratteggiati) e le tende. In **Orario**, il **Riepilogo della traversata** dà per ogni giorno la partenza, l'arrivo previsto, i km e dove dormite, con un avviso se arrivate tardi o di notte; toccane uno per pianificare quel giorno (ogni giorno ha la sua partenza e ora obiettivo). Il giorno che corrisponde alla data si sceglie da solo.
 
 ## Colori delle linee
@@ -103,7 +103,7 @@ paraules: distanza, tempo, ore, durata, dislivello, salita, discesa, chilometri,
 porta: pestanya:final
 Nel pannello sotto la mappa principale, la scheda **📏 Riepilogo** indica i chilometri, le ore e il dislivello del percorso: il totale, quello che avete già fatto e quello che manca fino alla fine (o fino al punto che scegli). Mentre camminate si aggiorna da sola con il GPS.
 Trascina il pannello verso l'alto per vederlo tutto.
-**Profilo sulla mappa** (anche in navigazione): tocca il profilo piccolo della scheda del percorso, o **Mappe e livelli → Profilo**: mostra o nasconde il profilo altimetrico sotto la mappa, semitrasparente. Si può colorare per **Bacìo / solatìo**, **% di pendenza** o **Un solo colore**. Passando il mouse o il dito sul profilo vedi quel punto sulla mappa, con quota, km e pendenza; toccandolo, la mappa si centra lì.
+**Profilo sulla mappa** (anche in navigazione): tocca il profilo piccolo della scheda del percorso, o **Mappe e livelli → Profilo**: mostra o nasconde il profilo altimetrico sotto la mappa, semitrasparente. Si può colorare per **In ombra / al sole**, **% di pendenza** o **Un solo colore**. Passando il mouse o il dito sul profilo vedi quel punto sulla mappa, con quota, km e pendenza; toccandolo, la mappa si centra lì.
 
 **Toccare un piano sulla mappa**: tocca la linea del piano A o di un piano B (o A+) per vederne il riepilogo: km, dislivello, tempo di cammino, da dove parte e dove si ricongiunge, e quanto guadagni o perdi rispetto al piano A. Il piano toccato viene evidenziato e il resto attenuato. Toccalo di nuovo (o ✕) per toglierlo. Dove due piani condividono il sentiero (p. es. un piano B che torna per il sentiero del piano A), il primo tocco sceglie il piano A, il secondo il piano B e il successivo lo toglie.
 
@@ -187,7 +187,7 @@ L'app ti avvisa se devii dal percorso o se arrivi a un punto di passaggio. Su An
 ## Zoom durante la navigazione
 paraules: zoom, avvicinare, allontanare, scala, navigazione, apropar, acercar, zoom level, ricentrare, la mappa si sposta da sola, centrare
 porta: conf:control
-In **Impostazioni → Controllo** puoi scegliere lo zoom della mappa durante la navigazione (da 14 a 19; predefinito 18). Se vai veloce (bici, auto), la mappa si allontana da sola. Se zoomi con + e − mentre navighi, viene salvato anche quello. C'è anche **Tornare da solo alla mia posizione dopo aver spostato la mappa**: **Solo durante la navigazione** (predefinito), **Sempre** o **Mai**. Quando ci torna, lo fa dopo 10 secondi.
+In **Impostazioni → Controllo** puoi scegliere lo zoom della mappa durante la navigazione (da 14 a 19; predefinito 18). Se vai veloce (bici, auto), la mappa si allontana da sola. Se zoomi con + e − mentre navighi, viene salvato anche quello. C'è anche **Torna da solo alla mia posizione dopo aver spostato la mappa**: **Solo durante la navigazione** (predefinito), **Sempre** o **Mai**. Quando ci torna, lo fa dopo 10 secondi.
 
 ## GPS e posizione
 paraules: gps, posizione, localizzazione, permesso, non mi trova, ubicación, ubicació, location, permission
@@ -223,7 +223,7 @@ paraules: sicurezza, pericolo, passaggi delicati, esposto, arrampicata, catene, 
 porta: vista:vseg
 In **Altro → Sicurezza** l'app cerca da sola i passaggi delicati: secondo la mappa (passaggi attrezzati, vie ferrate, sentieri mal segnati, guadi…) e secondo il rilievo (pendenze molto forti o tratti esposti). Li vedi **numerati sulla mappa**, in 2D o 3D, e sotto **uno alla volta**: scorri o tocca un numero.
 
-- **Mettere sulla mappa**: lo accetti. Compare sulla mappa principale, nella navigazione, nel briefing e nella **scheda della guida**. Il numero passa da vuoto a pieno.
+- **Metti sulla mappa**: lo accetti. Compare sulla mappa principale, nella navigazione, nel briefing e nella **scheda della guida**. Il numero passa da vuoto a pieno.
 - **Scarta**: non c'è o non serve. Si può recuperare in **Tutti i pericoli → Scartati**.
 - Il **numero** è l'ordine in cui li incontri lungo il percorso. Se ce ne sono diversi uguali (p. es. tre guadi), puoi accettarli o scartarli tutti insieme.
 - **Nota**: com'è il passaggio, materiale, dove assicurare… Va nella scheda della guida.
@@ -275,7 +275,7 @@ Con il percorso aperto, tocca **⋯** sulla scheda in basso → **Condividi** (a
 - **Traccia GPX**: scegli cosa condividere. **Piano A** (per l'orologio GPS: Garmin, COROS, Suunto, Polar…), con i bivi dei piani B come punti di passaggio; **un solo piano B o A+**; oppure **tutti i piani insieme**, una traccia per piano, per Land, Wikiloc o OsmAnd. Gli orologi e COROS uniscono tutte le tracce di un file in una sola (e tracciano linee rette tra loro): per seguirla, condividi un solo piano.
 - **Percorso completo, da aprire con Fita**: un file `.fita.json` per passare il percorso dal telefono al computer o viceversa, senza account né cloud. C'è tutto: orari, soste, piani B, passaggi delicati, spiegazioni, note e scheda.
 
-**Aprirlo sull'altro dispositivo**: inviati il file (WhatsApp, Drive, email…). Su Android, toccalo e scegli **Fita**. Su iPhone e sul web, **Percorsi → + Nuovo percorso → Aprire un file di Fita**. Nel programma Windows, **Fitxer → Obre una ruta o un GPX…** o trascinalo sulla finestra; il file creato da **Fitxer → Desar** si apre anche sul telefono. Se hai già quel percorso, Fita ti chiede se vuoi sostituirlo.
+**Aprirlo sull'altro dispositivo**: inviati il file (WhatsApp, Drive, email…). Su Android, toccalo e scegli **Fita**. Su iPhone e sul web, **Percorsi → + Nuovo percorso → Apri un file di Fita**. Nel programma Windows, **File → Apri un percorso o un GPX…** o trascinalo sulla finestra; il file creato da **File → Salva** si apre anche sul telefono. Se hai già quel percorso, Fita ti chiede se vuoi sostituirlo.
 
 ## Funzionare senza copertura
 paraules: senza copertura, offline, senza internet, senza connessione, scaricare mappe, salvare mappe, sin cobertura, sense cobertura, offline maps
@@ -295,12 +295,13 @@ Il team di Fita può usare GitHub in **Avanzate · GitHub** (token solo dentro l
 paraules: computer, windows, pc, programma, desktop, schermo grande, portatile, installare sul pc, ordinador, ordenador
 porta: marca:ft-nav
 Sul computer, Fita si vede diversamente: una barra di pulsanti a sinistra, il pannello del percorso sempre aperto accanto e la mappa nel resto dello schermo. Succede sul web quando la finestra è abbastanza larga e anche nel programma **Fita per Windows**, che si installa dalle *Releases* di GitHub con il file `Fita-…-Windows.exe` (Windows avvisa la prima volta: «Ulteriori informazioni» → «Esegui comunque»).
-Nel programma Windows, il menu **Fitxer** (File) ha **Desar** (Salva, Ctrl+S: il percorso nella cartella dei percorsi e i suoi GPX in quella delle tracce), **Desar com a…** (Salva come, scegli dove), **Obre una ruta o un GPX…** (Apri, Ctrl+O) e le opzioni per scegliere le due cartelle (per impostazione predefinita Documenti\Fita\Rutes e Documenti\Fita\Tracks). Puoi trascinare un GPX sulla finestra per aprirlo. Scorciatoie: **Ctrl+O** aprire un GPX, **Ctrl+F** cercare un luogo, **Ctrl+1** mappa, **Ctrl+2** percorsi, **Ctrl+3** meteo, **Ctrl+4** schede, **Ctrl+5** impostazioni. Sul computer non c'è il pulsante Navigare: la navigazione è per il telefono. Puoi cambiarle anche in **Impostazioni → Cartelle**. **Esc** esce dallo schermo intero.
+Nel programma Windows, il menu **File** ha **Salva** (Ctrl+S: il percorso nella cartella dei percorsi e i suoi GPX in quella delle tracce), **Salva con nome…** (scegli dove), **Apri un percorso o un GPX…** (Ctrl+O) e le opzioni per scegliere le due cartelle (per impostazione predefinita Documenti\Fita\Rutes e Documenti\Fita\Tracks). Puoi trascinare un GPX sulla finestra per aprirlo. Scorciatoie: **Ctrl+O** aprire un GPX, **Ctrl+F** cercare un luogo, **Ctrl+1** mappa, **Ctrl+2** percorsi, **Ctrl+3** meteo, **Ctrl+4** schede, **Ctrl+5** impostazioni. Sul computer non c'è il pulsante Navigare: la navigazione è per il telefono. Puoi cambiarle anche in **Impostazioni → Cartelle**. **Esc** esce dallo schermo intero.
 
-**Nascondere il pannello**: la linguetta **◀** sul bordo del pannello del percorso (o **Ctrl+B**, o Visualizza → Nascondi o mostra il pannello) lo nasconde e la mappa occupa tutto lo schermo; **▶** lo fa ricomparire.
+**Nascondi il pannello**: la linguetta **◀** sul bordo del pannello del percorso (o **Ctrl+B**, o Visualizza → Nascondi o mostra il pannello) lo nasconde e la mappa occupa tutto lo schermo; **▶** lo fa ricomparire.
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.38**: le **spiegazioni** escono complete e con foto anche sul computer (prima, se una fonte diceva che le facevamo troppe domande di seguito, ne mancavano molte); ora la ricerca aspetta e, se una fonte non dà tutto, te lo dice. Tutta l'app è stata rivista in spagnolo, inglese, francese e italiano: anche i menu di Windows, le notifiche del telefono, i venti e le schede.
 - **1.37**: tutte le **spiegazioni nella tua lingua**: quelle da una fonte in un'altra lingua si traducono da sole, e puoi vedere l'originale. **Mettere e togliere** una spiegazione dal percorso è un tocco, e non si elimina. L'elenco **Tutte** scorre da qualsiasi punto e si chiude con la lineetta in alto.
 - **1.36**: **Spiegazioni** molto più complete: storia e descrizione di ogni luogo, e come riconoscere ogni pianta e ogni animale, con **foto** (anche senza rete); il pannello si **chiude** per vedere tutta la mappa, e compaiono anche le cime note dei dintorni. Più fonti: iNaturalist, Diputació de Barcelona e IGME. Premi di nuovo **Cerca luoghi d'interesse** nei percorsi che avevi già.
 - **1.35**: **passare percorsi tra telefono e computer** con un file: **Condividi → Percorso completo, da aprire con Fita**. Nel file e nel **cloud** ora ci sono anche l'ora di partenza, il ritmo, le soste e i passaggi delicati rivisti.
@@ -318,7 +319,7 @@ porta:
 - **1.24**: nel menu **Altro**, **Impostazioni** è accanto ad Attività; dove un piano B passa per il sentiero del piano A, tocca due volte per scegliere il piano B.
 - **1.23**: la mappa non si taglia più ai bordi (si può fare il giro del mondo); senza nessun percorso, la mappa si apre mostrando tutta la penisola iberica; la scala della mappa funziona anche con lo zoom lontano. Dopo aver fatto il giro del mondo, la mappa di ogni zona si sceglie bene.
 - **1.22**: la mappa non resta più bianca fuori dalla zona della mappa scelta (p. es. ICGC sull'Aneto): si usa da sola la mappa consigliata di quella zona; Catalogna, Andorra, Aragona e Rossiglione si distinguono meglio ai confini.
-- **1.21**: dividere in giorni è più facile: riquadro **Giorni** nell'editor con una scheda per giorno, **Proporre** (divide il percorso nel numero di giorni che scegli, con ore simili e cercando rifugi) e **tende** sulla mappa che puoi trascinare, nominare o togliere. In **Orario**, **Riepilogo della traversata** con l'orario di ogni giorno; i giorni si scelgono sotto la scheda del percorso e quello di oggi si sceglie da solo. Sulla mappa, il tratto già fatto diventa grigio; tocca la linea di un altro giorno per sceglierlo; **Togliere il giorno** accorcia una traversata e **Unire** unisce giorni. Nell'editor, il pulsante **Colore** cambia il colore del piano che stai modificando (piano A, piani B, A+ o il giorno).
+- **1.21**: dividere in giorni è più facile: riquadro **Giorni** nell'editor con una scheda per giorno, **Proponi** (divide il percorso nel numero di giorni che scegli, con ore simili e cercando rifugi) e **tende** sulla mappa che puoi trascinare, nominare o togliere. In **Orario**, **Riepilogo della traversata** con l'orario di ogni giorno; i giorni si scelgono sotto la scheda del percorso e quello di oggi si sceglie da solo. Sulla mappa, il tratto già fatto diventa grigio; tocca la linea di un altro giorno per sceglierlo; **Togli il giorno** accorcia una traversata e **Unire** unisce giorni. Nell'editor, il pulsante **Colore** cambia il colore del piano che stai modificando (piano A, piani B, A+ o il giorno).
 - **1.20**: le funzioni con Claude usano **Sonnet 5.6** e **Opus 5.6** (chi aveva la versione 5.5 passa da solo), con una ricerca sul web più precisa. Se la risposta è troncata o manca un punto, ora te lo dice. Nel **cloud**, i percorsi e le tracce molto grandi si scaricano interi.
 - **1.19**: **Faccio tutto il percorso e arrivo in orario** calcola sempre il ritmo necessario per arrivare all'ora indicata (prima, se non cambiavi l'ora di arrivo, usava il ritmo escursionistico o il tuo); avvisa se l'ora non è possibile. La media da tenere appare nell'opzione stessa e nella scheda del percorso.
 - **1.18**: l'editor è molto più fluido trascinando la mappa con molti sentieri caricati.

@@ -311,6 +311,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.38**: les **explicacions** surten completes i amb fotos també a l'ordinador (abans, si una font deia que li fèiem massa preguntes seguides, en faltaven moltes); ara la cerca s'espera i, si alguna font no ho dona tot, t'ho diu. Repàs de tota l'app en castellà, anglès, francès i italià: també els menús de Windows, les notificacions del mòbil, els vents i les fitxes.
 - **1.37**: totes les **explicacions en el teu idioma**: les que venen d'una font en un altre idioma es tradueixen soles, i pots veure l'original. **Posar i treure** una explicació de la ruta és un toc, i no s'esborra. La llista **Totes** es llisca des de qualsevol punt i es plega amb la ratlleta de dalt.
 - **1.36**: **Explicacions** molt més completes: història i descripció de cada lloc, i com reconèixer cada planta i cada animal, amb **foto** (també sense cobertura); el panell es **plega** per veure el mapa sencer, i també surten els cims coneguts dels voltants. Més fonts: iNaturalist, Diputació de Barcelona i IGME. Torna a prémer **Buscar llocs d'interès** a les rutes que ja tenies.
 - **1.35**: **passar rutes entre el mòbil i l'ordinador** amb un fitxer: **Compartir → Ruta sencera, per obrir-la amb Fita**. Al fitxer i al **núvol** ara hi van també l'hora de sortida, el ritme, les parades i els passos delicats revisats.
