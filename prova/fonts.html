@@ -3,7 +3,7 @@
 <style>body{font:15px/1.45 system-ui,sans-serif;max-width:900px;margin:24px auto;padding:0 16px;color:#17241e}h2{font-size:18px;margin:26px 0 6px}article{border-top:1px solid #cfd8d1;padding:10px 0;overflow:hidden}article img{float:right;width:110px;height:110px;object-fit:cover;border-radius:12px;margin-left:12px}small{color:#5b6660;display:block}p{margin:4px 0;white-space:pre-line}.ko{color:#b3341f}</style>
 <h1>Fonts d'Explicacions</h1><p id="on"></p><div id="r"></div>
 <script>
-const q=new URLSearchParams(location.search), LAT=+q.get('lat')||42.2437, LON=+q.get('lon')||1.9965; window.LANG=q.get('l')||'ca'; document.getElementById('on').textContent=`${LAT}, ${LON} · ${LANG}`;
+const q=new URLSearchParams(location.search), LAT=+q.get('lat')||42.2437, LON=+q.get('lon')||1.9965; window.LANG=q.get('l')||'ca'; window.FITA_PROVA=1; document.getElementById('on').textContent=`${LAT}, ${LON} · ${LANG}`;
 window.hav=(a,b)=>{ const r=Math.PI/180, h=Math.sin((b[0]-a[0])*r/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin((b[1]-a[1])*r/2)**2; return 12742000*Math.asin(Math.sqrt(h)); };
 window.fT=async(u,ms,o)=>{ const c=new AbortController(), t=setTimeout(()=>c.abort(),ms||12000); try{ return await fetch(u,{...o,signal:c.signal}); }finally{ clearTimeout(t); } };
 </script><script src="saber.js"></script><script>
@@ -11,6 +11,16 @@ const R=document.getElementById('r'), S=SABER, e=s=>String(s??'').replace(/[&<>]
 async function sec(nom,f){ const d=document.createElement('section'); d.innerHTML=`<h2>${nom}</h2><p>…</p>`; R.appendChild(d); const t=Date.now(); try{ const L=await f(); d.innerHTML=`<h2>${nom} · ${L.length} · ${Date.now()-t} ms</h2>`+L.map(fitxa).join(''); }catch(x){ d.innerHTML=`<h2>${nom}</h2><p class="ko">Error: ${e(x.name+' '+x.message)}</p>`; } }
 const k=.02, bb=[LAT-k,LON-k,LAT+k,LON+k];
 (async()=>{
+  // ?tr=1: només la traducció, amb textos de mostra de cada font
+  if(q.get('tr')){ const M=[['es','t','Refugio Giner de los Ríos'],['es','t','Tafoni en panal de la cara este de la 5ª Buitrera, en la Pedriza de Manzanares'],['es','t','El Yelmo'],['en','t','Mount Khumbila'],
+      ['es','','El Yelmo, también conocido como Peña del Diezmo, es un risco de la sierra de Guadarrama. Tiene una altura de 1717 metros. Se trata de una enorme placa de granito rosado y es centro de atracción de numerosos escaladores.'],
+      ['es','','En el Sistema Central existen diversos conjuntos o enjambres de diques intrusivos de edad postvarisca. El principal interés de la Charca Verde es la presencia de diques básicos que cortan de forma muy neta al sustrato de granito.'],
+      ['es','','Se caracteriza por su larga cola en relación con el cuerpo y sus alas cortas. Su plumaje es muy singular, con un capirote negro, la garganta blanca, el cuerpo leonado y las alas y la cola azul. Mide 34–36 cm.'],
+      ['es','','Sus obras comenzaron en 1914, gracias a la creciente afición al montañismo. El rey Alfonso XIII hizo varias aportaciones económicas y se inauguró el 15 de mayo de 1916.'],
+      ['en','','Thamserku is a mountain in the Himalayas of eastern Nepal. The mountain is connected by a ridge leading eastward to Kangtega and lies just north of Kusum Kangguru. It is 6,623 m high.'],
+      ['it','','Le Tre Cime di Lavaredo sono tre delle cime più famose delle Dolomiti. La Cima Grande, alta 2.999 m, fu scalata per la prima volta nel 1869 da Paul Grohmann.'],
+      ['fr','','Le gypaète barbu niche dans les falaises. Il se nourrit surtout d\'os, qu\'il laisse tomber sur les rochers pour les briser.']];
+    await sec('Traducció a '+LANG,async()=>{ const R=await S.traductor(M.map(([de,k,x])=>({de,x,...(k?{k}:{})}))); return M.map(([de,k,x],i)=>({tit:R[i]===null?'(no vàlida)':R[i],dades:de+(k?' · títol':''),txt:x})); }); return; }
   await sec('Diputació de Barcelona',async()=>{ const o=[]; await S.diba([{lat:LAT,lon:LON}],x=>o.push(x)); return o.slice(0,6).map(x=>({tit:x.nom,dades:x.db.dades+' · '+Math.round(hav([LAT,LON],x.ll))+' m',txt:S.textDiba(x.db),src:x.src.u})); });
   await sec('IGME',async()=>{ const o=[]; await S.igme(bb,[[LAT,LON]],x=>o.push(x)); return o.map(x=>({tit:x.nom,txt:x.x,src:x.src.u})); });
   await sec('Viquipèdia i Wikidata',async()=>{ const j=await S.jget(`https://${LANG}.wikipedia.org/w/api.php?action=query&list=geosearch&gscoord=${LAT}|${LON}&gsradius=4000&gslimit=6&format=json&origin=*`), T=j.query.geosearch.map(x=>x.title); if(LANG==='ca'&&!q.get('lat')) T.unshift('Santa Maria de Lillet'); const A=(await Promise.all(T.map(t=>S.article(LANG,t)))).filter(Boolean); await S.entitats(A.map(a=>a.q)); const f=await S.commons(A.flatMap(a=>[(S.QE.get(a.q)||{}).img,a.img]));
