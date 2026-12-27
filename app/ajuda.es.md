@@ -23,7 +23,7 @@ porta: nova
 1. En el mapa, sin ninguna ruta abierta, busca el lugar (p. ej. «Aneto») y toca **+** → **Dibujar una ruta aquí**: el editor se abre allí mismo. También lo tienes en **Rutas → + Nueva ruta**.
 2. En el editor, la lupa de la derecha busca otro lugar; también puedes mover el mapa.
 3. Con **Dibujar**, elige si empiezas **Desde la salida** o **Desde la cima** (primero tocas a dónde quieres llegar y después de dónde sales).
-4. Toca el mapa para ir añadiendo puntos. Con **Por caminos** la ruta sigue los caminos sola; toca ese botón para pasar a **A mano**, que hace líneas rectas entre los puntos.
+4. Toca el mapa para ir añadiendo puntos. Con **Por los caminos** la ruta sigue los caminos sola; toca ese botón para pasar a **A mano**, que hace líneas rectas entre los puntos.
 5. Cuando acabes, toca **Guardar** y ponle nombre. La app calcula tiempos, desnivel, puntos de paso y planes B (si no los quieres, desmárcalo en **⋯ → Nombre, fecha y horas**).
 También puedes empezar cargando un GPX con **+ Nueva ruta → Cargar un GPX**.
 
@@ -58,7 +58,7 @@ paraules: editar, modificar, cambiar, corregir, arreglar, mover puntos, canviar,
 porta: vista:vedit
 Con la ruta abierta, toca **⋯** en la tarjeta de abajo → **Editar la ruta**. En el ordenador, toca la tarjeta de arriba.
 Abajo hay una tarjeta con los km, el desnivel y el tiempo de lo que editas, los planes y cuatro herramientas. Debajo siempre dice qué tienes que tocar. Cuando tocas el mapa, la tarjeta se pliega en una franja pequeña para que veas el mapa; tócala, o la flecha, para volver a sacar las herramientas:
-- **Dibujar**: alarga la ruta **por el final** o **por el principio**. **Por caminos** sigue los caminos sola; **A mano** hace líneas rectas.
+- **Dibujar**: alarga la ruta **por el final** o **por el principio**. **Por los caminos** sigue los caminos sola; **A mano** hace líneas rectas.
 - **Rehacer**: cambia un trozo. Toca dónde empieza, dónde acaba y, punto por punto, por dónde debe pasar; cuando acabes, **Hecho**.
 - **Borrar**: un punto, un trozo o toda la ruta.
 - **Punto de paso**: toca la ruta donde lo quieres y ponle nombre. Los **planes B y A+** también pueden tener puntos de paso: elige el plan en la tarjeta, toca **Punto de paso** y toca el camino. Salen en el mapa (2D y 3D), en la pestaña **Planes B** con km, desnivel y hora, como punto siguiente cuando sigues el plan, en el GPX y en la ficha del guía.
@@ -275,7 +275,7 @@ Con la ruta abierta, toca **⋯** en la tarjeta de abajo → **Compartir** (en e
 - **Track GPX**: elige qué compartes. **Plan A** (para el reloj GPS: Garmin, COROS, Suunto, Polar…), con los cruces de los planes B como puntos de paso; **un plan B o A+** solo; o **todos los planes juntos**, un track por plan, para Land, Wikiloc u OsmAnd. Los relojes y COROS juntan todos los tracks de un archivo en uno solo (y dibujan líneas rectas entre ellos): para seguirlo, comparte un solo plan.
 - **Ruta entera, para abrirla con Fita**: un archivo `.fita.json` para pasar la ruta del móvil al ordenador o al revés, sin cuenta ni nube. Va todo: horarios, paradas, planes B, pasos delicados, explicaciones, notas y ficha.
 
-**Abrirla en el otro dispositivo**: envíate el archivo (WhatsApp, Drive, correo…). En Android, tócalo y elige **Fita**. En iPhone y en la web, **Rutas → + Nueva ruta → Abrir un archivo de Fita**. En el programa de Windows, **Fitxer → Obre una ruta o un GPX…** o arrástralo a la ventana; el archivo que crea **Fitxer → Desar** también se abre en el móvil. Si ya tienes esa ruta, Fita te pregunta si quieres sustituirla.
+**Abrirla en el otro dispositivo**: envíate el archivo (WhatsApp, Drive, correo…). En Android, tócalo y elige **Fita**. En iPhone y en la web, **Rutas → + Nueva ruta → Abrir un archivo de Fita**. En el programa de Windows, **Archivo → Abrir una ruta o un GPX…** o arrástralo a la ventana; el archivo que crea **Archivo → Guardar** también se abre en el móvil. Si ya tienes esa ruta, Fita te pregunta si quieres sustituirla.
 
 ## Funcionar sin cobertura
 paraules: sin cobertura, offline, sin internet, sin conexión, descargar mapas, guardar mapas, sense cobertura, offline maps
@@ -295,12 +295,13 @@ El equipo de Fita puede usar GitHub en **Avanzado · GitHub** (token solo dentro
 paraules: ordenador, windows, pc, programa, escritorio, pantalla grande, portátil, instalar en el pc, ordinador, computer, desktop
 porta: marca:ft-nav
 En el ordenador, Fita se ve distinta: una barra de botones a la izquierda, el panel de la ruta siempre abierto al lado y el mapa en el resto de la pantalla. Pasa en la web cuando la ventana es bastante ancha y también en el programa **Fita para Windows**, que se instala desde *Releases* de GitHub con el archivo `Fita-…-Windows.exe` (Windows avisa la primera vez: «Más información» → «Ejecutar de todas formas»).
-En el programa de Windows, el menú **Fitxer** tiene **Desar** (Ctrl+S: la ruta en la carpeta de rutas y sus GPX en la de tracks), **Desar com a…** (eliges dónde), **Obre una ruta o un GPX…** (Ctrl+O) y las opciones para elegir las dos carpetas (por defecto, Documentos\Fita\Rutes y Documentos\Fita\Tracks). Puedes arrastrar un GPX a la ventana para abrirlo. Atajos: **Ctrl+O** abrir un GPX, **Ctrl+F** buscar un lugar, **Ctrl+1** mapa, **Ctrl+2** rutas, **Ctrl+3** meteo, **Ctrl+4** fichas, **Ctrl+5** configuración. En el ordenador no está el botón Navegar: la navegación es para el móvil. También las puedes cambiar en **Configuración → Carpetas**. **Esc** sale de la pantalla completa.
+En el programa de Windows, el menú **Archivo** tiene **Guardar** (Ctrl+S: la ruta en la carpeta de rutas y sus GPX en la de tracks), **Guardar como…** (eliges dónde), **Abrir una ruta o un GPX…** (Ctrl+O) y las opciones para elegir las dos carpetas (por defecto, Documentos\Fita\Rutes y Documentos\Fita\Tracks). Puedes arrastrar un GPX a la ventana para abrirlo. Atajos: **Ctrl+O** abrir un GPX, **Ctrl+F** buscar un lugar, **Ctrl+1** mapa, **Ctrl+2** rutas, **Ctrl+3** meteo, **Ctrl+4** fichas, **Ctrl+5** configuración. En el ordenador no está el botón Navegar: la navegación es para el móvil. También las puedes cambiar en **Configuración → Carpetas**. **Esc** sale de la pantalla completa.
 
 **Ocultar el panel**: la pestaña **◀** en el borde del panel de la ruta (o **Ctrl+B**, o Visualizar → Ocultar o mostrar el panel) lo oculta y el mapa ocupa toda la pantalla; **▶** lo vuelve a sacar.
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.38**: las **explicaciones** salen completas y con fotos también en el ordenador (antes, si una fuente decía que le hacíamos demasiadas preguntas seguidas, faltaban muchas); ahora la búsqueda espera y, si alguna fuente no lo da todo, te lo dice. Repaso de toda la app en castellano, inglés, francés e italiano: también los menús de Windows, las notificaciones del móvil, los vientos y las fichas.
 - **1.37**: todas las **explicaciones en tu idioma**: las que vienen de una fuente en otro idioma se traducen solas, y puedes ver el original. **Poner y quitar** una explicación de la ruta es un toque, y no se borra. La lista **Todas** se desliza desde cualquier punto y se pliega con la rayita de arriba.
 - **1.36**: **Explicaciones** mucho más completas: historia y descripción de cada lugar, y cómo reconocer cada planta y cada animal, con **foto** (también sin cobertura); el panel se **pliega** para ver el mapa entero, y también salen las cumbres conocidas de los alrededores. Más fuentes: iNaturalist, Diputació de Barcelona e IGME. Vuelve a pulsar **Buscar lugares de interés** en las rutas que ya tenías.
 - **1.35**: **pasar rutas entre el móvil y el ordenador** con un archivo: **Compartir → Ruta entera, para abrirla con Fita**. En el archivo y en la **nube** ahora van también la hora de salida, el ritmo, las paradas y los pasos delicados revisados.
