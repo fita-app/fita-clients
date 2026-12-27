@@ -139,7 +139,7 @@ porta: capes
 Avec **deux doigts**, tu peux tourner la carte, l'incliner (glisse les deux vers le haut ou le bas) et zoomer, en 2D aussi ; sur l'ordinateur, glisse avec le bouton droit. L'aiguille rouge et grise remet le nord en haut.
 
 Touche le bouton des calques (à droite de la carte). Tu y trouves :
-- **La carte** : un aperçu de chaque carte de la zone regardée (ICGC en Catalogne, IGN, photo aérienne…) et de celles du monde entier. Touche-en une pour changer. Par défaut, c'est la même dans le monde entier (Esri topo), et celle que tu choisis reste jusqu'à ce que tu la changes. De très loin, on voit une carte du monde avec les pays et les mers, et la carte détaillée apparaît quand tu zoomes.
+- **La carte** : un aperçu de chaque carte de la zone regardée (ICGC en Catalogne, IGN, photo aérienne…) et de celles du monde entier. Touche-en une pour changer. Par défaut, c'est la même dans le monde entier (Carte Fita : relief, courbes de niveau, forêts, rivières et sommets), et celle que tu choisis reste jusqu'à ce que tu la changes. De très loin, on voit une carte du monde avec les pays et les mers, et la carte détaillée apparaît quand tu zoomes.
 - **Couches** : **pentes de plus de 30°** (touche 30–35°, 35–40°, 40–45° ou > 45° pour choisir lesquelles s'affichent), chemins et sentiers, carte de chaleur Strava et couverture du 112 (en Catalogne). La couche des pentes vient du modèle de terrain : elle oriente mais ne remplace pas le bulletin d'avalanches.
 - **Zones d'avalanches** (Catalogne) : où il en est descendu ou peut en descendre, d'après la carte de l'ICGC. Ce n'est pas le danger du jour : le bulletin est dans **Météo**.
 - **L'itinéraire** : **couleur selon la pente** (vert, moins de 10 % ; jaune, 10–20 % ; orange, 20–30 % ; rouge, plus de 30 %), plans B et A+, flèches de sens et passages délicats. En navigation, aussi les noms et la météo des points.
@@ -308,6 +308,7 @@ Dans le programme Windows, le menu **Fichier** propose **Enregistrer** (Ctrl+S :
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.41** : **Carte Fita**, notre propre fond de carte : la même dans le monde entier, nette, avec relief et courbes de niveau, et tu peux l'enregistrer pour l'utiliser sans réseau.
 - **1.41** : **carte** plus nette : la même dans le monde entier, et tu la changes quand tu veux ; en dézoomant, tu vois le monde entier ; les chemins ne cachent plus les noms ; ils apparaissent dans l'ordre (autoroutes, routes, GR et PR, pistes et sentiers), et la carte continue de glisser quand tu la lâches.
 - **1.41** : itinéraires **très longs**, sans limite : Fita propose de répartir en jours les étapes de plus de 60 km, les traversées utilisent bien moins de mémoire et de données, et tu peux toucher **Annuler** pendant la création d'un itinéraire.
 - **1.41** : nouveaux **chemins** : ils se voient de toute l'Europe jusqu'au sentier, chaque zoom avec son détail, ils apparaissent en douceur et sans zones blanches, et les sentiers GR, PR et SL sont une ligne continue. Aussi dans l'éditeur et en 3D.

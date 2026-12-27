@@ -149,7 +149,7 @@ porta: capes
 Amb **dos dits** pots girar el mapa, inclinar-lo (arrossega'ls amunt o avall alhora) i fer zoom, també en 2D; a l'ordinador, arrossega amb el botó dret. L'agulla vermella i grisa torna el nord a dalt.
 
 Toca el botó de les capes (a la dreta del mapa). Hi ha:
-- **El mapa**: una mostra de cada mapa de la zona on ets (ICGC a Catalunya, IGN, ortofoto…) i dels de tot el món. Toca'n un per canviar-lo. Per defecte és el mateix a tot el món (Esri topo), i el que triïs es manté fins que el canviïs. De molt lluny es veu un mapa del món amb països i mars, i en acostar-te surt el de detall.
+- **El mapa**: una mostra de cada mapa de la zona on ets (ICGC a Catalunya, IGN, ortofoto…) i dels de tot el món. Toca'n un per canviar-lo. Per defecte és el mateix a tot el món (Mapa Fita: relleu, corbes de nivell, boscos, rius i cims), i el que triïs es manté fins que el canviïs. De molt lluny es veu un mapa del món amb països i mars, i en acostar-te surt el de detall.
 - **Capes**: **pendents de més de 30°** (toca 30–35°, 35–40°, 40–45° o > 45° per triar quines es pinten), camins i senders, mapa de calor de Strava i cobertura del 112 (a Catalunya). La capa de pendents surt del model del terreny: orienta, però no substitueix el butlletí d'allaus.
 - **Zones d'allaus** (Catalunya): on n'han baixat o n'hi poden baixar, segons el mapa de l'ICGC. No és el perill d'avui: el butlletí és a **Meteo**.
 - **La ruta**: **color segons la inclinació** (verd, menys del 10 %; groc, 10–20 %; taronja, 20–30 %; vermell, més del 30 %), plans B i A+, fletxes de sentit i passos delicats. Navegant, també els noms i la meteo dels punts.
@@ -318,6 +318,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.41**: **Mapa Fita**, el mapa de fons propi: igual a tot el món, net, amb relleu i corbes de nivell, i es pot desar per anar sense cobertura.
 - **1.41**: **mapa** més net: el mateix a tot el món, i el canvies tu quan vols; allunyant-te arribes a veure el món sencer; els camins ja no tapen els noms; surten per ordre (autopistes, carreteres, GR i PR, pistes i corriols), i en deixar anar el mapa continua lliscant.
 - **1.41**: rutes **molt llargues**, sense límit: Fita proposa repartir en dies les etapes de més de 60 km, les travesses gasten molta menys memòria i dades, i mentre es crea una ruta pots tocar **Cancel·lar**.
 - **1.41**: **camins** nous: es veuen des de tota Europa fins al corriol, cada zoom amb el seu detall, apareixen suaument i sense trossos en blanc, i els senders GR, PR i SL són una línia contínua. També a l'editor i en 3D.

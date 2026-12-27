@@ -139,7 +139,7 @@ porta: capes
 Con **due dita** puoi girare la mappa, inclinarla (trascinale insieme su o giù) e fare zoom, anche in 2D; sul computer, trascina con il tasto destro. L'ago rosso e grigio riporta il nord in alto.
 
 Tocca il pulsante dei livelli (a destra della mappa). Trovi:
-- **La mappa**: un'anteprima di ogni mappa della zona che guardi (ICGC in Catalogna, IGN, ortofoto…) e di quelle mondiali. Toccane una per cambiare. Di base è la stessa in tutto il mondo (Esri topo), e quella che scegli resta finché non la cambi. Da molto lontano si vede una mappa del mondo con paesi e mari, e avvicinandoti appare quella di dettaglio.
+- **La mappa**: un'anteprima di ogni mappa della zona che guardi (ICGC in Catalogna, IGN, ortofoto…) e di quelle mondiali. Toccane una per cambiare. Di base è la stessa in tutto il mondo (Mappa Fita: rilievo, curve di livello, boschi, fiumi e cime), e quella che scegli resta finché non la cambi. Da molto lontano si vede una mappa del mondo con paesi e mari, e avvicinandoti appare quella di dettaglio.
 - **Livelli**: **pendenze oltre 30°** (tocca 30–35°, 35–40°, 40–45° o > 45° per scegliere quali si vedono), sentieri, mappa di calore di Strava e copertura del 112 (in Catalogna). Il livello delle pendenze viene dal modello del terreno: orienta, ma non sostituisce il bollettino valanghe.
 - **Zone valanghive** (Catalogna): dove sono scese o possono scendere, secondo la mappa dell'ICGC. Non è il pericolo di oggi: il bollettino è in **Meteo**.
 - **Il percorso**: **colore in base alla pendenza** (verde, meno del 10 %; giallo, 10–20 %; arancione, 20–30 %; rosso, oltre il 30 %), piani B e A+, frecce di direzione e passaggi delicati. Navigando, anche i nomi e il meteo dei punti.
@@ -308,6 +308,7 @@ Nel programma Windows, il menu **File** ha **Salva** (Ctrl+S: il percorso nella 
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.41**: **Mappa Fita**, la nostra mappa di sfondo: uguale in tutto il mondo, pulita, con rilievo e curve di livello, e si può salvare per usarla senza copertura.
 - **1.41**: **mappa** più pulita: la stessa in tutto il mondo, e la cambi tu quando vuoi; allontanandoti arrivi a vedere il mondo intero; i sentieri non coprono più i nomi; appaiono in ordine (autostrade, strade, GR e PR, sterrate e sentieri), e quando lasci la mappa continua a scorrere.
 - **1.41**: percorsi **molto lunghi**, senza limite: Fita propone di dividere in giorni le tappe di oltre 60 km, le traversate usano molta meno memoria e dati, e mentre si crea un percorso puoi toccare **Annulla**.
 - **1.41**: nuovi **sentieri**: si vedono da tutta l'Europa fino al singolo sentiero, ogni zoom con il suo dettaglio, appaiono gradualmente e senza zone bianche, e i percorsi GR, PR e SL sono una linea continua. Anche nell'editor e in 3D.
