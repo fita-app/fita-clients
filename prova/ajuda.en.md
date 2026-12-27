@@ -173,7 +173,7 @@ Tap **3D** (on the right of the map, below Maps): it opens on the same area you 
 paraules: paths, trails, gr, pr, sl, footpaths, tracks, show paths, waymarks, osm, caminos, senderos, camins, senders
 porta: marca:m-cam
 In **Maps and layers** (the layers button, on the right of the map), **Paths and trails** shows or hides OpenStreetMap paths and the official GR, PR and SL trails.
-- With the layer on, when you leave the map still on a new area, the paths download by themselves.
+- With the layer on, when you leave the map still on a new area, the paths download by themselves. If a part couldn't be downloaded, it tries again by itself.
 - If the map is zoomed out too far, it will tell you to zoom in.
 - The areas you look at are saved so you can see them without signal.
 
@@ -308,6 +308,7 @@ In the Windows program, the **File** menu has **Save** (Ctrl+S: the route to the
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.41**: **paths** left half loaded in an area are now completed by themselves when you come back to it.
 - **1.40**: **going the opposite way?** If you start a loop from the end or turn back, Fita notices, warns you and, if you like, guides you in that direction. And a **pause** button while navigating: it turns off the GPS to save battery. The **2D map** can now also be rotated and tilted with **two fingers**, and while navigating it looks like a car sat nav, with more of the path ahead. And **nothing is counted** until you start the route and you are on it, and the clock stops when you finish. It warns you sooner if you leave the path: at **30 m**. In the explanations, **plants and wildlife** are the ones really found there: in a city you no longer get animals from the mountain next door.
 - **1.39**: **plants and wildlife on the map**: species someone has seen right by the trail appear where they are, with the talking point and the photo.
 - **1.38**: **talking points** are now complete and have photos on the computer too (before, if a source said we were asking too much at once, many were missing); the search now waits and, if a source doesn't give everything, it tells you. The whole app has been reviewed in Spanish, English, French and Italian, including the Windows menus, phone notifications, winds and sheets.

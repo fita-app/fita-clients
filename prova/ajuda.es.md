@@ -173,7 +173,7 @@ Toca **3D** (a la derecha del mapa, debajo de Mapas): se abre en la misma zona q
 paraules: caminos, senderos, gr, pr, sl, sendas, pistas, mostrar caminos, marcas, osm, camins, senders, trails, paths
 porta: marca:m-cam
 En **Mapas y capas** (botón de las capas, a la derecha del mapa), **Caminos y senderos** muestra u oculta los caminos de OpenStreetMap y los senderos homologados GR, PR y SL.
-- Con la capa encendida, cuando dejas el mapa quieto en una zona nueva, los caminos se descargan solos.
+- Con la capa encendida, cuando dejas el mapa quieto en una zona nueva, los caminos se descargan solos. Si una parte no se ha podido descargar, se vuelve a intentar sola.
 - Si el mapa está demasiado alejado, te dirá que te acerques.
 - Las zonas que miras quedan guardadas para verlas sin cobertura.
 
@@ -308,6 +308,7 @@ En el programa de Windows, el menú **Archivo** tiene **Guardar** (Ctrl+S: la ru
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.41**: los **caminos** que se habían quedado a medias en una zona ya se completan solos cuando vuelves.
 - **1.40**: **¿vas en sentido contrario?** Si empiezas una ruta circular por el final o das media vuelta, Fita se da cuenta, te avisa y, si quieres, te guía en ese sentido. Y botón de **pausa** al navegar: apaga el GPS para ahorrar batería. El **mapa 2D** ahora también se gira y se inclina con **dos dedos**, y al navegar se ve como un navegador de coche, con más camino por delante. Y **no se cuenta nada** hasta que inicias la ruta y estás en ella, y al acabarla el tiempo se para. Avisa antes si te sales del camino: a **30 m**. En las explicaciones, la **fauna y la flora** son las de verdad de la zona: en una ciudad ya no salen animales de la montaña de al lado.
 - **1.39**: la **flora y la fauna, en el mapa**: las especies que alguien ha visto junto al camino salen donde están, con la explicación y la foto.
 - **1.38**: las **explicaciones** salen completas y con fotos también en el ordenador (antes, si una fuente decía que le hacíamos demasiadas preguntas seguidas, faltaban muchas); ahora la búsqueda espera y, si alguna fuente no lo da todo, te lo dice. Repaso de toda la app en castellano, inglés, francés e italiano: también los menús de Windows, las notificaciones del móvil, los vientos y las fichas.
