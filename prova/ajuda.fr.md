@@ -72,6 +72,7 @@ paraules: jours, diviser, couper, étapes, traversée, deux jours, plusieurs jou
 porta: vista:vedit
 1. Dans l'éditeur, touche **⋯ → Jours et nuits** : il y a une carte par jour (km, dénivelé et heures).
 2. **Proposer** : choisis combien de jours et Fita répartit l'itinéraire en jours d'heures semblables ; s'il y a un refuge près de la fin d'un jour, la nuit y est placée.
+   Si une étape dépasse 60 km, Fita te demande à l'enregistrement si tu veux la répartir en jours. Au-delà de 200 km, tu peux aussi enregistrer **Seulement le tracé** (rapide, sans points de passage ni plans B, altitudes approximatives) : quand tu la répartiras en jours et enregistreras, Fita ajoutera les points et les plans B. Il n'y a pas de limite de longueur.
 3. Ou bien **Ajouter une nuit** et touche l'endroit du parcours où vous dormez : une tente y est placée.
 4. **Fais glisser une tente** le long du parcours pour la déplacer (pendant le glissement tu vois les km et les heures de chaque jour). **Touche-la** pour lui donner un nom (refuge, camping…) ou l'enlever.
 5. Touche une carte pour modifier ce jour et enregistre. Cela marche pareil pour un nouvel itinéraire et pour un itinéraire existant.
@@ -308,6 +309,7 @@ Dans le programme Windows, le menu **Fichier** propose **Enregistrer** (Ctrl+S :
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.41** : itinéraires **très longs**, sans limite : Fita propose de répartir en jours les étapes de plus de 60 km, les traversées utilisent bien moins de mémoire et de données, et tu peux toucher **Annuler** pendant la création d'un itinéraire.
 - **1.41** : les **chemins** restés à moitié chargés dans une zone se complètent maintenant tout seuls quand tu y reviens.
 - **1.40** : **en sens inverse ?** Si tu commences une boucle par la fin ou si tu fais demi-tour, Fita s'en rend compte, t'avertit et, si tu veux, te guide dans ce sens. Et un bouton **pause** en navigation : il éteint le GPS pour économiser la batterie. La **carte 2D** se tourne et s'incline maintenant aussi avec **deux doigts**, et en navigation elle ressemble à un GPS de voiture, avec plus de chemin devant toi. Et **rien n'est compté** tant que tu n'as pas démarré et que tu n'es pas sur l'itinéraire, et le temps s'arrête quand tu le termines. Elle t'avertit plus tôt si tu quittes le chemin : à **30 m**. Dans les explications, la **faune et la flore** sont vraiment celles du lieu : en ville, on ne voit plus les animaux de la montagne voisine.
 - **1.39** : la **flore et la faune, sur la carte** : les espèces que quelqu'un a vues tout près du chemin apparaissent là où elles sont, avec l'explication et la photo.

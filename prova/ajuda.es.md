@@ -72,6 +72,7 @@ paraules: días, dividir, partir, etapas, travesía, dos días, varios días, di
 porta: vista:vedit
 1. En el editor, toca **⋯ → Días y noches**: hay una tarjeta por día (km, desnivel y horas).
 2. **Proponer**: elige cuántos días y Fita reparte la ruta con horas parecidas; si hay un refugio cerca del final de un día, pone allí la noche.
+   Si una etapa tiene más de 60 km, al guardar Fita te pregunta si quieres repartirla en días. Si tiene más de 200, también puedes guardar **Solo el recorrido** (rápido, sin puntos de paso ni planes B, con alturas aproximadas): cuando después la repartas en días y guardes, Fita pone los puntos y los planes B. No hay límite de longitud.
 3. O bien **Añadir una noche** y toca el lugar del recorrido donde dormís: se pone una tienda.
 4. **Arrastra una tienda** por el recorrido para moverla (mientras la arrastras ves los km y las horas de cada día). **Tócala** para ponerle nombre (refugio, camping…) o quitarla.
 5. Toca una tarjeta para editar ese día y guarda. Funciona igual con una ruta nueva que con una ya hecha.
@@ -308,6 +309,7 @@ En el programa de Windows, el menú **Archivo** tiene **Guardar** (Ctrl+S: la ru
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.41**: rutas **muy largas**, sin límite: Fita propone repartir en días las etapas de más de 60 km, las travesías gastan mucha menos memoria y datos, y mientras se crea una ruta puedes tocar **Cancelar**.
 - **1.41**: los **caminos** que se habían quedado a medias en una zona ya se completan solos cuando vuelves.
 - **1.40**: **¿vas en sentido contrario?** Si empiezas una ruta circular por el final o das media vuelta, Fita se da cuenta, te avisa y, si quieres, te guía en ese sentido. Y botón de **pausa** al navegar: apaga el GPS para ahorrar batería. El **mapa 2D** ahora también se gira y se inclina con **dos dedos**, y al navegar se ve como un navegador de coche, con más camino por delante. Y **no se cuenta nada** hasta que inicias la ruta y estás en ella, y al acabarla el tiempo se para. Avisa antes si te sales del camino: a **30 m**. En las explicaciones, la **fauna y la flora** son las de verdad de la zona: en una ciudad ya no salen animales de la montaña de al lado.
 - **1.39**: la **flora y la fauna, en el mapa**: las especies que alguien ha visto junto al camino salen donde están, con la explicación y la foto.

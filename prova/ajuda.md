@@ -82,6 +82,7 @@ paraules: dies, dividir, partir, etapes, travessa, dos dies, varios dias, dividi
 porta: vista:vedit
 1. A l'editor, toca **⋯ → Dies i nits**: hi ha una targeta per dia (km, desnivell i hores).
 2. **Proposar**: tria quants dies i Fita reparteix la ruta amb hores semblants; si hi ha un refugi a prop del final d'un dia, hi posa la nit.
+   Si una etapa fa més de 60 km, en desar Fita et pregunta si la vols repartir en dies. Si en fa més de 200, també pots desar **Només el recorregut** (ràpid, sense punts de pas ni plans B, amb alçades aproximades): quan després la reparteixis en dies i desis, Fita hi posa els punts i els plans B. No hi ha límit de llargada.
 3. O bé **Afegir una nit** i toca el lloc del recorregut on dormiu: s'hi posa una tenda.
 4. **Arrossega una tenda** pel recorregut per moure-la (mentre l'arrossegues veus els km i les hores de cada dia). **Toca-la** per posar-hi el nom (refugi, càmping…) o treure-la.
 5. Toca una targeta per editar aquell dia i desa. Funciona igual amb una ruta nova que amb una de feta.
@@ -318,6 +319,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.41**: rutes **molt llargues**, sense límit: Fita proposa repartir en dies les etapes de més de 60 km, les travesses gasten molta menys memòria i dades, i mentre es crea una ruta pots tocar **Cancel·lar**.
 - **1.41**: els **camins** que s'havien quedat a mitges en una zona ja es completen sols quan hi tornes.
 - **1.40**: **vas en sentit contrari?** Si comences una ruta circular pel final o fas mitja volta, Fita se n'adona, t'avisa i, si vols, et guia en aquell sentit. I botó de **pausa** en navegar: apaga el GPS per estalviar bateria. El **mapa 2D** ara també es gira i s'inclina amb **dos dits**, i en navegar es veu com un navegador de cotxe, amb més camí pel davant. I **no es compta res** fins que inicies la ruta i hi ets, i en acabar-la el temps s'atura. Avisa abans si surts del camí: a **30 m**. A les explicacions, la **fauna i la flora** són les de debò de la zona: en una ciutat ja no hi surten animals de la muntanya del costat.
 - **1.39**: la **flora i la fauna, al mapa**: les espècies que algú ha vist a tocar del camí surten allà on són, amb l'explicació i la foto.

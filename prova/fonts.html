@@ -30,3 +30,15 @@ const k=.02, bb=[LAT-k,LON-k,LAT+k,LON+k];
   for(const g of ['Aves','Mammalia','Plantae','Insecta','Fungi']) await sec('iNaturalist · '+g,async()=>{ const L=(await S.vistes(g,[LAT-.07,LON-.09,LAT+.07,LON+.09],'',60)).slice(0,5); L.forEach(x=>x.inat=x.id); await S.fotosInat(L); return Promise.all(L.map(async x=>{ const a=await S.article(LANG,x.c).catch(()=>null); return {tit:(x.nom||x.c)+' ('+x.c+')',dades:'×'+x.n,txt:a?S.prudent(S.textViu(a),g==='Fungi'):'(sense article)',foto:x.foto,src:a&&a.u}; })); });
   const h=document.createElement('h2'); h.textContent='Fet'; R.appendChild(h); })();
 </script></html>
+<script>if(new URLSearchParams(location.search).get('capes')) {
+// Què porten les tessel·les d'OpenFreeMap a cada zoom (camins per classe, pes i temps): /prova/capes.html?lat=42.2&lon=2.1
+const q=new URLSearchParams(location.search), la=+(q.get('lat')||42.2), lo=+(q.get('lon')||2.1), o=document.body.appendChild(document.createElement('pre')), S=[];
+function mvt(b){ let p=0; const vi=()=>{ let r=0,s=0,x; do{ x=b[p++]; r+=(x&127)*2**s; s+=7; }while(x>127); return r; }, camps=(f,a)=>{ p=a; while(p<f){ const k=vi(), t=k&7, n=k>>>3; if(t===2){ const l=vi(), i=p; p=i+l; yield_(n,i,i+l); p=i+l; } else if(t===0) yield_(n,vi()); else p+=t===5?4:8; } }; let yield_; const out=[];
+  const T=(i,f)=>new TextDecoder().decode(b.subarray(i,f)); const caps=[]; yield_=(n,i,f)=>{ if(n===3) caps.push([i,f]); }; camps(b.length,0);
+  for(const [i,f] of caps){ const L={nom:'',k:[],v:[],F:[]}; const vs=[], fs=[]; yield_=(n,a,z)=>{ if(n===1) L.nom=T(a,z); else if(n===3) L.k.push(T(a,z)); else if(n===4) vs.push([a,z]); else if(n===2) fs.push([a,z]); }; camps(f,i);
+    if(L.nom!=='transportation') { out.push(L); continue; } for(const [a,z] of vs){ let v=null; yield_=(n,c,d)=>{ v=n===1?T(c,d):c; }; camps(z,a); L.v.push(v); }
+    for(const [a,z] of fs){ let tg=[]; yield_=(n,c,d)=>{ if(n===2){ p=c; while(p<d) tg.push(vi()); } }; camps(z,a); const t={}; for(let j=0;j<tg.length;j+=2) t[L.k[tg[j]]]=L.v[tg[j+1]]; L.F.push(t); } out.push(L); } return out; }
+(async()=>{ const tj=await (await fetch('https://tiles.openfreemap.org/planet')).json(); S.push('maxzoom '+tj.maxzoom);
+  for(let z=4;z<=14;z++){ const n=2**z, x=Math.floor((lo+180)/360*n), s=Math.sin(la*Math.PI/180), y=Math.floor((.5-Math.log((1+s)/(1-s))/(4*Math.PI))*n), t=performance.now();
+    try{ const b=new Uint8Array(await (await fetch(tj.tiles[0].replace('{z}',z).replace('{x}',x).replace('{y}',y))).arrayBuffer()), ms=Math.round(performance.now()-t), c={}; const L=mvt(b).find(l=>l.nom==='transportation'); for(const f of L?L.F:[]) c[f.class]=(c[f.class]||0)+1; S.push(`z${z} ${(b.length/1024).toFixed(0)} KB ${ms} ms `+JSON.stringify(c)); }catch(e){ S.push('z'+z+' error '+e.message); } o.textContent=S.join('\n'); } S.push('FET'); o.textContent=S.join('\n'); })();
+}</script>

@@ -72,6 +72,7 @@ paraules: giorni, dividere, spezzare, tappe, traversata, due giorni, più giorni
 porta: vista:vedit
 1. Nell'editor, tocca **⋯ → Giorni e notti**: c'è una scheda per giorno (km, dislivello e ore).
 2. **Proponi**: scegli quanti giorni e Fita divide il percorso in giorni di ore simili; se c'è un rifugio vicino alla fine di un giorno, la notte va lì.
+   Se una tappa supera i 60 km, quando salvi Fita ti chiede se vuoi dividerla in giorni. Oltre i 200 km puoi anche salvare **Solo il percorso** (rapido, senza punti di passaggio né piani B, con quote approssimative): quando poi la dividi in giorni e salvi, Fita aggiunge i punti e i piani B. Non c'è limite di lunghezza.
 3. Oppure **Aggiungi una notte** e tocca il punto del percorso dove dormite: vi si mette una tenda.
 4. **Trascina una tenda** lungo il percorso per spostarla (mentre la trascini vedi i km e le ore di ogni giorno). **Toccala** per darle un nome (rifugio, campeggio…) o toglierla.
 5. Tocca una scheda per modificare quel giorno e salva. Funziona allo stesso modo per un percorso nuovo e per uno già fatto.
@@ -308,6 +309,7 @@ Nel programma Windows, il menu **File** ha **Salva** (Ctrl+S: il percorso nella 
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.41**: percorsi **molto lunghi**, senza limite: Fita propone di dividere in giorni le tappe di oltre 60 km, le traversate usano molta meno memoria e dati, e mentre si crea un percorso puoi toccare **Annulla**.
 - **1.41**: i **sentieri** rimasti a metà in una zona ora si completano da soli quando ci torni.
 - **1.40**: **vai in senso contrario?** Se inizi un anello dalla fine o torni indietro, Fita se ne accorge, ti avvisa e, se vuoi, ti guida in quel senso. E un pulsante **pausa** durante la navigazione: spegne il GPS per risparmiare batteria. La **mappa 2D** ora si gira e si inclina anche con **due dita**, e in navigazione sembra un navigatore d'auto, con più strada davanti. E **non si conta nulla** finché non avvii il percorso e ci sei sopra, e quando lo termini il tempo si ferma. Ti avvisa prima se esci dal sentiero: a **30 m**. Nelle spiegazioni, **fauna e flora** sono quelle vere della zona: in città non compaiono più gli animali della montagna vicina.
 - **1.39**: la **flora e la fauna, sulla mappa**: le specie che qualcuno ha visto accanto al sentiero compaiono dove sono, con la spiegazione e la foto.

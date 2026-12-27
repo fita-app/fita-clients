@@ -72,6 +72,7 @@ paraules: days, split, divide, stages, traverse, two days, several days, multi d
 porta: vista:vedit
 1. In the editor, tap **⋯ → Days and nights**: there is one card per day (km, elevation and hours).
 2. **Suggest**: choose how many days and Fita splits the route into days of similar hours; if there is a hut near the end of a day, the night goes there.
+   If a stage is longer than 60 km, Fita asks when you save whether to split it into days. Over 200 km you can also save **Just the track** (quick, no waypoints or plan Bs, approximate heights): when you later split it into days and save, Fita adds the waypoints and plan Bs. There is no length limit.
 3. Or **Add a night** and tap the spot on the route where you sleep: a tent is placed there.
 4. **Drag a tent** along the route to move it (while dragging you see each day's km and hours). **Tap it** to name it (hut, campsite…) or remove it.
 5. Tap a card to edit that day and save. It works the same for a new route and an existing one.
@@ -308,6 +309,7 @@ In the Windows program, the **File** menu has **Save** (Ctrl+S: the route to the
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.41**: **very long** routes, with no limit: Fita offers to split stages over 60 km into days, multi-day routes use far less memory and data, and you can tap **Cancel** while a route is being created.
 - **1.41**: **paths** left half loaded in an area are now completed by themselves when you come back to it.
 - **1.40**: **going the opposite way?** If you start a loop from the end or turn back, Fita notices, warns you and, if you like, guides you in that direction. And a **pause** button while navigating: it turns off the GPS to save battery. The **2D map** can now also be rotated and tilted with **two fingers**, and while navigating it looks like a car sat nav, with more of the path ahead. And **nothing is counted** until you start the route and you are on it, and the clock stops when you finish. It warns you sooner if you leave the path: at **30 m**. In the explanations, **plants and wildlife** are the ones really found there: in a city you no longer get animals from the mountain next door.
 - **1.39**: **plants and wildlife on the map**: species someone has seen right by the trail appear where they are, with the talking point and the photo.
