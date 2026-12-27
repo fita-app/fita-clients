@@ -920,7 +920,7 @@ body.fita.sg-pl.ft-seg:not(.ft-gran)>main:is(#vseg,#vguio){padding-bottom:calc(4
 /* «Totes»: només la llista (la fitxa no hi surt, que captava el dit), amb la capçalera fixa; l'ansa la tanca */
 body:not(.ft-gran) #vseg.ob .sg-fit{display:none}:is(#vguio,#vseg).ob .sg-ansa{height:30px;margin:-6px 0 0}
 #exp .exp-cap{position:sticky;top:-6px;z-index:2;background:#fff;margin:0;padding:4px 0}#exp .exp-cap button{display:flex;align-items:center;gap:6px;width:auto;height:44px;padding:0 14px;border:0;border-radius:22px;background:var(--sor);color:var(--pis)}#vseg.ob .sg-tll{position:sticky;top:-6px;z-index:2;background:#fff}
-#vguio.ob .sg-ll{border-top:0}
+#vguio.ob #exp .sg-fit{display:contents}#vguio.ob .sg-ll{border-top:0}
 .exp-fi{display:flex;align-items:center;border-bottom:1px solid var(--vora)}.exp-fi[data-on]{background:var(--ac2)}#exp .exp-fi>[data-g]{flex:1;min-width:0;display:flex;align-items:center;gap:12px;min-height:58px;padding:6px 4px 6px 8px;border:0;border-radius:0;background:none;text-align:left}#exp .exp-fi>[data-g]>span:nth-child(2){flex:1;min-width:0}
 #exp .exp-tg{flex:none;display:grid;place-items:center;width:52px;height:58px;padding:0;border:0;border-radius:0;background:none}#exp .exp-tg i{display:grid;place-items:center;width:28px;height:28px;box-sizing:border-box;border-radius:50%;border:2px solid #aab5ae;color:#fff;background:#fff}#exp .exp-tg[aria-pressed=true] i{background:var(--ac);border-color:var(--ac)}#exp .exp-tg:active i{transform:scale(.9)}
 .exp-si{color:var(--ac);white-space:nowrap}.exp-si svg{vertical-align:-3px;margin-right:2px}
