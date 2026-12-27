@@ -892,9 +892,26 @@ body.ft-gran.ft-exp #exp-seg{position:static;margin:4px 0 8px!important;box-shad
 .fe-pt{display:flex;align-items:center;gap:4px}.fe-pt b{flex:1;font:700 17px/1.2 Inter,system-ui,sans-serif}.fe-pt button{width:44px;height:44px;border:0;border-radius:50%;background:none;color:var(--pis);display:grid;place-items:center}
 .fe-px{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.fe-px button{min-height:38px;padding:0 12px;border:1.5px solid var(--vora);border-radius:19px;background:#fff;color:var(--pis);font:600 13.5px/1 Inter,system-ui,sans-serif}.fe-px [aria-pressed=true]{border-color:var(--ac);background:var(--ac2);color:var(--ac)}.fe-px.g{margin-top:10px}.fe-px.g button{flex:1}
 .fe-pd{display:flex;gap:8px;margin-top:10px}.fe-pd input{flex:1;min-width:0;height:44px;box-sizing:border-box;border:1.5px solid var(--vora);border-radius:12px;padding:0 12px;font:15px Inter,system-ui,sans-serif}.fe-pd button{min-height:44px;border:0;border-radius:22px;background:var(--ac);color:#fff;font:600 15px/1 Inter,system-ui,sans-serif;padding:0 20px}#fe-per p{margin:7px 0 0;font-size:13px;color:var(--gris)}
-.sg-pas u{display:flex;transform:scaleX(-1);text-decoration:none}
+:is(.sg-pas,.sg-bar) u{display:flex;transform:scaleX(-1);text-decoration:none}
 .ft-tvb{outline:3px solid #f5a623!important;outline-offset:2px}
 #guio-ara .nom2{font-family:Inter,system-ui,sans-serif;font-size:18px}
 
 /* compartir la ruta */
 #m-compm{left:50%;bottom:calc(90px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(92vw,370px)}#m-compm small{display:block;margin-top:3px;font:400 13px/1.4 Inter,system-ui,sans-serif;color:#5b6660}#m-compm .nota{margin:2px 14px 8px}#m-compm .nota:empty{display:none}
+
+/* explicacions: fotos, dades i textos per apartats */
+.exp-ft{all:unset;float:right;width:104px;height:104px;margin:2px 0 8px 12px;border-radius:14px;overflow:hidden;cursor:zoom-in;background:var(--sor)}#exp .exp-tx .exp-ft{width:104px;min-height:0;padding:0;border:0;border-radius:14px;background:var(--sor)}.exp-ft img{display:block;width:100%;height:100%;object-fit:cover}.exp-ft:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+#exp .exp-tx .exp-da{font-size:13.5px;line-height:1.4;color:var(--gris)}.exp-tx p b,#guio-fil p b{font-weight:700}
+.exp-mi{flex:none;width:42px;height:42px;border-radius:10px;object-fit:cover;background:var(--sor);margin-left:auto}#guio-ara summary .exp-mi{width:36px;height:36px;margin:0 9px 0 0;vertical-align:middle}#guio-ara details::after,#guio-fil::after{content:'';display:block;clear:both}
+#sg-pop .ft{float:right;width:64px;height:64px;object-fit:cover;border-radius:10px;margin:2px 0 4px 8px}
+#exp-vf{position:fixed;inset:0;z-index:9500;display:flex;align-items:center;justify-content:center;background:rgba(8,18,13,.88);cursor:zoom-out}#exp-vf figure{margin:0;max-width:min(94vw,820px);color:#fff}#exp-vf img{display:block;max-width:100%;max-height:76dvh;margin:0 auto;border-radius:14px}#exp-vf figcaption{display:flex;flex-direction:column;gap:2px;margin-top:12px;font:400 13.5px/1.4 Inter,system-ui,sans-serif}#exp-vf figcaption b{font-size:17px}#exp-vf>button{position:absolute;top:calc(12px + env(safe-area-inset-top,0px));right:12px;display:grid;place-items:center;width:46px;height:46px;border:0;border-radius:50%;background:#fff;color:#17241e;cursor:pointer}
+#exp a{color:var(--ac)}
+
+/* el panell de baix de Seguretat i Explicacions es plega: queda l'ansa, el nom i les fletxes, i la resta és mapa */
+.sg-bar{display:none}body.ft-gran .sg-ansa{display:none!important}
+:is(#vseg,#exp) .sg-ansa{display:grid;place-items:center;width:100%;height:24px;margin:-6px 0 -4px;padding:0;border:0;background:none;touch-action:none}.sg-ansa i{width:42px;height:5px;border-radius:3px;background:#c3ccc6}.sg-pas,.sg-bar{touch-action:none}
+#vguio.ob .sg-ansa,#vseg.ob .sg-ansa{display:none}
+body.sg-pl:not(.ft-gran) :is(#vseg,#exp)>*:not(.sg-ansa,.sg-bar){display:none!important}
+body.sg-pl:not(.ft-gran) .sg-bar{display:flex;align-items:center;gap:4px;min-height:44px}:is(#vseg,#exp) .sg-bar button{width:44px;height:44px;flex:none;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:none}:is(#vseg,#exp) .sg-bar .sg-nom{flex:1;width:auto;min-width:0;display:flex;align-items:center;justify-content:center;gap:8px;font-size:15px;border-radius:14px}.sg-nom>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1.3}.sg-bar .sg-n{flex:none}
+body.fita.sg-pl.ft-seg:not(.ft-gran)>main:is(#vseg,#vguio){padding-bottom:calc(4px + var(--sb));top:auto}
+@media (max-height:480px){body.fita.sg-pl.ft-seg:not(.ft-gran) #tmap{right:0;bottom:0}body.fita.sg-pl.ft-seg:not(.ft-gran)>main:is(#vseg,#vguio){top:auto;border-radius:18px 0 0 0}}
