@@ -660,7 +660,7 @@ body.fita #tmap .mbtn{gap:10px}
 body.fita #tmap .mbtn button,body.fita #tmap .mbtn #ft-bruta,body.fita #tmap .mbtn #ft-bcapes{width:48px;height:48px;border-radius:50%;color:var(--pis);display:flex;align-items:center;justify-content:center;padding:0}
 body.fita #tmap .mbtn #m-seg.on{color:#fff}
 body.fita #tmap .mbtn #m-nav,body.fita #tmap .mbtn #ft-mbmes,body.fita #ft-mbmenu{display:none!important}
-body.fita #tmap .mbtn :is(#m-nord,#m-agulla){display:none}body.fita:not(.v3-on) #tmap .mbtn #m-agulla.gir{display:flex}#m-agulla svg{transition:transform .3s}body.fita.nav #tmap .attr{top:calc(var(--nvtop,120px) + 4px);bottom:auto;right:76px;background:none}body.fita.v3-on #tmap .mbtn #m-nord.gir{display:flex}
+body.fita #tmap .mbtn :is(#m-nord,#m-agulla){display:none}body.fita:not(.v3-on) #tmap .mbtn #m-agulla.gir{display:flex}#m-agulla svg{transition:transform .3s}body.fita.nav #tmap .attr{top:calc(var(--nvtop,120px) + 4px);bottom:auto;right:auto;max-width:calc(100% - 100px);background:rgba(255,255,255,.72);border-radius:6px;padding:1px 5px}body.fita.v3-on #tmap .mbtn #m-nord.gir{display:flex}
 .ft-papir{color:inherit}
 /* «+» rodó al mapa quan no hi ha cap ruta oberta (mòbil); amb una ruta oberta, «Nova ruta» és a «Les meves rutes» */
 #ft-mais .fi{display:block}

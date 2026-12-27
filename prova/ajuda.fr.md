@@ -187,6 +187,7 @@ porta: nav
 5. **SOS** ouvre les urgences ; la flèche retour te ramène à la navigation.
 6. **Pause** (en bas à droite) éteint le GPS et les alertes pour économiser la batterie pendant l'arrêt ; **Reprendre** les rallume. En pause, l'app ne peut pas t'avertir si tu quittes l'itinéraire : sur Android, elle te le rappelle au bout d'une demi-heure et d'une heure.
 7. Si tu marches **en sens inverse** (par exemple, si tu commences une boucle par la fin), elle t'avertit au bout d'environ 100 m. Touche **Guide-moi dans ce sens** et tout est recalculé à l'envers : point suivant, kilomètres, heures et plans B. Tu peux aussi le faire à la main avec le bouton ⏹ → **La faire en sens inverse**. L'itinéraire enregistré ne change pas : en le redémarrant, ou le lendemain, il redevient comme prévu.
+Rien n'est compté tant que tu n'as pas touché **Démarrer** et que tu n'es pas sur l'itinéraire : avant, le panneau t'indique où est le départ et le résumé de tout l'itinéraire. Au démarrage, la carte zoome au maximum. Si tu le rejoins en cours de route, le tronçon d'avant ne compte pas comme fait.
 L'app t'avertit si tu t'écartes de l'itinéraire ou si tu arrives à un point de passage. Sur Android, elle continue de fonctionner écran éteint.
 
 ## Zoom pendant la navigation
@@ -306,7 +307,7 @@ Dans le programme Windows, le menu **Fichier** propose **Enregistrer** (Ctrl+S :
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
-- **1.40** : **en sens inverse ?** Si tu commences une boucle par la fin ou si tu fais demi-tour, Fita s'en rend compte, t'avertit et, si tu veux, te guide dans ce sens. Et un bouton **pause** en navigation : il éteint le GPS pour économiser la batterie. La **carte 2D** se tourne et s'incline maintenant aussi avec **deux doigts**, et en navigation elle ressemble à un GPS de voiture, avec plus de chemin devant toi.
+- **1.40** : **en sens inverse ?** Si tu commences une boucle par la fin ou si tu fais demi-tour, Fita s'en rend compte, t'avertit et, si tu veux, te guide dans ce sens. Et un bouton **pause** en navigation : il éteint le GPS pour économiser la batterie. La **carte 2D** se tourne et s'incline maintenant aussi avec **deux doigts**, et en navigation elle ressemble à un GPS de voiture, avec plus de chemin devant toi. Et **rien n'est compté** tant que tu n'as pas démarré et que tu n'es pas sur l'itinéraire.
 - **1.39** : la **flore et la faune, sur la carte** : les espèces que quelqu'un a vues tout près du chemin apparaissent là où elles sont, avec l'explication et la photo.
 - **1.38** : les **explications** sont complètes et avec photos aussi sur l'ordinateur (avant, si une source disait qu'on lui posait trop de questions à la suite, il en manquait beaucoup) ; la recherche attend maintenant et, si une source ne donne pas tout, elle te le dit. Toute l'app a été relue en espagnol, anglais, français et italien : aussi les menus de Windows, les notifications du téléphone, les vents et les fiches.
 - **1.37** : toutes les **explications dans ta langue** : celles d'une source dans une autre langue sont traduites toutes seules, et tu peux voir l'original. **Ajouter ou retirer** une explication se fait d'une touche, sans la supprimer. La liste **Toutes** défile depuis n'importe où et se replie avec la petite barre du haut.

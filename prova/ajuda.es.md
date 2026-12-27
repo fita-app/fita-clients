@@ -187,6 +187,7 @@ porta: nav
 5. **SOS** abre las emergencias; con la flecha atrás vuelves a navegar.
 6. **Pausa** (abajo a la derecha) apaga el GPS y los avisos para ahorrar batería mientras paráis; **Reanudar** lo vuelve a encender. En pausa, la app no te puede avisar si te sales de la ruta: en Android te lo recuerda a la media hora y a la hora.
 7. Si caminas **en sentido contrario** (por ejemplo, si empiezas una ruta circular por el final), a los 100 m más o menos te avisa. Toca **Guíame en este sentido** y todo se recalcula al revés: punto siguiente, kilómetros, horas y planes B. También puedes hacerlo a mano con el botón ⏹ → **Hacerla en sentido contrario**. La ruta guardada no cambia: al reiniciarla, o al día siguiente, vuelve a estar como la planificaste.
+No se cuenta nada hasta que tocas **Iniciar** y estás en la ruta: antes, el panel te dice dónde está el inicio y el resumen de la ruta entera. Al iniciar, el mapa se acerca al máximo. Si te incorporas a medio camino, el tramo anterior no cuenta como hecho.
 La app te avisa si te desvías de la ruta o si llegas a un punto de paso. En Android sigue funcionando con la pantalla apagada.
 
 ## Zoom durante la navegación
@@ -306,7 +307,7 @@ En el programa de Windows, el menú **Archivo** tiene **Guardar** (Ctrl+S: la ru
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
-- **1.40**: **¿vas en sentido contrario?** Si empiezas una ruta circular por el final o das media vuelta, Fita se da cuenta, te avisa y, si quieres, te guía en ese sentido. Y botón de **pausa** al navegar: apaga el GPS para ahorrar batería. El **mapa 2D** ahora también se gira y se inclina con **dos dedos**, y al navegar se ve como un navegador de coche, con más camino por delante.
+- **1.40**: **¿vas en sentido contrario?** Si empiezas una ruta circular por el final o das media vuelta, Fita se da cuenta, te avisa y, si quieres, te guía en ese sentido. Y botón de **pausa** al navegar: apaga el GPS para ahorrar batería. El **mapa 2D** ahora también se gira y se inclina con **dos dedos**, y al navegar se ve como un navegador de coche, con más camino por delante. Y **no se cuenta nada** hasta que inicias la ruta y estás en ella.
 - **1.39**: la **flora y la fauna, en el mapa**: las especies que alguien ha visto junto al camino salen donde están, con la explicación y la foto.
 - **1.38**: las **explicaciones** salen completas y con fotos también en el ordenador (antes, si una fuente decía que le hacíamos demasiadas preguntas seguidas, faltaban muchas); ahora la búsqueda espera y, si alguna fuente no lo da todo, te lo dice. Repaso de toda la app en castellano, inglés, francés e italiano: también los menús de Windows, las notificaciones del móvil, los vientos y las fichas.
 - **1.37**: todas las **explicaciones en tu idioma**: las que vienen de una fuente en otro idioma se traducen solas, y puedes ver el original. **Poner y quitar** una explicación de la ruta es un toque, y no se borra. La lista **Todas** se desliza desde cualquier punto y se pliega con la rayita de arriba.

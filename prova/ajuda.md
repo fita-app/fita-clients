@@ -197,6 +197,7 @@ porta: nav
 5. **SOS** obre les emergències; amb la fletxa enrere tornes a navegar.
 6. **Pausa** (a baix a la dreta) apaga el GPS i els avisos per estalviar bateria mentre pareu; **Reprendre** ho torna a engegar. En pausa, l'app no et pot avisar si surts de la ruta: a l'Android t'ho recorda al cap de mitja hora i d'una hora.
 7. Si camines **en sentit contrari** (per exemple, si comences una ruta circular pel final), al cap d'uns 100 m t'avisa. Toca **Guia'm en aquest sentit** i tot es recalcula al revés: punt següent, quilòmetres, hores i plans B. També ho pots fer a mà amb el botó ⏹ → **Fer-la en sentit contrari**. La ruta desada no canvia: en reiniciar-la, o l'endemà, torna a estar com la vas planificar.
+No es compta res fins que toques **Iniciar** i ets a la ruta: abans, el panell et diu on és l'inici i el resum de la ruta sencera. En iniciar, el mapa s'acosta al màxim. Si t'hi afegeixes a mig camí, el tros d'abans no compta com a fet.
 L'app t'avisa si et desvies de la ruta o si arribes a un punt de pas. A l'Android segueix funcionant amb la pantalla apagada.
 
 ## Zoom durant la navegació
@@ -316,7 +317,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
-- **1.40**: **vas en sentit contrari?** Si comences una ruta circular pel final o fas mitja volta, Fita se n'adona, t'avisa i, si vols, et guia en aquell sentit. I botó de **pausa** en navegar: apaga el GPS per estalviar bateria. El **mapa 2D** ara també es gira i s'inclina amb **dos dits**, i en navegar es veu com un navegador de cotxe, amb més camí pel davant.
+- **1.40**: **vas en sentit contrari?** Si comences una ruta circular pel final o fas mitja volta, Fita se n'adona, t'avisa i, si vols, et guia en aquell sentit. I botó de **pausa** en navegar: apaga el GPS per estalviar bateria. El **mapa 2D** ara també es gira i s'inclina amb **dos dits**, i en navegar es veu com un navegador de cotxe, amb més camí pel davant. I **no es compta res** fins que inicies la ruta i hi ets.
 - **1.39**: la **flora i la fauna, al mapa**: les espècies que algú ha vist a tocar del camí surten allà on són, amb l'explicació i la foto.
 - **1.38**: les **explicacions** surten completes i amb fotos també a l'ordinador (abans, si una font deia que li fèiem massa preguntes seguides, en faltaven moltes); ara la cerca s'espera i, si alguna font no ho dona tot, t'ho diu. Repàs de tota l'app en castellà, anglès, francès i italià: també els menús de Windows, les notificacions del mòbil, els vents i les fitxes.
 - **1.37**: totes les **explicacions en el teu idioma**: les que venen d'una font en un altre idioma es tradueixen soles, i pots veure l'original. **Posar i treure** una explicació de la ruta és un toc, i no s'esborra. La llista **Totes** es llisca des de qualsevol punt i es plega amb la ratlleta de dalt.
