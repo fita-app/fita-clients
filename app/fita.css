@@ -910,8 +910,17 @@ body.ft-gran.ft-exp #exp-seg{position:static;margin:4px 0 8px!important;box-shad
 /* el panell de baix de Seguretat i Explicacions es plega: queda l'ansa, el nom i les fletxes, i la resta és mapa */
 .sg-bar{display:none}body.ft-gran .sg-ansa{display:none!important}
 :is(#vseg,#exp) .sg-ansa{display:grid;place-items:center;width:100%;height:24px;margin:-6px 0 -4px;padding:0;border:0;background:none;touch-action:none}.sg-ansa i{width:42px;height:5px;border-radius:3px;background:#c3ccc6}.sg-pas,.sg-bar{touch-action:none}
-#vguio.ob .sg-ansa,#vseg.ob .sg-ansa{display:none}
+
 body.sg-pl:not(.ft-gran) :is(#vseg,#exp)>*:not(.sg-ansa,.sg-bar){display:none!important}
 body.sg-pl:not(.ft-gran) .sg-bar{display:flex;align-items:center;gap:4px;min-height:44px}:is(#vseg,#exp) .sg-bar button{width:44px;height:44px;flex:none;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:none}:is(#vseg,#exp) .sg-bar .sg-nom{flex:1;width:auto;min-width:0;display:flex;align-items:center;justify-content:center;gap:8px;font-size:15px;border-radius:14px}.sg-nom>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1.3}.sg-bar .sg-n{flex:none}
 body.fita.sg-pl.ft-seg:not(.ft-gran)>main:is(#vseg,#vguio){padding-bottom:calc(4px + var(--sb));top:auto}
 @media (max-height:480px){body.fita.sg-pl.ft-seg:not(.ft-gran) #tmap{right:0;bottom:0}body.fita.sg-pl.ft-seg:not(.ft-gran)>main:is(#vseg,#vguio){top:auto;border-radius:18px 0 0 0}}
+/* traducció automàtica de les explicacions */
+#exp .exp-tr{margin:6px 0 0;font-size:13px}.exp-gir{display:inline-block;width:12px;height:12px;margin-right:7px;vertical-align:-1px;border-radius:50%;border:2px solid #cfd8d1;border-top-color:var(--ac);animation:exp-gir .8s linear infinite}@keyframes exp-gir{to{transform:rotate(1turn)}}@media (prefers-reduced-motion:reduce){.exp-gir{animation:none}}
+/* «Totes»: només la llista (la fitxa no hi surt, que captava el dit), amb la capçalera fixa; l'ansa la tanca */
+body:not(.ft-gran) #vseg.ob .sg-fit{display:none}:is(#vguio,#vseg).ob .sg-ansa{height:30px;margin:-6px 0 0}
+#exp .exp-cap{position:sticky;top:-6px;z-index:2;background:#fff;margin:0;padding:4px 0}#exp .exp-cap button{display:flex;align-items:center;gap:6px;width:auto;height:44px;padding:0 14px;border:0;border-radius:22px;background:var(--sor);color:var(--pis)}#vseg.ob .sg-tll{position:sticky;top:-6px;z-index:2;background:#fff}
+#vguio.ob #exp .sg-fit{display:contents}#vguio.ob .sg-ll{border-top:0}
+.exp-fi{display:flex;align-items:center;border-bottom:1px solid var(--vora)}.exp-fi[data-on]{background:var(--ac2)}#exp .exp-fi>[data-g]{flex:1;min-width:0;display:flex;align-items:center;gap:12px;min-height:58px;padding:6px 4px 6px 8px;border:0;border-radius:0;background:none;text-align:left}#exp .exp-fi>[data-g]>span:nth-child(2){flex:1;min-width:0}
+#exp .exp-tg{flex:none;display:grid;place-items:center;width:52px;height:58px;padding:0;border:0;border-radius:0;background:none}#exp .exp-tg i{display:grid;place-items:center;width:28px;height:28px;box-sizing:border-box;border-radius:50%;border:2px solid #aab5ae;color:#fff;background:#fff}#exp .exp-tg[aria-pressed=true] i{background:var(--ac);border-color:var(--ac)}#exp .exp-tg:active i{transform:scale(.9)}
+.exp-si{color:var(--ac);white-space:nowrap}.exp-si svg{vertical-align:-3px;margin-right:2px}
