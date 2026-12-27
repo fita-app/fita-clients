@@ -310,6 +310,7 @@ En el programa de Windows, el menú **Archivo** tiene **Guardar** (Ctrl+S: la ru
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.41**: al guardar una ruta en la nube o en un archivo va también todo lo que Fita ha encontrado en **Seguridad** y en **Explicaciones**, aunque no lo hayas elegido: en el otro dispositivo no hace falta volver a buscarlo.
 - **1.41**: los senderos sin código ahora llevan el **nombre** (Vía Licia, en Turquía: «Likya Yolu»), las **grandes rutas** de otros países tienen color propio y la capa de senderos cubre muchos más países. El mapa es más fluido: al soltarlo se desliza siempre, cuentan todos los giros de la rueda y, al alejarte, ya no queda en blanco.
 - **1.41**: el mapa va mucho más rápido (se dibuja aparte y la app no se para), las **pistas** y los **senderos** ya se distinguen, y «Mapas y capas» vuelve a ofrecer los mapas del lugar que miras.
 - **1.41**: **Mapa Fita**, el mapa de fondo propio: igual en todo el mundo, limpio, con relieve y curvas de nivel, y se puede guardar para ir sin cobertura.

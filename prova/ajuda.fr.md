@@ -310,6 +310,7 @@ Dans le programme Windows, le menu **Fichier** propose **Enregistrer** (Ctrl+S :
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.41** : quand tu enregistres un itinéraire dans le nuage ou dans un fichier, tout ce que Fita a trouvé dans **Sécurité** et **Explications** part avec lui, même ce que tu n'as pas choisi : inutile de chercher à nouveau sur l'autre appareil.
 - **1.41** : les sentiers sans code portent maintenant leur **nom** (la Voie lycienne, en Turquie : « Likya Yolu »), les **grands itinéraires** d'autres pays ont leur propre couleur et le calque des sentiers couvre bien plus de pays. La carte est plus fluide : elle glisse toujours quand tu la lâches, chaque cran de la molette compte et, en dézoomant, elle ne reste plus blanche.
 - **1.41** : la carte est beaucoup plus rapide (elle est dessinée à part et l'appli ne se bloque pas), les **pistes** et les **sentiers** se distinguent enfin, et « Cartes et couches » propose à nouveau les cartes du lieu que tu regardes.
 - **1.41** : **Carte Fita**, notre propre fond de carte : la même dans le monde entier, nette, avec relief et courbes de niveau, et tu peux l'enregistrer pour l'utiliser sans réseau.

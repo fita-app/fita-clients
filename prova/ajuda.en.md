@@ -310,6 +310,7 @@ In the Windows program, the **File** menu has **Save** (Ctrl+S: the route to the
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.41**: when you save a route to the cloud or to a file, everything Fita has found in **Safety** and **Explanations** goes with it, even what you have not picked: no need to search again on the other device.
 - **1.41**: trails without a code now show their **name** (the Lycian Way in Turkey: “Likya Yolu”), **long-distance trails** in other countries have their own colour, and the trail layer covers many more countries. The map is smoother: it always glides when you let go, every turn of the wheel counts and zooming out no longer leaves it blank.
 - **1.41**: the map is much faster (it is drawn separately and the app does not freeze), **tracks** and **footpaths** now look different, and “Maps and layers” offers the maps of the place you are viewing again.
 - **1.41**: **Fita map**, our own base map: the same all over the world, clean, with relief and contour lines, and you can save it to use without coverage.

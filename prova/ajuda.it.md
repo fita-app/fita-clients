@@ -310,6 +310,7 @@ Nel programma Windows, il menu **File** ha **Salva** (Ctrl+S: il percorso nella 
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.41**: quando salvi un percorso nel cloud o in un file, va con lui anche tutto quello che Fita ha trovato in **Sicurezza** e **Spiegazioni**, anche se non l'hai scelto: sull'altro dispositivo non serve cercarlo di nuovo.
 - **1.41**: i sentieri senza codice ora mostrano il **nome** (la Via Licia, in Turchia: «Likya Yolu»), i **grandi itinerari** di altri paesi hanno un colore proprio e il livello dei percorsi copre molti più paesi. La mappa è più fluida: quando la lasci scivola sempre, ogni scatto della rotella conta e, allontanandoti, non resta più bianca.
 - **1.41**: la mappa è molto più veloce (si disegna a parte e l'app non si blocca), le **sterrate** e i **sentieri** ora si distinguono, e «Mappe e livelli» torna a offrire le mappe del luogo che guardi.
 - **1.41**: **Mappa Fita**, la nostra mappa di sfondo: uguale in tutto il mondo, pulita, con rilievo e curve di livello, e si può salvare per usarla senza copertura.

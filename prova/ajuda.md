@@ -320,6 +320,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.41**: en desar una ruta al núvol o en un fitxer hi va també tot el que Fita ha trobat a **Seguretat** i a **Explicacions**, encara que no ho hagis triat: a l'altre aparell no cal tornar-ho a buscar.
 - **1.41**: els senders sense codi ara porten el **nom** (Via Lícia, a Turquia: «Likya Yolu»), les **grans rutes** d'altres països tenen color propi i la capa de senders cobreix molts més països. El mapa és més fluid: en deixar-lo anar llisca sempre, tots els girs de la rodeta compten i, en allunyar-te, ja no queda en blanc.
 - **1.41**: el mapa va molt més de pressa (es dibuixa a part i l'app no s'atura), les **pistes** i els **corriols** ja es distingeixen, i «Mapes i capes» torna a oferir els mapes del lloc que mires.
 - **1.41**: **Mapa Fita**, el mapa de fons propi: igual a tot el món, net, amb relleu i corbes de nivell, i es pot desar per anar sense cobertura.
