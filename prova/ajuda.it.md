@@ -187,8 +187,9 @@ porta: nav
 5. **SOS** apre le emergenze; con la freccia indietro torni a navigare.
 6. **Pausa** (in basso a destra) spegne il GPS e gli avvisi per risparmiare batteria mentre vi fermate; **Riprendi** li riaccende. In pausa, l'app non può avvisarti se esci dal percorso: su Android te lo ricorda dopo mezz'ora e dopo un'ora.
 7. Se cammini **in senso contrario** (per esempio, se inizi un anello dalla fine), ti avvisa dopo circa 100 m. Tocca **Guidami in questo senso** e tutto viene ricalcolato al contrario: punto successivo, chilometri, orari e piani B. Puoi farlo anche a mano con il pulsante ⏹ → **Farla in senso contrario**. Il percorso salvato non cambia: quando lo riavvii, o il giorno dopo, torna come l'avevi pianificato.
+**Termina il percorso** (pulsante ⏹) ferma il tempo e lascia il riassunto com'è; se lo riavvii, riparte da zero.
 Non si conta nulla finché non tocchi **Avvia** e sei sul percorso: prima, il pannello ti dice dov'è la partenza e il riassunto di tutto il percorso. All'avvio, la mappa si avvicina al massimo. Se ti unisci a metà strada, il tratto precedente non conta come fatto.
-L'app ti avvisa se devii dal percorso o se arrivi a un punto di passaggio. Su Android continua a funzionare a schermo spento.
+L'app ti avvisa se devii dal percorso (da circa **30 m**; puoi passare a 45 o 60 m negli avvisi, in **Impostazioni**) o se arrivi a un punto di passaggio. Su Android continua a funzionare a schermo spento.
 
 ## Zoom durante la navigazione
 paraules: zoom, avvicinare, allontanare, scala, navigazione, apropar, acercar, zoom level, ricentrare, la mappa si sposta da sola, centrare
@@ -307,7 +308,7 @@ Nel programma Windows, il menu **File** ha **Salva** (Ctrl+S: il percorso nella 
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
-- **1.40**: **vai in senso contrario?** Se inizi un anello dalla fine o torni indietro, Fita se ne accorge, ti avvisa e, se vuoi, ti guida in quel senso. E un pulsante **pausa** durante la navigazione: spegne il GPS per risparmiare batteria. La **mappa 2D** ora si gira e si inclina anche con **due dita**, e in navigazione sembra un navigatore d'auto, con più strada davanti. E **non si conta nulla** finché non avvii il percorso e ci sei sopra.
+- **1.40**: **vai in senso contrario?** Se inizi un anello dalla fine o torni indietro, Fita se ne accorge, ti avvisa e, se vuoi, ti guida in quel senso. E un pulsante **pausa** durante la navigazione: spegne il GPS per risparmiare batteria. La **mappa 2D** ora si gira e si inclina anche con **due dita**, e in navigazione sembra un navigatore d'auto, con più strada davanti. E **non si conta nulla** finché non avvii il percorso e ci sei sopra, e quando lo termini il tempo si ferma. Ti avvisa prima se esci dal sentiero: a **30 m**. Nelle spiegazioni, **fauna e flora** sono quelle vere della zona: in città non compaiono più gli animali della montagna vicina.
 - **1.39**: la **flora e la fauna, sulla mappa**: le specie che qualcuno ha visto accanto al sentiero compaiono dove sono, con la spiegazione e la foto.
 - **1.38**: le **spiegazioni** escono complete e con foto anche sul computer (prima, se una fonte diceva che le facevamo troppe domande di seguito, ne mancavano molte); ora la ricerca aspetta e, se una fonte non dà tutto, te lo dice. Tutta l'app è stata rivista in spagnolo, inglese, francese e italiano: anche i menu di Windows, le notifiche del telefono, i venti e le schede.
 - **1.37**: tutte le **spiegazioni nella tua lingua**: quelle da una fonte in un'altra lingua si traducono da sole, e puoi vedere l'originale. **Mettere e togliere** una spiegazione dal percorso è un tocco, e non si elimina. L'elenco **Tutte** scorre da qualsiasi punto e si chiude con la lineetta in alto.
