@@ -135,6 +135,8 @@ Con un percorso aperto, la mappa occupa tutto lo schermo. In basso c'è la sched
 ## Mappe e livelli
 paraules: mappa, mappe, livelli, topografica, satellite, foto aerea, icgc, ign, opentopomap, cambiare mappa, mappa di base, mapas, capas, mapes, layers
 porta: capes
+Con **due dita** puoi girare la mappa, inclinarla (trascinale insieme su o giù) e fare zoom, anche in 2D; sul computer, trascina con il tasto destro. L'ago rosso e grigio riporta il nord in alto.
+
 Tocca il pulsante dei livelli (a destra della mappa). Trovi:
 - **La mappa**: un'anteprima di ogni mappa della zona che guardi (ICGC in Catalogna, IGN, ortofoto…) e di quelle mondiali. Toccane una per cambiare.
 - **Livelli**: **pendenze oltre 30°** (tocca 30–35°, 35–40°, 40–45° o > 45° per scegliere quali si vedono), sentieri, mappa di calore di Strava e copertura del 112 (in Catalogna). Il livello delle pendenze viene dal modello del terreno: orienta, ma non sostituisce il bollettino valanghe.
@@ -179,7 +181,7 @@ In **Mappe e livelli** (il pulsante dei livelli, a destra della mappa), **Sentie
 paraules: navigare, navigazione, seguire il percorso, gps, dove sono, guidare, avvisi, deviare, perso, navegar, on sóc, navigate, where am i
 porta: nav
 1. Tocca **➤ Navigare** (in basso).
-2. La mappa va a schermo intero, con il nord in alto, e ti segue.
+2. La mappa va a schermo intero, inclinata e girata nel senso di marcia, come un navigatore d'auto, e ti segue. L'**ago rosso e grigio** la rimette piatta con il nord in alto; un altro tocco torna alla vista di marcia. È la mappa 2D: non c'è rilievo e pesa meno sul telefono del 3D.
 3. Se sposti la mappa con il dito, smette di seguirti; tocca il pulsante verde in alto a destra (**Dove sono**) per tornare. Nella stessa colonna, la **bussola**. Dopo 10 secondi torna da sola; si può disattivare in **Impostazioni → Controllo**.
 4. In **Mappe e livelli** puoi mostrare o nascondere i **nomi dei punti** e il **meteo dei punti rimanenti**.
 5. **SOS** apre le emergenze; con la freccia indietro torni a navigare.
@@ -304,7 +306,7 @@ Nel programma Windows, il menu **File** ha **Salva** (Ctrl+S: il percorso nella 
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
-- **1.40**: **vai in senso contrario?** Se inizi un anello dalla fine o torni indietro, Fita se ne accorge, ti avvisa e, se vuoi, ti guida in quel senso. E un pulsante **pausa** durante la navigazione: spegne il GPS per risparmiare batteria.
+- **1.40**: **vai in senso contrario?** Se inizi un anello dalla fine o torni indietro, Fita se ne accorge, ti avvisa e, se vuoi, ti guida in quel senso. E un pulsante **pausa** durante la navigazione: spegne il GPS per risparmiare batteria. La **mappa 2D** ora si gira e si inclina anche con **due dita**, e in navigazione sembra un navigatore d'auto, con più strada davanti.
 - **1.39**: la **flora e la fauna, sulla mappa**: le specie che qualcuno ha visto accanto al sentiero compaiono dove sono, con la spiegazione e la foto.
 - **1.38**: le **spiegazioni** escono complete e con foto anche sul computer (prima, se una fonte diceva che le facevamo troppe domande di seguito, ne mancavano molte); ora la ricerca aspetta e, se una fonte non dà tutto, te lo dice. Tutta l'app è stata rivista in spagnolo, inglese, francese e italiano: anche i menu di Windows, le notifiche del telefono, i venti e le schede.
 - **1.37**: tutte le **spiegazioni nella tua lingua**: quelle da una fonte in un'altra lingua si traducono da sole, e puoi vedere l'originale. **Mettere e togliere** una spiegazione dal percorso è un tocco, e non si elimina. L'elenco **Tutte** scorre da qualsiasi punto e si chiude con la lineetta in alto.

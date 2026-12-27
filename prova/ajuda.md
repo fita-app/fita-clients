@@ -145,6 +145,8 @@ Amb una ruta oberta, el mapa ocupa tota la pantalla. A baix hi ha la targeta de 
 ## Mapes i capes
 paraules: mapa, mapes, capes, topogràfic, satèl·lit, foto aèria, icgc, ign, opentopomap, canviar mapa, mapas, capas, satélite, layers, satellite, base map
 porta: capes
+Amb **dos dits** pots girar el mapa, inclinar-lo (arrossega'ls amunt o avall alhora) i fer zoom, també en 2D; a l'ordinador, arrossega amb el botó dret. L'agulla vermella i grisa torna el nord a dalt.
+
 Toca el botó de les capes (a la dreta del mapa). Hi ha:
 - **El mapa**: una mostra de cada mapa de la zona on ets (ICGC a Catalunya, IGN, ortofoto…) i dels de tot el món. Toca'n un per canviar-lo.
 - **Capes**: **pendents de més de 30°** (toca 30–35°, 35–40°, 40–45° o > 45° per triar quines es pinten), camins i senders, mapa de calor de Strava i cobertura del 112 (a Catalunya). La capa de pendents surt del model del terreny: orienta, però no substitueix el butlletí d'allaus.
@@ -189,7 +191,7 @@ A **Mapes i capes** (botó de les capes, a la dreta del mapa), **Camins i sender
 paraules: navegar, seguir la ruta, gps, on sóc, guiar, avisos, desviar, perdut, navegación, seguir, navigate, follow, where am i
 porta: nav
 1. Toca **Navegar** (a baix, a la targeta de la ruta).
-2. El mapa es posa a pantalla completa, amb el nord amunt, i et segueix.
+2. El mapa es posa a pantalla completa, inclinat i girat amb la marxa, com un navegador de cotxe, i et segueix. L'**agulla vermella i grisa** el posa pla amb el nord a dalt; un altre toc torna a la vista de marxa. És el mapa 2D: no hi ha relleu i carrega menys el mòbil que el 3D.
 3. Si mous el mapa amb el dit, deixa de seguir-te; toca el botó verd de dalt a la dreta (**On sóc**) per tornar-hi. A la mateixa columna, la **brúixola**. Al cap de 10 segons hi torna sol; es pot treure a **Configuració → Control**.
 4. A **Mapes i capes** pots mostrar o amagar els **noms dels punts** i la **meteo dels punts que queden**.
 5. **SOS** obre les emergències; amb la fletxa enrere tornes a navegar.
@@ -314,7 +316,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
-- **1.40**: **vas en sentit contrari?** Si comences una ruta circular pel final o fas mitja volta, Fita se n'adona, t'avisa i, si vols, et guia en aquell sentit. I botó de **pausa** en navegar: apaga el GPS per estalviar bateria.
+- **1.40**: **vas en sentit contrari?** Si comences una ruta circular pel final o fas mitja volta, Fita se n'adona, t'avisa i, si vols, et guia en aquell sentit. I botó de **pausa** en navegar: apaga el GPS per estalviar bateria. El **mapa 2D** ara també es gira i s'inclina amb **dos dits**, i en navegar es veu com un navegador de cotxe, amb més camí pel davant.
 - **1.39**: la **flora i la fauna, al mapa**: les espècies que algú ha vist a tocar del camí surten allà on són, amb l'explicació i la foto.
 - **1.38**: les **explicacions** surten completes i amb fotos també a l'ordinador (abans, si una font deia que li fèiem massa preguntes seguides, en faltaven moltes); ara la cerca s'espera i, si alguna font no ho dona tot, t'ho diu. Repàs de tota l'app en castellà, anglès, francès i italià: també els menús de Windows, les notificacions del mòbil, els vents i les fitxes.
 - **1.37**: totes les **explicacions en el teu idioma**: les que venen d'una font en un altre idioma es tradueixen soles, i pots veure l'original. **Posar i treure** una explicació de la ruta és un toc, i no s'esborra. La llista **Totes** es llisca des de qualsevol punt i es plega amb la ratlleta de dalt.

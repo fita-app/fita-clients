@@ -135,6 +135,8 @@ Avec un itinéraire ouvert, la carte occupe tout l'écran. En bas se trouve la f
 ## Cartes et calques
 paraules: carte, cartes, couches, topographique, satellite, photo aérienne, icgc, ign, opentopomap, changer de carte, fond de carte, mapas, capas, mapes, layers
 porta: capes
+Avec **deux doigts**, tu peux tourner la carte, l'incliner (glisse les deux vers le haut ou le bas) et zoomer, en 2D aussi ; sur l'ordinateur, glisse avec le bouton droit. L'aiguille rouge et grise remet le nord en haut.
+
 Touche le bouton des calques (à droite de la carte). Tu y trouves :
 - **La carte** : un aperçu de chaque carte de la zone regardée (ICGC en Catalogne, IGN, photo aérienne…) et de celles du monde entier. Touche-en une pour changer.
 - **Couches** : **pentes de plus de 30°** (touche 30–35°, 35–40°, 40–45° ou > 45° pour choisir lesquelles s'affichent), chemins et sentiers, carte de chaleur Strava et couverture du 112 (en Catalogne). La couche des pentes vient du modèle de terrain : elle oriente mais ne remplace pas le bulletin d'avalanches.
@@ -179,7 +181,7 @@ Dans **Cartes et calques** (le bouton des calques, à droite de la carte), **Che
 paraules: naviguer, navigation, suivre l'itinéraire, gps, où suis-je, guider, alertes, s'écarter, perdu, navegar, on sóc, navigate, where am i
 porta: nav
 1. Touche **➤ Naviguer** (en bas).
-2. La carte passe en plein écran, nord en haut, et te suit.
+2. La carte passe en plein écran, inclinée et tournée dans le sens de la marche, comme un GPS de voiture, et te suit. L'**aiguille rouge et grise** la remet à plat, nord en haut ; un autre appui revient à la vue de marche. C'est la carte 2D : pas de relief, et elle sollicite moins le téléphone que la 3D.
 3. Si tu déplaces la carte avec le doigt, elle arrête de te suivre ; touche le bouton vert en haut à droite (**Où je suis**) pour revenir. Dans la même colonne, la **boussole**. Au bout de 10 secondes, elle revient toute seule ; tu peux le désactiver dans **Réglages → Contrôle**.
 4. Dans **Cartes et calques**, tu peux afficher ou masquer les **noms des points** et la **météo des points restants**.
 5. **SOS** ouvre les urgences ; la flèche retour te ramène à la navigation.
@@ -304,7 +306,7 @@ Dans le programme Windows, le menu **Fichier** propose **Enregistrer** (Ctrl+S :
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
-- **1.40** : **en sens inverse ?** Si tu commences une boucle par la fin ou si tu fais demi-tour, Fita s'en rend compte, t'avertit et, si tu veux, te guide dans ce sens. Et un bouton **pause** en navigation : il éteint le GPS pour économiser la batterie.
+- **1.40** : **en sens inverse ?** Si tu commences une boucle par la fin ou si tu fais demi-tour, Fita s'en rend compte, t'avertit et, si tu veux, te guide dans ce sens. Et un bouton **pause** en navigation : il éteint le GPS pour économiser la batterie. La **carte 2D** se tourne et s'incline maintenant aussi avec **deux doigts**, et en navigation elle ressemble à un GPS de voiture, avec plus de chemin devant toi.
 - **1.39** : la **flore et la faune, sur la carte** : les espèces que quelqu'un a vues tout près du chemin apparaissent là où elles sont, avec l'explication et la photo.
 - **1.38** : les **explications** sont complètes et avec photos aussi sur l'ordinateur (avant, si une source disait qu'on lui posait trop de questions à la suite, il en manquait beaucoup) ; la recherche attend maintenant et, si une source ne donne pas tout, elle te le dit. Toute l'app a été relue en espagnol, anglais, français et italien : aussi les menus de Windows, les notifications du téléphone, les vents et les fiches.
 - **1.37** : toutes les **explications dans ta langue** : celles d'une source dans une autre langue sont traduites toutes seules, et tu peux voir l'original. **Ajouter ou retirer** une explication se fait d'une touche, sans la supprimer. La liste **Toutes** défile depuis n'importe où et se replie avec la petite barre du haut.

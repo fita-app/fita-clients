@@ -135,6 +135,8 @@ With a route open, the map fills the screen. At the bottom is the route card: na
 ## Maps and layers
 paraules: map, maps, layers, topographic, satellite, aerial photo, icgc, ign, opentopomap, change map, base map, mapas, capas, mapes, capes
 porta: capes
+With **two fingers** you can rotate the map, tilt it (drag both up or down) and zoom, in 2D too; on a computer, drag with the right button. The red and grey needle puts north back at the top.
+
 Tap the layers button (on the right of the map). You will find:
 - **The map**: a sample of each map for the area you are viewing (ICGC in Catalonia, IGN, aerial photo…) and of the worldwide ones. Tap one to switch.
 - **Layers**: **slopes over 30°** (tap 30–35°, 35–40°, 40–45° or > 45° to choose which are drawn), paths and trails, Strava heatmap and 112 coverage (in Catalonia). The slope layer comes from the terrain model: it is a guide and does not replace the avalanche bulletin.
@@ -179,7 +181,7 @@ In **Maps and layers** (the layers button, on the right of the map), **Paths and
 paraules: navigate, follow the route, gps, where am i, guide, alerts, off route, lost, navigation, navegar, on sóc, dónde estoy
 porta: nav
 1. Tap **➤ Navigate** (at the bottom).
-2. The map goes full screen, north up, and follows you.
+2. The map goes full screen, tilted and turned the way you walk, like a car sat nav, and follows you. The **red and grey needle** makes it flat with north up; another tap goes back to the walking view. This is the 2D map: there is no relief and it is lighter on your phone than 3D.
 3. If you move the map with your finger, it stops following you; tap the green button at the top right (**Where I am**) to go back. The **compass** is in the same column. After 10 seconds it goes back by itself; you can turn that off in **Settings → Controls**.
 4. In **Maps and layers** you can show or hide the **point names** and the **weather at the remaining points**.
 5. **SOS** opens the emergency page; the back arrow returns you to navigation.
@@ -304,7 +306,7 @@ In the Windows program, the **File** menu has **Save** (Ctrl+S: the route to the
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
-- **1.40**: **going the opposite way?** If you start a loop from the end or turn back, Fita notices, warns you and, if you like, guides you in that direction. And a **pause** button while navigating: it turns off the GPS to save battery.
+- **1.40**: **going the opposite way?** If you start a loop from the end or turn back, Fita notices, warns you and, if you like, guides you in that direction. And a **pause** button while navigating: it turns off the GPS to save battery. The **2D map** can now also be rotated and tilted with **two fingers**, and while navigating it looks like a car sat nav, with more of the path ahead.
 - **1.39**: **plants and wildlife on the map**: species someone has seen right by the trail appear where they are, with the talking point and the photo.
 - **1.38**: **talking points** are now complete and have photos on the computer too (before, if a source said we were asking too much at once, many were missing); the search now waits and, if a source doesn't give everything, it tells you. The whole app has been reviewed in Spanish, English, French and Italian, including the Windows menus, phone notifications, winds and sheets.
 - **1.37**: all **talking points in your language**: those from a source in another language are translated automatically, and you can view the original. **Adding and removing** a talking point takes one tap, and it is not deleted. The **All** list scrolls from anywhere and folds with the small bar at the top.
