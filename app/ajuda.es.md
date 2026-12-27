@@ -88,6 +88,7 @@ Los colores valen para todas las rutas: el mapa, el editor, la navegación y el 
 paraules: invertir, al revés, sentido contrario, girar, dar la vuelta, invertir sentit, reverse
 porta: vista:vedit
 En el editor, con el **plan A** elegido, toca **⋯ → Invertir el sentido**. Después guarda para que se vuelvan a calcular los tiempos y los desniveles.
+Si solo quieres hacerla al revés hoy, no hace falta cambiarla: mientras navegas, toca ⏹ → **Hacerla en sentido contrario**.
 
 ## Puntos de paso
 paraules: puntos de paso, waypoints, puntos, fuentes, collados, cimas, nombres de los puntos, añadir punto, punts de pas, waypoint
@@ -134,6 +135,8 @@ Con una ruta abierta, el mapa ocupa toda la pantalla. Abajo está la tarjeta de 
 ## Mapas y capas
 paraules: mapa, mapas, capas, topográfico, satélite, foto aérea, icgc, ign, opentopomap, cambiar mapa, mapes, capes, layers, satellite, base map
 porta: capes
+Con **dos dedos** puedes girar el mapa, inclinarlo (arrástralos arriba o abajo a la vez) y hacer zoom, también en 2D; en el ordenador, arrastra con el botón derecho. La aguja roja y gris vuelve a poner el norte arriba.
+
 Toca el botón de las capas (a la derecha del mapa). Hay:
 - **El mapa**: una muestra de cada mapa de la zona donde estás (ICGC en Cataluña, IGN, ortofoto…) y de los de todo el mundo. Toca uno para cambiarlo.
 - **Capas**: **pendientes de más de 30°** (toca 30–35°, 35–40°, 40–45° o > 45° para elegir cuáles se pintan), caminos y senderos, mapa de calor de Strava y cobertura del 112 (en Cataluña). La capa de pendientes sale del modelo del terreno: orienta, pero no sustituye al boletín de aludes.
@@ -178,16 +181,20 @@ En **Mapas y capas** (botón de las capas, a la derecha del mapa), **Caminos y s
 paraules: navegar, seguir la ruta, gps, dónde estoy, guiar, avisos, desviarse, perdido, navegación, on sóc, navigate, follow, where am i
 porta: nav
 1. Toca **➤ Navegar** (abajo).
-2. El mapa se pone a pantalla completa, con el norte arriba, y te sigue.
+2. El mapa se pone a pantalla completa, inclinado y girado con la marcha, como un navegador de coche, y te sigue. La **aguja roja y gris** lo pone plano con el norte arriba; otro toque vuelve a la vista de marcha. Es el mapa 2D: no hay relieve y carga menos el móvil que el 3D.
 3. Si mueves el mapa con el dedo, deja de seguirte; toca el botón verde de arriba a la derecha (**Dónde estoy**) para volver. En la misma columna, la **brújula**. A los 10 segundos vuelve solo; se puede quitar en **Configuración → Control**.
 4. En **Mapas y capas** puedes mostrar u ocultar los **nombres de los puntos** y la **meteo de los puntos que quedan**.
 5. **SOS** abre las emergencias; con la flecha atrás vuelves a navegar.
-La app te avisa si te desvías de la ruta o si llegas a un punto de paso. En Android sigue funcionando con la pantalla apagada.
+6. **Pausa** (abajo a la derecha) apaga el GPS y los avisos para ahorrar batería mientras paráis; **Reanudar** lo vuelve a encender. En pausa, la app no te puede avisar si te sales de la ruta: en Android te lo recuerda a la media hora y a la hora.
+7. Si caminas **en sentido contrario** (por ejemplo, si empiezas una ruta circular por el final), a los 100 m más o menos te avisa de que estás **fuera de ruta**, aunque el camino sea el mismo, y no cuenta nada hasta que vuelvas a ir bien. Si quieres hacerla al revés, toca **Sí, guíame al revés** y todo se recalcula al revés: punto siguiente, kilómetros, horas y planes B. También puedes hacerlo a mano con el botón ⏹ → **Hacerla en sentido contrario**. La ruta guardada no cambia: al reiniciarla, o al día siguiente, vuelve a estar como la planificaste.
+**Acabar la ruta** (botón ⏹) para el tiempo y deja el resumen tal como ha quedado; si la vuelves a iniciar, empieza de cero.
+No se cuenta nada hasta que tocas **Iniciar** y estás en la ruta: antes, el panel te dice dónde está el inicio y el resumen de la ruta entera. Al iniciar, el mapa se acerca (nivel 19; con **+** aún se puede acercar un poco más). Si te incorporas a medio camino, el tramo anterior no cuenta como hecho.
+La app te avisa si te desvías de la ruta (a partir de unos **30 m**; puedes cambiarlo a 45 o 60 m en los avisos, en **Configuración**) o si llegas a un punto de paso. En Android sigue funcionando con la pantalla apagada.
 
 ## Zoom durante la navegación
 paraules: zoom, acercar, alejar, escala, navegación, apropar, allunyar, zoom level, volver solo, recentrar, el mapa se mueve solo, centrar
 porta: conf:control
-En **Configuración → Control** puedes elegir el zoom del mapa cuando navegas (de 14 a 19; por defecto 18). Si vas rápido (bici, coche), el mapa se aleja solo. Si haces zoom con + y − mientras navegas, también queda guardado. También está **Volver solo a mi posición después de mover el mapa**: **Solo navegando** (por defecto), **Siempre** o **Nunca**. Cuando vuelve, lo hace a los 10 segundos.
+En **Configuración → Control** puedes elegir el zoom del mapa cuando navegas (de 14 a 20; por defecto 19). Si vas rápido (bici, coche), el mapa se aleja solo. Cada ruta empieza con este zoom; lo que cambies caminando vale para esa ruta. También está **Volver solo a mi posición después de mover el mapa**: **Solo navegando** (por defecto), **Siempre** o **Nunca**. Cuando vuelve, lo hace a los 10 segundos.
 
 ## GPS y ubicación
 paraules: gps, ubicación, localización, posición, permiso, no me encuentra, ubicació, location, permission
@@ -301,6 +308,7 @@ En el programa de Windows, el menú **Archivo** tiene **Guardar** (Ctrl+S: la ru
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.40**: **¿vas en sentido contrario?** Si empiezas una ruta circular por el final o das media vuelta, Fita se da cuenta, te avisa y, si quieres, te guía en ese sentido. Y botón de **pausa** al navegar: apaga el GPS para ahorrar batería. El **mapa 2D** ahora también se gira y se inclina con **dos dedos**, y al navegar se ve como un navegador de coche, con más camino por delante. Y **no se cuenta nada** hasta que inicias la ruta y estás en ella, y al acabarla el tiempo se para. Avisa antes si te sales del camino: a **30 m**. En las explicaciones, la **fauna y la flora** son las de verdad de la zona: en una ciudad ya no salen animales de la montaña de al lado.
 - **1.39**: la **flora y la fauna, en el mapa**: las especies que alguien ha visto junto al camino salen donde están, con la explicación y la foto.
 - **1.38**: las **explicaciones** salen completas y con fotos también en el ordenador (antes, si una fuente decía que le hacíamos demasiadas preguntas seguidas, faltaban muchas); ahora la búsqueda espera y, si alguna fuente no lo da todo, te lo dice. Repaso de toda la app en castellano, inglés, francés e italiano: también los menús de Windows, las notificaciones del móvil, los vientos y las fichas.
 - **1.37**: todas las **explicaciones en tu idioma**: las que vienen de una fuente en otro idioma se traducen solas, y puedes ver el original. **Poner y quitar** una explicación de la ruta es un toque, y no se borra. La lista **Todas** se desliza desde cualquier punto y se pliega con la rayita de arriba.

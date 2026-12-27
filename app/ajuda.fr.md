@@ -88,6 +88,7 @@ Les couleurs valent pour tous les itinéraires : la carte, l'éditeur, la naviga
 paraules: inverser, à l'envers, sens contraire, retourner, invertir, reverse
 porta: vista:vedit
 Dans l'éditeur, avec le **plan A** choisi, touche **⋯ → Inverser le sens**. Puis enregistre pour que les temps et les dénivelés soient recalculés.
+Si tu veux seulement la faire à l'envers aujourd'hui, inutile de la modifier : en navigation, touche ⏹ → **La faire en sens inverse**.
 
 ## Points de passage
 paraules: points de passage, waypoints, points, sources, cols, sommets, noms des points, ajouter un point, punts de pas, puntos de paso
@@ -134,6 +135,8 @@ Avec un itinéraire ouvert, la carte occupe tout l'écran. En bas se trouve la f
 ## Cartes et calques
 paraules: carte, cartes, couches, topographique, satellite, photo aérienne, icgc, ign, opentopomap, changer de carte, fond de carte, mapas, capas, mapes, layers
 porta: capes
+Avec **deux doigts**, tu peux tourner la carte, l'incliner (glisse les deux vers le haut ou le bas) et zoomer, en 2D aussi ; sur l'ordinateur, glisse avec le bouton droit. L'aiguille rouge et grise remet le nord en haut.
+
 Touche le bouton des calques (à droite de la carte). Tu y trouves :
 - **La carte** : un aperçu de chaque carte de la zone regardée (ICGC en Catalogne, IGN, photo aérienne…) et de celles du monde entier. Touche-en une pour changer.
 - **Couches** : **pentes de plus de 30°** (touche 30–35°, 35–40°, 40–45° ou > 45° pour choisir lesquelles s'affichent), chemins et sentiers, carte de chaleur Strava et couverture du 112 (en Catalogne). La couche des pentes vient du modèle de terrain : elle oriente mais ne remplace pas le bulletin d'avalanches.
@@ -178,16 +181,20 @@ Dans **Cartes et calques** (le bouton des calques, à droite de la carte), **Che
 paraules: naviguer, navigation, suivre l'itinéraire, gps, où suis-je, guider, alertes, s'écarter, perdu, navegar, on sóc, navigate, where am i
 porta: nav
 1. Touche **➤ Naviguer** (en bas).
-2. La carte passe en plein écran, nord en haut, et te suit.
+2. La carte passe en plein écran, inclinée et tournée dans le sens de la marche, comme un GPS de voiture, et te suit. L'**aiguille rouge et grise** la remet à plat, nord en haut ; un autre appui revient à la vue de marche. C'est la carte 2D : pas de relief, et elle sollicite moins le téléphone que la 3D.
 3. Si tu déplaces la carte avec le doigt, elle arrête de te suivre ; touche le bouton vert en haut à droite (**Où je suis**) pour revenir. Dans la même colonne, la **boussole**. Au bout de 10 secondes, elle revient toute seule ; tu peux le désactiver dans **Réglages → Contrôle**.
 4. Dans **Cartes et calques**, tu peux afficher ou masquer les **noms des points** et la **météo des points restants**.
 5. **SOS** ouvre les urgences ; la flèche retour te ramène à la navigation.
-L'app t'avertit si tu t'écartes de l'itinéraire ou si tu arrives à un point de passage. Sur Android, elle continue de fonctionner écran éteint.
+6. **Pause** (en bas à droite) éteint le GPS et les alertes pour économiser la batterie pendant l'arrêt ; **Reprendre** les rallume. En pause, l'app ne peut pas t'avertir si tu quittes l'itinéraire : sur Android, elle te le rappelle au bout d'une demi-heure et d'une heure.
+7. Si tu marches **en sens inverse** (par exemple, si tu commences une boucle par la fin), elle t'avertit au bout d'environ 100 m que tu es **hors itinéraire**, même si le chemin est le même, et ne compte rien tant que tu ne repars pas dans le bon sens. Si tu veux le faire à l'envers, touche **Oui, guide-moi à l'envers** et tout est recalculé à l'envers : point suivant, kilomètres, heures et plans B. Tu peux aussi le faire à la main avec le bouton ⏹ → **La faire en sens inverse**. L'itinéraire enregistré ne change pas : en le redémarrant, ou le lendemain, il redevient comme prévu.
+**Terminer l'itinéraire** (bouton ⏹) arrête le temps et garde le résumé tel quel ; si tu le redémarres, il repart de zéro.
+Rien n'est compté tant que tu n'as pas touché **Démarrer** et que tu n'es pas sur l'itinéraire : avant, le panneau t'indique où est le départ et le résumé de tout l'itinéraire. Au démarrage, la carte zoome (niveau 19 ; avec **+**, on peut encore s'approcher un peu). Si tu le rejoins en cours de route, le tronçon d'avant ne compte pas comme fait.
+L'app t'avertit si tu t'écartes de l'itinéraire (à partir d'environ **30 m** ; tu peux passer à 45 ou 60 m dans les alertes, dans **Réglages**) ou si tu arrives à un point de passage. Sur Android, elle continue de fonctionner écran éteint.
 
 ## Zoom pendant la navigation
 paraules: zoom, zoomer, dézoomer, échelle, navigation, apropar, acercar, zoom level, recentrer, la carte bouge toute seule, revenir, centrer
 porta: conf:control
-Dans **Réglages → Contrôle**, tu peux choisir le zoom de la carte en navigation (de 14 à 19 ; 18 par défaut). Si tu vas vite (vélo, voiture), la carte dézoome toute seule. Si tu zoomes avec + et − pendant la navigation, c'est aussi enregistré. Il y a aussi **Revenir tout seul à ma position après avoir déplacé la carte** : **Seulement en navigation** (par défaut), **Toujours** ou **Jamais**. Quand elle y revient, c'est au bout de 10 secondes.
+Dans **Réglages → Contrôle**, tu peux choisir le zoom de la carte en navigation (de 14 à 20 ; 19 par défaut). Si tu vas vite (vélo, voiture), la carte dézoome toute seule. Chaque itinéraire commence avec ce zoom ; ce que tu changes en marchant vaut pour cet itinéraire. Il y a aussi **Revenir tout seul à ma position après avoir déplacé la carte** : **Seulement en navigation** (par défaut), **Toujours** ou **Jamais**. Quand elle y revient, c'est au bout de 10 secondes.
 
 ## GPS et localisation
 paraules: gps, localisation, position, autorisation, ne me trouve pas, ubicación, ubicació, location, permission
@@ -301,6 +308,7 @@ Dans le programme Windows, le menu **Fichier** propose **Enregistrer** (Ctrl+S :
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.40** : **en sens inverse ?** Si tu commences une boucle par la fin ou si tu fais demi-tour, Fita s'en rend compte, t'avertit et, si tu veux, te guide dans ce sens. Et un bouton **pause** en navigation : il éteint le GPS pour économiser la batterie. La **carte 2D** se tourne et s'incline maintenant aussi avec **deux doigts**, et en navigation elle ressemble à un GPS de voiture, avec plus de chemin devant toi. Et **rien n'est compté** tant que tu n'as pas démarré et que tu n'es pas sur l'itinéraire, et le temps s'arrête quand tu le termines. Elle t'avertit plus tôt si tu quittes le chemin : à **30 m**. Dans les explications, la **faune et la flore** sont vraiment celles du lieu : en ville, on ne voit plus les animaux de la montagne voisine.
 - **1.39** : la **flore et la faune, sur la carte** : les espèces que quelqu'un a vues tout près du chemin apparaissent là où elles sont, avec l'explication et la photo.
 - **1.38** : les **explications** sont complètes et avec photos aussi sur l'ordinateur (avant, si une source disait qu'on lui posait trop de questions à la suite, il en manquait beaucoup) ; la recherche attend maintenant et, si une source ne donne pas tout, elle te le dit. Toute l'app a été relue en espagnol, anglais, français et italien : aussi les menus de Windows, les notifications du téléphone, les vents et les fiches.
 - **1.37** : toutes les **explications dans ta langue** : celles d'une source dans une autre langue sont traduites toutes seules, et tu peux voir l'original. **Ajouter ou retirer** une explication se fait d'une touche, sans la supprimer. La liste **Toutes** défile depuis n'importe où et se replie avec la petite barre du haut.

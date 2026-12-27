@@ -141,7 +141,7 @@ details.det.act summary{color:var(--ter)}
 #flora p{font-size:15px;line-height:1.45}
 .tmap{position:relative;height:400px;overflow:hidden;border-radius:10px;background:#eef2e8;touch-action:none;user-select:none;-webkit-user-select:none}
 #tiles{isolation:isolate;position:absolute;inset:0}.rit-ms{display:flex;gap:8px;margin-top:6px}.rit-m{flex:1;display:flex;flex-direction:column;gap:2px;text-align:left;border:2px solid #d9ded9;background:#fff;border-radius:12px;padding:8px 10px;font:inherit;color:inherit;cursor:pointer}.rit-m .ic{font-size:20px}.rit-m small{color:#667;font-size:12px;line-height:1.3}.rit-m.on{border-color:#1f7a4d;background:#eef6f1;box-shadow:0 0 0 1px #1f7a4d inset}.rit-tt{margin:12px 0 6px;font:700 15px Inter,system-ui,sans-serif}body.fita section:has(#trams)>h2{display:none!important}.rit-r{margin-top:8px;padding:8px 10px;background:#fff;border-radius:10px}.rit-sw{display:flex;gap:6px;margin:6px 0}.rit-sw button{flex:1;border:1px solid #d9ded9;background:#fff;border-radius:18px;padding:7px 10px;font:600 13px Inter,system-ui,sans-serif;color:#1f2a24}.rit-sw button.on{background:#1f7a4d;border-color:#1f7a4d;color:#fff}.rit-vs{display:grid;grid-template-columns:1fr 1fr;gap:6px}.rit-vs .camp{margin:0}.rit-res{margin:8px 0 2px;padding:7px 10px;border-radius:10px;background:#eef6f1;border-left:4px solid #2e8b57;font-size:14px}.rit-res.avis{background:#fdf5e6;border-left-color:#d08a1e}.rit-res.mal{background:#fdecea;border-left-color:#c0392b}body.fita #vruta>.estat{display:none}#tiles img,#tiles-fons img{position:absolute;pointer-events:none;max-width:none}#tiles-fons{position:absolute;inset:0;pointer-events:none}#tiles,#tosm,#tover{will-change:transform}
-#tover{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#tover,#tdret{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#m-pla{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}.m-cam{position:absolute;left:0;top:0;transform-origin:0 0;pointer-events:none;will-change:transform}#tiles{overflow:clip;overflow-clip-margin:260px}
 .mbtn{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px}
 .mbtn button{width:42px;height:42px;border-radius:10px;border:0;background:#fff;color:var(--pis);font:700 22px/1 system-ui,sans-serif;box-shadow:0 1px 4px rgba(0,0,0,.25)}
 .mbtn button.on{background:var(--ter);color:#fff}
@@ -224,7 +224,7 @@ img,svg,iframe,video{max-width:100%}
 <script src="i18n.js"></script>
 <script src="icones.js"></script>
 <link rel="preconnect" href="https://api.open-meteo.com" crossorigin><link rel="preconnect" href="https://api.rainviewer.com" crossorigin><link rel="preconnect" href="https://tilecache.rainviewer.com" crossorigin><link rel="preconnect" href="https://server.arcgisonline.com" crossorigin><link rel="preconnect" href="https://embed.windy.com" crossorigin><link rel="preconnect" href="https://static-m.meteo.cat" crossorigin>
-<link rel="stylesheet" href="fita.css?v=1798367175250">
+<link rel="stylesheet" href="fita.css?v=1798385067434">
 </head>
 <body>
 <div id="ft-splash" aria-hidden="true"><style>
@@ -318,9 +318,10 @@ img,svg,iframe,video{max-width:100%}
   <section class="card">
     <h2>Mapa topogràfic <b id="mapa-estat"></b></h2>
     <div class="tmap" id="tmap">
-      <div id="tiles"></div>
+      <div id="m-pla"><div id="tiles"></div>
       <svg id="tosm"></svg>
-      <svg id="tover"></svg>
+      <svg id="tover"></svg></div>
+      <svg id="tdret"></svg>
       <div class="mbtn"><button id="m-in" aria-label="Apropar">+</button><button id="m-out" aria-label="Allunyar">−</button><button id="m-seg" class="on" aria-label="Seguir la posició">⦿</button><button id="m-bru" aria-label="Brúixola" title="Activar la brúixola (fletxa de direcció)">🧭</button></div><div id="m-avis" hidden style="position:absolute;left:8px;right:56px;top:8px;background:rgba(255,255,255,.95);border-radius:8px;padding:6px 8px;font-size:12.5px;box-shadow:0 1px 4px rgba(0,0,0,.25);z-index:5"></div>
       <div class="attr" id="m-attr">© OpenStreetMap ODbL</div>
     </div>
@@ -446,8 +447,8 @@ img,svg,iframe,video{max-width:100%}
     <div class="botons" style="margin-top:8px">
       <button class="btn s" id="b-reset">Reiniciar aquest dia</button>
     </div>
-    <label class="camp" style="margin-top:10px">Zoom del mapa en navegar<select id="c-navz" style="width:100%;padding:8px;border:1px solid #d9d3c6;border-radius:8px;font:inherit"><option value="14">14</option><option value="15">15</option><option value="16">16</option><option value="17">17</option><option value="18">18 (per defecte)</option><option value="19">19</option></select></label>
-    <p class="nota" style="margin:4px 0 0">Com més alt, més a prop. És el zoom caminant: si aneu més ràpid (bici, cotxe), el mapa s'allunya sol. Si fas zoom amb + i − mentre navegues, també queda desat aquí.</p>
+    <label class="camp" style="margin-top:10px">Zoom del mapa en navegar<select id="c-navz" style="width:100%;padding:8px;border:1px solid #d9d3c6;border-radius:8px;font:inherit"><option value="14">14</option><option value="15">15</option><option value="16">16</option><option value="17">17</option><option value="18">18</option><option value="19">19 (per defecte)</option><option value="20">20</option></select></label>
+    <p class="nota" style="margin:4px 0 0">Com més alt, més a prop. És el zoom caminant: si aneu més ràpid (bici, cotxe), el mapa s'allunya sol. És el zoom amb què comença cada ruta; el que canviïs caminant val per a aquella ruta.</p>
     <label class="camp" style="margin-top:10px">Tornar sol on sóc després de moure el mapa<select id="c-retorn" style="width:100%;padding:8px;border:1px solid #d9d3c6;border-radius:8px;font:inherit"><option value="nav">Només navegant (per defecte)</option><option value="si">Sempre</option><option value="no">Mai</option></select></label>
     <p class="nota" style="margin:4px 0 0">Hi torna 10 segons després de deixar anar el mapa. Per tornar-hi quan vulguis, toca el botó de posició del mapa.</p>
     <label style="display:flex;gap:8px;align-items:center;margin-top:10px"><input type="checkbox" id="nv-auto"> <span>Mode navegació (mapa a tota la pantalla) en iniciar la ruta</span></label>
@@ -596,6 +597,6 @@ img,svg,iframe,video{max-width:100%}
 </main>
 <script src="core.js"></script>
 <script>(()=>{const s=document.getElementById('sel-lang'); if(s&&window.LANGS){ s.innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}"${k===LANG?' selected':''}>${v}</option>`).join(''); s.onchange=()=>setLang(s.value); }})(); arrencaApp();</script>
-<script src="fita.js?v=1798367175250"></script>
+<script src="fita.js?v=1798385067434"></script>
 </body>
 </html>

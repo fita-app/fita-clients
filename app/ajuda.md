@@ -98,6 +98,7 @@ Els colors valen per a totes les rutes: el mapa, l'editor, la navegació i el ma
 paraules: invertir, al revés, sentit contrari, girar, del revés, invertir sentido, reverse
 porta: vista:vedit
 A l'editor, amb el **pla A** triat, toca **⋯ → Invertir el sentit**. Després desa perquè es tornin a calcular els temps i els desnivells.
+Si només vols fer-la al revés avui, no cal canviar-la: mentre navegues, toca ⏹ → **Fer-la en sentit contrari**.
 
 ## Punts de pas
 paraules: punts de pas, waypoints, punts, fonts, colls, cims, noms dels punts, afegir punt, puntos de paso, waypoint
@@ -144,6 +145,8 @@ Amb una ruta oberta, el mapa ocupa tota la pantalla. A baix hi ha la targeta de 
 ## Mapes i capes
 paraules: mapa, mapes, capes, topogràfic, satèl·lit, foto aèria, icgc, ign, opentopomap, canviar mapa, mapas, capas, satélite, layers, satellite, base map
 porta: capes
+Amb **dos dits** pots girar el mapa, inclinar-lo (arrossega'ls amunt o avall alhora) i fer zoom, també en 2D; a l'ordinador, arrossega amb el botó dret. L'agulla vermella i grisa torna el nord a dalt.
+
 Toca el botó de les capes (a la dreta del mapa). Hi ha:
 - **El mapa**: una mostra de cada mapa de la zona on ets (ICGC a Catalunya, IGN, ortofoto…) i dels de tot el món. Toca'n un per canviar-lo.
 - **Capes**: **pendents de més de 30°** (toca 30–35°, 35–40°, 40–45° o > 45° per triar quines es pinten), camins i senders, mapa de calor de Strava i cobertura del 112 (a Catalunya). La capa de pendents surt del model del terreny: orienta, però no substitueix el butlletí d'allaus.
@@ -188,16 +191,20 @@ A **Mapes i capes** (botó de les capes, a la dreta del mapa), **Camins i sender
 paraules: navegar, seguir la ruta, gps, on sóc, guiar, avisos, desviar, perdut, navegación, seguir, navigate, follow, where am i
 porta: nav
 1. Toca **Navegar** (a baix, a la targeta de la ruta).
-2. El mapa es posa a pantalla completa, amb el nord amunt, i et segueix.
+2. El mapa es posa a pantalla completa, inclinat i girat amb la marxa, com un navegador de cotxe, i et segueix. L'**agulla vermella i grisa** el posa pla amb el nord a dalt; un altre toc torna a la vista de marxa. És el mapa 2D: no hi ha relleu i carrega menys el mòbil que el 3D.
 3. Si mous el mapa amb el dit, deixa de seguir-te; toca el botó verd de dalt a la dreta (**On sóc**) per tornar-hi. A la mateixa columna, la **brúixola**. Al cap de 10 segons hi torna sol; es pot treure a **Configuració → Control**.
 4. A **Mapes i capes** pots mostrar o amagar els **noms dels punts** i la **meteo dels punts que queden**.
 5. **SOS** obre les emergències; amb la fletxa enrere tornes a navegar.
-L'app t'avisa si et desvies de la ruta o si arribes a un punt de pas. A l'Android segueix funcionant amb la pantalla apagada.
+6. **Pausa** (a baix a la dreta) apaga el GPS i els avisos per estalviar bateria mentre pareu; **Reprendre** ho torna a engegar. En pausa, l'app no et pot avisar si surts de la ruta: a l'Android t'ho recorda al cap de mitja hora i d'una hora.
+7. Si camines **en sentit contrari** (per exemple, si comences una ruta circular pel final), al cap d'uns 100 m t'avisa que ets **fora de ruta**, encara que el camí sigui el mateix, i no compta res fins que tornis a anar bé. Si la vols fer al revés, toca **Sí, guia'm al revés** i tot es recalcula al revés: punt següent, quilòmetres, hores i plans B. També ho pots fer a mà amb el botó ⏹ → **Fer-la en sentit contrari**. La ruta desada no canvia: en reiniciar-la, o l'endemà, torna a estar com la vas planificar.
+**Acabar la ruta** (botó ⏹) atura el temps i deixa el resum tal com ha quedat; si la tornes a iniciar, comença de zero.
+No es compta res fins que toques **Iniciar** i ets a la ruta: abans, el panell et diu on és l'inici i el resum de la ruta sencera. En iniciar, el mapa s'acosta (nivell 19; amb **+** encara es pot acostar una mica més). Si t'hi afegeixes a mig camí, el tros d'abans no compta com a fet.
+L'app t'avisa si et desvies de la ruta (a partir d'uns **30 m**; ho pots canviar a 45 o 60 m als avisos, a **Configuració**) o si arribes a un punt de pas. A l'Android segueix funcionant amb la pantalla apagada.
 
 ## Zoom durant la navegació
 paraules: zoom, apropar, allunyar, escala, navegació, zoom navegación, zoom level, tornar sol, recentrar, mapa es mou sol, centrar
 porta: conf:control
-A **Configuració → Control** pots triar el zoom del mapa quan navegues (de 14 a 19; per defecte 18). Si vas ràpid (bici, cotxe), el mapa s'allunya sol. Si fas zoom amb + i − mentre navegues, també queda desat. Hi ha també **Tornar sol on sóc després de moure el mapa**: **Només navegant** (per defecte), **Sempre** o **Mai**. Quan hi torna, ho fa al cap de 10 segons.
+A **Configuració → Control** pots triar el zoom del mapa quan navegues (de 14 a 20; per defecte 19). Si vas ràpid (bici, cotxe), el mapa s'allunya sol. Cada ruta comença amb aquest zoom; el que canviïs caminant val per a aquella ruta. Hi ha també **Tornar sol on sóc després de moure el mapa**: **Només navegant** (per defecte), **Sempre** o **Mai**. Quan hi torna, ho fa al cap de 10 segons.
 
 ## GPS i ubicació
 paraules: gps, ubicació, localització, posició, permís, no em troba, ubicación, location, permission
@@ -311,6 +318,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.40**: **vas en sentit contrari?** Si comences una ruta circular pel final o fas mitja volta, Fita se n'adona, t'avisa i, si vols, et guia en aquell sentit. I botó de **pausa** en navegar: apaga el GPS per estalviar bateria. El **mapa 2D** ara també es gira i s'inclina amb **dos dits**, i en navegar es veu com un navegador de cotxe, amb més camí pel davant. I **no es compta res** fins que inicies la ruta i hi ets, i en acabar-la el temps s'atura. Avisa abans si surts del camí: a **30 m**. A les explicacions, la **fauna i la flora** són les de debò de la zona: en una ciutat ja no hi surten animals de la muntanya del costat.
 - **1.39**: la **flora i la fauna, al mapa**: les espècies que algú ha vist a tocar del camí surten allà on són, amb l'explicació i la foto.
 - **1.38**: les **explicacions** surten completes i amb fotos també a l'ordinador (abans, si una font deia que li fèiem massa preguntes seguides, en faltaven moltes); ara la cerca s'espera i, si alguna font no ho dona tot, t'ho diu. Repàs de tota l'app en castellà, anglès, francès i italià: també els menús de Windows, les notificacions del mòbil, els vents i les fitxes.
 - **1.37**: totes les **explicacions en el teu idioma**: les que venen d'una font en un altre idioma es tradueixen soles, i pots veure l'original. **Posar i treure** una explicació de la ruta és un toc, i no s'esborra. La llista **Totes** es llisca des de qualsevol punt i es plega amb la ratlleta de dalt.

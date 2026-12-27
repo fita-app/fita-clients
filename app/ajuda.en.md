@@ -88,6 +88,7 @@ The colours apply to all routes: the map, the editor, navigation and the map in 
 paraules: reverse, backwards, opposite direction, turn around, invert, invertir
 porta: vista:vedit
 In the editor, with **plan A** selected, tap **⋯ → Reverse direction**. Then save so that times and elevation are recalculated.
+If you only want to do it in reverse today, there's no need to change it: while navigating, tap ⏹ → **Do it in the opposite direction**.
 
 ## Waypoints
 paraules: waypoints, points, springs, cols, passes, peaks, point names, add point, punts de pas, puntos de paso
@@ -134,6 +135,8 @@ With a route open, the map fills the screen. At the bottom is the route card: na
 ## Maps and layers
 paraules: map, maps, layers, topographic, satellite, aerial photo, icgc, ign, opentopomap, change map, base map, mapas, capas, mapes, capes
 porta: capes
+With **two fingers** you can rotate the map, tilt it (drag both up or down) and zoom, in 2D too; on a computer, drag with the right button. The red and grey needle puts north back at the top.
+
 Tap the layers button (on the right of the map). You will find:
 - **The map**: a sample of each map for the area you are viewing (ICGC in Catalonia, IGN, aerial photo…) and of the worldwide ones. Tap one to switch.
 - **Layers**: **slopes over 30°** (tap 30–35°, 35–40°, 40–45° or > 45° to choose which are drawn), paths and trails, Strava heatmap and 112 coverage (in Catalonia). The slope layer comes from the terrain model: it is a guide and does not replace the avalanche bulletin.
@@ -178,16 +181,20 @@ In **Maps and layers** (the layers button, on the right of the map), **Paths and
 paraules: navigate, follow the route, gps, where am i, guide, alerts, off route, lost, navigation, navegar, on sóc, dónde estoy
 porta: nav
 1. Tap **➤ Navigate** (at the bottom).
-2. The map goes full screen, north up, and follows you.
+2. The map goes full screen, tilted and turned the way you walk, like a car sat nav, and follows you. The **red and grey needle** makes it flat with north up; another tap goes back to the walking view. This is the 2D map: there is no relief and it is lighter on your phone than 3D.
 3. If you move the map with your finger, it stops following you; tap the green button at the top right (**Where I am**) to go back. The **compass** is in the same column. After 10 seconds it goes back by itself; you can turn that off in **Settings → Controls**.
 4. In **Maps and layers** you can show or hide the **point names** and the **weather at the remaining points**.
 5. **SOS** opens the emergency page; the back arrow returns you to navigation.
-The app warns you if you go off route or reach a waypoint. On Android it keeps working with the screen off.
+6. **Pause** (bottom right) turns off the GPS and the alerts to save battery while you rest; **Resume** turns them back on. While paused, the app can't warn you if you go off route: on Android it reminds you after half an hour and after an hour.
+7. If you walk **the opposite way** (for example, starting a loop from the end), after about 100 m it warns you that you are **off route**, even if the path is the same, and counts nothing until you go the right way again. If you want to do it in reverse, tap **Yes, guide me in reverse** and everything is recalculated in reverse: next point, kilometres, times and plans B. You can also do it by hand with the ⏹ button → **Do it in the opposite direction**. The saved route doesn't change: when you restart it, or the next day, it's back to how you planned it.
+**Finish the route** (⏹ button) stops the clock and leaves the summary as it is; if you start it again, it begins from zero.
+Nothing is counted until you tap **Start** and you are on the route: before that, the panel tells you where the start is and sums up the whole route. When you start, the map zooms in (level 19; you can still go a little closer with **+**). If you join halfway, the stretch before doesn't count as done.
+The app warns you if you go off route (from about **30 m**; you can change it to 45 or 60 m in the alerts, in **Settings**) or reach a waypoint. On Android it keeps working with the screen off.
 
 ## Zoom while navigating
 paraules: zoom, zoom in, zoom out, scale, navigation, zoom level, apropar, acercar, recenter, recentre, map jumps back, map moves by itself
 porta: conf:control
-In **Settings → Controls** you can choose the map zoom when navigating (14 to 19; default 18). If you go fast (bike, car), the map zooms out by itself. If you zoom with + and − while navigating, that is saved too. There is also **Go back to my position by itself after moving the map**: **Only while navigating** (default), **Always** or **Never**. When it goes back, it does so after 10 seconds.
+In **Settings → Controls** you can choose the map zoom when navigating (14 to 20; default 19). If you go fast (bike, car), the map zooms out by itself. Each route starts with this zoom; changes you make while walking apply to that route. There is also **Go back to my position by itself after moving the map**: **Only while navigating** (default), **Always** or **Never**. When it goes back, it does so after 10 seconds.
 
 ## GPS and location
 paraules: gps, location, position, permission, can't find me, locate, ubicación, ubicació
@@ -301,6 +308,7 @@ In the Windows program, the **File** menu has **Save** (Ctrl+S: the route to the
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.40**: **going the opposite way?** If you start a loop from the end or turn back, Fita notices, warns you and, if you like, guides you in that direction. And a **pause** button while navigating: it turns off the GPS to save battery. The **2D map** can now also be rotated and tilted with **two fingers**, and while navigating it looks like a car sat nav, with more of the path ahead. And **nothing is counted** until you start the route and you are on it, and the clock stops when you finish. It warns you sooner if you leave the path: at **30 m**. In the explanations, **plants and wildlife** are the ones really found there: in a city you no longer get animals from the mountain next door.
 - **1.39**: **plants and wildlife on the map**: species someone has seen right by the trail appear where they are, with the talking point and the photo.
 - **1.38**: **talking points** are now complete and have photos on the computer too (before, if a source said we were asking too much at once, many were missing); the search now waits and, if a source doesn't give everything, it tells you. The whole app has been reviewed in Spanish, English, French and Italian, including the Windows menus, phone notifications, winds and sheets.
 - **1.37**: all **talking points in your language**: those from a source in another language are translated automatically, and you can view the original. **Adding and removing** a talking point takes one tap, and it is not deleted. The **All** list scrolls from anywhere and folds with the small bar at the top.
