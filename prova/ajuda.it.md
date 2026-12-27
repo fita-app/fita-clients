@@ -88,6 +88,7 @@ I colori valgono per tutti i percorsi: la mappa, l'editor, la navigazione e la m
 paraules: invertire, al contrario, senso opposto, girare, invertir, reverse
 porta: vista:vedit
 Nell'editor, con il **piano A** scelto, tocca **⋯ → Inverti il senso**. Poi salva perché tempi e dislivelli vengano ricalcolati.
+Se vuoi solo farla al contrario oggi, non serve cambiarla: mentre navighi, tocca ⏹ → **Farla in senso contrario**.
 
 ## Punti di passaggio
 paraules: punti di passaggio, waypoint, punti, sorgenti, colli, cime, nomi dei punti, aggiungere punto, punts de pas, puntos de paso
@@ -182,6 +183,8 @@ porta: nav
 3. Se sposti la mappa con il dito, smette di seguirti; tocca il pulsante verde in alto a destra (**Dove sono**) per tornare. Nella stessa colonna, la **bussola**. Dopo 10 secondi torna da sola; si può disattivare in **Impostazioni → Controllo**.
 4. In **Mappe e livelli** puoi mostrare o nascondere i **nomi dei punti** e il **meteo dei punti rimanenti**.
 5. **SOS** apre le emergenze; con la freccia indietro torni a navigare.
+6. **Pausa** (in basso a destra) spegne il GPS e gli avvisi per risparmiare batteria mentre vi fermate; **Riprendi** li riaccende. In pausa, l'app non può avvisarti se esci dal percorso: su Android te lo ricorda dopo mezz'ora e dopo un'ora.
+7. Se cammini **in senso contrario** (per esempio, se inizi un anello dalla fine), ti avvisa dopo circa 100 m. Tocca **Guidami in questo senso** e tutto viene ricalcolato al contrario: punto successivo, chilometri, orari e piani B. Puoi farlo anche a mano con il pulsante ⏹ → **Farla in senso contrario**. Il percorso salvato non cambia: quando lo riavvii, o il giorno dopo, torna come l'avevi pianificato.
 L'app ti avvisa se devii dal percorso o se arrivi a un punto di passaggio. Su Android continua a funzionare a schermo spento.
 
 ## Zoom durante la navigazione
@@ -301,6 +304,7 @@ Nel programma Windows, il menu **File** ha **Salva** (Ctrl+S: il percorso nella 
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.40**: **vai in senso contrario?** Se inizi un anello dalla fine o torni indietro, Fita se ne accorge, ti avvisa e, se vuoi, ti guida in quel senso. E un pulsante **pausa** durante la navigazione: spegne il GPS per risparmiare batteria.
 - **1.39**: la **flora e la fauna, sulla mappa**: le specie che qualcuno ha visto accanto al sentiero compaiono dove sono, con la spiegazione e la foto.
 - **1.38**: le **spiegazioni** escono complete e con foto anche sul computer (prima, se una fonte diceva che le facevamo troppe domande di seguito, ne mancavano molte); ora la ricerca aspetta e, se una fonte non dà tutto, te lo dice. Tutta l'app è stata rivista in spagnolo, inglese, francese e italiano: anche i menu di Windows, le notifiche del telefono, i venti e le schede.
 - **1.37**: tutte le **spiegazioni nella tua lingua**: quelle da una fonte in un'altra lingua si traducono da sole, e puoi vedere l'originale. **Mettere e togliere** una spiegazione dal percorso è un tocco, e non si elimina. L'elenco **Tutte** scorre da qualsiasi punto e si chiude con la lineetta in alto.

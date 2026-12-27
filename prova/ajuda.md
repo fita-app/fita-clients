@@ -98,6 +98,7 @@ Els colors valen per a totes les rutes: el mapa, l'editor, la navegació i el ma
 paraules: invertir, al revés, sentit contrari, girar, del revés, invertir sentido, reverse
 porta: vista:vedit
 A l'editor, amb el **pla A** triat, toca **⋯ → Invertir el sentit**. Després desa perquè es tornin a calcular els temps i els desnivells.
+Si només vols fer-la al revés avui, no cal canviar-la: mentre navegues, toca ⏹ → **Fer-la en sentit contrari**.
 
 ## Punts de pas
 paraules: punts de pas, waypoints, punts, fonts, colls, cims, noms dels punts, afegir punt, puntos de paso, waypoint
@@ -192,6 +193,8 @@ porta: nav
 3. Si mous el mapa amb el dit, deixa de seguir-te; toca el botó verd de dalt a la dreta (**On sóc**) per tornar-hi. A la mateixa columna, la **brúixola**. Al cap de 10 segons hi torna sol; es pot treure a **Configuració → Control**.
 4. A **Mapes i capes** pots mostrar o amagar els **noms dels punts** i la **meteo dels punts que queden**.
 5. **SOS** obre les emergències; amb la fletxa enrere tornes a navegar.
+6. **Pausa** (a baix a la dreta) apaga el GPS i els avisos per estalviar bateria mentre pareu; **Reprendre** ho torna a engegar. En pausa, l'app no et pot avisar si surts de la ruta: a l'Android t'ho recorda al cap de mitja hora i d'una hora.
+7. Si camines **en sentit contrari** (per exemple, si comences una ruta circular pel final), al cap d'uns 100 m t'avisa. Toca **Guia'm en aquest sentit** i tot es recalcula al revés: punt següent, quilòmetres, hores i plans B. També ho pots fer a mà amb el botó ⏹ → **Fer-la en sentit contrari**. La ruta desada no canvia: en reiniciar-la, o l'endemà, torna a estar com la vas planificar.
 L'app t'avisa si et desvies de la ruta o si arribes a un punt de pas. A l'Android segueix funcionant amb la pantalla apagada.
 
 ## Zoom durant la navegació
@@ -311,6 +314,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.40**: **vas en sentit contrari?** Si comences una ruta circular pel final o fas mitja volta, Fita se n'adona, t'avisa i, si vols, et guia en aquell sentit. I botó de **pausa** en navegar: apaga el GPS per estalviar bateria.
 - **1.39**: la **flora i la fauna, al mapa**: les espècies que algú ha vist a tocar del camí surten allà on són, amb l'explicació i la foto.
 - **1.38**: les **explicacions** surten completes i amb fotos també a l'ordinador (abans, si una font deia que li fèiem massa preguntes seguides, en faltaven moltes); ara la cerca s'espera i, si alguna font no ho dona tot, t'ho diu. Repàs de tota l'app en castellà, anglès, francès i italià: també els menús de Windows, les notificacions del mòbil, els vents i les fitxes.
 - **1.37**: totes les **explicacions en el teu idioma**: les que venen d'una font en un altre idioma es tradueixen soles, i pots veure l'original. **Posar i treure** una explicació de la ruta és un toc, i no s'esborra. La llista **Totes** es llisca des de qualsevol punt i es plega amb la ratlleta de dalt.

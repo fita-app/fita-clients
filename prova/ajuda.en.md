@@ -88,6 +88,7 @@ The colours apply to all routes: the map, the editor, navigation and the map in 
 paraules: reverse, backwards, opposite direction, turn around, invert, invertir
 porta: vista:vedit
 In the editor, with **plan A** selected, tap **⋯ → Reverse direction**. Then save so that times and elevation are recalculated.
+If you only want to do it in reverse today, there's no need to change it: while navigating, tap ⏹ → **Do it in the opposite direction**.
 
 ## Waypoints
 paraules: waypoints, points, springs, cols, passes, peaks, point names, add point, punts de pas, puntos de paso
@@ -182,6 +183,8 @@ porta: nav
 3. If you move the map with your finger, it stops following you; tap the green button at the top right (**Where I am**) to go back. The **compass** is in the same column. After 10 seconds it goes back by itself; you can turn that off in **Settings → Controls**.
 4. In **Maps and layers** you can show or hide the **point names** and the **weather at the remaining points**.
 5. **SOS** opens the emergency page; the back arrow returns you to navigation.
+6. **Pause** (bottom right) turns off the GPS and the alerts to save battery while you rest; **Resume** turns them back on. While paused, the app can't warn you if you go off route: on Android it reminds you after half an hour and after an hour.
+7. If you walk **the opposite way** (for example, starting a loop from the end), it warns you after about 100 m. Tap **Guide me this way** and everything is recalculated in reverse: next point, kilometres, times and plans B. You can also do it by hand with the ⏹ button → **Do it in the opposite direction**. The saved route doesn't change: when you restart it, or the next day, it's back to how you planned it.
 The app warns you if you go off route or reach a waypoint. On Android it keeps working with the screen off.
 
 ## Zoom while navigating
@@ -301,6 +304,7 @@ In the Windows program, the **File** menu has **Save** (Ctrl+S: the route to the
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.40**: **going the opposite way?** If you start a loop from the end or turn back, Fita notices, warns you and, if you like, guides you in that direction. And a **pause** button while navigating: it turns off the GPS to save battery.
 - **1.39**: **plants and wildlife on the map**: species someone has seen right by the trail appear where they are, with the talking point and the photo.
 - **1.38**: **talking points** are now complete and have photos on the computer too (before, if a source said we were asking too much at once, many were missing); the search now waits and, if a source doesn't give everything, it tells you. The whole app has been reviewed in Spanish, English, French and Italian, including the Windows menus, phone notifications, winds and sheets.
 - **1.37**: all **talking points in your language**: those from a source in another language are translated automatically, and you can view the original. **Adding and removing** a talking point takes one tap, and it is not deleted. The **All** list scrolls from anywhere and folds with the small bar at the top.
