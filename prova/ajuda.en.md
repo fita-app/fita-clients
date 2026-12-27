@@ -139,7 +139,7 @@ porta: capes
 With **two fingers** you can rotate the map, tilt it (drag both up or down) and zoom, in 2D too; on a computer, drag with the right button. The red and grey needle puts north back at the top.
 
 Tap the layers button (on the right of the map). You will find:
-- **The map**: a sample of each map for the area you are viewing (ICGC in Catalonia, IGN, aerial photo…) and of the worldwide ones. Tap one to switch.
+- **The map**: a sample of each map for the area you are viewing (ICGC in Catalonia, IGN, aerial photo…) and of the worldwide ones. Tap one to switch. By default it is the same all over the world (Esri topo), and the one you choose stays until you change it. From very far away you see a world map with countries and seas, and the detailed one appears as you zoom in.
 - **Layers**: **slopes over 30°** (tap 30–35°, 35–40°, 40–45° or > 45° to choose which are drawn), paths and trails, Strava heatmap and 112 coverage (in Catalonia). The slope layer comes from the terrain model: it is a guide and does not replace the avalanche bulletin.
 - **Avalanche zones** (Catalonia): where avalanches have run or could run, from the ICGC map. It isn't today's danger: the bulletin is in **Weather**.
 - **The route**: **colour by steepness** (green, under 10 %; yellow, 10–20 %; orange, 20–30 %; red, over 30 %), plans B and A+, direction arrows and tricky passages. When navigating, also the point names and weather.
@@ -308,6 +308,7 @@ In the Windows program, the **File** menu has **Save** (Ctrl+S: the route to the
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.41**: cleaner **map**: the same all over the world, and you change it when you like; zoom out to see the whole world; paths no longer cover the names; they appear in order (motorways, roads, GR and PR, tracks and footpaths), and the map keeps gliding when you let go.
 - **1.41**: **very long** routes, with no limit: Fita offers to split stages over 60 km into days, multi-day routes use far less memory and data, and you can tap **Cancel** while a route is being created.
 - **1.41**: new **paths**: they show from the whole of Europe down to the footpath, each zoom with its own detail, they fade in with no blank patches, and GR, PR and SL trails are a continuous line. In the editor and in 3D too.
 - **1.40**: **going the opposite way?** If you start a loop from the end or turn back, Fita notices, warns you and, if you like, guides you in that direction. And a **pause** button while navigating: it turns off the GPS to save battery. The **2D map** can now also be rotated and tilted with **two fingers**, and while navigating it looks like a car sat nav, with more of the path ahead. And **nothing is counted** until you start the route and you are on it, and the clock stops when you finish. It warns you sooner if you leave the path: at **30 m**. In the explanations, **plants and wildlife** are the ones really found there: in a city you no longer get animals from the mountain next door.

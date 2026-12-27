@@ -139,7 +139,7 @@ porta: capes
 Con **dos dedos** puedes girar el mapa, inclinarlo (arrástralos arriba o abajo a la vez) y hacer zoom, también en 2D; en el ordenador, arrastra con el botón derecho. La aguja roja y gris vuelve a poner el norte arriba.
 
 Toca el botón de las capas (a la derecha del mapa). Hay:
-- **El mapa**: una muestra de cada mapa de la zona donde estás (ICGC en Cataluña, IGN, ortofoto…) y de los de todo el mundo. Toca uno para cambiarlo.
+- **El mapa**: una muestra de cada mapa de la zona donde estás (ICGC en Cataluña, IGN, ortofoto…) y de los de todo el mundo. Toca uno para cambiarlo. Por defecto es el mismo en todo el mundo (Esri topo), y el que elijas se mantiene hasta que lo cambies. Desde muy lejos se ve un mapa del mundo con países y mares, y al acercarte sale el de detalle.
 - **Capas**: **pendientes de más de 30°** (toca 30–35°, 35–40°, 40–45° o > 45° para elegir cuáles se pintan), caminos y senderos, mapa de calor de Strava y cobertura del 112 (en Cataluña). La capa de pendientes sale del modelo del terreno: orienta, pero no sustituye al boletín de aludes.
 - **Zonas de aludes** (Cataluña): donde han bajado o pueden bajar, según el mapa del ICGC. No es el peligro de hoy: el boletín está en **Meteo**.
 - **La ruta**: **color según la inclinación** (verde, menos del 10 %; amarillo, 10–20 %; naranja, 20–30 %; rojo, más del 30 %), planes B y A+, flechas de sentido y pasos delicados. Navegando, también los nombres y la meteo de los puntos.
@@ -308,6 +308,7 @@ En el programa de Windows, el menú **Archivo** tiene **Guardar** (Ctrl+S: la ru
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.41**: **mapa** más limpio: el mismo en todo el mundo, y lo cambias tú cuando quieres; al alejarte llegas a ver el mundo entero; los caminos ya no tapan los nombres; salen por orden (autopistas, carreteras, GR y PR, pistas y senderos), y al soltar el mapa sigue deslizándose.
 - **1.41**: rutas **muy largas**, sin límite: Fita propone repartir en días las etapas de más de 60 km, las travesías gastan mucha menos memoria y datos, y mientras se crea una ruta puedes tocar **Cancelar**.
 - **1.41**: **caminos** nuevos: se ven desde toda Europa hasta el sendero, cada zoom con su detalle, aparecen suavemente y sin trozos en blanco, y los senderos GR, PR y SL son una línea continua. También en el editor y en 3D.
 - **1.40**: **¿vas en sentido contrario?** Si empiezas una ruta circular por el final o das media vuelta, Fita se da cuenta, te avisa y, si quieres, te guía en ese sentido. Y botón de **pausa** al navegar: apaga el GPS para ahorrar batería. El **mapa 2D** ahora también se gira y se inclina con **dos dedos**, y al navegar se ve como un navegador de coche, con más camino por delante. Y **no se cuenta nada** hasta que inicias la ruta y estás en ella, y al acabarla el tiempo se para. Avisa antes si te sales del camino: a **30 m**. En las explicaciones, la **fauna y la flora** son las de verdad de la zona: en una ciudad ya no salen animales de la montaña de al lado.
