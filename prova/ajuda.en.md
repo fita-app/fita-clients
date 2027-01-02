@@ -173,6 +173,7 @@ Tap the layers button (on the right of the map). You will find:
 - **Layers**: **slopes over 30°** (tap 30–35°, 35–40°, 40–45° or > 45° to choose which are drawn), paths and trails, Strava heatmap and **coverage for emergencies**, all over the world (see below). The slope layer comes from the terrain model: it is a guide and does not replace the avalanche bulletin.
 - **Coverage for emergencies**: yellow where at least one operator has coverage; striped where it is doubtful; no colour where there is probably none or nothing is known. In Catalonia it is the official 112 map; in France and Switzerland, the operators' maps; in the rest of the world, a **Fita estimate** from known masts and the terrain. It is always theoretical: in remote areas, carry a satellite communicator.
 - **Places and services**: icons for restaurants, bars, food shops, toilets, car parks, petrol stations, pharmacies, accommodation, campsites, viewpoints, picnic areas… They appear as you zoom in. **Tap one** to see its name, opening hours, phone and website (if someone has added them to OpenStreetMap; this needs a connection), and how to get there **On foot** (see “Going to a place, on foot or by car”) or **By car**. Only with the **Fita Map**, in 2D and 3D. In the editor you can see them, but tapping the map still draws.
+- **Terrain names**: farmhouses, chapels, castles, caves, springs, local place names, ridges… They appear as you zoom in. In **Catalonia** they come from the ICGC; in **Spain**, from the IGN; in the rest of the world, from OpenStreetMap. **Tap one** to see what it is and how to get there. Turn them off with this same button. Only on the **Fita Map**, in 2D and 3D, and on the sheets too. They are saved with **Download maps**.
 - **Avalanche zones** (Catalonia): where avalanches have run or could run, from the ICGC map. It isn't today's danger: the bulletin is in **Weather**.
 - **The route**: **colour by steepness** (green, under 10 %; yellow, 10–20 %; orange, 20–30 %; red, over 30 %), plans B and A+, direction arrows and tricky passages. When navigating, also the point names and weather.
 - **Profile**, **Compass** and **Download maps** for use without coverage.
@@ -414,6 +415,7 @@ In the Windows program, the **File** menu has **Save** (Ctrl+S: the route to the
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.42**: the **Fita Map** has many more names: **farmhouses, chapels, castles, caves, springs and local places**. Tap one to see what it is and how to get there. You can turn them off in **Maps and layers → Terrain names**.
 - **1.42**: the main map shows the **full names of the points**, as when navigating, without overlapping. You can turn them off in **Maps and layers → Point names**.
 - **1.42**: when creating waypoints, you choose whether you want **junctions** or not, and you can remove them all at once. Repeated names get a letter (Junction-a, Junction-b…).
 - **1.42**: in the editor, **Draw → Visit a place**: tap a chapel, a peak or a spring off the route and the app adds the way there and back along the paths.

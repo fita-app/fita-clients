@@ -173,6 +173,7 @@ Toca el botón de las capas (a la derecha del mapa). Hay:
 - **Capas**: **pendientes de más de 30°** (toca 30–35°, 35–40°, 40–45° o > 45° para elegir cuáles se pintan), caminos y senderos, mapa de calor de Strava y **cobertura para emergencias**, en todo el mundo (más abajo). La capa de pendientes sale del modelo del terreno: orienta, pero no sustituye al boletín de aludes.
 - **Cobertura para emergencias**: en amarillo, donde hay de algún operador; a rayas, donde es dudosa; sin color, seguramente no hay o no se sabe nada. En Cataluña es la oficial del 112; en Francia y en Suiza, la de los operadores; en el resto del mundo, una **estimación de Fita** con las antenas conocidas y el relieve. Siempre es teórica: en zonas aisladas, lleva un comunicador por satélite.
 - **Lugares y servicios**: iconos de restaurantes, bares, tiendas de alimentación, aseos, aparcamientos, gasolineras, farmacias, alojamiento, campings, miradores, áreas de pícnic… Salen al acercarte. **Toca uno** y verás el nombre, el horario, el teléfono y la web (si alguien los ha puesto en OpenStreetMap; para esto hace falta conexión), y cómo ir **A pie** (ver «Ir a un lugar, a pie o en coche») o **En coche**. Solo con el **Mapa Fita**, en 2D y 3D. En el editor se ven, pero tocar el mapa sigue dibujando.
+- **Nombres del terreno**: masías, ermitas, castillos, cuevas, fuentes, parajes, sierras… Salen al acercarte. En **Cataluña** son los del ICGC; en **España**, los del IGN; en el resto del mundo, los de OpenStreetMap. **Toca uno** para saber qué es y cómo ir. Se quitan con este mismo botón. Solo con el **Mapa Fita**, en 2D y 3D, y también en las fichas. Quedan guardados con **Descargar mapas**.
 - **Zonas de aludes** (Cataluña): donde han bajado o pueden bajar, según el mapa del ICGC. No es el peligro de hoy: el boletín está en **Meteo**.
 - **La ruta**: **color según la inclinación** (verde, menos del 10 %; amarillo, 10–20 %; naranja, 20–30 %; rojo, más del 30 %), planes B y A+, flechas de sentido y pasos delicados. Navegando, también los nombres y la meteo de los puntos.
 - **Perfil**, **Brújula** y **Descargar mapas** para ir sin cobertura.
@@ -414,6 +415,7 @@ En el programa de Windows, el menú **Archivo** tiene **Guardar** (Ctrl+S: la ru
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.42**: el **Mapa Fita** lleva muchos más nombres: **masías, ermitas, castillos, cuevas, fuentes y parajes**. Toca uno para saber qué es y cómo ir. Se pueden quitar en **Mapas y capas → Nombres del terreno**.
 - **1.42**: en el mapa principal se leen los **nombres completos de los puntos**, como al navegar, sin pisarse. Se pueden quitar en **Mapas y capas → Nombres de los puntos**.
 - **1.42**: al generar puntos de paso, eliges si quieres **cruces** o no, y los puedes quitar todos de golpe. Los nombres repetidos llevan una letra (Cruce-a, Fuente-a…).
 - **1.42**: en el editor, **Dibujar → Visitar un lugar**: toca una ermita, una cima o una fuente de fuera de la ruta y la app pone la ida y la vuelta por los caminos.

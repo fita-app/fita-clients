@@ -183,6 +183,7 @@ Toca el botó de les capes (a la dreta del mapa). Hi ha:
 - **Capes**: **pendents de més de 30°** (toca 30–35°, 35–40°, 40–45° o > 45° per triar quines es pinten), camins i senders, mapa de calor de Strava i **cobertura per a emergències**, a tot el món (més avall). La capa de pendents surt del model del terreny: orienta, però no substitueix el butlletí d'allaus.
 - **Cobertura per a emergències**: en groc, on n'hi ha d'algun operador; a ratlles, on és dubtosa; sense color, segurament no n'hi ha o no se'n sap res. A Catalunya és l'oficial del 112; a França i a Suïssa, la dels operadors; a la resta del món, una **estimació de Fita** amb les antenes conegudes i el relleu. Sempre és teòrica: en zones aïllades, porta un comunicador per satèl·lit.
 - **Llocs i serveis**: icones de restaurants, bars, botigues de menjar, lavabos, pàrquings, benzineres, farmàcies, allotjament, càmpings, miradors, àrees de pícnic… Surten en acostar-te. **Toca'n una** i veuràs el nom, l'horari, el telèfon i la web (si algú els ha posat a OpenStreetMap; per a això cal connexió), i com anar-hi **A peu** (vegeu «Anar a un lloc, a peu o amb cotxe») o **Amb cotxe**. Només amb el **Mapa Fita**, en 2D i 3D. A l'editor es veuen, però tocar el mapa continua dibuixant.
+- **Noms del terreny**: masies, ermites, castells, coves, fonts, paratges, serres… Surten en acostar-te. A **Catalunya** són els de l'ICGC; a **Espanya**, els de l'IGN; a la resta del món, els d'OpenStreetMap. **Toca'n un** per saber què és i com anar-hi. Es treuen amb aquest mateix botó. Només amb el **Mapa Fita**, en 2D i 3D, i també a les fitxes. Queden desats amb **Descarregar mapes**.
 - **Zones d'allaus** (Catalunya): on n'han baixat o n'hi poden baixar, segons el mapa de l'ICGC. No és el perill d'avui: el butlletí és a **Meteo**.
 - **La ruta**: **color segons la inclinació** (verd, menys del 10 %; groc, 10–20 %; taronja, 20–30 %; vermell, més del 30 %), plans B i A+, fletxes de sentit i passos delicats. Navegant, també els noms i la meteo dels punts.
 - **Perfil**, **Brúixola** i **Descarregar mapes** per anar sense cobertura.
@@ -424,6 +425,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.42**: el **Mapa Fita** porta molts més noms: **masies, ermites, castells, coves, fonts i paratges**. Toca'n un per saber què és i com anar-hi. Es poden treure a **Mapes i capes → Noms del terreny**.
 - **1.42**: al mapa principal es llegeixen els **noms sencers dels punts**, com en navegar, sense trepitjar-se. Es poden treure a **Mapes i capes → Noms dels punts**.
 - **1.42**: en generar punts de pas, tries si vols **cruïlles** o no, i les pots treure totes de cop. Els noms repetits porten una lletra (Cruïlla-a, Font-a…).
 - **1.42**: a l'editor, **Dibuixar → Visitar un lloc**: toca una ermita, un cim o una font de fora de la ruta i l'app hi posa l'anada i la tornada pels camins.
