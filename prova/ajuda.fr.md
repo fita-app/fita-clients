@@ -30,6 +30,22 @@ Tu peux aussi commencer en chargeant un GPX avec **+ Nouvel itinéraire → Char
 **Charger des waypoints** (GPX, KML ou WPT de TwoNav/CompeGPS et OziExplorer, par exemple les points qu'un client t'envoie) : **+ Nouvel itinéraire → 📍 Charger des waypoints**, ou dans l'éditeur **⋯ → Charger des waypoints**. Sur l'ordinateur, tu peux aussi glisser le fichier sur la carte (s'il n'a que des waypoints). Ils apparaissent comme des repères avec leur nom : touche **Les relier automatiquement** (l'itinéraire y passe dans l'ordre du fichier, par les chemins) ou touche-les un par un (l'itinéraire y va exactement). À l'enregistrement, les waypoints par où passe l'itinéraire deviennent des points de passage avec leur nom ; les autres restent des points d'intérêt sur la carte. Tu peux les renommer ou les enlever dans **Points de passage → Waypoints chargés**.
 
 **Depuis une autre app du mobile** : sur un fichier GPX, WPT ou KML (téléchargements, WhatsApp, e-mail…), touche **Ouvrir avec…** ou **Partager** et choisis **Fita** : une trace s'ouvre comme itinéraire ; un fichier avec seulement des waypoints les charge dans l'éditeur pour les relier.
+
+## Itinéraires à vélo
+paraules: vélo, bicyclette, vtt, cyclotourisme, route, cycliste, pédaler, piste cyclable, gravel, bici, bike, cycling
+porta: nova
+En créant un itinéraire, choisis comment tu le fais : **À pied**, **Cyclotourisme**, **VTT** ou **Route**. Tu peux le changer quand tu veux dans l'éditeur : touche le bouton du vélo (ou celui de la marche), à côté des plans, et choisis-en un autre. L'itinéraire est recalculé pour ce type à partir des endroits que tu avais touchés ; « Annuler » le remet comme avant. Ça marche aussi avec un itinéraire chargé depuis un GPX. Dans **Horaire**, par contre, seul le temps change.
+Si tu touches loin d'une voie adaptée à ton vélo, l'itinéraire va jusqu'à la plus proche, comme en voiture.
+- **Cyclotourisme** : cherche les itinéraires cyclables balisés, les pistes cyclables, les petites routes et les bonnes pistes. Évite les routes à fort trafic et les sentiers étroits.
+- **VTT** : cherche les pistes et les sentiers et évite le goudron. Dans **⋯ → Comment tu le fais ? → Difficulté maximale**, tu choisis jusqu'à quel niveau tu veux rouler (de S0 à S3).
+- **Route** : cherche le goudron avec peu de trafic et évite la terre.
+L'app ne te fait pas rouler là où les vélos sont interdits s'il y a une autre possibilité. S'il n'y en a pas, elle compte ce tronçon à pied, en poussant le vélo. Dans l'éditeur, tu vois combien de kilomètres sont en goudron, en terre ou de revêtement inconnu, et combien de mètres tu devras pousser le vélo.
+Si tu touches un endroit d'où on ne peut pas partir à vélo (en haut d'une paroi, un couloir, un sentier trop raide), l'itinéraire **commence à l'endroit le plus proche d'où on peut rouler** et l'appli te le dit. Fita regarde la pente du terrain et la difficulté des sentiers : elle ne passe jamais par ceux qui sont trop raides. S'il en reste un passage, il se voit sur la carte : en **orange**, là où il faut descendre du vélo ; en **rouge**, là où il ne faut pas aller.
+**Plans B** : à vélo ils sont plus longs, aucun n'oblige à pousser le vélo plus de 150 m et, s'il y a une **gare** à proximité, elle est aussi proposée.
+**En navigation** : les points de passage sont annoncés 100 ou 200 m avant, selon ta vitesse, et si tu quittes l'itinéraire, l'alerte arrive plus tôt qu'à pied.
+**Temps** : le plat et la montée s'additionnent. Cyclotourisme, 18 km/h et 1 h de plus tous les 600 m de montée ; VTT, 16 km/h et 600 m ; Route, 22 km/h et 700 m. Dans **Horaire → Mon rythme**, tu mets les tiens, un pour chaque type de vélo.
+Les données viennent d'OpenStreetMap et n'indiquent pas toujours le revêtement, la difficulté ou si les vélos sont autorisés : vérifie et respecte les panneaux.
+
 ## Charger un GPX (par exemple de Wikiloc)
 paraules: gpx, importer, charger, trace, fichier, wikiloc, kml, télécharger itinéraire, cargar, carregar, load, import, file
 porta: gpx
@@ -39,11 +55,15 @@ porta: gpx
 4. Touche **Créer** et l'itinéraire est enregistré dans **Itinéraires**.
 Dans l'éditeur, **⋯ → Charger un GPX** ajoute la trace à l'itinéraire que tu modifies (dans un jour vide ou comme nouveau jour).
 
-## Trouver des itinéraires faits par d'autres (Wikiloc)
-paraules: wikiloc, chercher des itinéraires, itinéraires semblables, idées, autres itinéraires, buscar rutas, buscar rutes, find routes
-porta: vista:vedit
-Dans l'éditeur, **⋯ → Chercher des itinéraires sur Wikiloc** ouvre Wikiloc sur la zone visible sur la carte (il te confirme d'abord la zone). Chaque résultat de la recherche de l'éditeur a aussi **🔎 Itinéraires ici**.
-Quand tu trouves un itinéraire, télécharge son GPX et reviens dans Fita avec **+ Nouvel itinéraire → Charger un GPX**.
+## Itinéraires ici : trouver des itinéraires balisés
+paraules: itinéraires ici, chercher des itinéraires, itinéraires balisés, itinéraires semblables, idées, autres itinéraires, gr, pr, sl, wikiloc, buscar rutas, buscar rutes, find routes
+porta: aqui
+Montre les **itinéraires balisés** (GR, PR, sentiers locaux, EuroVelo, voies vertes, VTT…) qui passent par un lieu, sur la carte même de Fita.
+1. Cherche un lieu et touche **Itinéraires ici** à côté du résultat. C'est aussi dans **+ Nouvel itinéraire → Itinéraires balisés d'ici** et, dans l'éditeur, dans **⋯ → Itinéraires ici**.
+2. Choisis-en un dans la liste ou en le touchant sur la carte. On le voit **en entier**, avec les kilomètres, le dénivelé, le temps et le profil.
+3. Touche **En faire le mien** : il s'ouvre dans l'éditeur comme un nouvel itinéraire, pour le couper, le modifier et l'enregistrer. S'il est très long, tu peux prendre **seulement la partie d'ici**.
+Si tu déplaces la carte, touche **Chercher dans cette zone**. Les variantes et les embranchements sont en pointillé et ne comptent pas dans les kilomètres.
+Ce sont les itinéraires d'OpenStreetMap : vérifie-les sur le terrain, car il peut en manquer ou certains ont pu changer. Si tu as un GPX venu d'ailleurs, charge-le avec **+ Nouvel itinéraire → Charger un GPX**.
 
 ## Ouvrir, changer ou supprimer mes itinéraires
 paraules: itinéraires, mes itinéraires, ouvrir, changer d'itinéraire, liste, supprimer, effacer, rutas, rutes, my routes, delete
@@ -57,14 +77,16 @@ Dans **📚 Itinéraires** (en bas), il y a tous tes itinéraires.
 paraules: modifier, éditer, changer, corriger, réparer, déplacer des points, editar, edit
 porta: vista:vedit
 Avec l'itinéraire ouvert, touche **⋯** sur la fiche du bas → **Modifier l'itinéraire**. Sur ordinateur, touche la fiche du haut.
-En bas, une fiche montre les km, le dénivelé et le temps de ce que tu modifies, les plans et quatre outils. Dessous, elle indique toujours ce qu'il faut toucher. Quand tu touches la carte, la fiche se replie en une petite bande pour laisser voir la carte ; touche-la, ou la flèche, pour ressortir les outils :
+En bas, une fiche montre les km, le dénivelé et le temps de ce que tu modifies, les plans et six outils. Dessous, elle indique toujours ce qu'il faut toucher. Quand tu touches la carte, la fiche se replie en une petite bande pour laisser voir la carte ; touche-la, ou la flèche, pour ressortir les outils :
 - **Tracer** : prolonge l'itinéraire **par la fin** ou **par le début**. **Par les sentiers** suit les sentiers tout seul ; **À la main** trace des lignes droites.
-- **Refaire** : change une portion. Touche le début, la fin puis, point par point, par où passer ; à la fin, **Terminé**.
+- **Déplacer** : tous les points de l'itinéraire apparaissent. Pose le doigt sur l'un d'eux et fais-le glisser où tu veux : il reste là où tu le laisses, sans chercher de chemin. De loin, seuls ceux qui tiennent s'affichent ; zoome pour tous les voir et être plus précis.
+- **Refaire** : change une portion. Touche le début, la fin puis, point par point, par où passer ; à la fin, **Terminé**. Ou touche **Voir les variantes** et l'app cherche d'autres chemins pour aller du début à la fin de la portion.
+- **Variantes** : quand une nouvelle portion fait plus de 1 km, jusqu'à deux autres options apparaissent en gris, avec le temps, les km et le dénivelé, et leur avantage (moins de montée, moins de route, par sentier balisé, plus courte…). **Touche-en une** pour changer l'itinéraire, autant de fois que tu veux, et continue à toucher la carte : celle choisie reste. Avec **Enregistrer comme plan B**, tu en gardes une comme alternative. Si rien n'apparaît, c'est qu'il n'y en a pas d'assez différente. Pour les portions très longues, un service externe les cherche et il faut une connexion. Le triangle jaune signale les passages très raides, selon le modèle de terrain.
 - **Supprimer** : un point, une portion ou tout l'itinéraire.
 - **Point de passage** : touche l'itinéraire là où tu le veux et donne-lui un nom. Les **plans B et A+** peuvent aussi avoir des points de passage : choisis le plan sur la fiche, touche **Point de passage** puis le chemin. Ils apparaissent sur la carte (2D et 3D), dans l'onglet **Plans B** avec km, dénivelé et heure, comme point suivant quand tu suis le plan, dans le GPX et dans la fiche du guide.
 - **Danger** : touche l'endroit exact (sur le plan A, sur un plan B ou hors du chemin), choisis le type et la gravité et décris-le en une phrase. Il apparaît sur la carte principale, en navigation, dans le briefing et dans la fiche du guide. Pour le modifier, le déplacer ou le supprimer, touche-le avec le même outil.
 - **A, B1, B2…** : choisis le plan à modifier ; **+** en ajoute un (plan B ou A+). Sur un plan B, **Nom et type** change ses données.
-- **⋯** (ou tire la fiche vers le haut) ouvre le reste : nom, date et horaires, jours et nuits, points de passage, couleur, inverser le sens, GPX, waypoints et itinéraires similaires. Dans **Chemin recherché**, tu choisis le **plus court** (par défaut : le plus rapide, en préférant les sentiers balisés GR, PR et SL, ceux que tout le monde fait) ou le **plus doux** (évite les fortes pentes même s'il est plus long).
+- **⋯** (ou tire la fiche vers le haut) ouvre le reste : nom, date et horaires, jours et nuits, points de passage, couleur, inverser le sens, GPX, waypoints et itinéraires similaires. Dans **Chemin recherché**, tu choisis le **plus court** (par défaut : le plus rapide, par les sentiers balisés GR, PR et SL s'ils n'allongent pas trop : au plus 20 % de temps et 20 minutes) ou le **plus doux** (évite les fortes pentes même s'il est plus long).
 - **↶** annule la dernière modification et **Enregistrer** enregistre et recalcule tout. Si tu sors avec **←** sans enregistrer, l'app demande s'il faut enregistrer ou abandonner les modifications.
 
 ## Diviser un itinéraire en plusieurs jours
@@ -77,7 +99,7 @@ porta: vista:vedit
 4. **Fais glisser une tente** le long du parcours pour la déplacer (pendant le glissement tu vois les km et les heures de chaque jour). **Touche-la** pour lui donner un nom (refuge, camping…) ou l'enlever.
 5. Touche une carte pour modifier ce jour et enregistre. Cela marche pareil pour un nouvel itinéraire et pour un itinéraire existant.
    Pour raccourcir une traversée, touche le jour et **Enlever le jour** : ce jour et son parcours sont supprimés. Pour réunir des jours, **Réunir avec le jour…** (ou **Tout en un jour**) ; enlever une tente fait la même chose.
-6. Sur la carte, touche la ligne d'un autre jour pour le choisir. Hors de l'éditeur, les boutons des jours (Jour 1, Jour 2…) sont sous la carte de l'itinéraire. La carte montre tous les jours (les autres en pointillés) et les tentes. Dans **Horaire**, le **Résumé de la traversée** donne pour chaque jour le départ, l'arrivée prévue, les km et où vous dormez, avec un avertissement si vous arrivez tard ou de nuit ; touches-en un pour planifier ce jour (chaque jour a son départ et son heure objectif). Le jour qui correspond à la date est choisi tout seul.
+6. Sur la carte, touche la ligne d'un autre jour pour le choisir. Hors de l'éditeur, les boutons des jours (Jour 1, Jour 2…) sont sous la carte de l'itinéraire. La carte montre tous les jours (les autres en pointillés) et les tentes. Dans **Horaire**, le **Résumé de la traversée** donne pour chaque jour le départ, l'arrivée prévue, les km et où vous dormez, avec un avertissement si vous arrivez tard ou de nuit ; touches-en un pour planifier ce jour (chaque jour a son départ et son heure objectif). Le jour qui correspond à la date est choisi tout seul. Si tu changes la date d'un jour, les suivants se décalent d'autant.
 
 ## Couleurs des lignes
 paraules: couleurs, couleur, palette, changer de couleur, plan A, plan B, A+, colors, colores, colour, colore
@@ -95,6 +117,7 @@ Si tu veux seulement la faire à l'envers aujourd'hui, inutile de la modifier : 
 paraules: points de passage, waypoints, points, sources, cols, sommets, noms des points, ajouter un point, punts de pas, puntos de paso
 porta: vista:vedit
 Les points de passage (P1, P2…) marquent les lieux importants : cols, sources, croisements, refuges. L'app peut en calculer d'automatiques à l'enregistrement : sommets, cols, sources, «Avant la montée» (pour boire, enlever une couche et regrouper), pauses et **carrefours complexes**, où il est facile de se tromper de chemin et où il faut regrouper le groupe.
+- **Tu choisis ce que l'app calcule** : points de passage, plans B, les deux ou rien. Elle te le demande quand tu enregistres un nouvel itinéraire. Pour un itinéraire que tu as déjà : dans l'éditeur, **⋯ → Points et plans automatiques → Calculer maintenant** ; ils s'ajoutent à ceux qui y sont.
 - Pour en ajouter un à la main : dans l'éditeur, **Point de passage** et touche l'itinéraire.
 - Pour changer son nom, son icône ou son code, ou l'enlever : **⋯ → Points de passage** dans l'éditeur.
 - Ce que tu expliqueras en chemin se prépare dans **Plus → Briefing et explications**.
@@ -108,6 +131,8 @@ Tire le panneau vers le haut pour tout voir.
 **Profil sur la carte** (aussi en navigation) : touche le petit profil de la fiche de l'itinéraire, ou **Cartes et calques → Profil** : il affiche ou masque le profil altimétrique sous la carte, semi-transparent. On peut le colorer par **Ubac / adret**, **% de pente** ou **Une seule couleur**. En passant la souris ou le doigt sur le profil, tu vois ce point sur la carte, avec l'altitude, les km et la pente ; en le touchant, la carte s'y centre.
 
 **Toucher un plan sur la carte** : touche la ligne du plan A ou d'un plan B (ou A+) pour voir son résumé : km, dénivelé, temps de marche, d'où il part et où il rejoint, et ce que tu gagnes ou perds par rapport au plan A. Le plan touché est mis en évidence et le reste, atténué. Touche-le encore (ou ✕) pour l'enlever. Là où deux plans partagent le chemin (p. ex. un plan B qui revient par le chemin du plan A), le premier toucher choisit le plan A, le deuxième le plan B et le suivant l'enlève.
+
+**D'où viennent les altitudes** : du **relief officiel de chaque pays**, relevé au laser en Espagne, en France, en Suisse, en Autriche, en Norvège et dans beaucoup d'autres. C'est de là que viennent le profil, le dénivelé, les horaires, les courbes de niveau (tous les 10 m de près), les pentes de plus de 30° et la 3D. Là où il n'y en a pas, Fita utilise un modèle satellite : l'altitude est **approximative** (signalée par **≈**) et, en forêt, elle peut être trop haute de quelques mètres. Si un de tes itinéraires a d'anciennes altitudes, **Recalculer** apparaît quand tu l'ouvres : l'altitude, le dénivelé et les horaires changent, mais pas le tracé ni les points. Le dénivelé compte toutes les montées de 3 m ou plus, comme un altimètre barométrique. Et celui d'**Activité réelle**, à la fin, est recalculé avec le relief de là où tu es vraiment passé.
 
 **Plans B en navigation (comme sur TwoNav)** : environ 150 m avant le croisement d'un plan B, Fita te demande si tu veux le faire. **Oui** → il suit le plan B (mis en évidence sur la carte, km, temps et arrivée comptés sur le plan B). **Non** → ce plan B est écarté pour cette sortie. Avec le bouton **🔀 Plan A ▾** en navigation, tu peux changer de plan quand tu veux. Dans **Réglages**, tu peux désactiver la question ou changer la distance (100, 150 ou 300 m).
 
@@ -136,15 +161,20 @@ Avec un itinéraire ouvert, la carte occupe tout l'écran. En bas se trouve la f
 ## Cartes et calques
 paraules: carte, cartes, couches, topographique, satellite, photo aérienne, icgc, ign, opentopomap, changer de carte, fond de carte, mapas, capas, mapes, layers
 porta: capes
+**Les panneaux s'ouvrent et se ferment du doigt** : fais-les glisser vers le haut pour en voir plus et vers le bas pour les replier ou les fermer ; ils suivent ton doigt et se placent à la position la plus proche. Aussi depuis l'intérieur, quand la liste est tout en haut.
+
 Avec **deux doigts**, tu peux tourner la carte, l'incliner (glisse les deux vers le haut ou le bas) et zoomer, en 2D aussi ; sur l'ordinateur, glisse avec le bouton droit. L'aiguille rouge et grise remet le nord en haut.
 
 Touche le bouton des calques (à droite de la carte). Tu y trouves :
-- **La carte** : un aperçu de chaque carte de la zone regardée (ICGC en Catalogne, IGN, photo aérienne…) et de celles du monde entier. Touche-en une pour changer. Par défaut, c'est la même dans le monde entier (Carte Fita : relief, courbes de niveau, forêts, rivières et sommets), et celle que tu choisis reste jusqu'à ce que tu la changes. De très loin, on voit une carte du monde avec les pays et les mers, et la carte détaillée apparaît quand tu zoomes.
-- **Couches** : **pentes de plus de 30°** (touche 30–35°, 35–40°, 40–45° ou > 45° pour choisir lesquelles s'affichent), chemins et sentiers, carte de chaleur Strava et couverture du 112 (en Catalogne). La couche des pentes vient du modèle de terrain : elle oriente mais ne remplace pas le bulletin d'avalanches.
+- **La carte** : un aperçu de chaque carte de la zone regardée (ICGC en Catalogne, IGN, photo aérienne…) et de celles du monde entier. Touche-en une pour changer. Par défaut, c'est la même dans le monde entier (Carte Fita : relief, courbes de niveau, forêts, rivières et sommets), et celle que tu choisis reste jusqu'à ce que tu la changes. De très loin, on voit une carte du monde avec les pays et les mers, et la carte détaillée apparaît quand tu zoomes. Elle porte le numéro des routes (autoroutes en bleu ; les autres, de la couleur de la voie) : de loin, seulement les grandes. Et les bornes kilométriques (« km 8 ») : en **Espagne** et en **France**, les officielles (IGN) ; dans le reste du monde, là où OpenStreetMap les a : de loin, une tous les 10 ou 5 km ; de près, toutes.
+- **Couches** : **pentes de plus de 30°** (touche 30–35°, 35–40°, 40–45° ou > 45° pour choisir lesquelles s'affichent), chemins et sentiers, carte de chaleur Strava et **couverture pour les urgences**, dans le monde entier (plus bas). La couche des pentes vient du modèle de terrain : elle oriente mais ne remplace pas le bulletin d'avalanches.
+- **Couverture pour les urgences** : en jaune, là où un opérateur au moins en a ; en rayures, là où elle est incertaine ; sans couleur, il n'y en a sans doute pas ou on n'en sait rien. En Catalogne, c'est la carte officielle du 112 ; en France et en Suisse, celle des opérateurs ; dans le reste du monde, une **estimation de Fita** à partir des antennes connues et du relief. Elle est toujours théorique : en zone isolée, emporte un communicateur par satellite.
+- **Lieux et services** : icônes des restaurants, bars, magasins d'alimentation, toilettes, parkings, stations-service, pharmacies, hébergements, campings, belvédères, aires de pique-nique… Elles apparaissent quand tu zoomes. **Touches-en une** pour voir le nom, les horaires, le téléphone et le site (si quelqu'un les a mis dans OpenStreetMap ; il faut du réseau) et comment y aller **À pied** (voir « Aller à un endroit, à pied ou en voiture ») ou **En voiture**. Seulement avec la **Carte Fita**, en 2D et 3D. Dans l'éditeur, on les voit, mais toucher la carte continue de dessiner.
 - **Zones d'avalanches** (Catalogne) : où il en est descendu ou peut en descendre, d'après la carte de l'ICGC. Ce n'est pas le danger du jour : le bulletin est dans **Météo**.
 - **L'itinéraire** : **couleur selon la pente** (vert, moins de 10 % ; jaune, 10–20 % ; orange, 20–30 % ; rouge, plus de 30 %), plans B et A+, flèches de sens et passages délicats. En navigation, aussi les noms et la météo des points.
 - **Profil**, **Boussole** et **Télécharger les cartes** pour partir sans réseau.
 - **Opacité** : deux curseurs, un pour éclaircir la **carte** et un pour éclaircir le **plan A**. Les cartes d'autres pays apparaissent d'elles-mêmes, parmi les aperçus du haut, quand la carte est dans ce pays.
+- La **Carte Fita** est dessinée par la carte graphique de l'appareil : le zoom est continu, et les noms et les routes gardent toujours leur taille. Si elle s'affiche mal ou si l'appareil chauffe, désactive **Carte Fita avec la carte graphique** dans **Réglages** (Contrôle). Les autres cartes sont des images et fonctionnent comme toujours.
 
 ## Tes cartes
 paraules: importar mapa, mapa propi, mbtiles, pmtiles, osm, openstreetmap, sense cobertura, offline, alpina, cdem, importar mapas, import map, own map, importer carte, importare mappa
@@ -156,6 +186,35 @@ Dans **Cartes et calques**, touche **Tes cartes** (le cadre avec le +) puis **Ch
 - **Où en trouver une d'OpenStreetMap** : sur BBBike tu choisis la zone ; Geofabrik propose des régions et des pays entiers.
 - Les cartes OpenStreetMap n'ont généralement pas de **courbes de niveau**.
 - Les cartes TwoNav (.rmap), son relief (.cdem) et celles de Garmin (.img) ne s'ouvrent pas : ce sont les formats propres à ces marques.
+
+## Aller à un endroit, à pied ou en voiture
+paraules: a peu, amb cotxe, conduir, carretera, en coche, by car, drive, en voiture, in auto, caminar, com arribar, anar a un lloc, indicacions, tornar al cotxe, font, refugi, a pie, cómo llegar, on foot, directions, à pied, itinéraire, a piedi, ferri, ferry, vaixell, barco, bateau, traghetto, à vélo, vélo
+Fita calcule comment aller à n'importe quel endroit de la carte depuis là où tu es, à pied ou en voiture.
+1. Touche une icône (un point d'eau, un restaurant, un parking…) ou laisse le **doigt appuyé** sur un point.
+2. Touche **À pied** ou **En voiture**. La ligne bleue, les km et le temps s'affichent. À pied, aussi le dénivelé : le chemin préfère les sentiers balisés et utilise tes vitesses. En voiture, l'heure d'arrivée.
+3. Touche **C'est parti** pour ouvrir la **vue de navigation** : la carte inclinée, qui tourne avec toi ; en haut, le **prochain virage** (dans combien de mètres, de quel côté et le nom de la rue ; aux ronds-points, le numéro de sortie) et en bas, l'heure d'arrivée. Si tu quittes la ligne, le calcul est refait. À l'arrivée, l'appli te prévient. Pour revenir à la vue normale, touche la **✕** du bas.
+
+- **Voix** : l'appli annonce les virages. Le haut-parleur du haut la coupe ou la remet.
+- **Zoom** : zoome autant que tu veux, la carte continue de te suivre et reste comme tu l'as réglée. Si tu déplaces la carte d'un doigt, elle ne te suit plus ; elle revient seule au bout de 10 secondes, ou tout de suite avec le bouton **cible**, qui remet aussi le zoom automatique.
+- **Plus de carte** : la flèche **⌄** replie la fiche sur une seule ligne. En navigation, la flèche **⌃** ouvre les détails.
+- **Passe d'« À pied » à « En voiture »** (et inversement) sur la même fiche, sans rechercher le lieu : le calcul part du même endroit et, une fois les deux faits, tu peux les comparer.
+- **Aller d'un point à un autre** : choisis le lieu où tu veux arriver, touche **Changer le départ** puis, sur la carte, ton point de départ. **Partir d'où je suis** reprend le GPS.
+- Si tu suivais un itinéraire, le bouton **Retour à l'itinéraire** apparaît à l'arrivée. En chemin, l'appli ne te signale pas que tu es hors itinéraire (écran éteint, sur le téléphone, elle peut encore le faire).
+- **À vélo** : choisis le type (cyclotourisme, VTT ou route) sur la même fiche. Le trajet commence et finit là où on peut rouler, et la fiche te dit combien de mètres faire à pied à chaque bout.
+- **En voiture**, le temps est approximatif : il dépend du type de route, des virages et des carrefours. Fita **ne connaît ni la circulation** ni les routes fermées, ni la voie à prendre. Elle signale les péages, si ça finit par une piste et à combien de mètres de l'endroit arrive la voiture.
+- **Sans GPS**, touche ton point de départ sur la carte. À pied, si un itinéraire est ouvert à proximité, le chemin part de son point le plus proche.
+- Il faut du **réseau** la première fois, ou, à pied et tout près, avoir téléchargé les cartes de la zone. **Il n'y a pas de limite de distance** : à pied, Fita te dit combien de jours il faut, même pour des milliers de km. De loin, elle suit les sentiers de grande randonnée et les petites routes et prend les ferries. Au-delà de 500 km, une ligne approximative apparaît d'abord, en **bleu clair**, et pendant que tu la regardes tout le vrai chemin est calculé : cela peut prendre un peu de temps, et la fiche indique le pourcentage. Si un tronçon n'a pas pu être téléchargé, il reste en bleu clair et se précise tout seul, d'abord là où tu regardes. S'il y a un océan entre les deux, le calcul se fait à vol d'oiseau, sans dessiner de chemin. Pour une vraie traversée, crée-la dans l'éditeur.
+- Les chemins viennent d'**OpenStreetMap** : s'il en manque un, il n'est pas trouvé, et l'appli le dit au lieu de tracer une ligne droite. Avant de partir, regarde si elle signale des passages très raides ou des routes avec de la circulation.
+- Si c'est loin, le **trajet approximatif** s'affiche d'abord et la fiche indique « Calcul du chemin exact… » pendant le téléchargement du détail. Si la connexion ne suffit pas, tu gardes le trajet approximatif et la fiche te le dit.
+- **Alertes du chemin** : les tronçons à connaître avant d'y aller sont **en rouge**, avec un triangle. Touche-le pour savoir pourquoi : non goudronné, gué et, à pied ou à vélo, route rapide ou tunnel. À vélo, aussi là où il faut descendre et les montées et descentes très raides. La fiche en fait la liste : touche une alerte et la carte y va. En navigation, c'est annoncé à voix haute un peu avant. Elles viennent d'OpenStreetMap : **il peut y avoir des dangers qui n'y figurent pas**, et l'état du revêtement n'est pas connu.
+- **Ferrys** : s'il faut traverser la mer, le trajet en ferry est dessiné en tirets, avec un bateau. La fiche donne le trajet étape par étape, à pied et en voiture : jusqu'au port, le ferry et jusqu'au lieu, avec les km et le temps de chaque partie. Elle indique de quel port à quel port il va et, si OpenStreetMap les connaît, la ligne, les compagnies et la durée. Regarde les horaires et les prix avant de partir : l'appli ne les connaît pas.
+
+## Coordonnées d'un point (UTM)
+paraules: utm, coordenades, latitude, longitude, position, appui long, maintenir appuyé, point exact, fuseau, coordenadas, coordinates, grid reference, coordonnées, coordinate
+Laisse le **doigt appuyé** sur la carte : l'**UTM** du point exact apparaît, partout dans le monde, avec le fuseau et la bande (p. ex. 31T 442522 4674094), ainsi que la latitude et la longitude. Sur ordinateur, clic droit.
+- Touche l'une des deux pour la **copier**. **Partager** l'envoie avec un lien vers la carte.
+- Cela marche sur la carte 2D et 3D, en navigation et dans l'éditeur, aussi **hors connexion**.
+- Pour plus de précision, zoome avant d'appuyer. Le cercle vert marque le point. Pour fermer, touche la carte ou la ✕.
 
 ## Carte en 3D
 paraules: 3d, 3D, relief, vue 3d, carte 3d, incliner, tourner la carte, relleu, relieve, terrain, tilt, rilievo
@@ -171,12 +230,14 @@ Touche **3D** (à droite de la carte, sous Cartes) : elle s'ouvre sur la zone qu
 - La 3D consomme plus de batterie que la 2D.
 
 ## Afficher les sentiers
-paraules: sentiers, chemins, gr, pr, sl, pistes, afficher les sentiers, balisage, osm, caminos, camins, senders, trails, paths
+paraules: sentiers, chemins, gr, pr, sl, pistes, afficher les sentiers, balisage, osm, caminos, camins, senders, trails, paths, itinéraires cyclables, eurovelo, voie verte
 porta: marca:m-cam
 Dans **Cartes et calques** (le bouton des calques, à droite de la carte), **Chemins et sentiers** affiche ou masque les chemins d'OpenStreetMap et les sentiers balisés GR, PR et SL.
 - Les chemins apparaissent tout seuls : de loin, on voit les routes principales et, à mesure que tu zoomes, les petites, les pistes et les sentiers. Les sentiers balisés se voient de plus près (environ 5 km de large).
 - **Comment les distinguer** : la piste est une ligne couleur sable à bord marron (plus claire si elle est goudronnée) ; le sentier, une ligne discontinue foncée ; les escaliers, en pointillés, et les trottoirs et pistes cyclables des villages, en gris fin.
 - **Noms des sentiers** : chaque sentier porte son code (GR 11, PR-C 13) ou, s'il n'en a pas, son nom, tel qu'il figure sur les panneaux. Les **grands itinéraires** d'autres pays qui ne sont pas des GR (comme la Voie lycienne, « Likya Yolu », en Turquie) sont en violet et se voient de loin ; les itinéraires locaux, en gris.
+- **Itinéraires cyclables** (un autre bouton de **Cartes et couches**) : EuroVelo, voies vertes, itinéraires régionaux et VTT balisés, en bleu-vert et avec un vélo, leur code et leur nom. Si tu ne touches à rien, ils apparaissent tout seuls quand l'itinéraire est à vélo.
+- **Quand plusieurs itinéraires passent par le même chemin**, tu les vois tous, chacun de sa couleur, côte à côte. De près, les itinéraires à pied sont d'un côté du chemin et ceux à vélo de l'autre. Chaque itinéraire porte son code ; si tu agrandis beaucoup la carte, les noms sont écrits le long du chemin (à vélo, en entier).
 - Les zones que tu regardes sont enregistrées pour les voir sans réseau.
 
 ## Suivre un itinéraire en navigation
@@ -192,6 +253,24 @@ porta: nav
 **Terminer l'itinéraire** (bouton ⏹) arrête le temps et garde le résumé tel quel ; si tu le redémarres, il repart de zéro.
 Rien n'est compté tant que tu n'as pas touché **Démarrer** et que tu n'es pas sur l'itinéraire : avant, le panneau t'indique où est le départ et le résumé de tout l'itinéraire. Au démarrage, la carte zoome (niveau 19 ; avec **+**, on peut encore s'approcher un peu). Si tu le rejoins en cours de route, le tronçon d'avant ne compte pas comme fait.
 L'app t'avertit si tu t'écartes de l'itinéraire (à partir d'environ **30 m** ; tu peux passer à 45 ou 60 m dans les alertes, dans **Réglages**) ou si tu arrives à un point de passage. Sur Android, elle continue de fonctionner écran éteint.
+Après la fin de l'itinéraire, l'app ne signale plus que tu es hors itinéraire : tu peux rejoindre la voiture. Le GPS et l'enregistrement continuent jusqu'à ce que tu touches ⏹.
+
+## Bilan de la sortie
+paraules: bilan, résumé de la sortie, horaire réel, temps réel, prévu, retard, pauses, pouls, fréquence cardiaque, montre, tcx, statistiques, comparer, pdf
+porta: mes
+Quand tu termines un itinéraire, Fita compare ce qui était prévu avec ce que vous avez fait. Touche **Voir le bilan** à la fin, ou ouvre-le quand tu veux dans **Plus → Activités → Bilan de la sortie**.
+- **Carte** du chemin réellement suivi, d'après l'enregistrement, avec le tracé prévu en dessous, les pauses et les passages hors du chemin.
+- **Horaire par point** : heure prévue, heure réelle et minutes d'écart à chaque point.
+- **Temps de chaque tronçon** : barres du prévu et du réel, sans compter les pauses.
+- **D'où viennent les minutes** : quelle part vient d'un départ en retard, du rythme, des pauses ou d'un changement de plan.
+- **Pauses** de 3 minutes ou plus, avec le lieu, et si elles étaient à l'horaire.
+- **Rythme réel** sur le plat, en montée et en descente, comparé à celui du calcul.
+- **Marge de sécurité** : le temps qui restait avant l'heure limite de chaque point, et si vous avez quitté le chemin.
+- **Pouls**, si tu l'as : en direct avec une montre ou une ceinture Bluetooth, ou en important l'activité de la montre (.tcx ou .gpx) dans **Plus → Activités**. Il reste uniquement sur le téléphone.
+- **Notes** sur le groupe, l'état du chemin et les améliorations.
+- **Pour la prochaine fois** : un résumé fait avec les chiffres, sans IA. **Utiliser ce rythme** met le rythme de ce jour-là dans **Horaire → Mon rythme** ; il vaut pour tous les itinéraires et te demande confirmation.
+Pour tout avoir, il faut **enregistrer l'activité** (l'app te le demande au départ). Sans enregistrement, il n'y a que les heures de passage. Chaque sortie reste sur ce téléphone : si tu refais l'itinéraire, tu peux les comparer. Avec **PDF**, tu la télécharges ou la partages.
+Le temps total est celui de l'activité enregistrée. Si tu as laissé l'enregistrement tourner après l'arrivée, le bilan indique combien de minutes.
 
 ## Zoom pendant la navigation
 paraules: zoom, zoomer, dézoomer, échelle, navigation, apropar, acercar, zoom level, recentrer, la carte bouge toute seule, revenir, centrer
@@ -205,21 +284,34 @@ Le GPS s'allume et s'éteint dans **Plus → GPS**.
 - S'il ne te trouve pas, vérifie que l'app a l'autorisation de localisation (sur le téléphone, dans les Réglages de l'app ; sur ordinateur, dans l'icône du cadenas du navigateur).
 - Sur ordinateur, la position est approximative (pas de GPS) : pour naviguer sur le terrain, utilise le téléphone.
 - **Plus → Tester les alertes** te permet de vérifier que les alertes sonnent.
+- Si tu passes les points et que l'alerte sonne mais que **tu n'entends pas la voix** : dans le même onglet, sous « Service natif », regarde la ligne **Voix**. Les phrases de l'itinéraire sont enregistrées toutes seules au départ (leur nombre est indiqué) et il n'y a ensuite plus besoin de réseau. Si la voix n'est pas installée, installe celle de ta langue dans les réglages du téléphone (Synthèse vocale). La voix suit le volume multimédia et, si un casque ou une enceinte Bluetooth est connecté, elle sort par là. **Copier le journal** montre ce que chaque alerte a dit et par où.
 
 ## Météo
 paraules: météo, temps, prévision, pluie, vent, température, orage, radar, alertes météo, meteo, tiempo, pluja, weather, forecast
 porta: vista:vmet
-Dans **⛅ Météo** (en bas), tu as :
-- **La météo à votre passage** : la prévision à chaque point à l'heure où vous y passerez.
-- **La météo de la zone**, les **alertes** officielles (AEMET) et le radar.
-L'itinéraire doit avoir une date et une heure de départ.
-- Dans **Météo à votre passage**, la colonne **0 °C · neige** : l'altitude de l'isotherme zéro (en orange si elle est sous le point : il y gèle) et l'épaisseur de neige prévue à chaque point.
+**⛅ Météo** (en bas) a quatre onglets. L'itinéraire doit avoir une date et une heure de départ.
+- **Résumé** : en haut, **une phrase qui compare la météo avec ton horaire** (par exemple, « Bien, si tu finis avant 14 h »), en vert, orange ou rouge. C'est une indication : la décision t'appartient. **Où tu seras à chaque heure** montre les 24 heures de la journée : le ciel, les degrés et le vent (moyen/rafale) au point où tu seras. Fais-la glisser pour voir la fin de nuit ou le soir ; en gris, les heures en dehors de l'itinéraire. En dessous, ce que tu dois prendre en compte (vent, pluie, froid ou chaleur et tombée de la nuit) et quoi faire. **Message pour le groupe** prépare le texte pour les clients : tu le relis et tu l'envoies par WhatsApp. La limite de neige et les nuages sont repliés à la fin. Si la journée sort en rouge, un bouton ouvre les plans B de l'itinéraire et **Changer jour ou heure** te permet de déplacer la sortie sur place et de revoir la météo.
+- **Points** : les prévisions à chaque point à l'heure où vous y passerez, sur la carte et dans une liste. Touche un point pour voir tout le détail. S'il **gèle** ou s'il y a de la neige (❄), c'est indiqué. Si tu choisis un autre jour, tu vois ce que donnerait l'itinéraire ce jour-là, aux mêmes heures. Pendant l'itinéraire, **Tu es ici** montre entre quels deux points tu te trouves, le temps qu'il y fait maintenant et ce qu'il reste jusqu'au **prochain point**, en vert.
+- **Radar** : les **alertes officielles** (AEMET) de la zone, le radar de pluie, les cartes d'alertes et les fronts. Le radar se déplace avec un doigt et se zoome avec deux (en navigation, avec deux doigts : un seul fait défiler le panneau) ; les boutons mènent à l'itinéraire, à la région ou au monde entier, **Animation** montre où va la pluie, et la **légende** de la pluie et de la neige est en dessous.
+- **Neige** : le bulletin officiel d'avalanche, les centimètres de neige au sol dans la zone et la carte de l'itinéraire.
+En haut, il y a le bouton pour **actualiser** et la **loupe**, pour voir les prévisions là où tu es ou n'importe où dans le monde.
+En bas de chaque onglet, **Comment lire** explique les couleurs et les flèches, et **Autres prévisions** mène à Meteocat, Meteoblue, Windy et AEMET.
+
+## Neige au sol dans le secteur
+paraules: neige, épaisseur de neige, combien de neige, neige fraîche, raquettes, verglas, stations
+porta: sec:vmet:fm-neu-c
+Dans **⛅ Météo**, l'onglet **Neige** dit en une ligne combien de centimètres de neige il y a au sol dans la zone en ce moment. Touche-la pour voir d'où ils viennent :
+- **Ce que dit le bulletin d'avalanche** du secteur de l'itinéraire, s'il donne l'épaisseur (par exemple, « moins de 10 cm vers 2 000 m »), avec la phrase d'origine traduite et la source. En Catalogne, celui de l'ICGC ; ailleurs en Europe, celui du service de chaque pays, quand le texte le précise.
+- **Ce que mesurent les stations proches** : cinq au plus, à moins de 45 km, avec leur altitude. Il y en a en **Catalogne** (Meteocat), en **Suisse** (SLF) et aux **États-Unis** (SNOTEL).
+- S'il n'y a ni l'un ni l'autre, ce qu'indique le **modèle** aux points le plus haut et le plus bas de l'itinéraire, et l'app le précise.
+Elle est enregistrée avec l'itinéraire pour la consulter sans réseau.
 
 ## Neige et avalanches
 paraules: neige, avalanche, avalanches, hiver, bulletin, risque d'avalanche, avaluator, raquettes, ski, neu, allaus, nieve, aludes, snow
 porta: sec:vmet:hivern-card
-Dans **⛅ Météo** (en bas), il y a la section **❄️ Neige et avalanches** :
-- Le **bulletin officiel** de la zone (EAWS) sur une carte interactive, ou une estimation à partir de la météo là où il n'y en a pas.
+Dans **⛅ Météo → Neige**, il y a, tout en haut, le **bulletin officiel d'avalanche** complet. En dessous, les centimètres de neige de la zone et la **carte de l'itinéraire**, avec le degré, ce qu'il faut faire et les tronçons exposés :
+- Le **bulletin officiel** de la zone (EAWS) sur une carte interactive, ou une estimation à partir de la météo là où il n'y en a pas. Le service européen couvre presque toutes les montagnes d'Europe. Aux **États-Unis**, tu as le degré de la zone (Avalanche.org) et le lien qui ouvre le bulletin complet, avec les problèmes, les orientations et les altitudes. Pour le Canada, la Nouvelle-Zélande et le Japon, il y a le lien vers le bulletin officiel. En **Suisse**, tu as le bulletin complet du SLF : où se trouve le danger, les problèmes avec la taille et l'origine, et les explications traduites (l'original est à un toucher). En dessous, il indique jusqu'à quand il est valable : s'il est **périmé**, c'est signalé.
+- **Si le bulletin ne peut pas être lu** (le service ne répond pas ou a changé), l'app le dit, te donne le lien officiel et fait l'estimation avec la météo. Elle ne montre jamais un ancien bulletin comme si c'était celui du jour : avant de partir, ouvre toujours l'officiel.
 - S'il n'y a pas de **bulletin pour le jour de la sortie**, le plus proche est affiché (jusqu'à 10 jours) avec un avis indiquant sa date ; la carte retient le plus défavorable entre ce bulletin et l'estimation avec la météo. La fiche du guide l'indique aussi.
 - Les **problèmes d'avalanche** du bulletin (principal et secondaire), avec les orientations et l'altitude concernées, la **tendance** et le niveau des 7 derniers jours.
 - La **rose des orientations et des altitudes** (petite dans la carte, en bas à gauche ; touche-la pour l'agrandir) de l'itinéraire, les zones de départ et les trajectoires possibles.
@@ -247,14 +339,16 @@ paraules: briefing, explications, expliquer, script, lieux d'intérêt, points d
 porta: vista:vguio
 Dans **Plus → Briefing et explications**, tu prépares **ce que tu expliqueras et où**. La carte de l'itinéraire montre les explications numérotées, en 2D ou 3D, et en dessous une à la fois : glisse ou touche un numéro.
 
-- **En ajouter une** : touche le lieu sur la carte. Choisis le thème (géologie, faune, flore, patrimoine, paysage ou autres), mets un titre et ce que tu expliqueras et, si tu veux, une question pour le groupe. Touche de nouveau la carte pour déplacer le point. **Propose-moi un texte** remplit ce que disent les sources sur ce lieu.
+- **En ajouter une** : touche **Nouvelle**, puis le lieu sur la carte. Choisis le thème (géologie, faune, flore, patrimoine, paysage ou autres), mets un titre et ce que tu expliqueras et, si tu veux, une question pour le groupe. Pendant que tu l'écris, toucher la carte déplace le point. **Propose-moi un texte** remplit ce que disent les sources sur ce lieu.
+- **Chercher une espèce ou un lieu par son nom** : dans **Nouvelle**, choisis Faune ou Flore et écris ce que tu as vu, par exemple « mésange charbonnière ». Celles qui portent ce nom s'affichent avec une photo ; touche la tienne et Fita ajoute l'explication et l'image. Le nom scientifique marche aussi, et souvent même s'il est mal écrit. Avec les autres thèmes, elle cherche des lieux et des choses par leur nom.
+- **À un endroit ou sur tout l'itinéraire** : un oiseau n'est pas toujours au même endroit. Avec **Sur tout l'itinéraire**, l'explication apparaît dans la liste, dans **Expliquer** et dans la fiche, sans point sur la carte.
 - **Chercher des lieux d'intérêt** : choisis les thèmes et l'app cherche le long du chemin, partout dans le monde. Les propositions ont un numéro vide : **Ajouter**, **Modifier** ou **Écarter**. Seules celles que tu ajoutes vont sur l'itinéraire. **Retirer de l'itinéraire** ne la supprime pas : elle revient dans la liste et tu peux la remettre. Dans **Toutes**, il suffit de toucher le cercle de chacune. Si tu cherches à nouveau, celles que tu avais écartées ou supprimées pour ces thèmes réapparaissent.
 - **D'où ça vient** : l'article complet de Wikipédia (ta langue, celle du pays et l'anglais), dont on retient ce que c'est, l'**histoire** et la **description** ; Wikidata (époque, style, architecte, protection), OpenStreetMap, les cartes géologiques de Macrostrat et les espèces vues sur **iNaturalist** et GBIF. En Espagne, aussi les sites d'intérêt géologique de l'IGME et, dans la province de Barcelone, les Cartes du patrimoine culturel de la Diputació. La recherche se fait par les coordonnées du chemin, pas par le nom des points. Chaque texte porte sa source : vérifie-le avant de l'expliquer.
 - **Photos** : les lieux et les espèces ont une photo d'exemple pour les reconnaître, avec l'auteur et la licence. Touche-la pour l'agrandir. Celles des explications que tu ajoutes sont enregistrées sur le mobile et se voient **sans réseau**. Certaines n'en ont pas : seules les photos sous licence ouverte sont utilisées.
 - **Flore et faune sur la carte** : les espèces que quelqu'un a vues **tout près du chemin** (à moins de 300 m) apparaissent sur la carte, là où elles ont été vues, avec l'explication et une photo sous licence ouverte. Ce sont des observations vérifiées d'iNaturalist. Un animal se déplace : il peut y être ou non. L'emplacement des espèces menacées n'est jamais indiqué.
 - **Dans ta langue** : si la source est dans une autre langue, le texte est traduit tout seul dans la langue de l'app, sans clé ni compte. En dessous, il est indiqué que c'est une traduction automatique, avec **Voir l'original**. Si tu changes la langue de l'app, ils sont traduits de nouveau. Ce que tu as écrit toi-même n'est pas modifié. Il y a un maximum de traductions gratuites par jour ; s'il est atteint, tu vois l'original jusqu'au lendemain, ou tu peux le traduire avec ta clé Claude.
 - **Partout dans le monde** : Wikipédia, Wikidata, OpenStreetMap, Macrostrat, iNaturalist et GBIF fonctionnent partout, aussi dans la langue du pays. L'app cherche aussi les **sommets, lacs et glaciers connus des environs**, jusqu'à 10 km, avec leur distance au chemin. Les sources locales (IGME, Diputació) s'ajoutent là où elles existent.
-- **Voir toute la carte** : touche ou fais glisser vers le bas la petite barre en haut du panneau pour le replier. Il reste le nom et les flèches ; touche-le pour le rouvrir. Dans **Sécurité**, c'est pareil.
+- **Voir toute la carte** : touche la carte et le panneau se replie ; touche-la encore pour le rouvrir. Tu peux aussi toucher ou faire glisser vers le bas la petite barre en haut du panneau. Replié, il garde le nom et les flèches. Dans **Sécurité**, c'est pareil.
 - **Les autres espèces** de la zone et de l'altitude de l'itinéraire apparaissent dans la liste sans lieu fixe ; si tu veux, **La placer sur la carte**. L'app marque aussi où le chemin passe **du versant ensoleillé au versant ombragé**. En hiver, il y a moins de fleurs et d'insectes.
 - **Toutes d'un coup** : dans la liste, **Tout ajouter** met sur l'itinéraire les espèces proposées.
 - **Champignons** : on dit comment ils sont et où ils vivent, mais pas s'ils se mangent. Une photo ne suffit pas pour les identifier.
@@ -276,6 +370,8 @@ Dans **Plus → Fiches**, tu prépares la **fiche client** et la **fiche techniq
 Le nom, le téléphone, l'entreprise et la qualification du guide se saisissent une seule fois dans **Réglages → Mon profil** et apparaissent sur toutes les fiches. Dans la fiche, sous « Guide et entreprise », ne les change que si une sortie est différente.
 La **fiche technique du guide** sort en PDF A4 de plusieurs pages, comme une fiche faite à la main : couverture avec logistique, matériel et sécurité ; pour chaque jour, le plan A avec heures limites et une colonne pour l'heure réelle, le profil, la carte des plans B avec les points clés en UTM et une fiche par plan B ; les plans A+ ; le plan C ; la prévision du jour (comme dans l'onglet Météo), l'heure par heure, la météo sur l'itinéraire, les vigilances météo de la zone, la carte des fronts et les seuils de décision ; la couverture du 112 ; le bulletin avalanches avec les problèmes principal et secondaire bien mis en avant (quand la zone en a un) et les annexes de reconnaissance et passages délicats. Les traces GPX sont jointes dans le PDF. À la fin du formulaire, il y a des champs pour la nuitée, les véhicules, quand activer les B, les seuils et la reconnaissance.
 
+**Avec peu de réseau**, les fiches sortent quand même : si rien n'arrive en quelques secondes, elles sont faites avec ce qu'il y a, et on te dit qu'il peut manquer le fond de carte, la photo, les alertes ou le bulletin d'avalanches. Si tu as déjà téléchargé les cartes topographiques de l'itinéraire, elles sont utilisées.
+
 ## Partager un itinéraire (WhatsApp ou GPX)
 paraules: partager, envoyer, exporter, gpx, télécharger, passer l'itinéraire, whatsapp, compartir, exportar, share, export, fichier fita, json, passer sur le mobile, passer sur l'ordinateur, autre mobile
 porta: marca:m-comp
@@ -289,7 +385,12 @@ Avec l'itinéraire ouvert, touche **⋯** sur la fiche du bas → **Partager** (
 ## Fonctionner sans réseau
 paraules: sans réseau, hors ligne, offline, sans internet, sans connexion, télécharger des cartes, enregistrer les cartes, sin cobertura, sense cobertura
 porta: conf:mem-sec
-Les itinéraires sont enregistrés sur le téléphone. Les cartes et les sentiers que tu as consultés sont aussi gardés, et dans **Réglages → Mémoire du téléphone** tu peux voir ce que chaque chose occupe. Avant de partir, regarde tout l'itinéraire sur les cartes que tu utiliseras pour qu'elles soient enregistrées.
+Les itinéraires sont enregistrés sur le téléphone. Les cartes et les sentiers que tu as consultés sont aussi gardés, et dans **Réglages → Mémoire du téléphone** tu peux voir ce que chaque chose occupe. Pour partir tranquille, télécharge les cartes de l'itinéraire avant de sortir.
+- **Les télécharger** : dans **Mes itinéraires**, touche **Télécharger les cartes** sous l'itinéraire (ou, l'itinéraire ouvert, **Cartes et calques → Télécharger les cartes**). Cela comprend le plan A, les **plans B et A+** et le relief.
+- **Elles restent avec l'itinéraire** : tu peux le fermer et, quand tu le rouvres, les cartes sont là, même sans connexion. La liste affiche **Cartes enregistrées** et la place qu'elles prennent.
+- **S'il en manque** : quand tu changes l'itinéraire ou le fond de carte, l'appli te prévient et tu les complètes d'un geste.
+- **Quand tu supprimes l'itinéraire**, ses cartes le sont aussi, sauf les morceaux utilisés par un autre.
+- Les cartes sont enregistrées sur cet appareil : sur un autre téléphone ou ordinateur, il faut les télécharger à nouveau.
 
 ## Enregistrer les itinéraires dans le cloud
 paraules: github, cloud, nuage, synchroniser, copie, sauvegarde, envoyer les itinéraires, token, partager avec le partenaire, dépôt, nube, núvol, sync, correu, codi, pla de pagament, gratuït, email, code, plan
@@ -310,6 +411,59 @@ Dans le programme Windows, le menu **Fichier** propose **Enregistrer** (Ctrl+S :
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.42** : **Itinéraires ici** : les itinéraires balisés de la zone (GR, PR, VTT, voies vertes…), sur la même carte. Choisis-en un, regarde-le en entier et **fais-en le tien**.
+- **1.42** : tu choisis si tu veux **des points de passage, des plans B, les deux ou rien**, en enregistrant un itinéraire ou plus tard dans **⋯ → Points et plans automatiques**.
+- **1.42** : dans la **Météo**, les boutons des plans B et **Changer jour ou heure** t'y mènent directement.
+- **1.42** : **fiches avec peu de réseau** : elles ne restent plus en attente ; elles sortent avec ce qu'il y a, disent ce qui peut manquer et utilisent les cartes enregistrées.
+- **1.42** : **les panneaux suivent ton doigt** : fais-les glisser vers le haut pour les ouvrir et vers le bas pour les fermer (itinéraire, navigation, éditeur, Sécurité, « À pied », Cartes et couches, Plus…).
+- **1.42** : **alertes du chemin** dans **À pied**, **À vélo** et **En voiture** : tronçons en terre, gués, tunnels, routes rapides, fortes pentes et là où il faut descendre du vélo, en rouge et avec un triangle à toucher.
+- **1.42** : un très long chemin (**À pied**, **À vélo** ou **En voiture**) est calculé **en entier, de bout en bout**, et arrive toujours aussi près du lieu que le permettent les chemins de la carte. Et, de très près, routes, chemins, rivières et courbes de niveau ont de **vraies courbes** : les ronds-points sont ronds.
+- **1.42** : dans **Explications**, cherche par son nom une espèce que tu as vue et Fita ajoute la photo et l'explication. Elle peut aller à un endroit ou sur tout l'itinéraire.
+- **1.42** : **itinéraires cyclables sur la carte** (EuroVelo, voies vertes, VTT…), avec leur code et leur nom, et **À vélo** pour aller n'importe où.
+- **1.42** : quand plusieurs itinéraires passent par le même chemin, **on voit toutes les couleurs**, côte à côte, et de très près **les noms le long du chemin**.
+- **1.42** : à vélo, l'itinéraire **ne passe jamais par des parois, des couloirs ou des chemins trop raides** : il commence à l'endroit le plus proche d'où on peut rouler, et les passages où il faut descendre du vélo sont marqués sur la carte. Plans B et alertes pensés pour le vélo.
+- **1.42** : **dénivelé plus juste** : avant, il était sous-estimé, surtout sur les itinéraires avec beaucoup de montées et de descentes. Sur tes itinéraires, touche **Recalculer**.
+- **1.42** : **itinéraires à vélo** : cyclotourisme, VTT et route, chacun avec ses chemins et son rythme.
+- **1.41** : dans l'éditeur, **Déplacer** : les points de l'itinéraire apparaissent et tu les fais glisser du doigt où tu veux.
+- **1.41** : **altitudes bien plus précises** : Fita utilise maintenant le relief officiel relevé au laser. Courbes de niveau tous les 10 m et plus détaillées, et un profil, un dénivelé, des horaires et des pentes plus fiables. Les itinéraires que tu avais déjà se mettent à jour avec **Recalculer**.
+- **1.41** : le **radar** se charge bien plus vite et l'animation ne reste plus bloquée ni avec des carrés vides ; quand tu déplaces la carte, la pluie se déplace toujours avec elle.
+- **1.41** : en navigation, le **radar** de la Météo ne te bloque plus : un doigt fait défiler le panneau, deux doigts déplacent et zooment la carte.
+- **1.41** : en navigation, la **Météo** marque **où tu es**, entre quels deux points, et le **prochain point** en vert avec le temps que tu y trouveras. À l'ouverture, elle va directement là.
+- **1.41** : si tu ajoutes ou déplaces un point de l'itinéraire, ou si tu changes son code, la **météo des points** est redemandée toute seule et aucun ne reste sans prévision.
+- **1.41** : en voiture, les **ronds-points** ne se prennent que dans le bon sens. Pour certains, la carte n'indique pas qu'ils sont à sens unique et Fita pouvait t'y faire entrer à l'envers.
+- **1.41** : nouveau **Météo → Résumé** : une phrase te dit si la météo colle avec ton horaire, tu vois la météo **où tu seras à chaque heure**, toute la journée, et ce que tu dois prendre en compte, et tu peux envoyer un **message au groupe** avec la prévision et ce qu'il faut apporter.
+- **1.41** : le **radar de pluie** se déplace avec un doigt et se zoome avec deux, avec une **légende** pour la pluie et la neige, des boutons pour aller à l'itinéraire, à la région ou au monde entier, et une animation plus fluide.
+- **1.41** : aux **ronds-points**, la navigation dit le **numéro de sortie**.
+- **1.41** : en voiture, les **ronds-points** que l'on traverse tout droit ne disent plus « tourne à gauche », et la ligne du trajet ne cache plus **les noms ni les numéros des routes**.
+- **1.41** : dans l'éditeur, les **noms des points de passage** se changent et s'enregistrent bien (avant, il fallait toucher deux fois et ils se perdaient parfois), et **Numéroter dans l'ordre** est enfin un vrai bouton, en haut de la liste.
+- **1.41** : nouvelle section **Météo**, plus courte et mieux rangée, avec quatre onglets (Résumé, Points, Radar et Neige) et ses propres icônes du temps. L'alerte de limite pluie-neige n'apparaît que si elle est proche de l'itinéraire, et les alertes officielles se voient dans le résumé.
+- **1.41** : la **carte de chaleur** s'affiche aussi en **3D**, sur le relief.
+- **1.41** : dans **Briefing et explications** et **Sécurité**, toucher la carte replie le panneau ; touche-la encore pour le rouvrir. Pour ajouter une explication, touche **Nouvelle**.
+- **1.41** : dans **Météo**, **Neige au sol dans le secteur** : l'épaisseur donnée par le bulletin d'avalanche du secteur et les centimètres que mesurent maintenant les stations proches (Catalogne, Suisse et États-Unis).
+- **1.41** : le **bilan de la sortie** commence par la carte du chemin suivi, tirée de l'activité enregistrée.
+- **1.41** : **bilan de la sortie** : horaire prévu et réel de chaque point, temps de chaque tronçon, pauses, rythme, marge de sécurité, pouls et ce qu'il faut améliorer la prochaine fois. Il est enregistré, se compare et sort en PDF.
+- **1.41** : après « Fin de l'itinéraire », Fita ne signale plus que tu es hors itinéraire ou en sens inverse.
+- **1.41** : **voix des alertes** plus fiable avec l'écran éteint : les phrases de l'itinéraire sont enregistrées sur le téléphone au départ et, si la voix échoue, l'app réessaie et le note dans le journal.
+- **1.41** : la **couverture pour les urgences** existe maintenant dans le monde entier, avec le même bouton, et figure aussi dans SOS et dans la fiche du guide hors de Catalogne.
+- **1.41** : les longs trajets **s'affichent tout de suite**, même avec une mauvaise connexion : d'abord le trajet approximatif, qui s'affine pendant que tu le regardes.
+- **1.41** : pour aller quelque part, **les ferrys se voient sur la carte** et la fiche dit lesquels : ports, ligne, compagnies et durée.
+- **1.41** : les **cartes restent avec l'itinéraire** : la liste montre lesquels les ont et la place qu'elles prennent, le téléchargement comprend les plans B et A+, l'appli prévient s'il en manque et, quand tu supprimes l'itinéraire, elles sont supprimées.
+- **1.41** : **vue de navigation** pour aller quelque part, à pied ou en voiture : carte inclinée qui tourne avec toi, prochain virage avec le nom de la rue, indications vocales et heure d'arrivée. Zoomer n'arrête plus le suivi et la fiche peut se replier.
+- **1.41** : **À pied** et **En voiture** : touche un endroit de la carte, ou laisse le doigt appuyé, et Fita t'y guide : chemin, km, temps et avis à l'arrivée. On passe d'« à pied » à « en voiture », et on change le départ, sans rechercher le lieu.
+- **1.41** : **lieux et services** sur la Carte Fita : restaurants, toilettes, parkings, supermarchés, stations-service, pharmacies… Touche une icône pour voir les horaires, le téléphone et l'itinéraire. Tu peux les masquer dans **Cartes et calques**.
+- **1.41** : la **Carte Fita** est **beaucoup plus fluide** : c'est la carte graphique qui la dessine. Le zoom est continu, les noms ne sont plus jamais étirés ni rétrécis et, en attendant le détail, la carte de loin est déjà visible. Aussi dans l'éditeur et en navigation.
+- **1.41** : dans l'éditeur, le chemin trouvé suit les **sentiers balisés** (GR, PR, SL) même s'il y a un sentier non balisé un peu plus court.
+- **1.41** : dans l'éditeur, **variantes** : quand tu traces une portion, d'autres chemins possibles apparaissent avec le temps, les km et le dénivelé. Touche-en un pour le choisir ou enregistre-le comme **plan B**. Aussi pour les portions déjà tracées, dans **Refaire**.
+- **1.41** : **bulletin d'avalanche de Suisse** complet : distribution, problèmes avec la taille et l'origine, neige et tendance, avec le texte traduit.
+- **1.41** : si un pays change son bulletin d'avalanche ou ne répond pas, l'app le dit et t'ouvre l'officiel. Et le bulletin indique **jusqu'à quand il est valable**.
+- **1.41** : **coordonnées de n'importe quel point** : laisse le doigt appuyé sur la carte et l'UTM apparaît, dans le monde entier ; touche-la pour la copier.
+- **1.41** : dans **SOS** et dans la fiche du guide, l'UTM porte le fuseau et la bande du lieu où tu es (en Norvège, 32V). Jusqu'ici, SOS la calculait toujours avec 31T, qui ne vaut que pour la Catalogne et ses environs.
+- **1.41** : la **carte Fita** porte maintenant les bornes kilométriques des routes (km 8), aussi hors connexion. En **Espagne** et en **France**, ce sont les officielles (IGN), sur presque toutes les routes ; dans le reste du monde, elles viennent d'OpenStreetMap, et il y a des endroits où il y en a peu ou pas.
+- **1.41** : la **carte Fita** porte maintenant le numéro des autoroutes et des routes (C-16, N-260, GI-521…), en 2D, dans l'éditeur et en 3D.
+- **1.41** : si tu changes la date d'un jour d'une traversée, les jours suivants se décalent d'autant (dans l'éditeur et dans la liste des itinéraires).
+- **1.41** : dans **Horaire**, la rangée de jours du **Résumé de la traversée** ne revient plus au début pendant que tu la fais glisser.
+- **1.41** : avalanches aux **États-Unis** : le degré de la zone que traverse l'itinéraire et le lien vers son bulletin (dans le Colorado, ouvert au point exact).
+- **1.41** : le **bulletin d'avalanche** s'affiche dans tous les pays du service européen (Norvège, Suède, Finlande, Écosse, Islande, Slovénie, Slovaquie, Pologne, Roumanie…), avec le nom de la zone. Et son dessin fonctionne à nouveau hors de Catalogne.
 - **1.41** : quand tu enregistres un itinéraire dans le nuage ou dans un fichier, tout ce que Fita a trouvé dans **Sécurité** et **Explications** part avec lui, même ce que tu n'as pas choisi : inutile de chercher à nouveau sur l'autre appareil.
 - **1.41** : les sentiers sans code portent maintenant leur **nom** (la Voie lycienne, en Turquie : « Likya Yolu »), les **grands itinéraires** d'autres pays ont leur propre couleur et le calque des sentiers couvre bien plus de pays. La carte est plus fluide : elle glisse toujours quand tu la lâches, chaque cran de la molette compte et, en dézoomant, elle ne reste plus blanche.
 - **1.41** : la carte est beaucoup plus rapide (elle est dessinée à part et l'appli ne se bloque pas), les **pistes** et les **sentiers** se distinguent enfin, et « Cartes et couches » propose à nouveau les cartes du lieu que tu regardes.
