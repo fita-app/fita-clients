@@ -74,11 +74,12 @@ In **📚 Routes** (at the bottom) are all your routes.
 - The ✕ on the main map closes the active route and leaves the map with no route loaded.
 
 ## Edit a route
-paraules: edit, modify, change, correct, fix, move points, editar, modificar
+paraules: edit, modify, change, correct, fix, move points, editar, modificar, visit a place, detour, chapel
 porta: vista:vedit
 With the route open, tap **⋯** on the card at the bottom → **Edit the route**. On a computer, tap the card at the top.
 At the bottom there is a card with the km, elevation and time of what you are editing, the plans and six tools. Below them it always says what to tap. When you touch the map, the card folds into a small strip so you can see the map; tap it, or the arrow, to bring the tools back:
 - **Draw**: extends the route **at the end** or **at the start**. **On paths** follows the paths by itself; **By hand** draws straight lines.
+- **Visit a place** (inside **Draw**): tap a place that is off the route (a chapel, a peak, a spring…) and the app adds the way there and back, without touching the rest of the route. If there is more than one way to do it, choose it on the card or on the map: **there and back** on the same path, **return another way** or **rejoin further on**, which skips a short stretch of the route but never a waypoint. It tells you how much longer the route gets, and **Add a waypoint there** marks the place. If no path on the map gets there, it says so and does not make up a line.
 - **Move**: all the points of the route appear. Put your finger on one and drag it wherever you like: it stays where you leave it, without looking for a path. Zoomed out, only the ones that fit are shown; zoom in to see them all and be more precise.
 - **Redraw**: changes a section. Tap where it starts, where it ends and then, point by point, where it should go; when finished, **Done**. Or tap **See options** and the app looks for other ways to get from the start to the end of the stretch.
 - **Options**: when a new stretch is longer than 1 km, up to two more options appear in grey, with their time, km and ascent, and what they are better at (less climbing, less road, on a waymarked trail, shorter…). **Tap one** to switch the route to it, as many times as you like, and keep tapping the map: the chosen one stays. With **Save as plan B** you keep one as an alternative. If nothing appears, there is none different enough. For very long stretches an external service finds them and you need a connection. The yellow triangle warns of very steep stretches, according to the terrain model.
@@ -117,7 +118,8 @@ If you only want to do it in reverse today, there's no need to change it: while 
 paraules: waypoints, points, springs, cols, passes, peaks, point names, add point, punts de pas, puntos de paso
 porta: vista:vedit
 Waypoints (P1, P2…) mark important places: cols, springs, junctions, huts. The app can work out automatic ones when you save: peaks, cols, springs, «Before the climb» (to drink, take off a layer and regroup), rest stops and **complex junctions**, where it is easy to take the wrong path and the group must be regrouped.
-- **You choose what the app works out**: waypoints, plans B, both or nothing. It asks you when you save a new route. For a route you already have: in the editor, **⋯ → Automatic points and plans → Work it out now**; they are added to the ones you have.
+- **You choose what the app works out**: waypoints (with **junctions** or without), plans B, both or nothing. It asks you when you save a new route. For a route you already have: in the editor, **⋯ → Automatic points and plans → Work it out now**; they are added to the ones you have. If a route already has too many junctions, **Remove the junctions**, in the same place, removes them all at once.
+- If several points have the same name, the app adds a letter: **Junction-a**, **Junction-b**…
 - To add one by hand: in the editor, **Waypoint** and tap the route.
 - To change its name, icon or code, or remove it: **⋯ → Waypoints** in the editor.
 - What you will explain along the way is prepared in **More → Briefing and talking points**.
@@ -411,6 +413,8 @@ In the Windows program, the **File** menu has **Save** (Ctrl+S: the route to the
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.42**: when creating waypoints, you choose whether you want **junctions** or not, and you can remove them all at once. Repeated names get a letter (Junction-a, Junction-b…).
+- **1.42**: in the editor, **Draw → Visit a place**: tap a chapel, a peak or a spring off the route and the app adds the way there and back along the paths.
 - **1.42**: **Routes here**: the signposted routes of the area (GR, PR, MTB, greenways…), on the same map. Choose one, see it whole and **make it yours**.
 - **1.42**: you choose whether you want **waypoints, plans B, both or nothing**, when you save a route or later in **⋯ → Automatic points and plans**.
 - **1.42**: in **Weather**, the buttons for the plans B and **Change day or time** now take you straight there.

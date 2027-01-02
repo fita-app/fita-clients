@@ -223,7 +223,7 @@ img,svg,iframe,video{max-width:100%}
 <script src="icones.js"></script>
 <script src="llisca.js"></script>
 <link rel="preconnect" href="https://api.open-meteo.com" crossorigin><link rel="preconnect" href="https://api.rainviewer.com" crossorigin><link rel="preconnect" href="https://tilecache.rainviewer.com" crossorigin><link rel="preconnect" href="https://server.arcgisonline.com" crossorigin><link rel="preconnect" href="https://embed.windy.com" crossorigin><link rel="preconnect" href="https://static-m.meteo.cat" crossorigin>
-<link rel="stylesheet" href="fita.css?v=1798875266788">
+<link rel="stylesheet" href="fita.css?v=1798879003841">
 </head>
 <body>
 <div id="ft-splash" aria-hidden="true"><style>
@@ -422,7 +422,8 @@ img,svg,iframe,video{max-width:100%}
     <label class="chk"><input type="checkbox" id="n-dem" checked> Corregir les alçades amb el model del terreny (recomanat si el GPX ve del TwoNav o d'un planificador)</label>
     <label class="chk"><input type="checkbox" id="n-pb" checked> Dissenyar plans B amb els camins d'OpenStreetMap</label>
     <label class="chk"><input type="checkbox" id="n-wpg" checked> Importar els punts de pas (waypoints) del GPX</label>
-    <label class="chk"><input type="checkbox" id="n-wpa"> Generar punts de pas automàtics (fonts, colls, cims, cruïlles…)</label>
+    <label class="chk"><input type="checkbox" id="n-wpa"> Generar punts de pas automàtics (fonts, colls, cims…)</label>
+    <label class="chk"><input type="checkbox" id="n-cr" checked> Posar-hi també les cruïlles</label>
     <div class="botons" style="margin-top:8px"><button class="btn" id="n-fes" disabled>Crear la ruta</button></div>
     <pre id="n-log" class="log"></pre>
   </section>
@@ -587,6 +588,6 @@ img,svg,iframe,video{max-width:100%}
 <script src="camins.js"></script>
 <script src="mon.js"></script>
 <script>(()=>{const s=document.getElementById('sel-lang'); if(s&&window.LANGS){ s.innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}"${k===LANG?' selected':''}>${v}</option>`).join(''); s.onchange=()=>setLang(s.value); }})(); arrencaApp();</script>
-<script src="fita.js?v=1798875266788"></script>
+<script src="fita.js?v=1798879003841"></script>
 <div style="position:fixed;left:50%;transform:translateX(-50%);top:0;z-index:99999;background:#c0392b;color:#fff;font:700 11px system-ui;padding:2px 10px;border-radius:0 0 8px 8px;pointer-events:none">PROVA · bici</div></body>
 </html>

@@ -74,11 +74,12 @@ In **📚 Percorsi** (in basso) ci sono tutti i tuoi percorsi.
 - La ✕ della mappa principale chiude il percorso attivo e la mappa resta senza nessun percorso caricato.
 
 ## Modificare un percorso
-paraules: modificare, cambiare, correggere, sistemare, spostare punti, editar, edit
+paraules: modificare, cambiare, correggere, sistemare, spostare punti, editar, edit, visitare un luogo, deviazione, cappella
 porta: vista:vedit
 Con il percorso aperto, tocca **⋯** sulla scheda in basso → **Modifica il percorso**. Al computer, tocca la scheda in alto.
 In basso c'è una scheda con i km, il dislivello e il tempo di ciò che modifichi, i piani e sei strumenti. Sotto indica sempre cosa toccare. Quando tocchi la mappa, la scheda si piega in una piccola striscia per lasciar vedere la mappa; toccala, o la freccia, per far tornare gli strumenti:
 - **Disegna**: allunga il percorso **dalla fine** o **dall'inizio**. **Sui sentieri** segue i sentieri da solo; **A mano** traccia linee rette.
+- **Visitare un luogo** (dentro **Disegna**): tocca un luogo fuori dal percorso (una cappella, una cima, una fonte…) e l'app aggiunge il sentiero di andata e ritorno, senza toccare il resto del percorso. Se c'è più di un modo di farlo, sceglilo nella scheda o sulla mappa: **andata e ritorno** per lo stesso sentiero, **tornare per un altro sentiero** o **rientrare più avanti**, che salta un breve tratto del percorso, mai un punto di passaggio. Ti dice di quanto si allunga, e **Mettere un punto di passaggio** segna il luogo. Se nessun sentiero della mappa ci arriva, te lo dice e non inventa nessuna linea.
 - **Spostare**: compaiono tutti i punti del percorso. Metti il dito su uno e trascinalo dove vuoi: resta dove lo lasci, senza cercare nessun sentiero. Da lontano compaiono solo quelli che ci stanno; ingrandisci la mappa per vederli tutti ed essere più preciso.
 - **Rifai**: cambia un tratto. Tocca dove inizia, dove finisce e, punto per punto, dove deve passare; alla fine, **Fatto**. Oppure tocca **Vedi varianti** e l'app cerca altri sentieri per andare dall'inizio alla fine del tratto.
 - **Varianti**: quando un tratto nuovo supera 1 km, in grigio appaiono fino ad altre due opzioni, con il tempo, i km e il dislivello, e il loro vantaggio (meno salita, meno strada, su sentiero segnalato, più corta…). **Toccane una** per cambiare il percorso, quante volte vuoi, e continua a toccare la mappa: resta quella scelta. Con **Salva come piano B** ne tieni una come alternativa. Se non appare nulla, è che non ce n'è nessuna abbastanza diversa. Per i tratti molto lunghi le cerca un servizio esterno e serve la connessione. Il triangolo giallo avvisa dei tratti molto ripidi, secondo il modello del terreno.
@@ -117,7 +118,8 @@ Se vuoi solo farla al contrario oggi, non serve cambiarla: mentre navighi, tocca
 paraules: punti di passaggio, waypoint, punti, sorgenti, colli, cime, nomi dei punti, aggiungere punto, punts de pas, puntos de paso
 porta: vista:vedit
 I punti di passaggio (P1, P2…) segnano i luoghi importanti: colli, sorgenti, incroci, rifugi. L'app può calcolarne di automatici quando salvi: cime, colli, sorgenti, «Prima della salita» (per bere, togliersi uno strato e raggrupparsi), punti di sosta e **bivi complessi**, dove è facile sbagliare sentiero e bisogna raggruppare il gruppo.
-- **Scegli tu cosa calcola l'app**: punti di passaggio, piani B, entrambi o niente. Te lo chiede quando salvi un percorso nuovo. In un percorso che hai già: nell'editor, **⋯ → Punti e piani automatici → Calcola ora**; si aggiungono a quelli che ci sono.
+- **Scegli tu cosa calcola l'app**: punti di passaggio (con i **bivi** o senza), piani B, entrambi o niente. Te lo chiede quando salvi un percorso nuovo. In un percorso che hai già: nell'editor, **⋯ → Punti e piani automatici → Calcola ora**; si aggiungono a quelli che ci sono. Se un percorso ha già troppi bivi, lì stesso **Togliere i bivi** li toglie tutti insieme.
+- Se più punti hanno lo stesso nome, l'app aggiunge una lettera: **Bivio-a**, **Bivio-b**, **Fonte-a**…
 - Per aggiungerne uno a mano: nell'editor, **Punto di passaggio** e tocca il percorso.
 - Per cambiarne il nome, l'icona o il codice, o toglierlo: **⋯ → Punti di passaggio** nell'editor.
 - Ciò che spiegherai lungo il cammino si prepara in **Altro → Briefing e spiegazioni**.
@@ -411,6 +413,8 @@ Nel programma Windows, il menu **File** ha **Salva** (Ctrl+S: il percorso nella 
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.42**: quando crei punti di passaggio, scegli se vuoi i **bivi** o no, e puoi toglierli tutti insieme. I nomi ripetuti hanno una lettera (Bivio-a, Fonte-a…).
+- **1.42**: nell'editor, **Disegna → Visitare un luogo**: tocca una cappella, una cima o una fonte fuori dal percorso e l'app aggiunge l'andata e il ritorno lungo i sentieri.
 - **1.42**: **Percorsi qui**: i percorsi segnalati della zona (GR, PR, MTB, vie verdi…), sulla stessa mappa. Scegline uno, guardalo intero e **fallo tuo**.
 - **1.42**: scegli se vuoi **punti di passaggio, piani B, entrambi o niente**, quando salvi un percorso o più tardi in **⋯ → Punti e piani automatici**.
 - **1.42**: nel **Meteo**, i pulsanti dei piani B e **Cambia giorno o ora** ti portano direttamente lì.

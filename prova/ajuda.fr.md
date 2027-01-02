@@ -74,11 +74,12 @@ Dans **📚 Itinéraires** (en bas), il y a tous tes itinéraires.
 - La ✕ de la carte principale ferme l'itinéraire actif et la carte reste sans aucun itinéraire chargé.
 
 ## Modifier un itinéraire
-paraules: modifier, éditer, changer, corriger, réparer, déplacer des points, editar, edit
+paraules: modifier, éditer, changer, corriger, réparer, déplacer des points, editar, edit, visiter un lieu, détour, chapelle
 porta: vista:vedit
 Avec l'itinéraire ouvert, touche **⋯** sur la fiche du bas → **Modifier l'itinéraire**. Sur ordinateur, touche la fiche du haut.
 En bas, une fiche montre les km, le dénivelé et le temps de ce que tu modifies, les plans et six outils. Dessous, elle indique toujours ce qu'il faut toucher. Quand tu touches la carte, la fiche se replie en une petite bande pour laisser voir la carte ; touche-la, ou la flèche, pour ressortir les outils :
 - **Tracer** : prolonge l'itinéraire **par la fin** ou **par le début**. **Par les sentiers** suit les sentiers tout seul ; **À la main** trace des lignes droites.
+- **Visiter un lieu** (dans **Tracer**) : touche un lieu en dehors de l'itinéraire (une chapelle, un sommet, une source…) et l'app ajoute le chemin aller et retour, sans toucher au reste. S'il y a plusieurs façons de le faire, choisis-la sur la fiche ou sur la carte : **aller-retour** par le même chemin, **revenir par un autre chemin** ou **revenir plus loin**, qui saute un petit morceau de l'itinéraire, jamais un point de passage. L'app te dit de combien ça s'allonge, et **Y mettre un point de passage** marque le lieu. Si aucun chemin de la carte n'y mène, elle te le dit et n'invente aucune ligne.
 - **Déplacer** : tous les points de l'itinéraire apparaissent. Pose le doigt sur l'un d'eux et fais-le glisser où tu veux : il reste là où tu le laisses, sans chercher de chemin. De loin, seuls ceux qui tiennent s'affichent ; zoome pour tous les voir et être plus précis.
 - **Refaire** : change une portion. Touche le début, la fin puis, point par point, par où passer ; à la fin, **Terminé**. Ou touche **Voir les variantes** et l'app cherche d'autres chemins pour aller du début à la fin de la portion.
 - **Variantes** : quand une nouvelle portion fait plus de 1 km, jusqu'à deux autres options apparaissent en gris, avec le temps, les km et le dénivelé, et leur avantage (moins de montée, moins de route, par sentier balisé, plus courte…). **Touche-en une** pour changer l'itinéraire, autant de fois que tu veux, et continue à toucher la carte : celle choisie reste. Avec **Enregistrer comme plan B**, tu en gardes une comme alternative. Si rien n'apparaît, c'est qu'il n'y en a pas d'assez différente. Pour les portions très longues, un service externe les cherche et il faut une connexion. Le triangle jaune signale les passages très raides, selon le modèle de terrain.
@@ -117,7 +118,8 @@ Si tu veux seulement la faire à l'envers aujourd'hui, inutile de la modifier : 
 paraules: points de passage, waypoints, points, sources, cols, sommets, noms des points, ajouter un point, punts de pas, puntos de paso
 porta: vista:vedit
 Les points de passage (P1, P2…) marquent les lieux importants : cols, sources, croisements, refuges. L'app peut en calculer d'automatiques à l'enregistrement : sommets, cols, sources, «Avant la montée» (pour boire, enlever une couche et regrouper), pauses et **carrefours complexes**, où il est facile de se tromper de chemin et où il faut regrouper le groupe.
-- **Tu choisis ce que l'app calcule** : points de passage, plans B, les deux ou rien. Elle te le demande quand tu enregistres un nouvel itinéraire. Pour un itinéraire que tu as déjà : dans l'éditeur, **⋯ → Points et plans automatiques → Calculer maintenant** ; ils s'ajoutent à ceux qui y sont.
+- **Tu choisis ce que l'app calcule** : points de passage (avec ou sans **carrefours**), plans B, les deux ou rien. Elle te le demande quand tu enregistres un nouvel itinéraire. Pour un itinéraire que tu as déjà : dans l'éditeur, **⋯ → Points et plans automatiques → Calculer maintenant** ; ils s'ajoutent à ceux qui y sont. Si un itinéraire a déjà trop de carrefours, **Enlever les carrefours**, au même endroit, les enlève tous d'un coup.
+- Si plusieurs points ont le même nom, l'app leur met une lettre : **Carrefour-a**, **Carrefour-b**, **Source-a**…
 - Pour en ajouter un à la main : dans l'éditeur, **Point de passage** et touche l'itinéraire.
 - Pour changer son nom, son icône ou son code, ou l'enlever : **⋯ → Points de passage** dans l'éditeur.
 - Ce que tu expliqueras en chemin se prépare dans **Plus → Briefing et explications**.
@@ -411,6 +413,8 @@ Dans le programme Windows, le menu **Fichier** propose **Enregistrer** (Ctrl+S :
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.42** : en créant des points de passage, tu choisis si tu veux des **carrefours** ou non, et tu peux les enlever tous d'un coup. Les noms répétés portent une lettre (Carrefour-a, Source-a…).
+- **1.42** : dans l'éditeur, **Tracer → Visiter un lieu** : touche une chapelle, un sommet ou une source en dehors de l'itinéraire et l'app ajoute l'aller et le retour par les chemins.
 - **1.42** : **Itinéraires ici** : les itinéraires balisés de la zone (GR, PR, VTT, voies vertes…), sur la même carte. Choisis-en un, regarde-le en entier et **fais-en le tien**.
 - **1.42** : tu choisis si tu veux **des points de passage, des plans B, les deux ou rien**, en enregistrant un itinéraire ou plus tard dans **⋯ → Points et plans automatiques**.
 - **1.42** : dans la **Météo**, les boutons des plans B et **Changer jour ou heure** t'y mènent directement.

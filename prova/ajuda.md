@@ -84,11 +84,12 @@ A **📚 Rutes** (a baix) hi ha totes les teves rutes.
 - Amb la ✕ del mapa principal tanques la ruta activa i el mapa queda sense cap ruta carregada.
 
 ## Editar una ruta
-paraules: editar, modificar, canviar, corregir, arreglar, moure punts, editar ruta, edit, modify
+paraules: editar, modificar, canviar, corregir, arreglar, moure punts, editar ruta, edit, modify, visitar un lloc, desviament, ermita
 porta: vista:vedit
 Amb la ruta oberta, toca **⋯** a la targeta de baix → **Editar la ruta**. A l'ordinador, toca la targeta de dalt.
 A baix hi ha una targeta amb els km, el desnivell i el temps del que edites, els plans i sis eines. A sota sempre hi diu què has de tocar. Quan toques el mapa, la targeta es plega en una franja petita perquè vegis el mapa; toca-la, o la fletxa, per tornar a treure les eines:
 - **Dibuixar**: allarga la ruta **pel final** o **pel principi**. **Pels camins** segueix els camins sola; **A mà** fa línies rectes.
+- **Visitar un lloc** (dins de **Dibuixar**): toca un lloc que queda fora de la ruta (una ermita, un cim, una font…) i l'app hi afegeix el camí d'anada i de tornada, sense tocar la resta de la ruta. Si hi ha més d'una manera de fer-ho, tria-la a la targeta o al mapa: **anar i tornar** pel mateix camí, **tornar per un altre camí** o **tornar més endavant**, que se salta un tros curt de ruta, mai cap punt de pas. Et diu quant s'allarga, i **Posar-hi un punt de pas** marca el lloc. Si al mapa no hi ha cap camí que hi arribi, t'ho diu i no inventa cap línia.
 - **Moure**: surten tots els punts de la ruta. Posa el dit a sobre d'un i arrossega'l on vulguis: es queda on el deixes, sense buscar cap camí. De lluny només surten els que hi caben; amplia el mapa per veure'ls tots i afinar més.
 - **Refer**: canvia un tros. Toca on comença, on acaba i, punt per punt, per on ha de passar; quan acabis, **Fet**. O toca **Veure'n variants** i l'app et busca altres camins per anar del principi al final del tros.
 - **Variants**: quan un tros nou fa més d'1 km, en gris hi surten fins a dues opcions més, amb el temps, els km i el desnivell, i en què guanyen (menys pujada, menys carretera, per sender senyalitzat, més curta…). **Toca'n una** per canviar-hi la ruta, tantes vegades com vulguis, i continua tocant el mapa: es queda la triada. Amb **Desar com a pla B** te'n guardes una com a alternativa. Si no surt res, és que no n'hi ha cap de prou diferent. En trossos molt llargs les busca un servei de fora i cal connexió. El triangle groc avisa de trams molt drets, segons el model del terreny.
@@ -127,7 +128,8 @@ Si només vols fer-la al revés avui, no cal canviar-la: mentre navegues, toca �
 paraules: punts de pas, waypoints, punts, fonts, colls, cims, noms dels punts, afegir punt, puntos de paso, waypoint
 porta: vista:vedit
 Els punts de pas (P1, P2…) marquen llocs importants: colls, fonts, cruïlles, refugis. L'app en pot calcular d'automàtics en desar: cims, colls, fonts, «Abans de la pujada» (per beure, treure capa i agrupar), punts de descans i les **cruïlles complexes**, on és fàcil equivocar-se de camí i cal reagrupar el grup.
-- **Tu tries què calcula l'app**: punts de pas, plans B, tots dos o res. T'ho demana en desar una ruta nova. En una ruta que ja tens: a l'editor, **⋯ → Punts i plans automàtics → Calcular-ho ara**; s'afegeixen als que hi ha.
+- **Tu tries què calcula l'app**: punts de pas (amb **cruïlles** o sense), plans B, tots dos o res. T'ho demana en desar una ruta nova. En una ruta que ja tens: a l'editor, **⋯ → Punts i plans automàtics → Calcular-ho ara**; s'afegeixen als que hi ha. Si en una ruta ja hi ha massa cruïlles, allà mateix **Treure les cruïlles** les treu totes de cop.
+- Si diversos punts es diuen igual, l'app els posa una lletra: **Cruïlla-a**, **Cruïlla-b**, **Font-a**…
 - Per afegir-ne un a mà: a l'editor, **Punt de pas** i toca la ruta.
 - Per canviar-ne el nom, la icona o el codi, o treure'l: **⋯ → Punts de pas** a l'editor.
 - El que explicaràs pel camí es prepara a **Més → Briefing i explicacions**.
@@ -421,6 +423,8 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.42**: en generar punts de pas, tries si vols **cruïlles** o no, i les pots treure totes de cop. Els noms repetits porten una lletra (Cruïlla-a, Font-a…).
+- **1.42**: a l'editor, **Dibuixar → Visitar un lloc**: toca una ermita, un cim o una font de fora de la ruta i l'app hi posa l'anada i la tornada pels camins.
 - **1.42**: **Rutes aquí**: les rutes senyalitzades de la zona (GR, PR, BTT, vies verdes…), al mateix mapa. Tria'n una, mira-la sencera i **fes-la teva**.
 - **1.42**: tries si vols **punts de pas, plans B, tots dos o res**, en desar una ruta o més tard a **⋯ → Punts i plans automàtics**.
 - **1.42**: a la **Meteo**, els botons **Mira els plans B** i **Canvia dia o hora** hi porten directament.

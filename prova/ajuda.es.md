@@ -74,11 +74,12 @@ En **📚 Rutas** (abajo) están todas tus rutas.
 - Con la ✕ del mapa principal cierras la ruta activa y el mapa queda sin ninguna ruta cargada.
 
 ## Editar una ruta
-paraules: editar, modificar, cambiar, corregir, arreglar, mover puntos, canviar, edit, modify
+paraules: editar, modificar, cambiar, corregir, arreglar, mover puntos, canviar, edit, modify, visitar un lugar, desvío, ermita
 porta: vista:vedit
 Con la ruta abierta, toca **⋯** en la tarjeta de abajo → **Editar la ruta**. En el ordenador, toca la tarjeta de arriba.
 Abajo hay una tarjeta con los km, el desnivel y el tiempo de lo que editas, los planes y seis herramientas. Debajo siempre dice qué tienes que tocar. Cuando tocas el mapa, la tarjeta se pliega en una franja pequeña para que veas el mapa; tócala, o la flecha, para volver a sacar las herramientas:
 - **Dibujar**: alarga la ruta **por el final** o **por el principio**. **Por los caminos** sigue los caminos sola; **A mano** hace líneas rectas.
+- **Visitar un lugar** (dentro de **Dibujar**): toca un lugar que queda fuera de la ruta (una ermita, una cima, una fuente…) y la app añade el camino de ida y de vuelta, sin tocar el resto de la ruta. Si hay más de una manera de hacerlo, elígela en la tarjeta o en el mapa: **ir y volver** por el mismo camino, **volver por otro camino** o **volver más adelante**, que se salta un trozo corto de ruta, nunca un punto de paso. Te dice cuánto se alarga, y **Poner un punto de paso** marca el lugar. Si en el mapa no hay ningún camino que llegue, te lo dice y no inventa ninguna línea.
 - **Mover**: salen todos los puntos de la ruta. Pon el dedo encima de uno y arrástralo donde quieras: se queda donde lo dejas, sin buscar ningún camino. De lejos solo salen los que caben; amplía el mapa para verlos todos y afinar más.
 - **Rehacer**: cambia un trozo. Toca dónde empieza, dónde acaba y, punto por punto, por dónde debe pasar; cuando acabes, **Hecho**. O toca **Ver variantes** y la app te busca otros caminos para ir del principio al final del trozo.
 - **Variantes**: cuando un trozo nuevo mide más de 1 km, en gris salen hasta dos opciones más, con el tiempo, los km y el desnivel, y en qué ganan (menos subida, menos carretera, por sendero señalizado, más corta…). **Toca una** para cambiar la ruta, tantas veces como quieras, y sigue tocando el mapa: se queda la elegida. Con **Guardar como plan B** te guardas una como alternativa. Si no sale nada, es que no hay ninguna lo bastante distinta. En trozos muy largos las busca un servicio externo y hace falta conexión. El triángulo amarillo avisa de trozos muy empinados, según el modelo del terreno.
@@ -117,7 +118,8 @@ Si solo quieres hacerla al revés hoy, no hace falta cambiarla: mientras navegas
 paraules: puntos de paso, waypoints, puntos, fuentes, collados, cimas, nombres de los puntos, añadir punto, punts de pas, waypoint
 porta: vista:vedit
 Los puntos de paso (P1, P2…) marcan lugares importantes: collados, fuentes, cruces, refugios. La app puede calcular automáticos al guardar: cimas, collados, fuentes, «Antes de la subida» (para beber, quitarse una capa y agruparse), puntos de descanso y los **cruces complejos**, donde es fácil equivocarse de camino y hay que reagrupar al grupo.
-- **Tú eliges qué calcula la app**: puntos de paso, planes B, los dos o nada. Te lo pregunta al guardar una ruta nueva. En una ruta que ya tienes: en el editor, **⋯ → Puntos y planes automáticos → Calcularlo ahora**; se añaden a los que hay.
+- **Tú eliges qué calcula la app**: puntos de paso (con **cruces** o sin ellos), planes B, los dos o nada. Te lo pregunta al guardar una ruta nueva. En una ruta que ya tienes: en el editor, **⋯ → Puntos y planes automáticos → Calcularlo ahora**; se añaden a los que hay. Si en una ruta ya hay demasiados cruces, allí mismo **Quitar los cruces** los quita todos de golpe.
+- Si varios puntos se llaman igual, la app les pone una letra: **Cruce-a**, **Cruce-b**, **Fuente-a**…
 - Para añadir uno a mano: en el editor, **Punto de paso** y toca la ruta.
 - Para cambiar su nombre, icono o código, o quitarlo: **⋯ → Puntos de paso** en el editor.
 - Lo que explicarás por el camino se prepara en **Más → Briefing y explicaciones**.
@@ -411,6 +413,8 @@ En el programa de Windows, el menú **Archivo** tiene **Guardar** (Ctrl+S: la ru
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.42**: al generar puntos de paso, eliges si quieres **cruces** o no, y los puedes quitar todos de golpe. Los nombres repetidos llevan una letra (Cruce-a, Fuente-a…).
+- **1.42**: en el editor, **Dibujar → Visitar un lugar**: toca una ermita, una cima o una fuente de fuera de la ruta y la app pone la ida y la vuelta por los caminos.
 - **1.42**: **Rutas aquí**: las rutas señalizadas de la zona (GR, PR, BTT, vías verdes…), en el mismo mapa. Elige una, mírala entera y **hazla tuya**.
 - **1.42**: eliges si quieres **puntos de paso, planes B, los dos o nada**, al guardar una ruta o más tarde en **⋯ → Puntos y planes automáticos**.
 - **1.42**: en la **Meteo**, los botones **Mira los planes B** y **Cambia día u hora** te llevan directamente.
