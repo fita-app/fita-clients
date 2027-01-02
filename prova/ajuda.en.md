@@ -120,6 +120,7 @@ porta: vista:vedit
 Waypoints (P1, P2…) mark important places: cols, springs, junctions, huts. The app can work out automatic ones when you save: peaks, cols, springs, «Before the climb» (to drink, take off a layer and regroup), rest stops and **complex junctions**, where it is easy to take the wrong path and the group must be regrouped.
 - **You choose what the app works out**: waypoints (with **junctions** or without), plans B, both or nothing. It asks you when you save a new route. For a route you already have: in the editor, **⋯ → Automatic points and plans → Work it out now**; they are added to the ones you have. If a route already has too many junctions, **Remove the junctions**, in the same place, removes them all at once.
 - If several points have the same name, the app adds a letter: **Junction-a**, **Junction-b**…
+- The map shows the **full name** of each point. Where several are very close together, you see the code (P5) until you zoom in. To see only the codes: **Maps and layers → Point names**. While navigating, it's a separate choice.
 - To add one by hand: in the editor, **Waypoint** and tap the route.
 - To change its name, icon or code, or remove it: **⋯ → Waypoints** in the editor.
 - What you will explain along the way is prepared in **More → Briefing and talking points**.
@@ -413,6 +414,7 @@ In the Windows program, the **File** menu has **Save** (Ctrl+S: the route to the
 ## What's new
 paraules: what's new, version, changes, update, changelog, news, novedades, novetats
 porta:
+- **1.42**: the main map shows the **full names of the points**, as when navigating, without overlapping. You can turn them off in **Maps and layers → Point names**.
 - **1.42**: when creating waypoints, you choose whether you want **junctions** or not, and you can remove them all at once. Repeated names get a letter (Junction-a, Junction-b…).
 - **1.42**: in the editor, **Draw → Visit a place**: tap a chapel, a peak or a spring off the route and the app adds the way there and back along the paths.
 - **1.42**: **Routes here**: the signposted routes of the area (GR, PR, MTB, greenways…), on the same map. Choose one, see it whole and **make it yours**.

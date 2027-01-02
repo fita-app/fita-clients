@@ -120,6 +120,7 @@ porta: vista:vedit
 Les points de passage (P1, P2…) marquent les lieux importants : cols, sources, croisements, refuges. L'app peut en calculer d'automatiques à l'enregistrement : sommets, cols, sources, «Avant la montée» (pour boire, enlever une couche et regrouper), pauses et **carrefours complexes**, où il est facile de se tromper de chemin et où il faut regrouper le groupe.
 - **Tu choisis ce que l'app calcule** : points de passage (avec ou sans **carrefours**), plans B, les deux ou rien. Elle te le demande quand tu enregistres un nouvel itinéraire. Pour un itinéraire que tu as déjà : dans l'éditeur, **⋯ → Points et plans automatiques → Calculer maintenant** ; ils s'ajoutent à ceux qui y sont. Si un itinéraire a déjà trop de carrefours, **Enlever les carrefours**, au même endroit, les enlève tous d'un coup.
 - Si plusieurs points ont le même nom, l'app leur met une lettre : **Carrefour-a**, **Carrefour-b**, **Source-a**…
+- Sur la carte, on lit le **nom complet** de chaque point. Quand plusieurs sont très proches, le code (P5) s'affiche jusqu'à ce que tu zoomes. Pour ne voir que les codes : **Cartes et calques → Noms des points**. En navigation, le choix est à part.
 - Pour en ajouter un à la main : dans l'éditeur, **Point de passage** et touche l'itinéraire.
 - Pour changer son nom, son icône ou son code, ou l'enlever : **⋯ → Points de passage** dans l'éditeur.
 - Ce que tu expliqueras en chemin se prépare dans **Plus → Briefing et explications**.
@@ -413,6 +414,7 @@ Dans le programme Windows, le menu **Fichier** propose **Enregistrer** (Ctrl+S :
 ## Nouveautés
 paraules: nouveautés, version, changements, quoi de neuf, mise à jour, novedades, novetats, what's new, changelog
 porta:
+- **1.42** : sur la carte principale, on lit les **noms complets des points**, comme en navigation, sans qu'ils se chevauchent. On peut les enlever dans **Cartes et calques → Noms des points**.
 - **1.42** : en créant des points de passage, tu choisis si tu veux des **carrefours** ou non, et tu peux les enlever tous d'un coup. Les noms répétés portent une lettre (Carrefour-a, Source-a…).
 - **1.42** : dans l'éditeur, **Tracer → Visiter un lieu** : touche une chapelle, un sommet ou une source en dehors de l'itinéraire et l'app ajoute l'aller et le retour par les chemins.
 - **1.42** : **Itinéraires ici** : les itinéraires balisés de la zone (GR, PR, VTT, voies vertes…), sur la même carte. Choisis-en un, regarde-le en entier et **fais-en le tien**.

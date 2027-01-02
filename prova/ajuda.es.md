@@ -120,6 +120,7 @@ porta: vista:vedit
 Los puntos de paso (P1, P2…) marcan lugares importantes: collados, fuentes, cruces, refugios. La app puede calcular automáticos al guardar: cimas, collados, fuentes, «Antes de la subida» (para beber, quitarse una capa y agruparse), puntos de descanso y los **cruces complejos**, donde es fácil equivocarse de camino y hay que reagrupar al grupo.
 - **Tú eliges qué calcula la app**: puntos de paso (con **cruces** o sin ellos), planes B, los dos o nada. Te lo pregunta al guardar una ruta nueva. En una ruta que ya tienes: en el editor, **⋯ → Puntos y planes automáticos → Calcularlo ahora**; se añaden a los que hay. Si en una ruta ya hay demasiados cruces, allí mismo **Quitar los cruces** los quita todos de golpe.
 - Si varios puntos se llaman igual, la app les pone una letra: **Cruce-a**, **Cruce-b**, **Fuente-a**…
+- En el mapa se lee el **nombre completo** de cada punto. Si hay varios muy juntos, sale el código (P5) hasta que te acercas. Para ver solo los códigos: **Mapas y capas → Nombres de los puntos**. Navegando, se elige aparte.
 - Para añadir uno a mano: en el editor, **Punto de paso** y toca la ruta.
 - Para cambiar su nombre, icono o código, o quitarlo: **⋯ → Puntos de paso** en el editor.
 - Lo que explicarás por el camino se prepara en **Más → Briefing y explicaciones**.
@@ -413,6 +414,7 @@ En el programa de Windows, el menú **Archivo** tiene **Guardar** (Ctrl+S: la ru
 ## Novedades
 paraules: novedades, versión, cambios, qué hay de nuevo, actualización, novetats, versió, what's new, changelog
 porta:
+- **1.42**: en el mapa principal se leen los **nombres completos de los puntos**, como al navegar, sin pisarse. Se pueden quitar en **Mapas y capas → Nombres de los puntos**.
 - **1.42**: al generar puntos de paso, eliges si quieres **cruces** o no, y los puedes quitar todos de golpe. Los nombres repetidos llevan una letra (Cruce-a, Fuente-a…).
 - **1.42**: en el editor, **Dibujar → Visitar un lugar**: toca una ermita, una cima o una fuente de fuera de la ruta y la app pone la ida y la vuelta por los caminos.
 - **1.42**: **Rutas aquí**: las rutas señalizadas de la zona (GR, PR, BTT, vías verdes…), en el mismo mapa. Elige una, mírala entera y **hazla tuya**.

@@ -130,6 +130,7 @@ porta: vista:vedit
 Els punts de pas (P1, P2…) marquen llocs importants: colls, fonts, cruïlles, refugis. L'app en pot calcular d'automàtics en desar: cims, colls, fonts, «Abans de la pujada» (per beure, treure capa i agrupar), punts de descans i les **cruïlles complexes**, on és fàcil equivocar-se de camí i cal reagrupar el grup.
 - **Tu tries què calcula l'app**: punts de pas (amb **cruïlles** o sense), plans B, tots dos o res. T'ho demana en desar una ruta nova. En una ruta que ja tens: a l'editor, **⋯ → Punts i plans automàtics → Calcular-ho ara**; s'afegeixen als que hi ha. Si en una ruta ja hi ha massa cruïlles, allà mateix **Treure les cruïlles** les treu totes de cop.
 - Si diversos punts es diuen igual, l'app els posa una lletra: **Cruïlla-a**, **Cruïlla-b**, **Font-a**…
+- Al mapa es llegeix el **nom sencer** de cada punt. Si n'hi ha de molt junts, surt el codi (P5) fins que t'hi acostes. Per veure només els codis: **Mapes i capes → Noms dels punts**. Navegant, es tria a part.
 - Per afegir-ne un a mà: a l'editor, **Punt de pas** i toca la ruta.
 - Per canviar-ne el nom, la icona o el codi, o treure'l: **⋯ → Punts de pas** a l'editor.
 - El que explicaràs pel camí es prepara a **Més → Briefing i explicacions**.
@@ -423,6 +424,7 @@ Al programa de Windows, el menú **Fitxer** té **Desar** (Ctrl+S: la ruta a la 
 ## Novetats
 paraules: novetats, versió, canvis, què hi ha de nou, actualització, novedades, versión, what's new, changelog
 porta:
+- **1.42**: al mapa principal es llegeixen els **noms sencers dels punts**, com en navegar, sense trepitjar-se. Es poden treure a **Mapes i capes → Noms dels punts**.
 - **1.42**: en generar punts de pas, tries si vols **cruïlles** o no, i les pots treure totes de cop. Els noms repetits porten una lletra (Cruïlla-a, Font-a…).
 - **1.42**: a l'editor, **Dibuixar → Visitar un lloc**: toca una ermita, un cim o una font de fora de la ruta i l'app hi posa l'anada i la tornada pels camins.
 - **1.42**: **Rutes aquí**: les rutes senyalitzades de la zona (GR, PR, BTT, vies verdes…), al mateix mapa. Tria'n una, mira-la sencera i **fes-la teva**.

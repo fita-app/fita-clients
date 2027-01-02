@@ -120,6 +120,7 @@ porta: vista:vedit
 I punti di passaggio (P1, P2…) segnano i luoghi importanti: colli, sorgenti, incroci, rifugi. L'app può calcolarne di automatici quando salvi: cime, colli, sorgenti, «Prima della salita» (per bere, togliersi uno strato e raggrupparsi), punti di sosta e **bivi complessi**, dove è facile sbagliare sentiero e bisogna raggruppare il gruppo.
 - **Scegli tu cosa calcola l'app**: punti di passaggio (con i **bivi** o senza), piani B, entrambi o niente. Te lo chiede quando salvi un percorso nuovo. In un percorso che hai già: nell'editor, **⋯ → Punti e piani automatici → Calcola ora**; si aggiungono a quelli che ci sono. Se un percorso ha già troppi bivi, lì stesso **Togliere i bivi** li toglie tutti insieme.
 - Se più punti hanno lo stesso nome, l'app aggiunge una lettera: **Bivio-a**, **Bivio-b**, **Fonte-a**…
+- Sulla mappa si legge il **nome completo** di ogni punto. Se ce ne sono di molto vicini, appare il codice (P5) finché non ti avvicini. Per vedere solo i codici: **Mappe e livelli → Nomi dei punti**. Durante la navigazione si sceglie a parte.
 - Per aggiungerne uno a mano: nell'editor, **Punto di passaggio** e tocca il percorso.
 - Per cambiarne il nome, l'icona o il codice, o toglierlo: **⋯ → Punti di passaggio** nell'editor.
 - Ciò che spiegherai lungo il cammino si prepara in **Altro → Briefing e spiegazioni**.
@@ -413,6 +414,7 @@ Nel programma Windows, il menu **File** ha **Salva** (Ctrl+S: il percorso nella 
 ## Novità
 paraules: novità, versione, modifiche, cosa c'è di nuovo, aggiornamento, novedades, novetats, what's new, changelog
 porta:
+- **1.42**: sulla mappa principale si leggono i **nomi completi dei punti**, come durante la navigazione, senza sovrapporsi. Si possono togliere in **Mappe e livelli → Nomi dei punti**.
 - **1.42**: quando crei punti di passaggio, scegli se vuoi i **bivi** o no, e puoi toglierli tutti insieme. I nomi ripetuti hanno una lettera (Bivio-a, Fonte-a…).
 - **1.42**: nell'editor, **Disegna → Visitare un luogo**: tocca una cappella, una cima o una fonte fuori dal percorso e l'app aggiunge l'andata e il ritorno lungo i sentieri.
 - **1.42**: **Percorsi qui**: i percorsi segnalati della zona (GR, PR, MTB, vie verdi…), sulla stessa mappa. Scegline uno, guardalo intero e **fallo tuo**.
